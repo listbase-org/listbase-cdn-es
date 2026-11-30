@@ -1,0 +1,376 @@
+{
+  "id": "es-premio-goya-mejor-interpretacion-protagonista",
+  "name": "Premios Goya a la mejor interpretación protagonista (actriz y actor)",
+  "title": "Premios Goya a la mejor interpretación protagonista (actriz y actor)",
+  "description": "Ganadores del Premio Goya a la mejor interpretación femenina y masculina protagonista en cada edición desde 1986, con la película premiada.",
+  "category": "entertainment",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Premio_Goya_a_la_mejor_interpretación_femenina_protagonista",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Premio_Goya_a_la_mejor_interpretación_femenina_protagonista",
+  "updated": "2026-11",
+  "record_count": 40,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "string"
+    },
+    {
+      "key": "best_actress",
+      "label": "Best Actress",
+      "type": "string"
+    },
+    {
+      "key": "actress_film",
+      "label": "Actress Film",
+      "type": "string"
+    },
+    {
+      "key": "best_actor",
+      "label": "Best Actor",
+      "type": "string"
+    },
+    {
+      "key": "actor_film",
+      "label": "Actor Film",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1986,
+      "edition": "I edición",
+      "best_actress": "Amparo Rivelles",
+      "actress_film": "Hay que deshacer la casa",
+      "best_actor": "Fernando Fernán Gómez",
+      "actor_film": "Mambrú se fue a la guerra"
+    },
+    {
+      "year": 1987,
+      "edition": "II edición",
+      "best_actress": "Verónica Forqué",
+      "actress_film": "La vida alegre",
+      "best_actor": "Alfredo Landa",
+      "actor_film": "El bosque animado"
+    },
+    {
+      "year": 1988,
+      "edition": "III edición",
+      "best_actress": "Carmen Maura",
+      "actress_film": "Mujeres al borde de un ataque de nervios",
+      "best_actor": "Fernando Rey",
+      "actor_film": "Diario de invierno"
+    },
+    {
+      "year": 1989,
+      "edition": "IV edición",
+      "best_actress": "Rafaela Aparicio",
+      "actress_film": "El mar y el tiempo",
+      "best_actor": "Jorge Sanz",
+      "actor_film": "Si te dicen que caí"
+    },
+    {
+      "year": 1990,
+      "edition": "V edición",
+      "best_actress": "Carmen Maura",
+      "actress_film": "¡Ay, Carmela!",
+      "best_actor": "Andrés Pajares",
+      "actor_film": "¡Ay, Carmela!"
+    },
+    {
+      "year": 1991,
+      "edition": "VI edición",
+      "best_actress": "Silvia Munt",
+      "actress_film": "Alas de mariposa",
+      "best_actor": "Fernando Guillén",
+      "actor_film": "Don Juan en los infiernos"
+    },
+    {
+      "year": 1992,
+      "edition": "VII edición",
+      "best_actress": "Ariadna Gil",
+      "actress_film": "Belle Époque",
+      "best_actor": "Alfredo Landa",
+      "actor_film": "La marrana"
+    },
+    {
+      "year": 1993,
+      "edition": "VIII edición",
+      "best_actress": "Verónica Forqué",
+      "actress_film": "Kika",
+      "best_actor": "Juan Echanove",
+      "actor_film": "Madregilda"
+    },
+    {
+      "year": 1994,
+      "edition": "IX edición",
+      "best_actress": "Cristina Marcos",
+      "actress_film": "Todos los hombres sois iguales",
+      "best_actor": "Carmelo Gómez",
+      "actor_film": "Días contados"
+    },
+    {
+      "year": 1995,
+      "edition": "X edición",
+      "best_actress": "Victoria Abril",
+      "actress_film": "Nadie hablará de nosotras cuando hayamos muerto",
+      "best_actor": "Javier Bardem",
+      "actor_film": "Boca a boca"
+    },
+    {
+      "year": 1996,
+      "edition": "XI edición",
+      "best_actress": "Emma Suárez",
+      "actress_film": "El perro del hortelano",
+      "best_actor": "Santiago Ramos",
+      "actor_film": "Como un relámpago"
+    },
+    {
+      "year": 1997,
+      "edition": "XII edición",
+      "best_actress": "Cecilia Roth",
+      "actress_film": "Martín Hache",
+      "best_actor": "Antonio Resines",
+      "actor_film": "La buena estrella"
+    },
+    {
+      "year": 1998,
+      "edition": "XIII edición",
+      "best_actress": "Penélope Cruz",
+      "actress_film": "La niña de mis ojos",
+      "best_actor": "Fernando Fernán Gómez",
+      "actor_film": "El abuelo"
+    },
+    {
+      "year": 1999,
+      "edition": "XIV edición",
+      "best_actress": "Cecilia Roth",
+      "actress_film": "Todo sobre mi madre",
+      "best_actor": "Paco Rabal",
+      "actor_film": "Goya en Burdeos"
+    },
+    {
+      "year": 2000,
+      "edition": "XV edición",
+      "best_actress": "Carmen Maura",
+      "actress_film": "La comunidad",
+      "best_actor": "Juan Luis Galiardo",
+      "actor_film": "Adiós con el corazón"
+    },
+    {
+      "year": 2001,
+      "edition": "XVI edición",
+      "best_actress": "Pilar López de Ayala",
+      "actress_film": "Juana la Loca",
+      "best_actor": "Eduard Fernández",
+      "actor_film": "Fausto 5.0"
+    },
+    {
+      "year": 2002,
+      "edition": "XVII edición",
+      "best_actress": "Mercedes Sampietro",
+      "actress_film": "Lugares comunes",
+      "best_actor": "Javier Bardem",
+      "actor_film": "Los lunes al sol"
+    },
+    {
+      "year": 2003,
+      "edition": "XVIII edición",
+      "best_actress": "Laia Marull",
+      "actress_film": "Te doy mis ojos",
+      "best_actor": "Luis Tosar",
+      "actor_film": "Te doy mis ojos"
+    },
+    {
+      "year": 2004,
+      "edition": "XIX edición",
+      "best_actress": "Lola Dueñas",
+      "actress_film": "Mar adentro",
+      "best_actor": "Javier Bardem",
+      "actor_film": "Mar adentro"
+    },
+    {
+      "year": 2005,
+      "edition": "XX edición",
+      "best_actress": "Candela Peña",
+      "actress_film": "Princesas",
+      "best_actor": "Óscar Jaenada",
+      "actor_film": "Camarón"
+    },
+    {
+      "year": 2006,
+      "edition": "XXI edición",
+      "best_actress": "Penélope Cruz",
+      "actress_film": "Volver",
+      "best_actor": "Juan Diego",
+      "actor_film": "Vete de mí"
+    },
+    {
+      "year": 2007,
+      "edition": "XXII edición",
+      "best_actress": "Maribel Verdú",
+      "actress_film": "Siete mesas de billar francés",
+      "best_actor": "Alberto San Juan",
+      "actor_film": "Bajo las estrellas"
+    },
+    {
+      "year": 2008,
+      "edition": "XXIII edición",
+      "best_actress": "Carme Elías",
+      "actress_film": "Camino",
+      "best_actor": "Benicio del Toro",
+      "actor_film": "Che, el argentino"
+    },
+    {
+      "year": 2009,
+      "edition": "XXIV edición",
+      "best_actress": "Lola Dueñas",
+      "actress_film": "Yo, también",
+      "best_actor": "Luis Tosar",
+      "actor_film": "Celda 211"
+    },
+    {
+      "year": 2010,
+      "edition": "XXV edición",
+      "best_actress": "Nora Navas",
+      "actress_film": "Pan negro",
+      "best_actor": "Javier Bardem",
+      "actor_film": "Biutiful"
+    },
+    {
+      "year": 2011,
+      "edition": "XXVI edición",
+      "best_actress": "Elena Anaya",
+      "actress_film": "La piel que habito",
+      "best_actor": "José Coronado",
+      "actor_film": "No habrá paz para los malvados"
+    },
+    {
+      "year": 2012,
+      "edition": "XXVII edición",
+      "best_actress": "Maribel Verdú",
+      "actress_film": "Blancanieves",
+      "best_actor": "José Sacristán",
+      "actor_film": "El muerto y ser feliz"
+    },
+    {
+      "year": 2013,
+      "edition": "XXVIII edición",
+      "best_actress": "Marian Álvarez",
+      "actress_film": "La herida",
+      "best_actor": "Javier Cámara",
+      "actor_film": "Vivir es fácil con los ojos cerrados"
+    },
+    {
+      "year": 2014,
+      "edition": "XXIX edición",
+      "best_actress": "Bárbara Lennie",
+      "actress_film": "Magical Girl",
+      "best_actor": "Javier Gutiérrez",
+      "actor_film": "La isla mínima"
+    },
+    {
+      "year": 2015,
+      "edition": "XXX edición",
+      "best_actress": "Natalia de Molina",
+      "actress_film": "Techo y comida",
+      "best_actor": "Ricardo Darín",
+      "actor_film": "Truman"
+    },
+    {
+      "year": 2016,
+      "edition": "XXXI edición",
+      "best_actress": "Emma Suárez",
+      "actress_film": "Julieta",
+      "best_actor": "Roberto Álamo",
+      "actor_film": "Que Dios nos perdone"
+    },
+    {
+      "year": 2017,
+      "edition": "XXXII edición",
+      "best_actress": "Nathalie Poza",
+      "actress_film": "No sé decir adiós",
+      "best_actor": "Javier Gutiérrez",
+      "actor_film": "El autor"
+    },
+    {
+      "year": 2018,
+      "edition": "XXXIII edición",
+      "best_actress": "Susi Sánchez",
+      "actress_film": "La enfermedad del domingo",
+      "best_actor": "Antonio de la Torre",
+      "actor_film": "El reino"
+    },
+    {
+      "year": 2019,
+      "edition": "XXXIV edición",
+      "best_actress": "Belén Cuesta",
+      "actress_film": "La trinchera infinita",
+      "best_actor": "Antonio Banderas",
+      "actor_film": "Dolor y gloria"
+    },
+    {
+      "year": 2020,
+      "edition": "XXXV edición",
+      "best_actress": "Patricia López Arnaiz",
+      "actress_film": "Ane",
+      "best_actor": "Mario Casas",
+      "actor_film": "No matarás"
+    },
+    {
+      "year": 2021,
+      "edition": "XXXVI edición",
+      "best_actress": "Blanca Portillo",
+      "actress_film": "Maixabel",
+      "best_actor": "Javier Bardem",
+      "actor_film": "El buen patrón"
+    },
+    {
+      "year": 2022,
+      "edition": "XXXVII edición",
+      "best_actress": "Laia Costa",
+      "actress_film": "Cinco lobitos",
+      "best_actor": "Denis Ménochet",
+      "actor_film": "As bestas"
+    },
+    {
+      "year": 2023,
+      "edition": "XXXVIII edición",
+      "best_actress": "Malena Alterio",
+      "actress_film": "Que nadie duerma",
+      "best_actor": "David Verdaguer",
+      "actor_film": "Saben aquell"
+    },
+    {
+      "year": 2024,
+      "edition": "XXXIX edición",
+      "best_actress": "Carolina Yuste",
+      "actress_film": "La infiltrada",
+      "best_actor": "Eduard Fernández",
+      "actor_film": "Marco"
+    },
+    {
+      "year": 2025,
+      "edition": "XL edición",
+      "best_actress": "Patricia López Arnaiz",
+      "actress_film": "Los domingos",
+      "best_actor": "José Ramón Soroiz",
+      "actor_film": "Maspalomas"
+    }
+  ],
+  "meta": {
+    "title": "Premios Goya a la mejor interpretación protagonista (actriz y actor) - Free Download",
+    "description": "Ganadores del Premio Goya a la mejor interpretación femenina y masculina protagonista en cada edición desde 1986, con la película premiada. Contains 40 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Premios Goya a la mejor interpretación protagonista (actriz y actor) | ListBase",
+    "seo_description": "Download Premios Goya a la mejor interpretación protagonista (actriz y actor) — 40 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 40 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Premio_Goya_a_la_mejor_interpretación_femenina_protagonista"
+    ]
+  }
+}

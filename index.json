@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-11-27T02:13:16.650Z",
-  "total_datasets": 605,
-  "total_records": 437885,
+  "generated": "2026-11-30T02:14:19.594Z",
+  "total_datasets": 606,
+  "total_records": 437925,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "environment",
@@ -1175,6 +1175,33 @@
         "xlsx": {
           "name": "es-premio-goya-mejor-direccion_ES.xlsx",
           "size": 10432
+        }
+      }
+    },
+    {
+      "id": "es-premio-goya-mejor-interpretacion-protagonista",
+      "name": "Premios Goya a la mejor interpretación protagonista (actriz y actor)",
+      "category": "entertainment",
+      "record_count": 40,
+      "columns": [
+        "year",
+        "edition",
+        "best_actress",
+        "actress_film",
+        "best_actor",
+        "actor_film"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Premio_Goya_a_la_mejor_interpretación_femenina_protagonista",
+      "updated": "2026-11",
+      "size": 11130,
+      "files": {
+        "csv": {
+          "name": "es-premio-goya-mejor-interpretacion-protagonista_ES.csv",
+          "size": 3828
+        },
+        "xlsx": {
+          "name": "es-premio-goya-mejor-interpretacion-protagonista_ES.xlsx",
+          "size": 9536
         }
       }
     },
