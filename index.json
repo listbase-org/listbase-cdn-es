@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-11-30T02:14:19.594Z",
-  "total_datasets": 606,
-  "total_records": 437925,
+  "generated": "2026-11-30T02:14:28.262Z",
+  "total_datasets": 607,
+  "total_records": 437989,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "entertainment",
@@ -942,6 +942,34 @@
         "xlsx": {
           "name": "es-universidades-de-chile_ES.xlsx",
           "size": 9418
+        }
+      }
+    },
+    {
+      "id": "es-universidades-de-ecuador",
+      "name": "Universidades y escuelas politécnicas de Ecuador",
+      "category": "education",
+      "record_count": 64,
+      "columns": [
+        "acronym",
+        "name",
+        "type",
+        "city",
+        "province",
+        "founded",
+        "group"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Universidades_de_Ecuador",
+      "updated": "2026-11",
+      "size": 19206,
+      "files": {
+        "csv": {
+          "name": "es-universidades-de-ecuador_ES.csv",
+          "size": 9110
+        },
+        "xlsx": {
+          "name": "es-universidades-de-ecuador_ES.xlsx",
+          "size": 10539
         }
       }
     },

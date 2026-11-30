@@ -1,0 +1,637 @@
+{
+  "id": "es-universidades-de-ecuador",
+  "name": "Universidades y escuelas politécnicas de Ecuador",
+  "title": "Universidades y escuelas politécnicas de Ecuador",
+  "description": "Universidades, escuelas politécnicas e instituciones de posgrado de Ecuador con siglas, tipo (pública/privada), ciudad, provincia y fecha de creación.",
+  "category": "education",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Universidades_de_Ecuador",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Universidades_de_Ecuador",
+  "updated": "2026-11",
+  "record_count": 64,
+  "columns": [
+    {
+      "key": "acronym",
+      "label": "Acronym",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "acronym": "EPN",
+      "name": "Escuela Politécnica Nacional",
+      "type": "Pública",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "4 de junio de 1946",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "ESPAM",
+      "name": "Escuela Superior Politécnica Agropecuaria de Manabí",
+      "type": "Pública",
+      "city": "Calceta",
+      "province": "Manabí",
+      "founded": "30 de abril de 1999",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "ESPOCH",
+      "name": "Escuela Superior Politécnica de Chimborazo",
+      "type": "Pública",
+      "city": "Riobamba",
+      "province": "Chimborazo",
+      "founded": "18 de abril de 1969",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "ESPOL",
+      "name": "Escuela Superior Politécnica del Litoral",
+      "type": "Pública",
+      "city": "Guayaquil",
+      "province": "Guayas",
+      "founded": "11 de noviembre de 1958",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "PUCE",
+      "name": "Pontificia Universidad Católica del Ecuador",
+      "type": "Privada",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "4 de noviembre de 1946",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UAE",
+      "name": "Universidad Agraria del Ecuador",
+      "type": "Pública",
+      "city": "Guayaquil",
+      "province": "Guayas",
+      "founded": "16 de julio de 1992",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UBE",
+      "name": "Universidad Bolivariana del Ecuador",
+      "type": "Privada",
+      "city": "Durán",
+      "province": "Guayas",
+      "founded": "14 de mayo de 2021",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UCG",
+      "name": "Universidad Casa Grande",
+      "type": "Privada",
+      "city": "Guayaquil",
+      "province": "Guayas",
+      "founded": "11 de junio de 1999",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UCACUE",
+      "name": "Universidad Católica de Cuenca",
+      "type": "Privada",
+      "city": "Cuenca",
+      "province": "Azuay",
+      "founded": "7 de septiembre de 1970",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UCSG",
+      "name": "Universidad Católica de Santiago de Guayaquil",
+      "type": "Privada",
+      "city": "Guayaquil",
+      "province": "Guayas",
+      "founded": "16 de mayo de 1962",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UCE",
+      "name": "Universidad Central del Ecuador",
+      "type": "Pública",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "20 de diciembre de 1836",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UCUENCA",
+      "name": "Universidad de Cuenca",
+      "type": "Pública",
+      "city": "Cuenca",
+      "province": "Azuay",
+      "founded": "15 de octubre de 1867",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UEES",
+      "name": "Universidad de Especialidades Espíritu Santo",
+      "type": "Privada",
+      "city": "Samborondón",
+      "province": "Guayas",
+      "founded": "18 de noviembre de 1993",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UDET",
+      "name": "Universidad de Especialidades Turísticas",
+      "type": "Privada",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "14 de marzo de 2000",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UG",
+      "name": "Universidad de Guayaquil",
+      "type": "Pública",
+      "city": "Guayaquil",
+      "province": "Guayas",
+      "founded": "29 de mayo de 1897",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "YACHAY",
+      "name": "Universidad de Investigación de Tecnología Experimental Yachay",
+      "type": "Pública",
+      "city": "Urcuquí",
+      "province": "Imbabura",
+      "founded": "16 de diciembre de 2013",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UDLA",
+      "name": "Universidad de las Américas",
+      "type": "Privada",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "21 de noviembre de 1995",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UA",
+      "name": "Universidad de las Artes",
+      "type": "Pública",
+      "city": "Guayaquil",
+      "province": "Guayas",
+      "founded": "17 de diciembre de 2013",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "ESPE",
+      "name": "Universidad de las Fuerzas Armadas - ESPE",
+      "type": "Pública",
+      "city": "Sangolquí",
+      "province": "Pichincha",
+      "founded": "19 de junio de 1922",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UDA",
+      "name": "Universidad del Azuay",
+      "type": "Privada",
+      "city": "Cuenca",
+      "province": "Azuay",
+      "founded": "9 de agosto de 1968",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UDLH",
+      "name": "Universidad de los Hemisferios",
+      "type": "Privada",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "20 de mayo de 2004",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UPACIFICO",
+      "name": "Universidad del Pacífico",
+      "type": "Privada",
+      "city": "Guayaquil",
+      "province": "Guayas",
+      "founded": "18 de diciembre de 1997",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UO",
+      "name": "Universidad de Otavalo",
+      "type": "Privada",
+      "city": "Otavalo",
+      "province": "Imbabura",
+      "founded": "21 de diciembre de 2002",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UEA",
+      "name": "Universidad Estatal Amazónica",
+      "type": "Pública",
+      "city": "Puyo",
+      "province": "Pastaza",
+      "founded": "18 de octubre de 2002",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UEB",
+      "name": "Universidad Estatal de Bolívar",
+      "type": "Pública",
+      "city": "Guaranda",
+      "province": "Bolívar",
+      "founded": "22 de octubre de 1977",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UNESUM",
+      "name": "Universidad Estatal del Sur de Manabí",
+      "type": "Pública",
+      "city": "Jipijapa",
+      "province": "Manabí",
+      "founded": "7 de febrero de 2001",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UNEMI",
+      "name": "Universidad Estatal de Milagro",
+      "type": "Pública",
+      "city": "Milagro",
+      "province": "Guayas",
+      "founded": "7 de febrero de 2001",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UPSE",
+      "name": "Universidad Estatal Península de Santa Elena",
+      "type": "Pública",
+      "city": "La Libertad",
+      "province": "Santa Elena",
+      "founded": "22 de julio de 1998",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UNIBE",
+      "name": "Universidad Iberoamericana del Ecuador",
+      "type": "Privada",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "20 de mayo de 1994",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UIDE",
+      "name": "Universidad Internacional del Ecuador",
+      "type": "Privada",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "21 de octubre de 1992",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UISEK",
+      "name": "Universidad Internacional SEK Ecuador",
+      "type": "Privada",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "30 de junio de 1993",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "ULEAM",
+      "name": "Universidad Laica Eloy Alfaro de Manabí",
+      "type": "Pública",
+      "city": "Manta",
+      "province": "Manabí",
+      "founded": "13 de noviembre de 1985",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "ULVR",
+      "name": "Universidad Laica Vicente Rocafuerte",
+      "type": "Privada",
+      "city": "Guayaquil",
+      "province": "Guayas",
+      "founded": "10 de noviembre de 1966",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UMET",
+      "name": "Universidad Metropolitana",
+      "type": "Privada",
+      "city": "Guayaquil",
+      "province": "Guayas",
+      "founded": "2 de mayo de 2000",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UNACH",
+      "name": "Universidad Nacional de Chimborazo",
+      "type": "Pública",
+      "city": "Riobamba",
+      "province": "Chimborazo",
+      "founded": "31 de agosto de 1995",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UNAE",
+      "name": "Universidad Nacional de Educación",
+      "type": "Pública",
+      "city": "Azogues",
+      "province": "Cañar",
+      "founded": "19 de diciembre de 2013",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UNL",
+      "name": "Universidad Nacional de Loja",
+      "type": "Pública",
+      "city": "Loja",
+      "province": "Loja",
+      "founded": "9 de octubre de 1943",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UPEC",
+      "name": "Universidad Politécnica Estatal del Carchi",
+      "type": "Pública",
+      "city": "Tulcán",
+      "province": "Carchi",
+      "founded": "5 de abril de 2006",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UPS",
+      "name": "Universidad Politécnica Salesiana",
+      "type": "Privada",
+      "city": "Cuenca",
+      "province": "Azuay",
+      "founded": "4 de agosto de 1994",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "IKIAM",
+      "name": "Universidad Regional Amazónica Ikiam",
+      "type": "Pública",
+      "city": "Tena",
+      "province": "Napo",
+      "founded": "16 de diciembre de 2013",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UNIANDES",
+      "name": "Universidad Regional Autónoma de los Andes",
+      "type": "Privada",
+      "city": "Ambato",
+      "province": "Tungurahua",
+      "founded": "20 de febrero de 1997",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "USFQ",
+      "name": "Universidad San Francisco de Quito",
+      "type": "Privada",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "1 de septiembre de 1988",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "USGP",
+      "name": "Universidad San Gregorio de Portoviejo",
+      "type": "Privada",
+      "city": "Portoviejo",
+      "province": "Manabí",
+      "founded": "14 de diciembre de 2000",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UTA",
+      "name": "Universidad Técnica de Ambato",
+      "type": "Pública",
+      "city": "Ambato",
+      "province": "Tungurahua",
+      "founded": "14 de abril de 1969",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UTB",
+      "name": "Universidad Técnica de Babahoyo",
+      "type": "Pública",
+      "city": "Babahoyo",
+      "province": "Los Ríos",
+      "founded": "8 de octubre de 1971",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UTC",
+      "name": "Universidad Técnica de Cotopaxi",
+      "type": "Pública",
+      "city": "Latacunga",
+      "province": "Cotopaxi",
+      "founded": "24 de enero de 1995",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UTMACH",
+      "name": "Universidad Técnica de Machala",
+      "type": "Pública",
+      "city": "Machala",
+      "province": "El Oro",
+      "founded": "14 de abril de 1969",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UTM",
+      "name": "Universidad Técnica de Manabí",
+      "type": "Pública",
+      "city": "Portoviejo",
+      "province": "Manabí",
+      "founded": "29 de octubre de 1952",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UTN",
+      "name": "Universidad Técnica del Norte",
+      "type": "Pública",
+      "city": "Ibarra",
+      "province": "Imbabura",
+      "founded": "18 de julio de 1986",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UTEQ",
+      "name": "Universidad Técnica Estatal de Quevedo",
+      "type": "Pública",
+      "city": "Quevedo",
+      "province": "Los Ríos",
+      "founded": "1 de febrero de 1984",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UTE-LVT",
+      "name": "Universidad Técnica Luis Vargas Torres",
+      "type": "Pública",
+      "city": "Esmeraldas",
+      "province": "Esmeraldas",
+      "founded": "9 de mayo de 1970",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UTPL",
+      "name": "Universidad Técnica Particular de Loja",
+      "type": "Privada",
+      "city": "Loja",
+      "province": "Loja",
+      "founded": "3 de mayo de 1971",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "ECOTEC",
+      "name": "Universidad Tecnológica Ecotec",
+      "type": "Privada",
+      "city": "Samborondón",
+      "province": "Guayas",
+      "founded": "18 de diciembre de 2006",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UTEG",
+      "name": "Universidad Tecnológica Empresarial de Guayaquil",
+      "type": "Privada",
+      "city": "Guayaquil",
+      "province": "Guayas",
+      "founded": "31 de enero de 2000",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UTI",
+      "name": "Universidad Tecnológica Indoamérica",
+      "type": "Privada",
+      "city": "Ambato",
+      "province": "Tungurahua",
+      "founded": "31 de julio de 1998",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UISRAEL",
+      "name": "Universidad Tecnológica Israel",
+      "type": "Privada",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "20 de noviembre de 1999",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UTE",
+      "name": "Universidad UTE",
+      "type": "Privada",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "18 de febrero de 1971",
+      "group": "Universidades y escuelas politécnicas"
+    },
+    {
+      "acronym": "UAW",
+      "name": "Universidad Intercultural de las Nacionalidades y Pueblos Indígenas Amawtay Wasi",
+      "type": "Pública",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "2 de agosto de 2018",
+      "group": "Universidades de reciente creación"
+    },
+    {
+      "acronym": "UDR",
+      "name": "Universidad Del Río",
+      "type": "Privada",
+      "city": "Guayaquil",
+      "province": "Guayas",
+      "founded": "6 de diciembre de 2018",
+      "group": "Universidades de reciente creación"
+    },
+    {
+      "acronym": "USECIPOL",
+      "name": "Universidad de Seguridad Ciudadana y Ciencias Policiales",
+      "type": "Pública",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "25 de septiembre de 2024",
+      "group": "Universidades de reciente creación"
+    },
+    {
+      "acronym": "USDT",
+      "name": "Universidad Pública de Santo Domingo de los Tsáchilas",
+      "type": "Pública",
+      "city": "Santo Domingo",
+      "province": "Santo Domingo de los Tsáchilas",
+      "founded": "26 de noviembre de 2024",
+      "group": "Universidades de reciente creación"
+    },
+    {
+      "acronym": "FLACSO",
+      "name": "Facultad Latinoamericana de Ciencias Sociales",
+      "type": "Pública",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "28 de octubre de 1975",
+      "group": "Instituciones de posgrado"
+    },
+    {
+      "acronym": "UASB",
+      "name": "Universidad Andina Simón Bolívar",
+      "type": "Pública",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "24 de julio de 1992",
+      "group": "Instituciones de posgrado"
+    },
+    {
+      "acronym": "IAEN",
+      "name": "Instituto de Altos Estudios Nacionales",
+      "type": "Pública",
+      "city": "Quito",
+      "province": "Pichincha",
+      "founded": "20 de mayo de 1972",
+      "group": "Instituciones de posgrado"
+    }
+  ],
+  "meta": {
+    "title": "Universidades y escuelas politécnicas de Ecuador - Free Download",
+    "description": "Universidades, escuelas politécnicas e instituciones de posgrado de Ecuador con siglas, tipo (pública/privada), ciudad, provincia y fecha de creación. Contains 64 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Universidades y escuelas politécnicas de Ecuador | ListBase",
+    "seo_description": "Download Universidades y escuelas politécnicas de Ecuador — 64 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 64 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Universidades_de_Ecuador"
+    ]
+  }
+}
