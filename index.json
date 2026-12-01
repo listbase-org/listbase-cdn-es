@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-01T02:10:51.697Z",
-  "total_datasets": 609,
-  "total_records": 438052,
+  "generated": "2026-12-01T02:24:40.008Z",
+  "total_datasets": 610,
+  "total_records": 438076,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -2127,6 +2127,48 @@
         "xlsx": {
           "name": "es-zaragoza-bancos_ES.xlsx",
           "size": 7085
+        }
+      }
+    },
+    {
+      "id": "es-nombres-de-frutas-y-hortalizas-por-pais-hispanohablante",
+      "name": "Nombres de frutas y hortalizas por país hispanohablante",
+      "category": "food",
+      "record_count": 24,
+      "columns": [
+        "pais_o_region",
+        "fresa_fragaria",
+        "pina_ananas_comosus",
+        "mandarina_citrus_reticulata",
+        "banana_musa",
+        "lima_citrus_aurantifolia",
+        "limon_citrus_limon",
+        "naranja",
+        "mango",
+        "arandano_vaccinium_corymbosum",
+        "cacahuete_arachis_hypogaea",
+        "sandia_citrullus_lanatus",
+        "uva_pasa",
+        "papaya_carica_papaya",
+        "mora_rubus_morus",
+        "batata_ipomoea_batatas",
+        "patata_solanum_tuberosum",
+        "judia_seca_phaseolus",
+        "judia_verde_vaina",
+        "mazorca_tierna_de_maiz",
+        "cebollino_allium_schoenoprasum"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Diferencias_de_vocabulario_estándar_entre_países_hispanohablantes",
+      "updated": "2026-12",
+      "size": 26524,
+      "files": {
+        "csv": {
+          "name": "es-nombres-de-frutas-y-hortalizas-por-pais-hispanohablante_ES.csv",
+          "size": 7506
+        },
+        "xlsx": {
+          "name": "es-nombres-de-frutas-y-hortalizas-por-pais-hispanohablante_ES.xlsx",
+          "size": 10734
         }
       }
     },
