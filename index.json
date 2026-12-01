@@ -1,12 +1,12 @@
 {
   "lang": "es",
-  "generated": "2026-11-30T02:14:28.262Z",
-  "total_datasets": 607,
-  "total_records": 437989,
+  "generated": "2026-12-01T02:10:42.333Z",
+  "total_datasets": 608,
+  "total_records": 438036,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "culture",
@@ -203,6 +203,32 @@
         "xlsx": {
           "name": "es-argentina-produccion-agricola-por-provincia-2024-2025_ES.xlsx",
           "size": 13478
+        }
+      }
+    },
+    {
+      "id": "es-aves-de-corral-autoctonas-de-espana",
+      "name": "Razas de aves de corral originarias de España",
+      "category": "agriculture",
+      "record_count": 47,
+      "columns": [
+        "denominacion",
+        "especie",
+        "reconocimiento",
+        "procedencia",
+        "notas"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Aves_de_corral_originarias_de_España",
+      "updated": "2026-12",
+      "size": 11742,
+      "files": {
+        "csv": {
+          "name": "es-aves-de-corral-autoctonas-de-espana_ES.csv",
+          "size": 4411
+        },
+        "xlsx": {
+          "name": "es-aves-de-corral-autoctonas-de-espana_ES.xlsx",
+          "size": 8908
         }
       }
     },

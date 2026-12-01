@@ -1,0 +1,380 @@
+{
+  "id": "es-aves-de-corral-autoctonas-de-espana",
+  "name": "Razas de aves de corral originarias de España",
+  "title": "Razas de aves de corral originarias de España",
+  "description": "Razas autóctonas españolas de gallinas, pavos, ocas y patos, con su estado de reconocimiento (oficial o por FESACOCUR), comunidad de procedencia y notas. Fuente: Wikipedia en español.",
+  "category": "agriculture",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Aves_de_corral_originarias_de_España",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Aves_de_corral_originarias_de_España",
+  "updated": "2026-12",
+  "record_count": 47,
+  "columns": [
+    {
+      "key": "denominacion",
+      "label": "Denominacion",
+      "type": "string"
+    },
+    {
+      "key": "especie",
+      "label": "Especie",
+      "type": "string"
+    },
+    {
+      "key": "reconocimiento",
+      "label": "Reconocimiento",
+      "type": "string"
+    },
+    {
+      "key": "procedencia",
+      "label": "Procedencia",
+      "type": "string"
+    },
+    {
+      "key": "notas",
+      "label": "Notas",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "denominacion": "Abrocam Gigante",
+      "especie": "gallina",
+      "reconocimiento": "Sin reconocimiento oficial",
+      "procedencia": "España",
+      "notas": "Es el resultado del cruce de razas de crecimiento rápido con razas súper pesadas."
+    },
+    {
+      "denominacion": "Alicantina",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR.",
+      "procedencia": "Comunidad Valenciana",
+      "notas": "Desde el año 2000 una asociación trabaja para su recuperación."
+    },
+    {
+      "denominacion": "Andaluza Azul",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Andalucía",
+      "notas": ""
+    },
+    {
+      "denominacion": "Andaluza Azul Enana",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "Andalucía",
+      "notas": ""
+    },
+    {
+      "denominacion": "Camerana",
+      "especie": "gallina",
+      "reconocimiento": "Sin reconocimiento oficial",
+      "procedencia": "La Rioja",
+      "notas": "En proceso de recuperación desde 2012."
+    },
+    {
+      "denominacion": "Gallina Castellana Negra",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Castilla y León",
+      "notas": "Se trata de la raza de gallinas más antigua de la península ibérica y una de las primeras de Europa."
+    },
+    {
+      "denominacion": "Combatiente Español",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Andalucía",
+      "notas": "Es la única raza aviar española clasificada como raza de fomento en el Catálogo Oficial de Razas de Ganado de España."
+    },
+    {
+      "denominacion": "Empordanesa",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Cataluña",
+      "notas": ""
+    },
+    {
+      "denominacion": "Española carablanca",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "",
+      "notas": "Seleccionada por los británicos a partir de ejemplares de castellana negra."
+    },
+    {
+      "denominacion": "Euskal Oiloa",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "País Vasco",
+      "notas": ""
+    },
+    {
+      "denominacion": "Extremeña Azul",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Extremadura",
+      "notas": ""
+    },
+    {
+      "denominacion": "Flor d’Ametler",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "Cataluña",
+      "notas": "Gallina de porte enano."
+    },
+    {
+      "denominacion": "Ibicenca",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Islas Baleares",
+      "notas": ""
+    },
+    {
+      "denominacion": "Indio de León",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Castilla y León",
+      "notas": ""
+    },
+    {
+      "denominacion": "Mallorquina",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Islas Baleares",
+      "notas": ""
+    },
+    {
+      "denominacion": "Menorca",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Islas Baleares",
+      "notas": ""
+    },
+    {
+      "denominacion": "Menorca Enana",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "Islas Baleares",
+      "notas": ""
+    },
+    {
+      "denominacion": "Mos",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Galicia",
+      "notas": ""
+    },
+    {
+      "denominacion": "Moñuda Andaluza",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "Andalucía",
+      "notas": ""
+    },
+    {
+      "denominacion": "Murciana",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Región de Murcia",
+      "notas": ""
+    },
+    {
+      "denominacion": "Negra Canaria",
+      "especie": "gallina",
+      "reconocimiento": "Sin reconocimiento oficial",
+      "procedencia": "Canarias",
+      "notas": ""
+    },
+    {
+      "denominacion": "Pairal",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "Cataluña",
+      "notas": "Raza tradicional de gallina enana."
+    },
+    {
+      "denominacion": "Paraíso",
+      "especie": "gallina",
+      "reconocimiento": "Sin reconocimiento oficial",
+      "procedencia": "España",
+      "notas": "Creada en 1915 cruzando las razas Orpington, Gallina del Prat y Rhode Island."
+    },
+    {
+      "denominacion": "Pardo de León",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Castilla y León",
+      "notas": ""
+    },
+    {
+      "denominacion": "Pedresa cántabra",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Cantabria",
+      "notas": ""
+    },
+    {
+      "denominacion": "Penedesenca",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Cataluña",
+      "notas": ""
+    },
+    {
+      "denominacion": "Pintarazada",
+      "especie": "gallina",
+      "reconocimiento": "Sin reconocimiento oficial",
+      "procedencia": "Castilla-La Mancha Extremadura Castilla y León",
+      "notas": "Recuperada a través de ejemplares localizados en el oeste toledano, este de Cáceres y sur de Ávila, y reproducidos en Lagartera (Toledo) en 1998. Cuenta con la Asociación de Criadores de la Gallina Pintarazada desde 2019."
+    },
+    {
+      "denominacion": "Piñeira",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "Galicia",
+      "notas": "Desde 2018 la Asociación de Productores de Galiña Piñeira (Agalpi) trabaja para que sea reconocida como raza autóctona."
+    },
+    {
+      "denominacion": "Pita Pinta",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Asturias",
+      "notas": ""
+    },
+    {
+      "denominacion": "Prat",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Cataluña",
+      "notas": ""
+    },
+    {
+      "denominacion": "Serrana de Teruel",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "Aragón",
+      "notas": ""
+    },
+    {
+      "denominacion": "Sobrarbe",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Aragón",
+      "notas": ""
+    },
+    {
+      "denominacion": "Sobrarbe Enana",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "Aragón",
+      "notas": ""
+    },
+    {
+      "denominacion": "Sureña",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "Andalucía",
+      "notas": ""
+    },
+    {
+      "denominacion": "Sureña Enana",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "Andalucía",
+      "notas": ""
+    },
+    {
+      "denominacion": "Tufona Andaluza",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "Andalucía",
+      "notas": ""
+    },
+    {
+      "denominacion": "Utrerana",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Andalucía",
+      "notas": ""
+    },
+    {
+      "denominacion": "Valenciana Cinco Dedos",
+      "especie": "gallina",
+      "reconocimiento": "Sin reconocimiento oficial",
+      "procedencia": "Comunidad Valenciana",
+      "notas": "Prácticamente desaparecida en 1900, comenzó su recuperación en 1989."
+    },
+    {
+      "denominacion": "Valenciana de Chulilla",
+      "especie": "gallina",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Comunidad Valenciana",
+      "notas": ""
+    },
+    {
+      "denominacion": "Indio Mallorquín",
+      "especie": "pavo",
+      "reconocimiento": "Reconocido por FESACOCUR",
+      "procedencia": "Islas Baleares",
+      "notas": ""
+    },
+    {
+      "denominacion": "Indio Menorquín",
+      "especie": "pavo",
+      "reconocimiento": "Sin reconocimiento oficial",
+      "procedencia": "Islas Baleares",
+      "notas": ""
+    },
+    {
+      "denominacion": "Oscense",
+      "especie": "pavo",
+      "reconocimiento": "Reconocido por FESACOCUR",
+      "procedencia": "Aragón",
+      "notas": ""
+    },
+    {
+      "denominacion": "Pavo de la Dehesa",
+      "especie": "pavo",
+      "reconocimiento": "Sin reconocimiento oficial",
+      "procedencia": "Extremadura Castilla y León Andalucía",
+      "notas": ""
+    },
+    {
+      "denominacion": "Andalusí",
+      "especie": "oca",
+      "reconocimiento": "Reconocida por FESACOCUR",
+      "procedencia": "Andalucía",
+      "notas": ""
+    },
+    {
+      "denominacion": "Empordanesa",
+      "especie": "oca",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "Cataluña",
+      "notas": ""
+    },
+    {
+      "denominacion": "Euskal Antzara",
+      "especie": "oca",
+      "reconocimiento": "Reconocida oficialmente",
+      "procedencia": "País Vasco",
+      "notas": ""
+    },
+    {
+      "denominacion": "Annera Mallorquina",
+      "especie": "pato",
+      "reconocimiento": "Reconocido por FESACOCUR",
+      "procedencia": "Islas Baleares",
+      "notas": ""
+    }
+  ],
+  "meta": {
+    "title": "Razas de aves de corral originarias de España - Free Download",
+    "description": "Razas autóctonas españolas de gallinas, pavos, ocas y patos, con su estado de reconocimiento (oficial o por FESACOCUR), comunidad de procedencia y notas. Fuente: Wikipedia en español. Contains 47 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Razas de aves de corral originarias de España | ListBase",
+    "seo_description": "Download Razas de aves de corral originarias de España — 47 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 47 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Aves_de_corral_originarias_de_España"
+    ]
+  }
+}
