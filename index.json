@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-01T02:10:42.333Z",
-  "total_datasets": 608,
-  "total_records": 438036,
+  "generated": "2026-12-01T02:10:51.697Z",
+  "total_datasets": 609,
+  "total_records": 438052,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -2330,6 +2330,29 @@
         "xlsx": {
           "name": "es-restaurantes-michelin_ES.xlsx",
           "size": 517592
+        }
+      }
+    },
+    {
+      "id": "es-variedades-regionales-de-arepa-venezuela",
+      "name": "Variedades regionales de arepa en Venezuela",
+      "category": "food",
+      "record_count": 16,
+      "columns": [
+        "variedad",
+        "descripcion"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Preparaciones_regionales_de_arepa_en_Venezuela",
+      "updated": "2026-12",
+      "size": 5567,
+      "files": {
+        "csv": {
+          "name": "es-variedades-regionales-de-arepa-venezuela_ES.csv",
+          "size": 3019
+        },
+        "xlsx": {
+          "name": "es-variedades-regionales-de-arepa-venezuela_ES.xlsx",
+          "size": 8301
         }
       }
     },

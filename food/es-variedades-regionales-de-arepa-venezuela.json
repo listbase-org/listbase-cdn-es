@@ -1,0 +1,100 @@
+{
+  "id": "es-variedades-regionales-de-arepa-venezuela",
+  "name": "Variedades regionales de arepa en Venezuela",
+  "title": "Variedades regionales de arepa en Venezuela",
+  "description": "Preparaciones regionales y variantes de la arepa venezolana (de coco, de trigo andina, cabimera, tostadas caroreñas, etc.) con una breve descripción de su elaboración y origen. Fuente: Wikipedia en español.",
+  "category": "food",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Preparaciones_regionales_de_arepa_en_Venezuela",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Preparaciones_regionales_de_arepa_en_Venezuela",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "variedad",
+      "label": "Variedad",
+      "type": "string"
+    },
+    {
+      "key": "descripcion",
+      "label": "Descripcion",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "variedad": "Arepa de coco",
+      "descripcion": "Originaria del estado Zulia, la masa lleva coco y papelón."
+    },
+    {
+      "variedad": "Arepa de chicharrón",
+      "descripcion": "La masa se mezcla con chicharrones triturados."
+    },
+    {
+      "variedad": "Arepita dulce o de anís",
+      "descripcion": "Frita, la masa se prepara con anís y papelón."
+    },
+    {
+      "variedad": "Arepa de maíz pelado",
+      "descripcion": "Conocida en la costa venezolana como \"arepa pelada\", \"arepa pelá\" en la Península de Paraguaná, o \"arepa raspada\" en Oriente, esta arepa proviene del maíz pelado, que es aquel que conserva su cáscara y que se reblandece hirviéndolo con cal. Su sabor es muy similar al de las tortillas mexicanas."
+    },
+    {
+      "variedad": "Arepita frita",
+      "descripcion": "Es la acompañante del pabellón criollo. Una variante es la arepa frita de huequito, la cual posee en el centro un característico orificio. Esta última es típica de la región oriental."
+    },
+    {
+      "variedad": "Arepitas de queso",
+      "descripcion": "Son arepas fritas que llevan queso rallado mezclado con la masa."
+    },
+    {
+      "variedad": "Tostadas caroreñas",
+      "descripcion": "Autóctonas de Carora, estado Lara. Consisten en pequeñas arepas elaboradas el día anterior que se fríen rellenas de lonchas de queso frito. Al finalizar la cocción se cubren con salsa rosada y se espolvorean con queso rallado."
+    },
+    {
+      "variedad": "Arepa cabimera",
+      "descripcion": "Son propias de Cabimas, Zulia. Son fritas y se sirven cortadas en cuadros con los acompañamentos encima (queso, jamón York, carnes, vegetales, salsas y un huevo duro en cuartos)."
+    },
+    {
+      "variedad": "Arepa de trigo o andina",
+      "descripcion": "Su ingrediente principal es la harina de trigo en vez del maíz, es típica de los estados andinos (Mérida, Trujillo y Táchira). Se pueden hacer tanto saladas como dulces (en este último caso generalmente se consumen como merienda)."
+    },
+    {
+      "variedad": "Arepa de córoba",
+      "descripcion": "Cotidiana en la población de Caicara del Orinoco, originalmente elaborada por indígenas precolombinos. Se elabora con la pulpa de la córoba, fruto de la palma llamada Attalea macrolepis o simplemente mata de córoba."
+    },
+    {
+      "variedad": "Trumpbarranchos",
+      "descripcion": "Típicas de Maracaibo, Estado Zulia. Son arepas del día anterior que se fríen rellenas con mortadela. Se sirven con salsas, quesos, carnes y verduras."
+    },
+    {
+      "variedad": "Musiúa",
+      "descripcion": "En algunas ciudades es popular rellenar las arepas con una croqueta de carne, vegetales y salsas, similar a una hamburguesa."
+    },
+    {
+      "variedad": "Tostadas",
+      "descripcion": "Arepas del día anterior que se rellenan con lo que se desee. Previamente se rebozan en una mezcla de huevo batido y harina y luego se fríen en aceite."
+    },
+    {
+      "variedad": "Arepa de auyama",
+      "descripcion": "Se mezcla auyama (calabaza, zapallo) cocida y triturada o licuada con la más ya sea de harina de maíz o con yuca o papa trituradas, formándose igualmente las arepas y cociéndose como de costumbre."
+    },
+    {
+      "variedad": "Arepa viuda",
+      "descripcion": "Arepa que está sin ningún elemento para rellenar, ya que en Venezuela se come rellena. En ocasiones se le denomina \"arepa virgen\"."
+    },
+    {
+      "variedad": "Arepa de plátano",
+      "descripcion": "Existen dos tipos: una que se prepara con plátanos maduros o cambures (guineo, banano) previamente triturados y mezclados con la masa de maíz (lo cual le da un sabor ligeramente dulce) o bien preparando la masa con plátano verde previamente hervido y machacado como puré en lugar de la masa de maíz."
+    }
+  ],
+  "meta": {
+    "title": "Variedades regionales de arepa en Venezuela - Free Download",
+    "description": "Preparaciones regionales y variantes de la arepa venezolana (de coco, de trigo andina, cabimera, tostadas caroreñas, etc.) con una breve descripción de su elaboración y origen. Fuente: Wikipedia en español. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Variedades regionales de arepa en Venezuela | ListBase",
+    "seo_description": "Download Variedades regionales de arepa en Venezuela — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Preparaciones_regionales_de_arepa_en_Venezuela"
+    ]
+  }
+}
