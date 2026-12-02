@@ -1,12 +1,12 @@
 {
   "lang": "es",
-  "generated": "2026-12-01T02:24:40.008Z",
-  "total_datasets": 610,
-  "total_records": 438076,
+  "generated": "2026-12-02T02:17:55.592Z",
+  "total_datasets": 611,
+  "total_records": 438108,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -102,6 +102,29 @@
     }
   ],
   "datasets": [
+    {
+      "id": "es-aceites-de-oliva-con-denominacion-protegida",
+      "name": "Aceites de oliva con denominación de origen protegida en España",
+      "category": "agriculture",
+      "record_count": 32,
+      "columns": [
+        "denominacion",
+        "comunidad_autonoma"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Aceites_de_oliva_protegidos_de_la_Unión_Europea",
+      "updated": "2026-12",
+      "size": 4967,
+      "files": {
+        "csv": {
+          "name": "es-aceites-de-oliva-con-denominacion-protegida_ES.csv",
+          "size": 1172
+        },
+        "xlsx": {
+          "name": "es-aceites-de-oliva-con-denominacion-protegida_ES.xlsx",
+          "size": 7467
+        }
+      }
+    },
     {
       "id": "es-alimentos-protegidos-andalucia",
       "name": "Alimentos con denominación de origen de Andalucía",

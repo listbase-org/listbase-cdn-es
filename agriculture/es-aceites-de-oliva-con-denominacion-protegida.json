@@ -1,0 +1,164 @@
+{
+  "id": "es-aceites-de-oliva-con-denominacion-protegida",
+  "name": "Aceites de oliva con denominación de origen protegida en España",
+  "title": "Aceites de oliva con denominación de origen protegida en España",
+  "description": "Aceites de oliva españoles protegidos por la Unión Europea como Denominación de Origen Protegida (DOP), con su comunidad autónoma. Fuente: Wikipedia en español.",
+  "category": "agriculture",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Aceites_de_oliva_protegidos_de_la_Unión_Europea",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Aceites_de_oliva_protegidos_de_la_Unión_Europea",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "denominacion",
+      "label": "Denominacion",
+      "type": "string"
+    },
+    {
+      "key": "comunidad_autonoma",
+      "label": "Comunidad Autonoma",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "denominacion": "Antequera",
+      "comunidad_autonoma": "Andalucía"
+    },
+    {
+      "denominacion": "Baena",
+      "comunidad_autonoma": "Andalucía"
+    },
+    {
+      "denominacion": "Estepa",
+      "comunidad_autonoma": "Andalucía"
+    },
+    {
+      "denominacion": "Lucena",
+      "comunidad_autonoma": "Andalucía"
+    },
+    {
+      "denominacion": "Montes de Granada",
+      "comunidad_autonoma": "Andalucía"
+    },
+    {
+      "denominacion": "Montoro-Adamuz",
+      "comunidad_autonoma": "Andalucía"
+    },
+    {
+      "denominacion": "Poniente de Granada",
+      "comunidad_autonoma": "Andalucía"
+    },
+    {
+      "denominacion": "Priego de Córdoba",
+      "comunidad_autonoma": "Andalucía"
+    },
+    {
+      "denominacion": "Sierra de Cádiz",
+      "comunidad_autonoma": "Andalucía"
+    },
+    {
+      "denominacion": "Sierra de Cazorla",
+      "comunidad_autonoma": "Andalucía"
+    },
+    {
+      "denominacion": "Sierra de Segura",
+      "comunidad_autonoma": "Andalucía"
+    },
+    {
+      "denominacion": "Sierra Mágina",
+      "comunidad_autonoma": "Andalucía"
+    },
+    {
+      "denominacion": "Aceite del Bajo Aragón",
+      "comunidad_autonoma": "Aragón"
+    },
+    {
+      "denominacion": "Sierra del Moncayo",
+      "comunidad_autonoma": "Aragón"
+    },
+    {
+      "denominacion": "Aceite de Mallorca",
+      "comunidad_autonoma": "Baleares"
+    },
+    {
+      "denominacion": "Aceite de La Alcarria",
+      "comunidad_autonoma": "Castilla-La Mancha"
+    },
+    {
+      "denominacion": "Aceite Campo de Montiel",
+      "comunidad_autonoma": "Castilla-La Mancha"
+    },
+    {
+      "denominacion": "Aceite Campo de Calatrava",
+      "comunidad_autonoma": "Castilla-La Mancha"
+    },
+    {
+      "denominacion": "Aceite Montes de Alcaraz",
+      "comunidad_autonoma": "Castilla-La Mancha"
+    },
+    {
+      "denominacion": "Montes de Toledo",
+      "comunidad_autonoma": "Castilla-La Mancha"
+    },
+    {
+      "denominacion": "Aceite de Terra Alta (Oli de Terra Alta)",
+      "comunidad_autonoma": "Cataluña"
+    },
+    {
+      "denominacion": "Aceite del Ampurdán (Oli de l'Empordà)",
+      "comunidad_autonoma": "Cataluña"
+    },
+    {
+      "denominacion": "Baix Ebre-Montsiá",
+      "comunidad_autonoma": "Cataluña"
+    },
+    {
+      "denominacion": "Les Garrigues",
+      "comunidad_autonoma": "Cataluña"
+    },
+    {
+      "denominacion": "Siurana",
+      "comunidad_autonoma": "Cataluña"
+    },
+    {
+      "denominacion": "Gata-Hurdes",
+      "comunidad_autonoma": "Extremadura"
+    },
+    {
+      "denominacion": "Monterrubio",
+      "comunidad_autonoma": "Extremadura"
+    },
+    {
+      "denominacion": "Aceite Villuercas Ibores Jara",
+      "comunidad_autonoma": "Extremadura"
+    },
+    {
+      "denominacion": "Aceite de Madrid",
+      "comunidad_autonoma": "Comunidad de Madrid"
+    },
+    {
+      "denominacion": "Aceite de Navarra",
+      "comunidad_autonoma": "Navarra"
+    },
+    {
+      "denominacion": "Aceite de La Rioja",
+      "comunidad_autonoma": "La Rioja"
+    },
+    {
+      "denominacion": "Aceite de la Comunitat Valenciana",
+      "comunidad_autonoma": "Comunidad Valenciana"
+    }
+  ],
+  "meta": {
+    "title": "Aceites de oliva con denominación de origen protegida en España - Free Download",
+    "description": "Aceites de oliva españoles protegidos por la Unión Europea como Denominación de Origen Protegida (DOP), con su comunidad autónoma. Fuente: Wikipedia en español. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Aceites de oliva con denominación de origen protegida en España | ListBase",
+    "seo_description": "Download Aceites de oliva con denominación de origen protegida en España — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Aceites_de_oliva_protegidos_de_la_Unión_Europea"
+    ]
+  }
+}
