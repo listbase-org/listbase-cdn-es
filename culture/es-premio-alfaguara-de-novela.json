@@ -1,0 +1,268 @@
+{
+  "id": "es-premio-alfaguara-de-novela",
+  "name": "Ganadores del Premio Alfaguara de Novela",
+  "title": "Ganadores del Premio Alfaguara de Novela",
+  "description": "Novelas ganadoras del Premio Alfaguara de Novela desde 1965, con año, título, autor y nacionalidad. Fuente: Wikipedia en español.",
+  "category": "culture",
+  "source": "https://es.wikipedia.org/wiki/Premio_Alfaguara_de_Novela",
+  "source_url": "https://es.wikipedia.org/wiki/Premio_Alfaguara_de_Novela",
+  "updated": "2026-12",
+  "record_count": 37,
+  "columns": [
+    {
+      "key": "anio",
+      "label": "Anio",
+      "type": "number"
+    },
+    {
+      "key": "novela",
+      "label": "Novela",
+      "type": "string"
+    },
+    {
+      "key": "autor",
+      "label": "Autor",
+      "type": "string"
+    },
+    {
+      "key": "nacionalidad",
+      "label": "Nacionalidad",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "anio": 1965,
+      "novela": "Las corrupciones",
+      "autor": "Jesús Torbado",
+      "nacionalidad": "España"
+    },
+    {
+      "anio": 1966,
+      "novela": "Pascua y naranjas",
+      "autor": "Manuel Vicent",
+      "nacionalidad": "España"
+    },
+    {
+      "anio": 1967,
+      "novela": "Fauna",
+      "autor": "Héctor Vázquez-Azpiri",
+      "nacionalidad": "España"
+    },
+    {
+      "anio": 1968,
+      "novela": "Corte de corteza",
+      "autor": "Daniel Sueiro",
+      "nacionalidad": "España"
+    },
+    {
+      "anio": 1970,
+      "novela": "Todas esas muertes",
+      "autor": "Carlos Droguett",
+      "nacionalidad": "Chile"
+    },
+    {
+      "anio": 1971,
+      "novela": "Leña verde",
+      "autor": "Luis Berenguer",
+      "nacionalidad": "España"
+    },
+    {
+      "anio": 1972,
+      "novela": "Florido mayo",
+      "autor": "Alfonso Grosso",
+      "nacionalidad": "España"
+    },
+    {
+      "anio": 1998,
+      "novela": "Caracol Beach",
+      "autor": "Eliseo Alberto",
+      "nacionalidad": "Cuba"
+    },
+    {
+      "anio": 1998,
+      "novela": "Margarita, está linda la mar",
+      "autor": "Sergio Ramírez",
+      "nacionalidad": "Nicaragua"
+    },
+    {
+      "anio": 1999,
+      "novela": "Son de mar",
+      "autor": "Manuel Vicent",
+      "nacionalidad": "España"
+    },
+    {
+      "anio": 2000,
+      "novela": "Últimas noticias del paraíso",
+      "autor": "Clara Sánchez",
+      "nacionalidad": "España"
+    },
+    {
+      "anio": 2001,
+      "novela": "La piel del cielo",
+      "autor": "Elena Poniatowska",
+      "nacionalidad": "México"
+    },
+    {
+      "anio": 2002,
+      "novela": "El vuelo de la reina",
+      "autor": "Tomás Eloy Martínez",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "anio": 2003,
+      "novela": "Diablo guardián",
+      "autor": "Xavier Velasco",
+      "nacionalidad": "México"
+    },
+    {
+      "anio": 2004,
+      "novela": "Delirio",
+      "autor": "Laura Restrepo",
+      "nacionalidad": "Colombia"
+    },
+    {
+      "anio": 2005,
+      "novela": "El turno del escriba",
+      "autor": "Graciela Montes, Ema Wolf",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "anio": 2006,
+      "novela": "Abril rojo",
+      "autor": "Santiago Roncagliolo",
+      "nacionalidad": "Perú"
+    },
+    {
+      "anio": 2007,
+      "novela": "Mira si yo te querré",
+      "autor": "Luis Leante",
+      "nacionalidad": "España"
+    },
+    {
+      "anio": 2008,
+      "novela": "Chiquita",
+      "autor": "Antonio Orlando Rodríguez",
+      "nacionalidad": "Cuba"
+    },
+    {
+      "anio": 2009,
+      "novela": "El viajero del siglo",
+      "autor": "Andrés Neuman",
+      "nacionalidad": "Argentina, España"
+    },
+    {
+      "anio": 2010,
+      "novela": "El arte de la resurrección",
+      "autor": "Hernán Rivera Letelier",
+      "nacionalidad": "Chile"
+    },
+    {
+      "anio": 2011,
+      "novela": "El ruido de las cosas al caer",
+      "autor": "Juan Gabriel Vásquez",
+      "nacionalidad": "Colombia"
+    },
+    {
+      "anio": 2012,
+      "novela": "Una misma noche",
+      "autor": "Leopoldo Brizuela",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "anio": 2013,
+      "novela": "La invención del amor",
+      "autor": "José Ovejero",
+      "nacionalidad": "España"
+    },
+    {
+      "anio": 2014,
+      "novela": "El mundo de afuera",
+      "autor": "Jorge Franco",
+      "nacionalidad": "Colombia"
+    },
+    {
+      "anio": 2015,
+      "novela": "Contigo en la distancia",
+      "autor": "Carla Guelfenbein",
+      "nacionalidad": "Chile"
+    },
+    {
+      "anio": 2016,
+      "novela": "La noche de la Usina",
+      "autor": "Eduardo Sacheri",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "anio": 2017,
+      "novela": "Rendición",
+      "autor": "Ray Loriga",
+      "nacionalidad": "España"
+    },
+    {
+      "anio": 2018,
+      "novela": "Una novela criminal",
+      "autor": "Jorge Volpi",
+      "nacionalidad": "México"
+    },
+    {
+      "anio": 2019,
+      "novela": "Mañana tendremos otros nombres",
+      "autor": "Patricio Pron",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "anio": 2020,
+      "novela": "Salvar el fuego",
+      "autor": "Guillermo Arriaga",
+      "nacionalidad": "México"
+    },
+    {
+      "anio": 2021,
+      "novela": "Los abismos",
+      "autor": "Pilar Quintana",
+      "nacionalidad": "Colombia"
+    },
+    {
+      "anio": 2022,
+      "novela": "El tercer paraíso",
+      "autor": "Cristian Alarcón Casanova",
+      "nacionalidad": "Chile"
+    },
+    {
+      "anio": 2023,
+      "novela": "Cien cuyes",
+      "autor": "Gustavo Rodríguez",
+      "nacionalidad": "Perú"
+    },
+    {
+      "anio": 2024,
+      "novela": "Los alemanes",
+      "autor": "Sergio del Molino",
+      "nacionalidad": "España"
+    },
+    {
+      "anio": 2025,
+      "novela": "Arderá el viento",
+      "autor": "Guillermo Saccomanno",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "anio": 2026,
+      "novela": "El ejército ciego",
+      "autor": "David Toscana",
+      "nacionalidad": "México"
+    }
+  ],
+  "meta": {
+    "title": "Ganadores del Premio Alfaguara de Novela - Free Download",
+    "description": "Novelas ganadoras del Premio Alfaguara de Novela desde 1965, con año, título, autor y nacionalidad. Fuente: Wikipedia en español. Contains 37 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ganadores del Premio Alfaguara de Novela | ListBase",
+    "seo_description": "Download Ganadores del Premio Alfaguara de Novela — 37 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 37 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Premio_Alfaguara_de_Novela"
+    ]
+  }
+}
