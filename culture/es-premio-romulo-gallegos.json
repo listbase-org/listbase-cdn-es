@@ -1,0 +1,198 @@
+{
+  "id": "es-premio-romulo-gallegos",
+  "name": "Ganadores del Premio Rómulo Gallegos",
+  "title": "Ganadores del Premio Rómulo Gallegos",
+  "description": "Novelas galardonadas con el Premio Internacional de Novela Rómulo Gallegos (Venezuela) desde 1967, con edición, año, autor y país. Fuente: Wikipedia en español.",
+  "category": "culture",
+  "source": "https://es.wikipedia.org/wiki/Premio_Rómulo_Gallegos",
+  "source_url": "https://es.wikipedia.org/wiki/Premio_Rómulo_Gallegos",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "edicion",
+      "label": "Edicion",
+      "type": "string"
+    },
+    {
+      "key": "anio",
+      "label": "Anio",
+      "type": "number"
+    },
+    {
+      "key": "obra",
+      "label": "Obra",
+      "type": "string"
+    },
+    {
+      "key": "autor",
+      "label": "Autor",
+      "type": "string"
+    },
+    {
+      "key": "pais",
+      "label": "Pais",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edicion": "I",
+      "anio": 1967,
+      "obra": "La casa verde",
+      "autor": "Mario Vargas Llosa",
+      "pais": "Perú"
+    },
+    {
+      "edicion": "II",
+      "anio": 1972,
+      "obra": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "pais": "Colombia"
+    },
+    {
+      "edicion": "III",
+      "anio": 1977,
+      "obra": "Terra Nostra",
+      "autor": "Carlos Fuentes",
+      "pais": "México"
+    },
+    {
+      "edicion": "IV",
+      "anio": 1982,
+      "obra": "Palinuro de México",
+      "autor": "Fernando del Paso",
+      "pais": "México"
+    },
+    {
+      "edicion": "V",
+      "anio": 1987,
+      "obra": "Los perros del paraíso",
+      "autor": "Abel Posse",
+      "pais": "Argentina"
+    },
+    {
+      "edicion": "VI",
+      "anio": 1989,
+      "obra": "La casa de las dos palmas",
+      "autor": "Manuel Mejía Vallejo",
+      "pais": "Colombia"
+    },
+    {
+      "edicion": "VII",
+      "anio": 1991,
+      "obra": "La visita en el tiempo",
+      "autor": "Arturo Uslar Pietri",
+      "pais": "Venezuela"
+    },
+    {
+      "edicion": "VIII",
+      "anio": 1993,
+      "obra": "Santo oficio de la memoria",
+      "autor": "Mempo Giardinelli",
+      "pais": "Argentina"
+    },
+    {
+      "edicion": "IX",
+      "anio": 1995,
+      "obra": "Mañana en la batalla piensa en mí",
+      "autor": "Javier Marías",
+      "pais": "España"
+    },
+    {
+      "edicion": "X",
+      "anio": 1997,
+      "obra": "Mal de amores",
+      "autor": "Ángeles Mastretta",
+      "pais": "México"
+    },
+    {
+      "edicion": "XI",
+      "anio": 1999,
+      "obra": "Los detectives salvajes",
+      "autor": "Roberto Bolaño",
+      "pais": "Chile"
+    },
+    {
+      "edicion": "XII",
+      "anio": 2001,
+      "obra": "El viaje vertical",
+      "autor": "Enrique Vila-Matas",
+      "pais": "España"
+    },
+    {
+      "edicion": "XIII",
+      "anio": 2003,
+      "obra": "El desbarrancadero",
+      "autor": "Fernando Vallejo",
+      "pais": "Colombia"
+    },
+    {
+      "edicion": "XIV",
+      "anio": 2005,
+      "obra": "El vano ayer",
+      "autor": "Isaac Rosa",
+      "pais": "España"
+    },
+    {
+      "edicion": "XV",
+      "anio": 2007,
+      "obra": "El tren pasa primero",
+      "autor": "Elena Poniatowska",
+      "pais": "México"
+    },
+    {
+      "edicion": "XVI",
+      "anio": 2009,
+      "obra": "El país de la canela",
+      "autor": "William Ospina",
+      "pais": "Colombia"
+    },
+    {
+      "edicion": "XVII",
+      "anio": 2011,
+      "obra": "Blanco nocturno",
+      "autor": "Ricardo Piglia",
+      "pais": "Argentina"
+    },
+    {
+      "edicion": "XVIII",
+      "anio": 2013,
+      "obra": "Simone",
+      "autor": "Eduardo Lalo",
+      "pais": "Puerto Rico"
+    },
+    {
+      "edicion": "XIX",
+      "anio": 2015,
+      "obra": "Tríptico de la infamia",
+      "autor": "Pablo Montoya",
+      "pais": "Colombia"
+    },
+    {
+      "edicion": "XX",
+      "anio": 2020,
+      "obra": "El país del diablo",
+      "autor": "Perla Suez",
+      "pais": "Argentina"
+    },
+    {
+      "edicion": "XXI",
+      "anio": 2025,
+      "obra": "El simulacro de los espejos",
+      "autor": "Vicente Battista",
+      "pais": "Argentina"
+    }
+  ],
+  "meta": {
+    "title": "Ganadores del Premio Rómulo Gallegos - Free Download",
+    "description": "Novelas galardonadas con el Premio Internacional de Novela Rómulo Gallegos (Venezuela) desde 1967, con edición, año, autor y país. Fuente: Wikipedia en español. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ganadores del Premio Rómulo Gallegos | ListBase",
+    "seo_description": "Download Ganadores del Premio Rómulo Gallegos — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Premio_Rómulo_Gallegos"
+    ]
+  }
+}

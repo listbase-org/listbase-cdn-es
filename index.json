@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-02T02:18:04.303Z",
-  "total_datasets": 612,
-  "total_records": 438145,
+  "generated": "2026-12-02T02:18:12.786Z",
+  "total_datasets": 613,
+  "total_records": 438166,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "economy",
@@ -620,6 +620,32 @@
         "xlsx": {
           "name": "es-premio-princesa-de-asturias-de-las-letras_ES.xlsx",
           "size": 8761
+        }
+      }
+    },
+    {
+      "id": "es-premio-romulo-gallegos",
+      "name": "Ganadores del Premio Rómulo Gallegos",
+      "category": "culture",
+      "record_count": 21,
+      "columns": [
+        "edicion",
+        "anio",
+        "obra",
+        "autor",
+        "pais"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Premio_Rómulo_Gallegos",
+      "updated": "2026-12",
+      "size": 4955,
+      "files": {
+        "csv": {
+          "name": "es-premio-romulo-gallegos_ES.csv",
+          "size": 1396
+        },
+        "xlsx": {
+          "name": "es-premio-romulo-gallegos_ES.xlsx",
+          "size": 7884
         }
       }
     },
