@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-02T02:18:12.786Z",
-  "total_datasets": 613,
-  "total_records": 438166,
+  "generated": "2026-12-02T02:18:21.762Z",
+  "total_datasets": 614,
+  "total_records": 438224,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -1016,6 +1016,32 @@
         "xlsx": {
           "name": "es-universidades-acreditadas-colombia_ES.xlsx",
           "size": 10622
+        }
+      }
+    },
+    {
+      "id": "es-universidades-de-bolivia",
+      "name": "Universidades de Bolivia",
+      "category": "education",
+      "record_count": 58,
+      "columns": [
+        "universidad",
+        "sigla",
+        "sede",
+        "fundacion",
+        "ranking_webometrics_bolivia_2024"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Universidades_de_Bolivia",
+      "updated": "2026-12",
+      "size": 13185,
+      "files": {
+        "csv": {
+          "name": "es-universidades-de-bolivia_ES.csv",
+          "size": 4274
+        },
+        "xlsx": {
+          "name": "es-universidades-de-bolivia_ES.xlsx",
+          "size": 9399
         }
       }
     },

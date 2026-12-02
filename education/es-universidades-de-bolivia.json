@@ -1,0 +1,457 @@
+{
+  "id": "es-universidades-de-bolivia",
+  "name": "Universidades de Bolivia",
+  "title": "Universidades de Bolivia",
+  "description": "Universidades públicas y privadas de Bolivia con sigla, ciudad sede, año de fundación y posición nacional en la clasificación Webometrics 2024. Fuente: Wikipedia en español.",
+  "category": "education",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Universidades_de_Bolivia",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Universidades_de_Bolivia",
+  "updated": "2026-12",
+  "record_count": 58,
+  "columns": [
+    {
+      "key": "universidad",
+      "label": "Universidad",
+      "type": "string"
+    },
+    {
+      "key": "sigla",
+      "label": "Sigla",
+      "type": "string"
+    },
+    {
+      "key": "sede",
+      "label": "Sede",
+      "type": "string"
+    },
+    {
+      "key": "fundacion",
+      "label": "Fundacion",
+      "type": "number"
+    },
+    {
+      "key": "ranking_webometrics_bolivia_2024",
+      "label": "Ranking Webometrics Bolivia 2024",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "universidad": "Universidad Mayor Real y Pontificia San Francisco Xavier de Chuquisaca",
+      "sigla": "USFX o UMRPSFXCH",
+      "sede": "Sucre",
+      "fundacion": 1624,
+      "ranking_webometrics_bolivia_2024": 8
+    },
+    {
+      "universidad": "Universidad Mayor de San Andrés",
+      "sigla": "UMSA",
+      "sede": "La Paz",
+      "fundacion": 1830,
+      "ranking_webometrics_bolivia_2024": 1
+    },
+    {
+      "universidad": "Universidad Mayor de San Simón",
+      "sigla": "UMSS",
+      "sede": "Cochabamba",
+      "fundacion": 1832,
+      "ranking_webometrics_bolivia_2024": 2
+    },
+    {
+      "universidad": "Universidad Autónoma Gabriel René Moreno",
+      "sigla": "UAGRM",
+      "sede": "Santa Cruz de la Sierra",
+      "fundacion": 1879,
+      "ranking_webometrics_bolivia_2024": 7
+    },
+    {
+      "universidad": "Universidad Autónoma Tomás Frías",
+      "sigla": "UATF",
+      "sede": "Potosí",
+      "fundacion": 1892,
+      "ranking_webometrics_bolivia_2024": 17
+    },
+    {
+      "universidad": "Universidad Técnica de Oruro",
+      "sigla": "UTO",
+      "sede": "Oruro",
+      "fundacion": 1892,
+      "ranking_webometrics_bolivia_2024": 12
+    },
+    {
+      "universidad": "Universidad Autónoma Juan Misael Saracho",
+      "sigla": "UAJMS",
+      "sede": "Tarija",
+      "fundacion": 1946,
+      "ranking_webometrics_bolivia_2024": 15
+    },
+    {
+      "universidad": "Escuela Militar de Ingeniería",
+      "sigla": "EMI",
+      "sede": "La Paz",
+      "fundacion": 1950,
+      "ranking_webometrics_bolivia_2024": 21
+    },
+    {
+      "universidad": "Universidad Católica Boliviana San Pablo",
+      "sigla": "UCB",
+      "sede": "La Paz",
+      "fundacion": 1966,
+      "ranking_webometrics_bolivia_2024": 3
+    },
+    {
+      "universidad": "Universidad Técnica del Beni",
+      "sigla": "UTB",
+      "sede": "Trinidad",
+      "fundacion": 1967,
+      "ranking_webometrics_bolivia_2024": 5
+    },
+    {
+      "universidad": "Universidad Evangélica Boliviana",
+      "sigla": "UEB",
+      "sede": "Santa Cruz de la Sierra",
+      "fundacion": 1980,
+      "ranking_webometrics_bolivia_2024": 32
+    },
+    {
+      "universidad": "Universidad Núr",
+      "sigla": "NUR",
+      "sede": "Santa Cruz de la Sierra",
+      "fundacion": 1982,
+      "ranking_webometrics_bolivia_2024": 13
+    },
+    {
+      "universidad": "Universidad Privada de Santa Cruz de la Sierra",
+      "sigla": "UPSA",
+      "sede": "Santa Cruz de la Sierra",
+      "fundacion": 1984,
+      "ranking_webometrics_bolivia_2024": 10
+    },
+    {
+      "universidad": "Universidad Andina Simón Bolívar",
+      "sigla": "UASB",
+      "sede": "Sucre",
+      "fundacion": 1985,
+      "ranking_webometrics_bolivia_2024": 18
+    },
+    {
+      "universidad": "Universidad Nacional Siglo XX",
+      "sigla": "UNSXX",
+      "sede": "Llallagua",
+      "fundacion": 1986,
+      "ranking_webometrics_bolivia_2024": 41
+    },
+    {
+      "universidad": "Universidad Privada del Valle",
+      "sigla": "UNIVALLE",
+      "sede": "Tiquipaya (Cochabamba)",
+      "fundacion": 1988,
+      "ranking_webometrics_bolivia_2024": 11
+    },
+    {
+      "universidad": "Universidad Central",
+      "sigla": "UNICEN",
+      "sede": "Cochabamba",
+      "fundacion": 1990,
+      "ranking_webometrics_bolivia_2024": 9
+    },
+    {
+      "universidad": "Universidad Adventista de Bolivia",
+      "sigla": "UAB",
+      "sede": "Cochabamba",
+      "fundacion": 1991,
+      "ranking_webometrics_bolivia_2024": 27
+    },
+    {
+      "universidad": "Universidad Cristiana de Bolivia",
+      "sigla": "UCEBOL",
+      "sede": "Santa Cruz de la Sierra",
+      "fundacion": 1991,
+      "ranking_webometrics_bolivia_2024": 16
+    },
+    {
+      "universidad": "Universidad Nuestra Señora de la Paz",
+      "sigla": "UNSLP",
+      "sede": "La Paz",
+      "fundacion": 1992,
+      "ranking_webometrics_bolivia_2024": 31
+    },
+    {
+      "universidad": "Universidad Amazónica de Pando",
+      "sigla": "UAP",
+      "sede": "Cobija",
+      "fundacion": 1993,
+      "ranking_webometrics_bolivia_2024": 14
+    },
+    {
+      "universidad": "Universidad Privada Boliviana",
+      "sigla": "UPB",
+      "sede": "Cochabamba",
+      "fundacion": 1993,
+      "ranking_webometrics_bolivia_2024": 4
+    },
+    {
+      "universidad": "Universidad Privada Franz Tamayo",
+      "sigla": "UNIFRANZ",
+      "sede": "La Paz",
+      "fundacion": 1993,
+      "ranking_webometrics_bolivia_2024": 6
+    },
+    {
+      "universidad": "Universidad Técnica Privada Cosmos",
+      "sigla": "UNITEPC",
+      "sede": "Cochabamba",
+      "fundacion": 1993,
+      "ranking_webometrics_bolivia_2024": 22
+    },
+    {
+      "universidad": "Universidad Tecnológica Boliviana",
+      "sigla": "UTB",
+      "sede": "La Paz",
+      "fundacion": 1993,
+      "ranking_webometrics_bolivia_2024": 29
+    },
+    {
+      "universidad": "Universidad de la Amazonía Boliviana",
+      "sigla": "UNAB",
+      "sede": "Riberalta (Beni)",
+      "fundacion": 1993,
+      "ranking_webometrics_bolivia_2024": 53
+    },
+    {
+      "universidad": "Universidad Tecnológica Privada de Santa Cruz",
+      "sigla": "UTEPSA",
+      "sede": "Santa Cruz de la Sierra",
+      "fundacion": 1994,
+      "ranking_webometrics_bolivia_2024": 26
+    },
+    {
+      "universidad": "Universidad Bolivia de Informática",
+      "sigla": "UBI",
+      "sede": "Sucre",
+      "fundacion": 1994,
+      "ranking_webometrics_bolivia_2024": 36
+    },
+    {
+      "universidad": "Universidad Loyola",
+      "sigla": "Uniloyola",
+      "sede": "La Paz",
+      "fundacion": 1995,
+      "ranking_webometrics_bolivia_2024": 23
+    },
+    {
+      "universidad": "Universidad de Aquino Bolivia",
+      "sigla": "UDABOL",
+      "sede": "Santa Cruz de la Sierra",
+      "fundacion": 1995,
+      "ranking_webometrics_bolivia_2024": 19
+    },
+    {
+      "universidad": "Universidad Empresarial de los Andes",
+      "sigla": "UNANDES",
+      "sede": "La Paz",
+      "fundacion": 1995,
+      "ranking_webometrics_bolivia_2024": 37
+    },
+    {
+      "universidad": "Universidad Latinoamericana",
+      "sigla": "ULAT",
+      "sede": "Cochabamba",
+      "fundacion": 1995,
+      "ranking_webometrics_bolivia_2024": 48
+    },
+    {
+      "universidad": "Universidad Privada Abierta Latinoamericana",
+      "sigla": "UPAL",
+      "sede": "Cochabamba, Oruro",
+      "fundacion": 1996,
+      "ranking_webometrics_bolivia_2024": 35
+    },
+    {
+      "universidad": "Universidad Militar \"Mariscal Bernardino Bilbao Rioja\"",
+      "sigla": "UNIMIL",
+      "sede": "La Paz",
+      "fundacion": 1996,
+      "ranking_webometrics_bolivia_2024": ""
+    },
+    {
+      "universidad": "Universidad de la Cordillera",
+      "sigla": "UNICA",
+      "sede": "La Paz",
+      "fundacion": 1997,
+      "ranking_webometrics_bolivia_2024": 54
+    },
+    {
+      "universidad": "Universidad Privada de Oruro",
+      "sigla": "UNIOR",
+      "sede": "Oruro",
+      "fundacion": 1997,
+      "ranking_webometrics_bolivia_2024": 38
+    },
+    {
+      "universidad": "Universidad Privada del Chaco",
+      "sigla": "Unichaco",
+      "sede": "Yacuiba",
+      "fundacion": 1997,
+      "ranking_webometrics_bolivia_2024": 55
+    },
+    {
+      "universidad": "Universidad Salesiana de Bolivia",
+      "sigla": "Usalesiana",
+      "sede": "La Paz",
+      "fundacion": 1998,
+      "ranking_webometrics_bolivia_2024": 24
+    },
+    {
+      "universidad": "Universidad Nacional Ecológica",
+      "sigla": "UNE",
+      "sede": "Santa Cruz de la Sierra",
+      "fundacion": 1999,
+      "ranking_webometrics_bolivia_2024": 39
+    },
+    {
+      "universidad": "Universidad Nacional del Oriente",
+      "sigla": "UNO",
+      "sede": "Santa Cruz de la Sierra, Tarija y Yacuiba",
+      "fundacion": 1999,
+      "ranking_webometrics_bolivia_2024": 42
+    },
+    {
+      "universidad": "Universidad Privada San Francisco de Asis",
+      "sigla": "USFA",
+      "sede": "La Paz",
+      "fundacion": 1999,
+      "ranking_webometrics_bolivia_2024": 40
+    },
+    {
+      "universidad": "Universidad Real",
+      "sigla": "Ureal",
+      "sede": "La Paz",
+      "fundacion": 1999,
+      "ranking_webometrics_bolivia_2024": 45
+    },
+    {
+      "universidad": "Universidad Pedagógica Mariscal Sucre",
+      "sigla": "Upedagógica",
+      "sede": "Sucre",
+      "fundacion": 1999,
+      "ranking_webometrics_bolivia_2024": 28
+    },
+    {
+      "universidad": "Universidad Pública de El Alto",
+      "sigla": "UPEA",
+      "sede": "El Alto",
+      "fundacion": 2000,
+      "ranking_webometrics_bolivia_2024": 34
+    },
+    {
+      "universidad": "Universidad Privada Domingo Savio",
+      "sigla": "UPDS",
+      "sede": "Santa Cruz de la Sierra",
+      "fundacion": 2001,
+      "ranking_webometrics_bolivia_2024": 20
+    },
+    {
+      "universidad": "Universidad Privada Cumbre",
+      "sigla": "UPC",
+      "sede": "Santa Cruz de la Sierra",
+      "fundacion": 2001,
+      "ranking_webometrics_bolivia_2024": 43
+    },
+    {
+      "universidad": "Universidad La Salle Bolivia",
+      "sigla": "Ulasalle",
+      "sede": "La Paz",
+      "fundacion": 2003,
+      "ranking_webometrics_bolivia_2024": 30
+    },
+    {
+      "universidad": "Universidad Unidad",
+      "sigla": "Uunidad",
+      "sede": "Sucre",
+      "fundacion": 2003,
+      "ranking_webometrics_bolivia_2024": 52
+    },
+    {
+      "universidad": "Universidad Unión Bolívariana",
+      "sigla": "UB",
+      "sede": "La Paz",
+      "fundacion": 2004,
+      "ranking_webometrics_bolivia_2024": 25
+    },
+    {
+      "universidad": "Universidad Policial \"Mariscal António José de Sucre\"",
+      "sigla": "UNIPOL",
+      "sede": "La Paz",
+      "fundacion": 2004,
+      "ranking_webometrics_bolivia_2024": ""
+    },
+    {
+      "universidad": "Universidad Simón I Patiño",
+      "sigla": "USIP",
+      "sede": "Cochabamba",
+      "fundacion": 2006,
+      "ranking_webometrics_bolivia_2024": 47
+    },
+    {
+      "universidad": "Universidad Bethesda",
+      "sigla": "UNIBETH",
+      "sede": "Santa Cruz de la Sierra",
+      "fundacion": 2006,
+      "ranking_webometrics_bolivia_2024": 51
+    },
+    {
+      "universidad": "Universidad Privada de Ciencias Administrativas y Tecnológicas",
+      "sigla": "UCATEC",
+      "sede": "Cochabamba",
+      "fundacion": 2007,
+      "ranking_webometrics_bolivia_2024": 33
+    },
+    {
+      "universidad": "Universidad Indígena Aymara Túpac Katari",
+      "sigla": "UNIBOL Aymara",
+      "sede": "La Paz",
+      "fundacion": 2008,
+      "ranking_webometrics_bolivia_2024": 46
+    },
+    {
+      "universidad": "Universidad Indígena Guaraní Apiaguaiki Tupa",
+      "sigla": "UNIBOL Guaraní",
+      "sede": "Chuquisaca",
+      "fundacion": 2008,
+      "ranking_webometrics_bolivia_2024": 49
+    },
+    {
+      "universidad": "Universidad Indígena Quechua Casimiro Huanca",
+      "sigla": "UNIBOL Quechua",
+      "sede": "Cochabamba",
+      "fundacion": 2008,
+      "ranking_webometrics_bolivia_2024": 50
+    },
+    {
+      "universidad": "Universidad para el Desarrollo y la Innovación",
+      "sigla": "UDI",
+      "sede": "Santa Cruz de la Sierra",
+      "fundacion": 2011,
+      "ranking_webometrics_bolivia_2024": 44
+    },
+    {
+      "universidad": "Universidad Villa de Oropesa",
+      "sigla": "UNIVIOR",
+      "sede": "Cochabamba",
+      "fundacion": 2013,
+      "ranking_webometrics_bolivia_2024": 56
+    }
+  ],
+  "meta": {
+    "title": "Universidades de Bolivia - Free Download",
+    "description": "Universidades públicas y privadas de Bolivia con sigla, ciudad sede, año de fundación y posición nacional en la clasificación Webometrics 2024. Fuente: Wikipedia en español. Contains 58 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Universidades de Bolivia | ListBase",
+    "seo_description": "Download Universidades de Bolivia — 58 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 58 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Universidades_de_Bolivia"
+    ]
+  }
+}
