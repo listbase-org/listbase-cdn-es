@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-03T02:16:28.612Z",
-  "total_datasets": 615,
-  "total_records": 438263,
+  "generated": "2026-12-03T02:16:37.292Z",
+  "total_datasets": 616,
+  "total_records": 438337,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "environment",
@@ -1303,6 +1303,30 @@
         "xlsx": {
           "name": "es-premio-ariel-mejor-pelicula_ES.xlsx",
           "size": 18354
+        }
+      }
+    },
+    {
+      "id": "es-premio-condor-de-plata-mejor-pelicula",
+      "name": "Premio Cóndor de Plata a la mejor película",
+      "category": "entertainment",
+      "record_count": 74,
+      "columns": [
+        "anio",
+        "pelicula",
+        "direccion"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Premio_Cóndor_de_Plata_a_la_mejor_película",
+      "updated": "2026-12",
+      "size": 9953,
+      "files": {
+        "csv": {
+          "name": "es-premio-condor-de-plata-mejor-pelicula_ES.csv",
+          "size": 3439
+        },
+        "xlsx": {
+          "name": "es-premio-condor-de-plata-mejor-pelicula_ES.xlsx",
+          "size": 9395
         }
       }
     },

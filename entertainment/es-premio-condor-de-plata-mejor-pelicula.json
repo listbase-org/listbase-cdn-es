@@ -1,0 +1,411 @@
+{
+  "id": "es-premio-condor-de-plata-mejor-pelicula",
+  "name": "Premio Cóndor de Plata a la mejor película",
+  "title": "Premio Cóndor de Plata a la mejor película",
+  "description": "Películas argentinas ganadoras del Premio Cóndor de Plata a la mejor película, otorgado por la Asociación de Cronistas Cinematográficos de la Argentina, con año y dirección. Fuente: Wikipedia en español.",
+  "category": "entertainment",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Premio_Cóndor_de_Plata_a_la_mejor_película",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Premio_Cóndor_de_Plata_a_la_mejor_película",
+  "updated": "2026-12",
+  "record_count": 74,
+  "columns": [
+    {
+      "key": "anio",
+      "label": "Anio",
+      "type": "number"
+    },
+    {
+      "key": "pelicula",
+      "label": "Pelicula",
+      "type": "string"
+    },
+    {
+      "key": "direccion",
+      "label": "Direccion",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "anio": 2024,
+      "pelicula": "El jockey",
+      "direccion": "Luis Ortega"
+    },
+    {
+      "anio": 2023,
+      "pelicula": "Argentina, 1985",
+      "direccion": "Santiago Mitre"
+    },
+    {
+      "anio": 2022,
+      "pelicula": "El perro que no calla",
+      "direccion": "Ana Katz"
+    },
+    {
+      "anio": 2021,
+      "pelicula": "Las siamesas",
+      "direccion": "Paula Hernández"
+    },
+    {
+      "anio": 2020,
+      "pelicula": "Los sonámbulos",
+      "direccion": "Paula Hernández"
+    },
+    {
+      "anio": 2019,
+      "pelicula": "El Ángel",
+      "direccion": "Luis Ortega"
+    },
+    {
+      "anio": 2018,
+      "pelicula": "Zama",
+      "direccion": "Lucrecia Martel"
+    },
+    {
+      "anio": 2017,
+      "pelicula": "La luz incidente",
+      "direccion": "Ariel Rotter"
+    },
+    {
+      "anio": 2016,
+      "pelicula": "El patrón: radiografía de un crimen",
+      "direccion": "Sebastián Schindel"
+    },
+    {
+      "anio": 2015,
+      "pelicula": "Refugiado",
+      "direccion": "Diego Lerman"
+    },
+    {
+      "anio": 2014,
+      "pelicula": "Wakolda",
+      "direccion": "Lucía Puenzo"
+    },
+    {
+      "anio": 2013,
+      "pelicula": "Infancia clandestina",
+      "direccion": "Benjamín Ávila"
+    },
+    {
+      "anio": 2012,
+      "pelicula": "Las acacias",
+      "direccion": "Pablo Giorgelli"
+    },
+    {
+      "anio": 2011,
+      "pelicula": "Carancho",
+      "direccion": "Pablo Trapero"
+    },
+    {
+      "anio": 2010,
+      "pelicula": "El secreto de sus ojos",
+      "direccion": "Juan José Campanella"
+    },
+    {
+      "anio": 2009,
+      "pelicula": "Aniceto",
+      "direccion": "Leonardo Favio"
+    },
+    {
+      "anio": 2008,
+      "pelicula": "XXY",
+      "direccion": "Lucía Puenzo"
+    },
+    {
+      "anio": 2007,
+      "pelicula": "Crónica de una fuga",
+      "direccion": "Adrián Caetano"
+    },
+    {
+      "anio": 2006,
+      "pelicula": "El aura",
+      "direccion": "Fabián Bielinsky"
+    },
+    {
+      "anio": 2005,
+      "pelicula": "Roma",
+      "direccion": "Adolfo Aristarain"
+    },
+    {
+      "anio": 2004,
+      "pelicula": "Valentín",
+      "direccion": "Alejandro Agresti"
+    },
+    {
+      "anio": 2003,
+      "pelicula": "Historias mínimas",
+      "direccion": "Carlos Sorín"
+    },
+    {
+      "anio": 2002,
+      "pelicula": "El hijo de la novia",
+      "direccion": "Juan José Campanella"
+    },
+    {
+      "anio": 2001,
+      "pelicula": "Nueve reinas",
+      "direccion": "Fabián Bielinsky"
+    },
+    {
+      "anio": 2000,
+      "pelicula": "El mismo amor, la misma lluvia",
+      "direccion": "Juan José Campanella"
+    },
+    {
+      "anio": 1999,
+      "pelicula": "Pizza, birra, faso",
+      "direccion": "Bruno Stagnaro y Adrián Caetano"
+    },
+    {
+      "anio": 1998,
+      "pelicula": "Buenos Aires viceversa",
+      "direccion": "Alejandro Agresti"
+    },
+    {
+      "anio": 1997,
+      "pelicula": "Sol de otoño",
+      "direccion": "Eduardo Mignogna"
+    },
+    {
+      "anio": 1996,
+      "pelicula": "Casas de fuego",
+      "direccion": "Juan Bautista Stagnaro"
+    },
+    {
+      "anio": 1995,
+      "pelicula": "Cortázar",
+      "direccion": "Tristán Bauer"
+    },
+    {
+      "anio": 1994,
+      "pelicula": "Gatica, el Mono",
+      "direccion": "Leonardo Favio"
+    },
+    {
+      "anio": 1993,
+      "pelicula": "Un lugar en el mundo",
+      "direccion": "Adolfo Aristarain"
+    },
+    {
+      "anio": 1992,
+      "pelicula": "Después de la tormenta",
+      "direccion": "Tristán Bauer"
+    },
+    {
+      "anio": 1991,
+      "pelicula": "Últimas imágenes del naufragio",
+      "direccion": "Eliseo Subiela"
+    },
+    {
+      "anio": 1990,
+      "pelicula": "La ciudad oculta",
+      "direccion": "Osvaldo Andéchaga"
+    },
+    {
+      "anio": 1989,
+      "pelicula": "La deuda interna",
+      "direccion": "Miguel Pereira"
+    },
+    {
+      "anio": 1988,
+      "pelicula": "Hombre mirando al sudeste",
+      "direccion": "Eliseo Subiela"
+    },
+    {
+      "anio": 1987,
+      "pelicula": "El exilio de Gardel (Tangos)",
+      "direccion": "Fernando Solanas"
+    },
+    {
+      "anio": 1986,
+      "pelicula": "La historia oficial",
+      "direccion": "Luis Puenzo"
+    },
+    {
+      "anio": 1985,
+      "pelicula": "Darse cuenta",
+      "direccion": "Alejandro Doria"
+    },
+    {
+      "anio": 1983,
+      "pelicula": "Plata dulce",
+      "direccion": "Fernando Ayala"
+    },
+    {
+      "anio": 1982,
+      "pelicula": "Tiempo de revancha",
+      "direccion": "Adolfo Aristarain"
+    },
+    {
+      "anio": 1981,
+      "pelicula": "El infierno tan temido",
+      "direccion": "Raúl de la Torre"
+    },
+    {
+      "anio": 1974,
+      "pelicula": "Juan Moreira drama) Las venganzas de Beto Sánchez (comedia)",
+      "direccion": "Leonardo Favio Héctor Olivera"
+    },
+    {
+      "anio": 1973,
+      "pelicula": "La maffia",
+      "direccion": "Leopoldo Torre Nilsson"
+    },
+    {
+      "anio": 1972,
+      "pelicula": "Nosotros los monos (drama) La valija (comedia)",
+      "direccion": "Edmund Valladares Enrique Carreras"
+    },
+    {
+      "anio": 1971,
+      "pelicula": "Juan Lamaglia y Sra.",
+      "direccion": "Raúl de la Torre"
+    },
+    {
+      "anio": 1970,
+      "pelicula": "Don Segundo Sombra",
+      "direccion": "Manuel Antín"
+    },
+    {
+      "anio": 1969,
+      "pelicula": "Martín Fierro",
+      "direccion": "Leopoldo Torre Nilsson"
+    },
+    {
+      "anio": 1968,
+      "pelicula": "El romance del Aniceto y la Francisca",
+      "direccion": "Leonardo Favio"
+    },
+    {
+      "anio": 1967,
+      "pelicula": "Del brazo y por la calle",
+      "direccion": "Enrique Carreras"
+    },
+    {
+      "anio": 1966,
+      "pelicula": "Crónica de un niño solo",
+      "direccion": "Leonardo Favio"
+    },
+    {
+      "anio": 1965,
+      "pelicula": "Los evadidos",
+      "direccion": "Enrique Carreras"
+    },
+    {
+      "anio": 1964,
+      "pelicula": "Paula cautiva",
+      "direccion": "Fernando Ayala"
+    },
+    {
+      "anio": 1963,
+      "pelicula": "Los jóvenes viejos",
+      "direccion": "Rodolfo Kuhn"
+    },
+    {
+      "anio": 1962,
+      "pelicula": "Alias Gardelito",
+      "direccion": "Lautaro Murúa"
+    },
+    {
+      "anio": 1961,
+      "pelicula": "Shunko",
+      "direccion": "Lautaro Murúa"
+    },
+    {
+      "anio": 1960,
+      "pelicula": "La caída",
+      "direccion": "Leopoldo Torre Nilsson"
+    },
+    {
+      "anio": 1959,
+      "pelicula": "El jefe",
+      "direccion": "Fernando Ayala"
+    },
+    {
+      "anio": 1957,
+      "pelicula": "Los tallos amargos",
+      "direccion": "Fernando Ayala"
+    },
+    {
+      "anio": 1956,
+      "pelicula": "La Quintrala, doña Catalina de los Ríos y Lisperguer",
+      "direccion": "Hugo del Carril"
+    },
+    {
+      "anio": 1955,
+      "pelicula": "Barrio gris",
+      "direccion": "Mario Soffici"
+    },
+    {
+      "anio": 1954,
+      "pelicula": "Caballito criollo",
+      "direccion": "Ralph Pappier"
+    },
+    {
+      "anio": 1953,
+      "pelicula": "Las aguas bajan turbias",
+      "direccion": "Hugo del Carril"
+    },
+    {
+      "anio": 1952,
+      "pelicula": "Los isleros",
+      "direccion": "Lucas Demare"
+    },
+    {
+      "anio": 1951,
+      "pelicula": "Escuela de campeones",
+      "direccion": "Ralph Pappier"
+    },
+    {
+      "anio": 1950,
+      "pelicula": "Almafuerte",
+      "direccion": "Luis César Amadori"
+    },
+    {
+      "anio": 1949,
+      "pelicula": "Dios se lo pague",
+      "direccion": "Luis César Amadori"
+    },
+    {
+      "anio": 1948,
+      "pelicula": "Albéniz",
+      "direccion": "Luis César Amadori"
+    },
+    {
+      "anio": 1947,
+      "pelicula": "Celos",
+      "direccion": "Mario Soffici"
+    },
+    {
+      "anio": 1946,
+      "pelicula": "La dama duende",
+      "direccion": "Luis Saslavsky"
+    },
+    {
+      "anio": 1945,
+      "pelicula": "Su mejor alumno",
+      "direccion": "Lucas Demare"
+    },
+    {
+      "anio": 1944,
+      "pelicula": "Juvenilia",
+      "direccion": "Augusto César Vatteone"
+    },
+    {
+      "anio": 1943,
+      "pelicula": "La guerra gaucha",
+      "direccion": "Lucas Demare"
+    }
+  ],
+  "meta": {
+    "title": "Premio Cóndor de Plata a la mejor película - Free Download",
+    "description": "Películas argentinas ganadoras del Premio Cóndor de Plata a la mejor película, otorgado por la Asociación de Cronistas Cinematográficos de la Argentina, con año y dirección. Fuente: Wikipedia en español. Contains 74 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Premio Cóndor de Plata a la mejor película | ListBase",
+    "seo_description": "Download Premio Cóndor de Plata a la mejor película — 74 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 74 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Premio_Cóndor_de_Plata_a_la_mejor_película"
+    ]
+  }
+}
