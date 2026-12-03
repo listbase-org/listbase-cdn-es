@@ -1,0 +1,368 @@
+{
+  "id": "es-parques-nacionales-de-argentina",
+  "name": "Parques nacionales de Argentina",
+  "title": "Parques nacionales de Argentina",
+  "description": "Parques nacionales de la Argentina con provincia, año de declaración como parque nacional, superficie total (incluidas reservas nacionales asociadas), norma legal de creación y categoría internacional. Fuente: Wikipedia en español.",
+  "category": "environment",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Parques_nacionales_de_Argentina",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Parques_nacionales_de_Argentina",
+  "updated": "2026-12",
+  "record_count": 39,
+  "columns": [
+    {
+      "key": "nombre",
+      "label": "Nombre",
+      "type": "string"
+    },
+    {
+      "key": "provincia",
+      "label": "Provincia",
+      "type": "string"
+    },
+    {
+      "key": "anio_declaracion",
+      "label": "Anio Declaracion",
+      "type": "number"
+    },
+    {
+      "key": "superficie_total_ha",
+      "label": "Superficie Total Ha",
+      "type": "number"
+    },
+    {
+      "key": "norma_legal",
+      "label": "Norma Legal",
+      "type": "string"
+    },
+    {
+      "key": "categoria_internacional",
+      "label": "Categoria Internacional",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nombre": "Parque nacional Nahuel Huapi",
+      "provincia": "Neuquén, Río Negro",
+      "anio_declaracion": 1934,
+      "superficie_total_ha": 717261,
+      "norma_legal": "Como parque nacional del Sur decreto s/n de 8 de abril de 1922 Como parque nacional Nahuel Huapi ley n.° 12103 de 29 de septiembre/ 9 de octubre de 1934",
+      "categoria_internacional": "Parte de la reserva de biosfera andino norpatagónica (zonas núcleo, amortiguación y transición, desde diciembre de 2007)"
+    },
+    {
+      "nombre": "Parque nacional Iguazú",
+      "provincia": "Misiones",
+      "anio_declaracion": 1934,
+      "superficie_total_ha": 67620,
+      "norma_legal": "Ley n.° 12103 de 29 de septiembre/ 9 de octubre de 1934",
+      "categoria_internacional": "Patrimonio de la Humanidad (desde 1984)"
+    },
+    {
+      "nombre": "Parque nacional Los Glaciares",
+      "provincia": "Santa Cruz",
+      "anio_declaracion": 1945,
+      "superficie_total_ha": 726927,
+      "norma_legal": "Como reserva nacional Los Glaciares: decreto n.° 105 433 de 11 de mayo de 1937 Como parque nacional Los Glaciares: decreto ley n.° 9504 de 28 de abril de 1945",
+      "categoria_internacional": "Patrimonio de la Humanidad (desde 1981)"
+    },
+    {
+      "nombre": "Parque nacional Perito Moreno",
+      "provincia": "Santa Cruz",
+      "anio_declaracion": 1945,
+      "superficie_total_ha": 126830,
+      "norma_legal": "Como reserva nacional Perito Moreno: decreto n.° 105 433 de 11 de mayo de 1937 Como parque nacional Perito Moreno: decreto ley n.° 9504 de 28 de abril de 1945",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Lanín",
+      "provincia": "Neuquén",
+      "anio_declaracion": 1945,
+      "superficie_total_ha": 412013,
+      "norma_legal": "Como reserva nacional Lanín: decreto n.° 105 433 de 11 de mayo de 1937 Como parque nacional Lanín: decreto ley n.° 9504 de 28 de abril de 1945",
+      "categoria_internacional": "Parte de la reserva de biosfera andino norpatagónica (zonas núcleo, amortiguación y transición, desde diciembre de 2007)"
+    },
+    {
+      "nombre": "Parque nacional Los Alerces",
+      "provincia": "Chubut",
+      "anio_declaracion": 1945,
+      "superficie_total_ha": 259570,
+      "norma_legal": "Como reserva nacional Los Alerces: decreto n.° 105 433 de 11 de mayo de 1937 Como parque nacional Los Alerces: decreto ley n.° 9504 de 28 de abril de 1945",
+      "categoria_internacional": "Parte de la reserva de biosfera andino norpatagónica (zonas núcleo, amortiguación y transición, desde diciembre de 2007) Patrimonio de la Humanidad (desde el 7 de julio de 2017)"
+    },
+    {
+      "nombre": "Parque nacional Laguna Blanca",
+      "provincia": "Neuquén",
+      "anio_declaracion": 1945,
+      "superficie_total_ha": 11250,
+      "norma_legal": "Como reserva nacional Laguna Blanca: decreto n.° 63 601 de 31 de mayo de 1940 Como parque nacional Laguna Blanca: decreto ley n.° 9504 de 28 de abril de 1945",
+      "categoria_internacional": "Sitio Ramsar (desde el 4 de mayo de 1992)"
+    },
+    {
+      "nombre": "Parque nacional El Rey",
+      "provincia": "Salta",
+      "anio_declaracion": 1948,
+      "superficie_total_ha": 44162,
+      "norma_legal": "Decreto n.° 18 800 de 24 de junio de 1948",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Río Pilcomayo",
+      "provincia": "Formosa",
+      "anio_declaracion": 1951,
+      "superficie_total_ha": 51889,
+      "norma_legal": "Ley n.° 14073 de 29 de septiembre/ 17 de octubre de 1951",
+      "categoria_internacional": "Sitio Ramsar (desde el 4 de mayo de 1992)"
+    },
+    {
+      "nombre": "Parque nacional Chaco",
+      "provincia": "Chaco",
+      "anio_declaracion": 1954,
+      "superficie_total_ha": 14981,
+      "norma_legal": "Ley n.° 14366 de 29 de septiembre/ 22 de octubre de 1954",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Tierra del Fuego",
+      "provincia": "Tierra del Fuego",
+      "anio_declaracion": 1960,
+      "superficie_total_ha": 68909,
+      "norma_legal": "Ley n.° 15554 de 30 de setiembre/ 25 de octubre de 1960",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional El Palmar (la reserva nacional El Palmar no fue establecida)",
+      "provincia": "Entre Ríos",
+      "anio_declaracion": 1965,
+      "superficie_total_ha": 8213,
+      "norma_legal": "Ley n.° 16802 de 30 de octubre/ 30 de noviembre de 1965",
+      "categoria_internacional": "Parte del Sitio Ramsar Palmar Yatay (desde el 4 de mayo de 1992)"
+    },
+    {
+      "nombre": "Parque nacional Lago Puelo",
+      "provincia": "Chubut",
+      "anio_declaracion": 1971,
+      "superficie_total_ha": 27674,
+      "norma_legal": "Como parte de la reserva nacional Los Alerces: decreto n.° 63 601 de 31 de mayo de 1940 Como parque nacional Lago Puelo: ley (de facto) n.° 19292 de 11 de octubre de 1971",
+      "categoria_internacional": "Parte de la reserva de biosfera andino norpatagónica (zonas núcleo y de amortiguación, desde diciembre de 2007)"
+    },
+    {
+      "nombre": "Parque nacional Los Arrayanes",
+      "provincia": "Neuquén",
+      "anio_declaracion": 1971,
+      "superficie_total_ha": 1796,
+      "norma_legal": "Como parte del parque nacional del Sur decreto s/n de 8 de abril de 1922 *Como parque nacional Los Arrayanes: ley (de facto) n.° 19292 de 11 de octubre de 1971",
+      "categoria_internacional": "Parte de la reserva de biosfera andino norpatagónica (zona núcleo, desde diciembre de 2007)"
+    },
+    {
+      "nombre": "Parque nacional Baritú",
+      "provincia": "Salta",
+      "anio_declaracion": 1974,
+      "superficie_total_ha": 72439,
+      "norma_legal": "Ley n.° 20656 de 27 de marzo/ 24 de abril de 1974",
+      "categoria_internacional": "Parte de la reserva de biosfera de las Yungas (zona núcleo, desde noviembre de 2002)"
+    },
+    {
+      "nombre": "Parque nacional Lihué Calel (inicialmente Lihuel Calel) (la reserva nacional Lihué Calel no fue establecida)",
+      "provincia": "La Pampa",
+      "anio_declaracion": 1976,
+      "superficie_total_ha": 32514,
+      "norma_legal": "Decreto n.° 609/1976 de 31 de mayo de 1976",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Calilegua",
+      "provincia": "Jujuy",
+      "anio_declaracion": 1979,
+      "superficie_total_ha": 76306,
+      "norma_legal": "Decreto n.° 1733/1979 de 19 de julio de 1979",
+      "categoria_internacional": "Parte de la reserva de biosfera de las Yungas (zona núcleo, desde noviembre de 2002)"
+    },
+    {
+      "nombre": "Parque nacional Sierra de las Quijadas (la reserva nacional Sierra de las Quijadas no fue establecida)",
+      "provincia": "San Luis",
+      "anio_declaracion": 1991,
+      "superficie_total_ha": 73534,
+      "norma_legal": "Ley n.° 24015 de 13 de noviembre/ 10 de diciembre de 1991",
+      "categoria_internacional": "Parte del Sitio Ramsar Lagunas de Guanacache, Desaguadero y del Bebedero (desde el 14 de diciembre de 1999)"
+    },
+    {
+      "nombre": "Parque nacional Pre-Delta",
+      "provincia": "Entre Ríos",
+      "anio_declaracion": 1992,
+      "superficie_total_ha": 2604,
+      "norma_legal": "Ley n.° 24063 de 12 de diciembre de 1991/ 13 de enero de 1992",
+      "categoria_internacional": "Parte del Sitio Ramsar Delta del Paraná (desde el 3 de octubre de 2015)"
+    },
+    {
+      "nombre": "Parque nacional Los Cardones (la reserva nacional Los Cardones no ha sido establecida aún, pero está propuesta con 33 176 ha)",
+      "provincia": "Salta",
+      "anio_declaracion": 1996,
+      "superficie_total_ha": 64117,
+      "norma_legal": "Ley n.° 24737 de 20 de noviembre/ 13 de diciembre de 1996",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Quebrada del Condorito",
+      "provincia": "Córdoba",
+      "anio_declaracion": 1996,
+      "superficie_total_ha": 37344,
+      "norma_legal": "Ley n.° 24749 de 28 de noviembre/ 19 de diciembre de 1996",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Talampaya",
+      "provincia": "La Rioja",
+      "anio_declaracion": 1997,
+      "superficie_total_ha": 215000,
+      "norma_legal": "Ley n.° 24846 de 11 de junio/ 10 de julio de 1997",
+      "categoria_internacional": "Patrimonio de la Humanidad (desde 2000)"
+    },
+    {
+      "nombre": "Parque nacional San Guillermo",
+      "provincia": "San Juan",
+      "anio_declaracion": 1999,
+      "superficie_total_ha": 166000,
+      "norma_legal": "Ley n.° 25077 de 9 de diciembre de 1998/ 13 de enero de 1999",
+      "categoria_internacional": "Parte de la reserva de la biosfera San Guillermo (zona núcleo, desde 1980) Parte del Patrimonio de la Humanidad Qhapaq Ñan (desde 2014)"
+    },
+    {
+      "nombre": "Parque nacional Copo",
+      "provincia": "Santiago del Estero",
+      "anio_declaracion": 2000,
+      "superficie_total_ha": 118119,
+      "norma_legal": "Ley n.° 25366 de 22 de noviembre/ 28 de diciembre de 2000",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Mburucuyá",
+      "provincia": "Corrientes",
+      "anio_declaracion": 2002,
+      "superficie_total_ha": 17086,
+      "norma_legal": "Ley n.° 25447 de 27 de junio de 2001/ 17 de enero de 2002",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional El Leoncito (la reserva nacional El Leoncito no fue establecida)",
+      "provincia": "San Juan",
+      "anio_declaracion": 2002,
+      "superficie_total_ha": 89706,
+      "norma_legal": "Ley n.° 25656 de 18 de septiembre/ 15 de octubre de 2002",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Monte León",
+      "provincia": "Santa Cruz",
+      "anio_declaracion": 2004,
+      "superficie_total_ha": 62169,
+      "norma_legal": "Ley n.° 25945 de 20 de octubre/ 10 de noviembre de 2004",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Campos del Tuyú",
+      "provincia": "Buenos Aires",
+      "anio_declaracion": 2009,
+      "superficie_total_ha": 3040,
+      "norma_legal": "Ley n.° 26499 de 13 de mayo/ 4 de junio de 2009",
+      "categoria_internacional": "Parte del Sitio Ramsar Bahía de Samborombón (desde el 17 de enero de 1997)"
+    },
+    {
+      "nombre": "Parque nacional Islas de Santa Fe",
+      "provincia": "Santa Fe",
+      "anio_declaracion": 2010,
+      "superficie_total_ha": 4096,
+      "norma_legal": "Ley n.° 26648 de 13 de octubre/ 15 de noviembre de 2010",
+      "categoria_internacional": "Parte del Sitio Ramsar Delta del Paraná (desde el 3 de octubre de 2015)"
+    },
+    {
+      "nombre": "Parque nacional Bosques Petrificados de Jaramillo",
+      "provincia": "Santa Cruz",
+      "anio_declaracion": 2012,
+      "superficie_total_ha": 63543,
+      "norma_legal": "Ley n.° 26825 de 28 de noviembre/ 27 de diciembre de 2012",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional El Impenetrable",
+      "provincia": "Chaco",
+      "anio_declaracion": 2014,
+      "superficie_total_ha": 128903,
+      "norma_legal": "Ley n.° 26996 de 22 de octubre/ 30 de octubre de 2014",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Patagonia",
+      "provincia": "Santa Cruz",
+      "anio_declaracion": 2015,
+      "superficie_total_ha": 52811,
+      "norma_legal": "Ley n.° 27081 de 16 de diciembre de 2014/ 21 de enero de 2015",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Traslasierra",
+      "provincia": "Córdoba",
+      "anio_declaracion": 2018,
+      "superficie_total_ha": 105386,
+      "norma_legal": "Ley n.° 27435 de 21 de marzo de 2018/ 17 de abril de 2018",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Aconquija (ex parque nacional Campo de los Alisos)",
+      "provincia": "Tucumán",
+      "anio_declaracion": 2018,
+      "superficie_total_ha": 70000,
+      "norma_legal": "Como parque nacional Campo de los Alisos: ley n.° 24526 de 9 de agosto/ 6 de septiembre de 1995 Como parque nacional Aconquija: ley n.° 27451 de 4 de julio/ 17 de abril de 2018",
+      "categoria_internacional": "Parte del Patrimonio de la Humanidad Qhapaq Ñan (desde 2014)"
+    },
+    {
+      "nombre": "Parque nacional Ciervo de los Pantanos (incluye a la ex reserva natural Otamendi)",
+      "provincia": "Buenos Aires",
+      "anio_declaracion": 2018,
+      "superficie_total_ha": 5288,
+      "norma_legal": "Como reserva natural Otamendi por decreto n.° 2149/1990 de 10 de octubre de 1990 Como parque nacional Ciervo de los Pantanos por ley n.° 27456 de 10 de octubre/ 26 de octubre de 2018",
+      "categoria_internacional": "Sitio Ramsar (desde el 22 de marzo de 2008)"
+    },
+    {
+      "nombre": "Parque nacional Iberá",
+      "provincia": "Corrientes",
+      "anio_declaracion": 2018,
+      "superficie_total_ha": 183500,
+      "norma_legal": "Ley n.° 27481 de 5 de diciembre/ 20 de diciembre de 2018",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Islote Lobos",
+      "provincia": "Río Negro",
+      "anio_declaracion": 2022,
+      "superficie_total_ha": 19079,
+      "norma_legal": "Ley n.° 27673 de 15 de junio/ 6 de julio de 2022",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Ansenuza",
+      "provincia": "Córdoba",
+      "anio_declaracion": 2022,
+      "superficie_total_ha": 661416,
+      "norma_legal": "Ley n.° 27673 de 30 de junio/ 12 de julio de 2022",
+      "categoria_internacional": ""
+    },
+    {
+      "nombre": "Parque nacional Laguna El Palmar",
+      "provincia": "Chaco",
+      "anio_declaracion": 2023,
+      "superficie_total_ha": 5600,
+      "norma_legal": "Ley n.° 27707 de 28 de marzo/ 18 de abril de 2023",
+      "categoria_internacional": ""
+    }
+  ],
+  "meta": {
+    "title": "Parques nacionales de Argentina - Free Download",
+    "description": "Parques nacionales de la Argentina con provincia, año de declaración como parque nacional, superficie total (incluidas reservas nacionales asociadas), norma legal de creación y categoría internacional. Fuente: Wikipedia en español. Contains 39 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Parques nacionales de Argentina | ListBase",
+    "seo_description": "Download Parques nacionales de Argentina — 39 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 39 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Parques_nacionales_de_Argentina"
+    ]
+  }
+}

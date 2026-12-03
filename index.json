@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-02T02:18:21.762Z",
-  "total_datasets": 614,
-  "total_records": 438224,
+  "generated": "2026-12-03T02:16:28.612Z",
+  "total_datasets": 615,
+  "total_records": 438263,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -1516,6 +1516,33 @@
         "xlsx": {
           "name": "es-embalses-de-andalucia_ES.xlsx",
           "size": 11697
+        }
+      }
+    },
+    {
+      "id": "es-parques-nacionales-de-argentina",
+      "name": "Parques nacionales de Argentina",
+      "category": "environment",
+      "record_count": 39,
+      "columns": [
+        "nombre",
+        "provincia",
+        "anio_declaracion",
+        "superficie_total_ha",
+        "norma_legal",
+        "categoria_internacional"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Parques_nacionales_de_Argentina",
+      "updated": "2026-12",
+      "size": 16033,
+      "files": {
+        "csv": {
+          "name": "es-parques-nacionales-de-argentina_ES.csv",
+          "size": 7885
+        },
+        "xlsx": {
+          "name": "es-parques-nacionales-de-argentina_ES.xlsx",
+          "size": 9882
         }
       }
     },
