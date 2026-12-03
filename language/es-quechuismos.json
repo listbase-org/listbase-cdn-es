@@ -1,0 +1,1312 @@
+{
+  "id": "es-quechuismos",
+  "name": "Quechuismos en el idioma español",
+  "title": "Quechuismos en el idioma español",
+  "description": "Palabras del español de origen quechua (como cancha, choclo o papa) con su étimo quechua, significado y ámbito de uso. Fuente: Wikipedia en español.",
+  "category": "language",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Quechuismos_en_el_idioma_español",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Quechuismos_en_el_idioma_español",
+  "updated": "2026-12",
+  "record_count": 211,
+  "columns": [
+    {
+      "key": "palabra",
+      "label": "Palabra",
+      "type": "string"
+    },
+    {
+      "key": "etimo_quechua",
+      "label": "Etimo Quechua",
+      "type": "string"
+    },
+    {
+      "key": "significado",
+      "label": "Significado",
+      "type": "string"
+    },
+    {
+      "key": "ambito",
+      "label": "Ambito",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "palabra": "¡achachay!",
+      "etimo_quechua": "",
+      "significado": "Interjección que denota frío, miedo o dolor",
+      "ambito": "Salud"
+    },
+    {
+      "palabra": "achacuro",
+      "etimo_quechua": "",
+      "significado": "Hombre obsesionado por el coito",
+      "ambito": "Salud"
+    },
+    {
+      "palabra": "achira (f.)",
+      "etimo_quechua": "achira",
+      "significado": "Canna indica o Canna ascendens. Con sus hojas se envuelven tamales o humitas. Derivado: achiral",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "achojcha o achóscha (f.)",
+      "etimo_quechua": "achuqcha",
+      "significado": "Cyclanthera pedata",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "achupalla",
+      "etimo_quechua": "achupalla",
+      "significado": "ídem",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "achuras (f.)",
+      "etimo_quechua": "de achúray y achura",
+      "significado": "vísceras del ganado usadas como alimento",
+      "ambito": "Ganadería y productos animales"
+    },
+    {
+      "palabra": "acullico (f.); acullicar",
+      "etimo_quechua": "akulliku",
+      "significado": "bola de hojas de coca y ceniza que se masca por su efecto analgésico y estimulante; el acto de mascar coca",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "aíllo (m.)",
+      "etimo_quechua": "ayllu",
+      "significado": "división de una comunidad indígena según linajes",
+      "ambito": ""
+    },
+    {
+      "palabra": "anticucho (m.)",
+      "etimo_quechua": "antikuchu",
+      "significado": "trozos de corazón de vaca o de cualquier carne a la parrilla; glosa Diccionario Karten de Buenos Aires. Picante oriental andino",
+      "ambito": "Ganadería y productos animales"
+    },
+    {
+      "palabra": "añañay (m.)",
+      "etimo_quechua": "",
+      "significado": "chaquira usada en prendas de vestir",
+      "ambito": "Vestimenta"
+    },
+    {
+      "palabra": "añañuca (f.)",
+      "etimo_quechua": "",
+      "significado": "planta frecuente en la costa con flores amarillas. Amancay o Habranthus o Hippeastrum spp o Rhodophiala bagnoldii, etc.",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "apacheta (f.)",
+      "etimo_quechua": "apachita",
+      "significado": "cúmulo de piedras que se colocan a los lados de los caminos para protección divina",
+      "ambito": "Arquitectura"
+    },
+    {
+      "palabra": "arracacha (f.)",
+      "etimo_quechua": "racacha",
+      "significado": "tubérculo de la aracacha o nombre de dicha planta",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "ayahuasca (f.)",
+      "etimo_quechua": "de aya y huasca",
+      "significado": "decocción de la mezcla de dos plantas selváticas sudamericanas que tiene un efecto alucinógeno, la Banisteriopsis caapi",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "cacharpari (m.)",
+      "etimo_quechua": "kacharpariy",
+      "significado": "convite y baile que se ofrece a quien va de viaje",
+      "ambito": "Música, canto y baile"
+    },
+    {
+      "palabra": "cacharpas (f.)",
+      "etimo_quechua": "kacharpa",
+      "significado": "bártulos, trebejos, utensilios y ropa de poco valor y, por extensión, cosas viejas",
+      "ambito": "Utensillos y herramientas Vestimenta"
+    },
+    {
+      "palabra": "calato",
+      "etimo_quechua": "q'ara (QII), qarashtu, qalla (QI)",
+      "significado": "desnudo, lo registra Juan de Arona. Desataviado, descubierto; figuradamente: pobrete, sin recursos",
+      "ambito": "Vestimenta"
+    },
+    {
+      "palabra": "callampa (m.)",
+      "etimo_quechua": "",
+      "significado": "hongo cuyo cuerpo tiene \"tallo\" y \"sombrero\"",
+      "ambito": ""
+    },
+    {
+      "palabra": "callana (f.)",
+      "etimo_quechua": "k'allana",
+      "significado": "recipiente usado para tostar alimentos, melanocitosis dérmica congénita",
+      "ambito": "Utensillos y herramientas"
+    },
+    {
+      "palabra": "calincha",
+      "etimo_quechua": "qharincha",
+      "significado": "mujer ahombrada",
+      "ambito": "Apariencia física"
+    },
+    {
+      "palabra": "cancacho (m.)",
+      "etimo_quechua": "",
+      "significado": "carne asada",
+      "ambito": "Ganadería y productos animales"
+    },
+    {
+      "palabra": "cancha",
+      "etimo_quechua": "kancha",
+      "significado": "espacio o lugar destinado a una gran variedad de deportes o a peleas de gallos",
+      "ambito": "Arquitectura"
+    },
+    {
+      "palabra": "cancha",
+      "etimo_quechua": "kamcha",
+      "significado": "granos de maíz torrado, complemento del cebiche, del jamón o del cuy chactado; una variedad depredada es el achiclado 'pop corn'",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "cañihua",
+      "etimo_quechua": "kañiwa",
+      "significado": "Chenopodium pallidicaule",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "capi",
+      "etimo_quechua": "",
+      "significado": "vaina de las plantas leguminosas",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "carpa (f.)",
+      "etimo_quechua": "karpa",
+      "significado": "tienda de campaña o toldo",
+      "ambito": "Arquitectura"
+    },
+    {
+      "palabra": "caucho (m.)",
+      "etimo_quechua": "kawchu",
+      "significado": "árbol que produce el caucho",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "chaco (m.)",
+      "etimo_quechua": "chaku",
+      "significado": "territorio de caza o encierro de vicuñas",
+      "ambito": "Geografía"
+    },
+    {
+      "palabra": "chachacomo (m.)",
+      "etimo_quechua": "chachak'uma",
+      "significado": "nombre común de Escallonia resinosa",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "chachacoma (f.)",
+      "etimo_quechua": "chachak'uma",
+      "significado": "nombre común de Senecio criophyton",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "chacra",
+      "etimo_quechua": "chakra",
+      "significado": "granja o pequeña partición de tierra cultivable",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "chacrear",
+      "etimo_quechua": "chakra",
+      "significado": "utilizar mal un objeto o hacer que alguien pierda su categoría",
+      "ambito": "Utensillos y herramientas"
+    },
+    {
+      "palabra": "chacruna (m. f.)",
+      "etimo_quechua": "chacruy",
+      "significado": "nombre común de Psychotria viridis",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "chala (f.)",
+      "etimo_quechua": "chhalla",
+      "significado": "hojas del elote; se conoce como p'anqa o panqa, en castellano panca (ver Simi taqe de Qosqo)",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "chalaco",
+      "etimo_quechua": "chalakuq",
+      "significado": "nombre gentilicio, se refiere al natural del puerto del Callao en Perú",
+      "ambito": "Gentilicio"
+    },
+    {
+      "palabra": "chalala (m. f.)",
+      "etimo_quechua": "",
+      "significado": "chala, también es un tipo de sandalia",
+      "ambito": "Vestimenta"
+    },
+    {
+      "palabra": "challa (m. f.)",
+      "etimo_quechua": "ch'allay",
+      "significado": "ritual en donde se rocia el suelo con licor en honor a la Pachamama",
+      "ambito": ""
+    },
+    {
+      "palabra": "chamico (m.)",
+      "etimo_quechua": "chamiku",
+      "significado": "nombre común del Datura stramonium",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "champa (f.)",
+      "etimo_quechua": "ch'ampa",
+      "significado": "tepe, pedazo de pasto o hierba con tierra adherida; también cantidad considerable de pelo",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "champudo (adj.)",
+      "etimo_quechua": "ch'ampa",
+      "significado": "persona de cabello enmarañado",
+      "ambito": "Apariencia física"
+    },
+    {
+      "palabra": "chancar",
+      "etimo_quechua": "ch'amqay",
+      "significado": "moler a golpes, especialmente minerales",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "chancadora",
+      "etimo_quechua": "",
+      "significado": "trituradora",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "chango",
+      "etimo_quechua": "chanku",
+      "significado": "niño, muchacho",
+      "ambito": "Familiar"
+    },
+    {
+      "palabra": "chañar (m.)",
+      "etimo_quechua": "",
+      "significado": "fruto del chañar, Geoffroea decorticans",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "chaqui (m.)",
+      "etimo_quechua": "ch'aki",
+      "significado": "veisalgia",
+      "ambito": "Salud"
+    },
+    {
+      "palabra": "chaquitaclla (f.)",
+      "etimo_quechua": "chakitaklla",
+      "significado": "tipo de arado de pie",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "charcha (f.)",
+      "etimo_quechua": "chalcha",
+      "significado": "acumulación de grasa en animales",
+      "ambito": "Ganadería y productos animales"
+    },
+    {
+      "palabra": "charqui (m.)",
+      "etimo_quechua": "ch'arki",
+      "significado": "carne secada y salada",
+      "ambito": "Ganadería y productos animales"
+    },
+    {
+      "palabra": "chasca, (f.) chasquilla",
+      "etimo_quechua": "ch'aska",
+      "significado": "cabello que cae sobre la frente, flequillo",
+      "ambito": "Apariencia física"
+    },
+    {
+      "palabra": "chasque (m.)",
+      "etimo_quechua": "chaski",
+      "significado": "emisario o mensajero",
+      "ambito": "Laboral"
+    },
+    {
+      "palabra": "chasqui (m.)",
+      "etimo_quechua": "chaski",
+      "significado": "emisario o mensajero o persona que suele recorrer grandes distancias",
+      "ambito": "Laboral"
+    },
+    {
+      "palabra": "chaucha",
+      "etimo_quechua": "chawcha",
+      "significado": "moneda de escaso valor, dinero escaso, vaina de cualquier leguminosa, especialmente de las comestibles, con o sin semillas",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "chaya",
+      "etimo_quechua": "chayay",
+      "significado": "confeti o papel picado (en Chile)",
+      "ambito": ""
+    },
+    {
+      "palabra": "chía",
+      "etimo_quechua": "",
+      "significado": "liendres",
+      "ambito": ""
+    },
+    {
+      "palabra": "chicote",
+      "etimo_quechua": "",
+      "significado": "correa usada para azuzar al ganado",
+      "ambito": "Ganadería y productos animales Utensillos y herramientas"
+    },
+    {
+      "palabra": "chipa",
+      "etimo_quechua": "",
+      "significado": "rollo de cuerda o cesta",
+      "ambito": "Utensillos y herramientas"
+    },
+    {
+      "palabra": "chirapo (adj.)",
+      "etimo_quechua": "chirapana",
+      "significado": "cabello crespo o rizado",
+      "ambito": "Apariencia física"
+    },
+    {
+      "palabra": "chirimoya (f.)",
+      "etimo_quechua": "chirimuya",
+      "significado": "fruto de Annona cherimola, el árbol mismo",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "chocho (m.)",
+      "etimo_quechua": "chuchu",
+      "significado": "semilla del tarhui, la cual es comestible",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "choclo (m.)",
+      "etimo_quechua": "chuqllu",
+      "significado": "elote aún no seco de Zea mays, la planta misma",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "choro (m.)",
+      "etimo_quechua": "ch'uru",
+      "significado": "nombre común de diversas especies de moluscos bivalvos de la familia Mytillidae, son comestibles",
+      "ambito": "Animales silvestres"
+    },
+    {
+      "palabra": "chuchaqui (m.)",
+      "etimo_quechua": "ch'aki",
+      "significado": "veisalgia",
+      "ambito": "Salud"
+    },
+    {
+      "palabra": "chucho (m.)",
+      "etimo_quechua": "chujchu",
+      "significado": "escalofríos",
+      "ambito": "Salud"
+    },
+    {
+      "palabra": "chuchoca",
+      "etimo_quechua": "chuchuqa, tsutsuqa",
+      "significado": "granos molidos de maíz seco",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "chunchules o chinchulín",
+      "etimo_quechua": "chunchulli",
+      "significado": "intestinos asados",
+      "ambito": "Ganadería y productos animales"
+    },
+    {
+      "palabra": "chuño",
+      "etimo_quechua": "ch'uñu",
+      "significado": "papas desecadas por congelación y fécula de papa",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "chuñusco (m.)",
+      "etimo_quechua": "ch'uñusqa",
+      "significado": "anciano disminuido",
+      "ambito": "Salud"
+    },
+    {
+      "palabra": "chuñusco (m.)",
+      "etimo_quechua": "ch'uñusqa",
+      "significado": "algo arrugado",
+      "ambito": ""
+    },
+    {
+      "palabra": "chupalla",
+      "etimo_quechua": "achupalla",
+      "significado": "Sombrero artesanal confeccionado con las hojas de la achupalla y usado por los campesinos chilenos",
+      "ambito": "Vestimenta"
+    },
+    {
+      "palabra": "chupalla",
+      "etimo_quechua": "achupalla",
+      "significado": "ídem",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "¡chupalla!",
+      "etimo_quechua": "",
+      "significado": "Interjección que denota sorpresa, admiración, adversidad o disgusto",
+      "ambito": ""
+    },
+    {
+      "palabra": "hacer chuya",
+      "etimo_quechua": "",
+      "significado": "lavar golpeando contra el agua",
+      "ambito": ""
+    },
+    {
+      "palabra": "churo",
+      "etimo_quechua": "",
+      "significado": "caracol",
+      "ambito": "Animales silvestres"
+    },
+    {
+      "palabra": "circar",
+      "etimo_quechua": "circa",
+      "significado": "crear un camino paralelo al rumbo de un filón en una mina",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "coca",
+      "etimo_quechua": "quka",
+      "significado": "Erythroxylum coca",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "cocaví",
+      "etimo_quechua": "qukawi",
+      "significado": "ración de coca para el viaje o cualquier alimento ligero para este fin",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "cochaguasca",
+      "etimo_quechua": "",
+      "significado": "Durvillaea antarctica, alga parda comestible",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "cochayuyo",
+      "etimo_quechua": "quchayuyu",
+      "significado": "Chondracanthus chamissoi, alga verde; Durvillaea antarctica, alga parda",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "concho",
+      "etimo_quechua": "qunchu, quntsu",
+      "significado": "sedimento en el fondo de un recipiente (levadura usada en panificación), último hijo de una pareja",
+      "ambito": "Familiar"
+    },
+    {
+      "palabra": "cóndor",
+      "etimo_quechua": "kuntur",
+      "significado": "Vultur gryphus, ave carroñera andina de gran tamaño",
+      "ambito": "Animales silvestres"
+    },
+    {
+      "palabra": "coronta",
+      "etimo_quechua": "q'urunta",
+      "significado": "carozo de la mazorca de maíz, se usa como juguete o al iniciar lumbre en los fogones andinos",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "curaca",
+      "etimo_quechua": "kuraka",
+      "significado": "",
+      "ambito": ""
+    },
+    {
+      "palabra": "curcuncho",
+      "etimo_quechua": "",
+      "significado": "persona que tiene una joroba en la espalda",
+      "ambito": "Salud"
+    },
+    {
+      "palabra": "encachar",
+      "etimo_quechua": "k'achay",
+      "significado": "embellecer, hacer bonito, atractivo",
+      "ambito": ""
+    },
+    {
+      "palabra": "gaucho",
+      "etimo_quechua": "wakcha",
+      "significado": "jinete rioplatense",
+      "ambito": "Ganadería y productos animales"
+    },
+    {
+      "palabra": "guaca (m.)",
+      "etimo_quechua": "waku",
+      "significado": "tesoro enterrado",
+      "ambito": ""
+    },
+    {
+      "palabra": "guácharo",
+      "etimo_quechua": "wachu",
+      "significado": "Steatornis caripensis",
+      "ambito": "Animales silvestres"
+    },
+    {
+      "palabra": "guacho",
+      "etimo_quechua": "wakcha",
+      "significado": "persona de corta edad a quien le falta el padre y la madre o uno de los dos, especialmente el padre",
+      "ambito": "Familiar"
+    },
+    {
+      "palabra": "guagua",
+      "etimo_quechua": "wawa",
+      "significado": "infante lactante, niño pequeño",
+      "ambito": "Familiar"
+    },
+    {
+      "palabra": "guaina",
+      "etimo_quechua": "",
+      "significado": "varón adolescente, muchacho",
+      "ambito": "Familiar"
+    },
+    {
+      "palabra": "guanaco",
+      "etimo_quechua": "wanaku",
+      "significado": "Lama guanicoe, un camélido silvestre sudamericano",
+      "ambito": "Animales silvestres"
+    },
+    {
+      "palabra": "guano",
+      "etimo_quechua": "wanu",
+      "significado": "excremento de aves utilizado como abono en la agricultura",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "guaraca",
+      "etimo_quechua": "warak'a",
+      "significado": "cuerda que se enrolla al trompo o peón, zumbel",
+      "ambito": "Utensillos y herramientas"
+    },
+    {
+      "palabra": "harawi (m.)",
+      "etimo_quechua": "harawi, arawi",
+      "significado": "canción amorosa melancólica de las sierra de Perú o Bolivia",
+      "ambito": "Música, canto y baile"
+    },
+    {
+      "palabra": "huasca",
+      "etimo_quechua": "waskha",
+      "significado": "correa usada para azuzar al ganado",
+      "ambito": "Ganadería y productos animales"
+    },
+    {
+      "palabra": "huasi",
+      "etimo_quechua": "huaci",
+      "significado": "Casucha de piedra donde viven mineros",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "huaso",
+      "etimo_quechua": "wakcha",
+      "significado": "campesino del valle central de Chile",
+      "ambito": "Gentilicio"
+    },
+    {
+      "palabra": "huaico",
+      "etimo_quechua": "wayq'u",
+      "significado": "inundación violenta",
+      "ambito": ""
+    },
+    {
+      "palabra": "huincha",
+      "etimo_quechua": "wincha",
+      "significado": "tira delgada de algún material flexible; tira de un largo estandarizado, usada para medir",
+      "ambito": "Utensillos y herramientas"
+    },
+    {
+      "palabra": "humita (f.)",
+      "etimo_quechua": "jumint'a",
+      "significado": "tipo de comida de América latina",
+      "ambito": "Platos de comida"
+    },
+    {
+      "palabra": "inca (adj.)",
+      "etimo_quechua": "inka o inqa",
+      "significado": "ídem; relativo al imperio inca",
+      "ambito": ""
+    },
+    {
+      "palabra": "inchicapi (m.)",
+      "etimo_quechua": "",
+      "significado": "sopa hecha con pollo, maní, etc",
+      "ambito": "Platos de comida"
+    },
+    {
+      "palabra": "inga (m.)",
+      "etimo_quechua": "inca",
+      "significado": "nombre común de Inga edulis",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "kachaña (f.)",
+      "etimo_quechua": "kachaña",
+      "significado": "esguince",
+      "ambito": "Salud"
+    },
+    {
+      "palabra": "kacharpa (f.)",
+      "etimo_quechua": "kocharpa",
+      "significado": "aparato deteriorado por el uso",
+      "ambito": "Utensillos y herramientas"
+    },
+    {
+      "palabra": "kacharpaya (f.)",
+      "etimo_quechua": "kacharpayay",
+      "significado": "fiesta o cacharpaya",
+      "ambito": ""
+    },
+    {
+      "palabra": "kacharpearse",
+      "etimo_quechua": "",
+      "significado": "arreglarse con exageración",
+      "ambito": "Vestimenta"
+    },
+    {
+      "palabra": "kachina",
+      "etimo_quechua": "k'hachina",
+      "significado": "cachina, bola de cristal",
+      "ambito": ""
+    },
+    {
+      "palabra": "kachiranca",
+      "etimo_quechua": "kachiranga",
+      "significado": "kacha",
+      "ambito": ""
+    },
+    {
+      "palabra": "kachuapari (f.)",
+      "etimo_quechua": "kachay y apia",
+      "significado": "mujer que trabaja desmenuzando mineral en el interior de una mina",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "kantuta",
+      "etimo_quechua": "kantuta",
+      "significado": "arbustos del género Cantua",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "kapacheca (f.)",
+      "etimo_quechua": "k'apa",
+      "significado": "lugar donde se venden amuletos, hierbas, etc para ritos tradicionales",
+      "ambito": "Comercio y contabilidad"
+    },
+    {
+      "palabra": "llacta, llajta (f.)",
+      "etimo_quechua": "llaqta",
+      "significado": "poblado y habitantes de un poblado",
+      "ambito": ""
+    },
+    {
+      "palabra": "llama (f.)",
+      "etimo_quechua": "llama",
+      "significado": "Lama glama, un camélido sudamericano empleado como animal de carga",
+      "ambito": "Ganadería y productos animales"
+    },
+    {
+      "palabra": "llevar al apa",
+      "etimo_quechua": "apay",
+      "significado": "cargar a alguien en la espalda",
+      "ambito": ""
+    },
+    {
+      "palabra": "llipta",
+      "etimo_quechua": "",
+      "significado": "mezcla de ceniza y otros ingredientes que se añade a las hojas de coca para mascarlas",
+      "ambito": ""
+    },
+    {
+      "palabra": "maca",
+      "etimo_quechua": "",
+      "significado": "Lepidium, planta de hipocótilo comestible y el propio hipocótilo",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "mashua",
+      "etimo_quechua": "",
+      "significado": "Tropaeolum tuberosum, planta de tubérculos comestibles y el propio tubérculo",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "mate",
+      "etimo_quechua": "mat'i",
+      "significado": "Recipiente hecho de cáscara de una variedad de calabaza; si es grande se llama 'anqara'",
+      "ambito": "Agricultura, plantas y productos vegetales Utensillos y herramientas"
+    },
+    {
+      "palabra": "mate",
+      "etimo_quechua": "mat'i",
+      "significado": "bebida elaborada de las hojas y ramas de Ilex paraguariensis, la planta misma y el recipiente que se usa para beberla",
+      "ambito": "Agricultura, plantas y productos vegetales Utensillos y herramientas"
+    },
+    {
+      "palabra": "minga, mingaco",
+      "etimo_quechua": "mink'a",
+      "significado": "reunión de personas que realizan un trabajo voluntario en beneficio de la comunidad, reunión de personas que realizan un trabajo en favor de un miembro de la comunidad a cambio del mismo servicio por parte del beneficiario",
+      "ambito": "Laboral"
+    },
+    {
+      "palabra": "mita",
+      "etimo_quechua": "",
+      "significado": "sistema de trabajo por turnos",
+      "ambito": "Laboral"
+    },
+    {
+      "palabra": "mitimae",
+      "etimo_quechua": "",
+      "significado": "entre los incas, indígenas deportados o enviados a poblar territorios hostiles",
+      "ambito": ""
+    },
+    {
+      "palabra": "morocho",
+      "etimo_quechua": "muruch'u",
+      "significado": "persona de pelo negro o tez morena",
+      "ambito": "Apariencia física"
+    },
+    {
+      "palabra": "mote",
+      "etimo_quechua": "",
+      "significado": "granos pelados de maíz o trigo, granos cocidos de legumbres",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "nanay",
+      "etimo_quechua": "nanay",
+      "significado": "caricia para calmar el dolor",
+      "ambito": "Salud"
+    },
+    {
+      "palabra": "ñata (f.)",
+      "etimo_quechua": "ñatu",
+      "significado": "nariz chata o poco prominente",
+      "ambito": "Apariencia física"
+    },
+    {
+      "palabra": "ñeque (m.)",
+      "etimo_quechua": "ñiq'iy",
+      "significado": "energía, fuerza, vigor",
+      "ambito": ""
+    },
+    {
+      "palabra": "ñisca",
+      "etimo_quechua": "",
+      "significado": "excremento",
+      "ambito": ""
+    },
+    {
+      "palabra": "ñuñu (m.)",
+      "etimo_quechua": "",
+      "significado": "seno de una mujer",
+      "ambito": "Partes del cuerpo"
+    },
+    {
+      "palabra": "ñuñuma (f.)",
+      "etimo_quechua": "",
+      "significado": "Cairina moschata",
+      "ambito": "Animales silvestres"
+    },
+    {
+      "palabra": "ñuñumaya (f.)",
+      "etimo_quechua": "",
+      "significado": "árbol ramoso de 10 metros de altura o Solanum pulverulentum",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "ñusta (f.)",
+      "etimo_quechua": "ñust'a",
+      "significado": "mujer joven elegida para un concurso de belleza",
+      "ambito": "Apariencia física"
+    },
+    {
+      "palabra": "ñuto (f.)",
+      "etimo_quechua": "ñutú",
+      "significado": "alimento molido o desmenuzado",
+      "ambito": "Platos de comida"
+    },
+    {
+      "palabra": "oca (f.)",
+      "etimo_quechua": "oqa",
+      "significado": "Oxalis tuberosa, planta de tubérculos comestibles y el propio tubérculo",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "ojota",
+      "etimo_quechua": "ushuta",
+      "significado": "sandalia rústica usada por campesinos",
+      "ambito": "Vestimenta"
+    },
+    {
+      "palabra": "paco",
+      "etimo_quechua": "paqu",
+      "significado": "Lama pacos, camélido doméstico sudamericano. Produce lana finísima",
+      "ambito": "Ganadería y productos animales"
+    },
+    {
+      "palabra": "paico",
+      "etimo_quechua": "",
+      "significado": "Dysphania ambrosioides, planta con usos medicinales y culinarios",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "palca",
+      "etimo_quechua": "palqa / pallqa",
+      "significado": "Sitio de divergencia o convergencia de vetas",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "pallaquear",
+      "etimo_quechua": "pállay",
+      "significado": "escoger rocas con minerales valiosos entre otras rocas",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "palta",
+      "etimo_quechua": "palta",
+      "significado": "fruto de Persea americana",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "pampa",
+      "etimo_quechua": "pampa/ panpa",
+      "significado": "cualquier llanura o planicie sin vegetación arbórea",
+      "ambito": "Geografía"
+    },
+    {
+      "palabra": "papa",
+      "etimo_quechua": "papa",
+      "significado": "tubérculo de Solanum tuberosum, la planta misma",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "papa (f.)",
+      "etimo_quechua": "",
+      "significado": "Pedazo de metal o mineral redondeado",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "pata (f.)",
+      "etimo_quechua": "pata",
+      "significado": "Grada o terraza de piedra en una mina",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "picana",
+      "etimo_quechua": "",
+      "significado": "vara con una punta metálica en un extremo para pinchar a los animales; dispositivo eléctrico similar",
+      "ambito": "Ganadería y productos animales Utensillos y herramientas"
+    },
+    {
+      "palabra": "pichana",
+      "etimo_quechua": "pichana",
+      "significado": "escoba rústica hecha con ramas",
+      "ambito": "Utensillos y herramientas"
+    },
+    {
+      "palabra": "pirca",
+      "etimo_quechua": "pircca",
+      "significado": "paredes de piedras construidas para reforzar las galerías de las minas",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "pita",
+      "etimo_quechua": "pitahaya-haya",
+      "significado": "cuerda, soga",
+      "ambito": "Utensillos y herramientas"
+    },
+    {
+      "palabra": "pitear",
+      "etimo_quechua": "pit'ay",
+      "significado": "romper algo",
+      "ambito": "Utensillos y herramientas"
+    },
+    {
+      "palabra": "pongo",
+      "etimo_quechua": "punku",
+      "significado": "valle transversal a una alineación montañosa",
+      "ambito": "Geografía"
+    },
+    {
+      "palabra": "poroto",
+      "etimo_quechua": "purutu",
+      "significado": "semillas de Phaseolus vulgaris, la planta misma",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "poto",
+      "etimo_quechua": "putu",
+      "significado": "cuenco para sorber chicha; nalga",
+      "ambito": "Partes del cuerpo"
+    },
+    {
+      "palabra": "promauca",
+      "etimo_quechua": "",
+      "significado": "indígenas del centro del actual territorio chileno que se opusieron a la expansión inca y luego a la española",
+      "ambito": "Gentilicio"
+    },
+    {
+      "palabra": "pucho",
+      "etimo_quechua": "puchu",
+      "significado": "cigarro",
+      "ambito": ""
+    },
+    {
+      "palabra": "pucuna",
+      "etimo_quechua": "pukuna",
+      "significado": "canuto utiliazdo para avivar el fuego o para disparar proyectiles soplando con la boca",
+      "ambito": "Utensillos y herramientas"
+    },
+    {
+      "palabra": "puma",
+      "etimo_quechua": "puma",
+      "significado": "Puma concolor, el mayor de los felinos americanos",
+      "ambito": "Animales silvestres"
+    },
+    {
+      "palabra": "puna",
+      "etimo_quechua": "",
+      "significado": "desierto de altura y las molestias que se sufren a gran altitud",
+      "ambito": "Geografía"
+    },
+    {
+      "palabra": "pupo",
+      "etimo_quechua": "pupu",
+      "significado": "ombligo",
+      "ambito": "Partes del cuerpo"
+    },
+    {
+      "palabra": "puruña",
+      "etimo_quechua": "purunccu",
+      "significado": "batea de barro usada para ensayos en la minería",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "quena (f.)",
+      "etimo_quechua": "qhina",
+      "significado": "instrumento de viento andino de bísel, semejante a una flauta",
+      "ambito": "Música, canto y baile"
+    },
+    {
+      "palabra": "quilcar",
+      "etimo_quechua": "quellccani",
+      "significado": "Anotar el trabajo individual de un minero en la mina",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "quincha (f.)",
+      "etimo_quechua": "qincha",
+      "significado": "reparo de cañas o de ramas, tipo de construcción americana",
+      "ambito": "Arquitectura"
+    },
+    {
+      "palabra": "quina (f.)",
+      "etimo_quechua": "kinakina",
+      "significado": "árbol americano, la Cinchona officinalis",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "quinaquina (f.)",
+      "etimo_quechua": "quinaquina",
+      "significado": "corteza de árboles del género Cinchona",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "quino (m.)",
+      "etimo_quechua": "quina",
+      "significado": "árboles americanos del género Cinchona",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "quinua, (f.) quínoa (f.)",
+      "etimo_quechua": "kinwa",
+      "significado": "Chenopodium quinoa",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "quipa (f.)",
+      "etimo_quechua": "quipa",
+      "significado": "se refiere a una concha de caracol utilizada como trompeta",
+      "ambito": "Música, canto y baile"
+    },
+    {
+      "palabra": "quipu (m.)",
+      "etimo_quechua": "khipu",
+      "significado": "sistema de registro mnemotécnico y numérico con cuerdas y nudos",
+      "ambito": "Comercio y contabilidad"
+    },
+    {
+      "palabra": "quirquincho (m.)",
+      "etimo_quechua": "qquirquinchu",
+      "significado": "mamíferos de la familia Dasypodidae, que se caracterizan por poseer un caparazón de placas",
+      "ambito": "Animales silvestres"
+    },
+    {
+      "palabra": "quisca (f.)",
+      "etimo_quechua": "kíska",
+      "significado": "espina",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "quisco (m.)",
+      "etimo_quechua": "",
+      "significado": "especie de cáctus, el Echinopsis chiloensis",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "sacha",
+      "etimo_quechua": "",
+      "significado": "antepuesto a nombres de seres vivos, es \"silvestre\": sacha cabra, sacha sandía",
+      "ambito": ""
+    },
+    {
+      "palabra": "sanco (m.)",
+      "etimo_quechua": "sankhu",
+      "significado": "tipo de guiso",
+      "ambito": "Platos decomida"
+    },
+    {
+      "palabra": "soroche, sorojchi (m.)",
+      "etimo_quechua": "suruchiq",
+      "significado": "molestias que se sufren a gran altitud sobre el nivel del mar",
+      "ambito": "Salud"
+    },
+    {
+      "palabra": "soroche",
+      "etimo_quechua": "suruchiq",
+      "significado": "galena, un mineral de plomo",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "soroche",
+      "etimo_quechua": "suruchiq",
+      "significado": "color plomo o gris",
+      "ambito": ""
+    },
+    {
+      "palabra": "shungo",
+      "etimo_quechua": "",
+      "significado": "parte central de una planta o corazón de la madera",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "sucucho",
+      "etimo_quechua": "cuchu",
+      "significado": "cuchitril, sabuco",
+      "ambito": "Arquitectura"
+    },
+    {
+      "palabra": "tacho",
+      "etimo_quechua": "táchu",
+      "significado": "cántaro pequeño, parecido a una garrafa",
+      "ambito": "Utensillos y herramientas"
+    },
+    {
+      "palabra": "taclla",
+      "etimo_quechua": "",
+      "significado": "herramienta agrícola formada por un palo puntiagudo con una plataforma que ayuda a hundirlo en la tierra con el pie",
+      "ambito": "Agricultura, plantas y productos vegetales Utensillos y herramientas"
+    },
+    {
+      "palabra": "tambo (m.)",
+      "etimo_quechua": "tampu",
+      "significado": "depósito o bodega de camino, especie de venta, hacienda ganadera en que se produce leche de vaca",
+      "ambito": "Ganadería y productos animales"
+    },
+    {
+      "palabra": "tarhui",
+      "etimo_quechua": "tarwi",
+      "significado": "Lupinus mutabilis, planta leguminosa de semillas comestibles",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "tincar",
+      "etimo_quechua": "",
+      "significado": "golpear algo con la uña del dedo medio",
+      "ambito": ""
+    },
+    {
+      "palabra": "tinkar",
+      "etimo_quechua": "t'inka",
+      "significado": "Intuir o tincar",
+      "ambito": ""
+    },
+    {
+      "palabra": "tocochimbo",
+      "etimo_quechua": "ttocoychimpu",
+      "significado": "Un tipo de horno para procesar metales",
+      "ambito": "Minería"
+    },
+    {
+      "palabra": "tocosh (m.)",
+      "etimo_quechua": "",
+      "significado": "polvo de papas podridas que tiene propiedades medicinales",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "totora (f.)",
+      "etimo_quechua": "tutura",
+      "significado": "planta que se ocupa para construir ranchos, techos y embarcaciones",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "ulluco (m.)",
+      "etimo_quechua": "ulluku",
+      "significado": "Ullucus tuberosus, planta de tubérculos comestibles y el propio tubérculo",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "umajampico (m.)",
+      "etimo_quechua": "uma y jampiku",
+      "significado": "bebida de etanol que se toma para la cefalea del chaqui",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "umallina (m.)",
+      "etimo_quechua": "uma",
+      "significado": "trapo que se pone en la cabeza para llevar cántaros",
+      "ambito": "Utensillos y herramientas"
+    },
+    {
+      "palabra": "umanana (m.)",
+      "etimo_quechua": "uma y nana",
+      "significado": "cefalea",
+      "ambito": "Salud"
+    },
+    {
+      "palabra": "umarutuco (m.)",
+      "etimo_quechua": "uma y rutukhu",
+      "significado": "ceremonia en la que se corta por primera vez el cabello de un niño",
+      "ambito": "Familiar"
+    },
+    {
+      "palabra": "umita (f.)",
+      "etimo_quechua": "úma",
+      "significado": "cabeza con ojos desorbitados y larga cabellera que se aparece a viajeros solitarios",
+      "ambito": "Apariencia física"
+    },
+    {
+      "palabra": "vicuña (f.)",
+      "etimo_quechua": "wik'uña",
+      "significado": "Vicugna vicugna, un camélido silvestre sudamericano depredado por su lana",
+      "ambito": "Animales silvestres"
+    },
+    {
+      "palabra": "vilque",
+      "etimo_quechua": "virqqui",
+      "significado": "Un recipiente de arcilla usado para la amalgamación en la minería horno para procesar metales",
+      "ambito": "Minería Utensillos y recipientes"
+    },
+    {
+      "palabra": "vincha (f.)",
+      "etimo_quechua": "wincha",
+      "significado": "cinta usada para sujetar el cabello a la cabeza",
+      "ambito": "Vestimenta"
+    },
+    {
+      "palabra": "viracocha (f.)",
+      "etimo_quechua": "firakocha",
+      "significado": "persona blanca",
+      "ambito": "Apariencia física"
+    },
+    {
+      "palabra": "viravira (f.)",
+      "etimo_quechua": "wirawira",
+      "significado": "planta herbácea, ya sea Gnaphalium o Gamochaeta filaginea",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "vizcacha (f.)",
+      "etimo_quechua": "wisk'acha",
+      "significado": "cualquiera de las cinco especies de mamíferos roedores de la familia de los chinchíllidos, nativas de las planicies y la bajas estribaciones andinas",
+      "ambito": "Animales silvestres"
+    },
+    {
+      "palabra": "vizcachera (f.)",
+      "etimo_quechua": "wisk'acha",
+      "significado": "madriguera de vizcachas",
+      "ambito": "Animales silvestres"
+    },
+    {
+      "palabra": "yanacona (m. o f.)",
+      "etimo_quechua": "yana, pl. yanakuna",
+      "significado": "indígenas que combatían como tropas auxiliares de los españoles",
+      "ambito": ""
+    },
+    {
+      "palabra": "yanga (f.)",
+      "etimo_quechua": "yanka",
+      "significado": "persona de escaso entendimiento o tonta",
+      "ambito": ""
+    },
+    {
+      "palabra": "yapa (f.) o ñapa (f.)",
+      "etimo_quechua": "yapa",
+      "significado": "añadido de bienes en trueques o en los dados por el vendedor sin costo",
+      "ambito": "Comercio y contabilidad"
+    },
+    {
+      "palabra": "yaraví (m.)",
+      "etimo_quechua": "yaráwi",
+      "significado": "tipo de música o poema de origen quechua",
+      "ambito": "Música, canto y baile"
+    },
+    {
+      "palabra": "yunga (m.)",
+      "etimo_quechua": "yunca",
+      "significado": "tipo de selva subtropical del oriente de los Andes",
+      "ambito": "Geografía"
+    },
+    {
+      "palabra": "yupana (f.)",
+      "etimo_quechua": "yupay",
+      "significado": "ábaco utilizado para realizar operaciones aritméticas, que remonta a la época de los incas",
+      "ambito": "Comercio y contabilidad"
+    },
+    {
+      "palabra": "yuyo (m.)",
+      "etimo_quechua": "yuyu",
+      "significado": "verdura",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "zapallar (m.)",
+      "etimo_quechua": "sapallu",
+      "significado": "lugar plantado de zapallos",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "zapallito (m.)",
+      "etimo_quechua": "sapallu",
+      "significado": "fruto comestible de diversas plantas del género Cucurbita y las plantas que los producen, p. ej. Cucurbita pepo",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    },
+    {
+      "palabra": "zapallo (m.) azapallarse",
+      "etimo_quechua": "sapallu",
+      "significado": "fruto comestible de diversas plantas del género Cucurbita y las plantas que los producen",
+      "ambito": "Agricultura, plantas y productos vegetales"
+    }
+  ],
+  "meta": {
+    "title": "Quechuismos en el idioma español - Free Download",
+    "description": "Palabras del español de origen quechua (como cancha, choclo o papa) con su étimo quechua, significado y ámbito de uso. Fuente: Wikipedia en español. Contains 211 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Quechuismos en el idioma español | ListBase",
+    "seo_description": "Download Quechuismos en el idioma español — 211 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 211 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Quechuismos_en_el_idioma_español"
+    ]
+  }
+}

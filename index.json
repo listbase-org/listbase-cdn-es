@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-03T02:16:37.292Z",
-  "total_datasets": 616,
-  "total_records": 438337,
+  "generated": "2026-12-03T02:16:46.462Z",
+  "total_datasets": 617,
+  "total_records": 438548,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -4044,6 +4044,31 @@
         "xlsx": {
           "name": "es-nahuatlismos_ES.xlsx",
           "size": 11489
+        }
+      }
+    },
+    {
+      "id": "es-quechuismos",
+      "name": "Quechuismos en el idioma español",
+      "category": "language",
+      "record_count": 211,
+      "columns": [
+        "palabra",
+        "etimo_quechua",
+        "significado",
+        "ambito"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Quechuismos_en_el_idioma_español",
+      "updated": "2026-12",
+      "size": 42279,
+      "files": {
+        "csv": {
+          "name": "es-quechuismos_ES.csv",
+          "size": 21026
+        },
+        "xlsx": {
+          "name": "es-quechuismos_ES.xlsx",
+          "size": 18123
         }
       }
     },
