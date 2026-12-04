@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-04T02:12:59.129Z",
-  "total_datasets": 619,
-  "total_records": 438593,
+  "generated": "2026-12-04T02:13:08.529Z",
+  "total_datasets": 620,
+  "total_records": 438612,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -905,6 +905,33 @@
         "xlsx": {
           "name": "es-salario-minimo-colombia-historico_ES.xlsx",
           "size": 8807
+        }
+      }
+    },
+    {
+      "id": "es-tasa-de-paro-por-comunidad-autonoma-2026",
+      "name": "Tasa de paro por comunidad autónoma (EPA, tercer trimestre de 2026)",
+      "category": "economy",
+      "record_count": 19,
+      "columns": [
+        "comunidad_autonoma",
+        "tasa_paro_total",
+        "tasa_paro_hombres",
+        "tasa_paro_mujeres",
+        "tasa_paro_menores_25",
+        "tasa_paro_55_y_mas"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=65334",
+      "updated": "2026-12",
+      "size": 6538,
+      "files": {
+        "csv": {
+          "name": "es-tasa-de-paro-por-comunidad-autonoma-2026_ES.csv",
+          "size": 1136
+        },
+        "xlsx": {
+          "name": "es-tasa-de-paro-por-comunidad-autonoma-2026_ES.xlsx",
+          "size": 7674
         }
       }
     },

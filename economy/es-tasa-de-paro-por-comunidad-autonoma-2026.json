@@ -1,0 +1,208 @@
+{
+  "id": "es-tasa-de-paro-por-comunidad-autonoma-2026",
+  "name": "Tasa de paro por comunidad autónoma (EPA, tercer trimestre de 2026)",
+  "title": "Tasa de paro por comunidad autónoma (EPA, tercer trimestre de 2026)",
+  "description": "Tasa de paro (%) en cada comunidad y ciudad autónoma de España según la Encuesta de Población Activa del INE para el tercer trimestre de 2026: total, por sexo, menores de 25 años y de 55 y más años. Fuente: INE, tabla 65334.",
+  "category": "economy",
+  "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=65334",
+  "source_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=65334",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "comunidad_autonoma",
+      "label": "Comunidad Autonoma",
+      "type": "string"
+    },
+    {
+      "key": "tasa_paro_total",
+      "label": "Tasa Paro Total",
+      "type": "number"
+    },
+    {
+      "key": "tasa_paro_hombres",
+      "label": "Tasa Paro Hombres",
+      "type": "number"
+    },
+    {
+      "key": "tasa_paro_mujeres",
+      "label": "Tasa Paro Mujeres",
+      "type": "number"
+    },
+    {
+      "key": "tasa_paro_menores_25",
+      "label": "Tasa Paro Menores 25",
+      "type": "number"
+    },
+    {
+      "key": "tasa_paro_55_y_mas",
+      "label": "Tasa Paro 55 Y Mas",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "comunidad_autonoma": "Melilla",
+      "tasa_paro_total": 18.87,
+      "tasa_paro_hombres": 9.03,
+      "tasa_paro_mujeres": 30.17,
+      "tasa_paro_menores_25": 42.54,
+      "tasa_paro_55_y_mas": 11.88
+    },
+    {
+      "comunidad_autonoma": "Ceuta",
+      "tasa_paro_total": 18.5,
+      "tasa_paro_hombres": 13.2,
+      "tasa_paro_mujeres": 25.2,
+      "tasa_paro_menores_25": 23.6,
+      "tasa_paro_55_y_mas": 10.77
+    },
+    {
+      "comunidad_autonoma": "Andalucía",
+      "tasa_paro_total": 14.91,
+      "tasa_paro_hombres": 12.83,
+      "tasa_paro_mujeres": 17.35,
+      "tasa_paro_menores_25": 29.14,
+      "tasa_paro_55_y_mas": 13.6
+    },
+    {
+      "comunidad_autonoma": "Extremadura",
+      "tasa_paro_total": 13.01,
+      "tasa_paro_hombres": 11.52,
+      "tasa_paro_mujeres": 14.73,
+      "tasa_paro_menores_25": 34.24,
+      "tasa_paro_55_y_mas": 12.25
+    },
+    {
+      "comunidad_autonoma": "Comunitat Valenciana",
+      "tasa_paro_total": 11.82,
+      "tasa_paro_hombres": 10.55,
+      "tasa_paro_mujeres": 13.3,
+      "tasa_paro_menores_25": 27.84,
+      "tasa_paro_55_y_mas": 11.27
+    },
+    {
+      "comunidad_autonoma": "Castilla - La Mancha",
+      "tasa_paro_total": 11.36,
+      "tasa_paro_hombres": 9.03,
+      "tasa_paro_mujeres": 14.3,
+      "tasa_paro_menores_25": 28.06,
+      "tasa_paro_55_y_mas": 11.45
+    },
+    {
+      "comunidad_autonoma": "Canarias",
+      "tasa_paro_total": 10.92,
+      "tasa_paro_hombres": 10.38,
+      "tasa_paro_mujeres": 11.52,
+      "tasa_paro_menores_25": 20.28,
+      "tasa_paro_55_y_mas": 11.53
+    },
+    {
+      "comunidad_autonoma": "Murcia, Región de",
+      "tasa_paro_total": 10.8,
+      "tasa_paro_hombres": 9.58,
+      "tasa_paro_mujeres": 12.27,
+      "tasa_paro_menores_25": 20.78,
+      "tasa_paro_55_y_mas": 8.97
+    },
+    {
+      "comunidad_autonoma": "Asturias, Principado de",
+      "tasa_paro_total": 10.04,
+      "tasa_paro_hombres": 8.63,
+      "tasa_paro_mujeres": 11.5,
+      "tasa_paro_menores_25": 25.28,
+      "tasa_paro_55_y_mas": 9.9
+    },
+    {
+      "comunidad_autonoma": "Aragón",
+      "tasa_paro_total": 9.23,
+      "tasa_paro_hombres": 8.55,
+      "tasa_paro_mujeres": 10.04,
+      "tasa_paro_menores_25": 21.44,
+      "tasa_paro_55_y_mas": 7.76
+    },
+    {
+      "comunidad_autonoma": "Galicia",
+      "tasa_paro_total": 9.17,
+      "tasa_paro_hombres": 9.11,
+      "tasa_paro_mujeres": 9.24,
+      "tasa_paro_menores_25": 27.03,
+      "tasa_paro_55_y_mas": 7.02
+    },
+    {
+      "comunidad_autonoma": "Navarra, Comunidad Foral de",
+      "tasa_paro_total": 9.16,
+      "tasa_paro_hombres": 7.19,
+      "tasa_paro_mujeres": 11.42,
+      "tasa_paro_menores_25": 21.93,
+      "tasa_paro_55_y_mas": 7.19
+    },
+    {
+      "comunidad_autonoma": "Rioja, La",
+      "tasa_paro_total": 8.63,
+      "tasa_paro_hombres": 7.37,
+      "tasa_paro_mujeres": 10.05,
+      "tasa_paro_menores_25": 30.7,
+      "tasa_paro_55_y_mas": 7.43
+    },
+    {
+      "comunidad_autonoma": "Cataluña",
+      "tasa_paro_total": 8.3,
+      "tasa_paro_hombres": 8.34,
+      "tasa_paro_mujeres": 8.24,
+      "tasa_paro_menores_25": 17.44,
+      "tasa_paro_55_y_mas": 6.95
+    },
+    {
+      "comunidad_autonoma": "Madrid, Comunidad de",
+      "tasa_paro_total": 8.18,
+      "tasa_paro_hombres": 7.24,
+      "tasa_paro_mujeres": 9.13,
+      "tasa_paro_menores_25": 23.41,
+      "tasa_paro_55_y_mas": 8.81
+    },
+    {
+      "comunidad_autonoma": "Castilla y León",
+      "tasa_paro_total": 7.75,
+      "tasa_paro_hombres": 6.89,
+      "tasa_paro_mujeres": 8.75,
+      "tasa_paro_menores_25": 22.2,
+      "tasa_paro_55_y_mas": 6.57
+    },
+    {
+      "comunidad_autonoma": "Cantabria",
+      "tasa_paro_total": 7.56,
+      "tasa_paro_hombres": 7.32,
+      "tasa_paro_mujeres": 7.8,
+      "tasa_paro_menores_25": 16.06,
+      "tasa_paro_55_y_mas": 6.93
+    },
+    {
+      "comunidad_autonoma": "País Vasco",
+      "tasa_paro_total": 7.17,
+      "tasa_paro_hombres": 6.28,
+      "tasa_paro_mujeres": 8.12,
+      "tasa_paro_menores_25": 20.96,
+      "tasa_paro_55_y_mas": 6.76
+    },
+    {
+      "comunidad_autonoma": "Balears, Illes",
+      "tasa_paro_total": 4.63,
+      "tasa_paro_hombres": 4.57,
+      "tasa_paro_mujeres": 4.71,
+      "tasa_paro_menores_25": 10.31,
+      "tasa_paro_55_y_mas": 3.03
+    }
+  ],
+  "meta": {
+    "title": "Tasa de paro por comunidad autónoma (EPA, tercer trimestre de 2026) - Free Download",
+    "description": "Tasa de paro (%) en cada comunidad y ciudad autónoma de España según la Encuesta de Población Activa del INE para el tercer trimestre de 2026: total, por sexo, menores de 25 años y de 55 y más años. Fuente: INE, tabla 65334. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tasa de paro por comunidad autónoma (EPA, tercer trimestre de 2026) | ListBase",
+    "seo_description": "Download Tasa de paro por comunidad autónoma (EPA, tercer trimestre de 2026) — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ine.es/jaxiT3/Tabla.htm?t=65334"
+    ]
+  }
+}
