@@ -1,0 +1,304 @@
+{
+  "id": "es-delitos-condenados-por-comunidad-autonoma-2025",
+  "name": "Delitos cometidos por condenados adultos por comunidad autónoma (2025)",
+  "title": "Delitos cometidos por condenados adultos por comunidad autónoma (2025)",
+  "description": "Número de delitos por los que fueron condenadas personas adultas en sentencias firmes inscritas en 2025, según el lugar de condena (comunidad o ciudad autónoma) y principales tipos de delito: homicidio, lesiones, delitos sexuales, hurtos, robos, estafas, salud pública y seguridad vial. Fuente: INE, Estadística de Condenados: Adultos, tabla 26017.",
+  "category": "law",
+  "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=26017",
+  "source_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=26017",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "comunidad_autonoma",
+      "label": "Comunidad Autonoma",
+      "type": "string"
+    },
+    {
+      "key": "delitos_total",
+      "label": "Delitos Total",
+      "type": "number"
+    },
+    {
+      "key": "homicidio_y_sus_formas",
+      "label": "Homicidio Y Sus Formas",
+      "type": "number"
+    },
+    {
+      "key": "lesiones",
+      "label": "Lesiones",
+      "type": "number"
+    },
+    {
+      "key": "contra_libertad_sexual",
+      "label": "Contra Libertad Sexual",
+      "type": "number"
+    },
+    {
+      "key": "hurtos",
+      "label": "Hurtos",
+      "type": "number"
+    },
+    {
+      "key": "robos",
+      "label": "Robos",
+      "type": "number"
+    },
+    {
+      "key": "estafas",
+      "label": "Estafas",
+      "type": "number"
+    },
+    {
+      "key": "contra_salud_publica",
+      "label": "Contra Salud Publica",
+      "type": "number"
+    },
+    {
+      "key": "contra_seguridad_vial",
+      "label": "Contra Seguridad Vial",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "comunidad_autonoma": "Andalucía",
+      "delitos_total": 84790,
+      "homicidio_y_sus_formas": 221,
+      "lesiones": 14244,
+      "contra_libertad_sexual": 948,
+      "hurtos": 11186,
+      "robos": 5194,
+      "estafas": 3316,
+      "contra_salud_publica": 3481,
+      "contra_seguridad_vial": 17164
+    },
+    {
+      "comunidad_autonoma": "Cataluña",
+      "delitos_total": 76213,
+      "homicidio_y_sus_formas": 219,
+      "lesiones": 11184,
+      "contra_libertad_sexual": 743,
+      "hurtos": 16844,
+      "robos": 5058,
+      "estafas": 1864,
+      "contra_salud_publica": 2048,
+      "contra_seguridad_vial": 19401
+    },
+    {
+      "comunidad_autonoma": "Comunitat Valenciana",
+      "delitos_total": 58329,
+      "homicidio_y_sus_formas": 129,
+      "lesiones": 10490,
+      "contra_libertad_sexual": 785,
+      "hurtos": 8158,
+      "robos": 3334,
+      "estafas": 2411,
+      "contra_salud_publica": 1919,
+      "contra_seguridad_vial": 12798
+    },
+    {
+      "comunidad_autonoma": "Madrid, Comunidad de",
+      "delitos_total": 54204,
+      "homicidio_y_sus_formas": 241,
+      "lesiones": 8756,
+      "contra_libertad_sexual": 1331,
+      "hurtos": 12306,
+      "robos": 2556,
+      "estafas": 2431,
+      "contra_salud_publica": 1911,
+      "contra_seguridad_vial": 11629
+    },
+    {
+      "comunidad_autonoma": "Canarias",
+      "delitos_total": 23635,
+      "homicidio_y_sus_formas": 68,
+      "lesiones": 4156,
+      "contra_libertad_sexual": 292,
+      "hurtos": 3267,
+      "robos": 977,
+      "estafas": 915,
+      "contra_salud_publica": 527,
+      "contra_seguridad_vial": 6024
+    },
+    {
+      "comunidad_autonoma": "País Vasco",
+      "delitos_total": 23126,
+      "homicidio_y_sus_formas": 37,
+      "lesiones": 4184,
+      "contra_libertad_sexual": 381,
+      "hurtos": 4881,
+      "robos": 1371,
+      "estafas": 946,
+      "contra_salud_publica": 408,
+      "contra_seguridad_vial": 4134
+    },
+    {
+      "comunidad_autonoma": "Galicia",
+      "delitos_total": 22789,
+      "homicidio_y_sus_formas": 58,
+      "lesiones": 4137,
+      "contra_libertad_sexual": 221,
+      "hurtos": 3136,
+      "robos": 1219,
+      "estafas": 1276,
+      "contra_salud_publica": 471,
+      "contra_seguridad_vial": 6141
+    },
+    {
+      "comunidad_autonoma": "Castilla y León",
+      "delitos_total": 20181,
+      "homicidio_y_sus_formas": 51,
+      "lesiones": 3641,
+      "contra_libertad_sexual": 226,
+      "hurtos": 3408,
+      "robos": 874,
+      "estafas": 1408,
+      "contra_salud_publica": 372,
+      "contra_seguridad_vial": 4239
+    },
+    {
+      "comunidad_autonoma": "Castilla - La Mancha",
+      "delitos_total": 15726,
+      "homicidio_y_sus_formas": 54,
+      "lesiones": 2800,
+      "contra_libertad_sexual": 156,
+      "hurtos": 1441,
+      "robos": 822,
+      "estafas": 780,
+      "contra_salud_publica": 497,
+      "contra_seguridad_vial": 4232
+    },
+    {
+      "comunidad_autonoma": "Murcia, Región de",
+      "delitos_total": 15386,
+      "homicidio_y_sus_formas": 57,
+      "lesiones": 2981,
+      "contra_libertad_sexual": 193,
+      "hurtos": 1247,
+      "robos": 996,
+      "estafas": 429,
+      "contra_salud_publica": 360,
+      "contra_seguridad_vial": 3988
+    },
+    {
+      "comunidad_autonoma": "Balears, Illes",
+      "delitos_total": 15040,
+      "homicidio_y_sus_formas": 25,
+      "lesiones": 2427,
+      "contra_libertad_sexual": 183,
+      "hurtos": 1979,
+      "robos": 723,
+      "estafas": 410,
+      "contra_salud_publica": 526,
+      "contra_seguridad_vial": 4238
+    },
+    {
+      "comunidad_autonoma": "Aragón",
+      "delitos_total": 12690,
+      "homicidio_y_sus_formas": 19,
+      "lesiones": 2738,
+      "contra_libertad_sexual": 157,
+      "hurtos": 2036,
+      "robos": 603,
+      "estafas": 785,
+      "contra_salud_publica": 360,
+      "contra_seguridad_vial": 2064
+    },
+    {
+      "comunidad_autonoma": "Asturias, Principado de",
+      "delitos_total": 11068,
+      "homicidio_y_sus_formas": 32,
+      "lesiones": 2468,
+      "contra_libertad_sexual": 94,
+      "hurtos": 2019,
+      "robos": 475,
+      "estafas": 670,
+      "contra_salud_publica": 129,
+      "contra_seguridad_vial": 1778
+    },
+    {
+      "comunidad_autonoma": "Extremadura",
+      "delitos_total": 8836,
+      "homicidio_y_sus_formas": 44,
+      "lesiones": 1603,
+      "contra_libertad_sexual": 119,
+      "hurtos": 1160,
+      "robos": 423,
+      "estafas": 622,
+      "contra_salud_publica": 239,
+      "contra_seguridad_vial": 1505
+    },
+    {
+      "comunidad_autonoma": "Navarra, Comunidad Foral de",
+      "delitos_total": 7408,
+      "homicidio_y_sus_formas": 13,
+      "lesiones": 1477,
+      "contra_libertad_sexual": 169,
+      "hurtos": 875,
+      "robos": 391,
+      "estafas": 265,
+      "contra_salud_publica": 142,
+      "contra_seguridad_vial": 1559
+    },
+    {
+      "comunidad_autonoma": "Cantabria",
+      "delitos_total": 6362,
+      "homicidio_y_sus_formas": 15,
+      "lesiones": 1224,
+      "contra_libertad_sexual": 56,
+      "hurtos": 1010,
+      "robos": 258,
+      "estafas": 405,
+      "contra_salud_publica": 92,
+      "contra_seguridad_vial": 1226
+    },
+    {
+      "comunidad_autonoma": "Rioja, La",
+      "delitos_total": 3027,
+      "homicidio_y_sus_formas": 10,
+      "lesiones": 541,
+      "contra_libertad_sexual": 39,
+      "hurtos": 408,
+      "robos": 125,
+      "estafas": 194,
+      "contra_salud_publica": 65,
+      "contra_seguridad_vial": 647
+    },
+    {
+      "comunidad_autonoma": "Ceuta",
+      "delitos_total": 1410,
+      "homicidio_y_sus_formas": 8,
+      "lesiones": 297,
+      "contra_libertad_sexual": 14,
+      "hurtos": 84,
+      "robos": 69,
+      "estafas": 57,
+      "contra_salud_publica": 220,
+      "contra_seguridad_vial": 138
+    },
+    {
+      "comunidad_autonoma": "Melilla",
+      "delitos_total": 1004,
+      "homicidio_y_sus_formas": 0,
+      "lesiones": 217,
+      "contra_libertad_sexual": 4,
+      "hurtos": 70,
+      "robos": 48,
+      "estafas": 33,
+      "contra_salud_publica": 37,
+      "contra_seguridad_vial": 222
+    }
+  ],
+  "meta": {
+    "title": "Delitos cometidos por condenados adultos por comunidad autónoma (2025) - Free Download",
+    "description": "Número de delitos por los que fueron condenadas personas adultas en sentencias firmes inscritas en 2025, según el lugar de condena (comunidad o ciudad autónoma) y principales tipos de delito: homicidio, lesiones, delitos sexuales, hurtos, robos, estafas, salud pública y seguridad vial. Fuente: INE, Estadística de Condenados: Adultos, tabla 26017. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Delitos cometidos por condenados adultos por comunidad autónoma (2025) | ListBase",
+    "seo_description": "Download Delitos cometidos por condenados adultos por comunidad autónoma (2025) — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ine.es/jaxiT3/Tabla.htm?t=26017"
+    ]
+  }
+}

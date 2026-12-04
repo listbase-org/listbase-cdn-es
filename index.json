@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-03T02:16:46.462Z",
-  "total_datasets": 617,
-  "total_records": 438548,
+  "generated": "2026-12-04T02:12:49.384Z",
+  "total_datasets": 618,
+  "total_records": 438567,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -4150,6 +4150,37 @@
         "xlsx": {
           "name": "es-defensores-del-pueblo_ES.xlsx",
           "size": 7441
+        }
+      }
+    },
+    {
+      "id": "es-delitos-condenados-por-comunidad-autonoma-2025",
+      "name": "Delitos cometidos por condenados adultos por comunidad autónoma (2025)",
+      "category": "law",
+      "record_count": 19,
+      "columns": [
+        "comunidad_autonoma",
+        "delitos_total",
+        "homicidio_y_sus_formas",
+        "lesiones",
+        "contra_libertad_sexual",
+        "hurtos",
+        "robos",
+        "estafas",
+        "contra_salud_publica",
+        "contra_seguridad_vial"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=26017",
+      "updated": "2026-12",
+      "size": 8946,
+      "files": {
+        "csv": {
+          "name": "es-delitos-condenados-por-comunidad-autonoma-2025_ES.csv",
+          "size": 1582
+        },
+        "xlsx": {
+          "name": "es-delitos-condenados-por-comunidad-autonoma-2025_ES.xlsx",
+          "size": 8150
         }
       }
     },
