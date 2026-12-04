@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-04T02:12:49.384Z",
-  "total_datasets": 618,
-  "total_records": 438567,
+  "generated": "2026-12-04T02:12:59.129Z",
+  "total_datasets": 619,
+  "total_records": 438593,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -4482,6 +4482,31 @@
         "xlsx": {
           "name": "es-festival-vina-del-mar-ganadores_ES.xlsx",
           "size": 11528
+        }
+      }
+    },
+    {
+      "id": "es-grammy-latino-album-del-ano",
+      "name": "Premio Grammy Latino al álbum del año",
+      "category": "music",
+      "record_count": 26,
+      "columns": [
+        "anio",
+        "album",
+        "artista",
+        "pais"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Premio_Grammy_Latino_por_álbum_del_año",
+      "updated": "2026-12",
+      "size": 5142,
+      "files": {
+        "csv": {
+          "name": "es-grammy-latino-album-del-ano_ES.csv",
+          "size": 1525
+        },
+        "xlsx": {
+          "name": "es-grammy-latino-album-del-ano_ES.xlsx",
+          "size": 7842
         }
       }
     },

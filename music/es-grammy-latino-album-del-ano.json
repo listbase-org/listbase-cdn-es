@@ -1,0 +1,202 @@
+{
+  "id": "es-grammy-latino-album-del-ano",
+  "name": "Premio Grammy Latino al álbum del año",
+  "title": "Premio Grammy Latino al álbum del año",
+  "description": "Ganadores del Premio Grammy Latino al álbum del año desde la primera edición en 2000: año, álbum, artista y país del artista. Fuente: Wikipedia en español.",
+  "category": "music",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Premio_Grammy_Latino_por_álbum_del_año",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Premio_Grammy_Latino_por_álbum_del_año",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "anio",
+      "label": "Anio",
+      "type": "number"
+    },
+    {
+      "key": "album",
+      "label": "Album",
+      "type": "string"
+    },
+    {
+      "key": "artista",
+      "label": "Artista",
+      "type": "string"
+    },
+    {
+      "key": "pais",
+      "label": "Pais",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "anio": 2025,
+      "album": "Debí tirar más fotos",
+      "artista": "Bad Bunny",
+      "pais": "Puerto Rico"
+    },
+    {
+      "anio": 2024,
+      "album": "Radio güira",
+      "artista": "Juan Luis Guerra",
+      "pais": "República Dominicana"
+    },
+    {
+      "anio": 2023,
+      "album": "Mañana será bonito",
+      "artista": "Karol G",
+      "pais": "Colombia"
+    },
+    {
+      "anio": 2022,
+      "album": "MOTOMAMI (Digital Album)",
+      "artista": "Rosalía",
+      "pais": "España"
+    },
+    {
+      "anio": 2021,
+      "album": "SALSWING!",
+      "artista": "Rubén Blades y Roberto Delgado & Orquesta",
+      "pais": "Panamá"
+    },
+    {
+      "anio": 2020,
+      "album": "Un canto por México, vol. 1",
+      "artista": "Natalia Lafourcade",
+      "pais": "México"
+    },
+    {
+      "anio": 2019,
+      "album": "EL MAL QUERER",
+      "artista": "Rosalía",
+      "pais": "España"
+    },
+    {
+      "anio": 2018,
+      "album": "¡México por siempre!",
+      "artista": "Luis Miguel",
+      "pais": "México"
+    },
+    {
+      "anio": 2017,
+      "album": "Salsa Big Band",
+      "artista": "Rubén Blades con Roberto Delgado & Orquesta",
+      "pais": "Panamá"
+    },
+    {
+      "anio": 2016,
+      "album": "Los dúo 2",
+      "artista": "Juan Gabriel",
+      "pais": "México"
+    },
+    {
+      "anio": 2015,
+      "album": "Todo tiene su hora",
+      "artista": "Juan Luis Guerra 4.40",
+      "pais": "República Dominicana"
+    },
+    {
+      "anio": 2014,
+      "album": "Canción andaluza",
+      "artista": "Paco de Lucía",
+      "pais": "España"
+    },
+    {
+      "anio": 2013,
+      "album": "Vida",
+      "artista": "Draco Rosa",
+      "pais": "Puerto Rico"
+    },
+    {
+      "anio": 2012,
+      "album": "MTV Unplugged",
+      "artista": "Juanes",
+      "pais": "Colombia"
+    },
+    {
+      "anio": 2011,
+      "album": "Entren los que quieran",
+      "artista": "Calle 13",
+      "pais": "Puerto Rico"
+    },
+    {
+      "anio": 2010,
+      "album": "A son de Guerra",
+      "artista": "Juan Luis Guerra y 440",
+      "pais": "República Dominicana"
+    },
+    {
+      "anio": 2009,
+      "album": "Los de atrás vienen conmigo",
+      "artista": "Calle 13",
+      "pais": "Puerto Rico"
+    },
+    {
+      "anio": 2008,
+      "album": "La vida… es un ratico",
+      "artista": "Juanes",
+      "pais": "Colombia"
+    },
+    {
+      "anio": 2007,
+      "album": "La llave de mi corazón",
+      "artista": "Juan Luis Guerra 440",
+      "pais": "República Dominicana"
+    },
+    {
+      "anio": 2006,
+      "album": "Fijación oral vol. 1",
+      "artista": "Shakira",
+      "pais": "Colombia"
+    },
+    {
+      "anio": 2005,
+      "album": "Cantando histórias",
+      "artista": "Ivan Lins",
+      "pais": "Brasil"
+    },
+    {
+      "anio": 2004,
+      "album": "No es lo mismo",
+      "artista": "Alejandro Sanz",
+      "pais": "España"
+    },
+    {
+      "anio": 2003,
+      "album": "Un día normal",
+      "artista": "Juanes",
+      "pais": "Colombia"
+    },
+    {
+      "anio": 2002,
+      "album": "MTV Unplugged",
+      "artista": "Alejandro Sanz",
+      "pais": "España"
+    },
+    {
+      "anio": 2001,
+      "album": "El alma al aire",
+      "artista": "Alejandro Sanz",
+      "pais": "España"
+    },
+    {
+      "anio": 2000,
+      "album": "Amarte es un placer",
+      "artista": "Luis Miguel",
+      "pais": "México"
+    }
+  ],
+  "meta": {
+    "title": "Premio Grammy Latino al álbum del año - Free Download",
+    "description": "Ganadores del Premio Grammy Latino al álbum del año desde la primera edición en 2000: año, álbum, artista y país del artista. Fuente: Wikipedia en español. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Premio Grammy Latino al álbum del año | ListBase",
+    "seo_description": "Download Premio Grammy Latino al álbum del año — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Premio_Grammy_Latino_por_álbum_del_año"
+    ]
+  }
+}
