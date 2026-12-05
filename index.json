@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-05T02:16:24.230Z",
-  "total_datasets": 622,
-  "total_records": 438725,
+  "generated": "2026-12-05T02:16:33.339Z",
+  "total_datasets": 623,
+  "total_records": 438750,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -17421,6 +17421,31 @@
         "xlsx": {
           "name": "es-premio-princesa-asturias-investigacion_ES.xlsx",
           "size": 9537
+        }
+      }
+    },
+    {
+      "id": "es-premios-nobel-hispanoamericanos-y-espanoles",
+      "name": "Premios Nobel de España e Hispanoamérica",
+      "category": "science",
+      "record_count": 25,
+      "columns": [
+        "pais",
+        "laureado",
+        "categoria",
+        "anio"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Laureados_de_los_Premios_Nobel_por_país",
+      "updated": "2026-12",
+      "size": 5095,
+      "files": {
+        "csv": {
+          "name": "es-premios-nobel-hispanoamericanos-y-espanoles_ES.csv",
+          "size": 1271
+        },
+        "xlsx": {
+          "name": "es-premios-nobel-hispanoamericanos-y-espanoles_ES.xlsx",
+          "size": 7654
         }
       }
     },

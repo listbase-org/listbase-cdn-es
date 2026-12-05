@@ -1,0 +1,196 @@
+{
+  "id": "es-premios-nobel-hispanoamericanos-y-espanoles",
+  "name": "Premios Nobel de España e Hispanoamérica",
+  "title": "Premios Nobel de España e Hispanoamérica",
+  "description": "Lista de laureados con el Premio Nobel nacidos en España y en los países de Hispanoamérica, con país, categoría y año del galardón. Fuente: Wikipedia en español, «Anexo:Laureados de los Premios Nobel por país».",
+  "category": "science",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Laureados_de_los_Premios_Nobel_por_país",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Laureados_de_los_Premios_Nobel_por_país",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "pais",
+      "label": "Pais",
+      "type": "string"
+    },
+    {
+      "key": "laureado",
+      "label": "Laureado",
+      "type": "string"
+    },
+    {
+      "key": "categoria",
+      "label": "Categoria",
+      "type": "string"
+    },
+    {
+      "key": "anio",
+      "label": "Anio",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "pais": "España",
+      "laureado": "José Echegaray",
+      "categoria": "Literatura",
+      "anio": 1904
+    },
+    {
+      "pais": "España",
+      "laureado": "Santiago Ramón y Cajal",
+      "categoria": "Medicina",
+      "anio": 1906
+    },
+    {
+      "pais": "España",
+      "laureado": "Jacinto Benavente",
+      "categoria": "Literatura",
+      "anio": 1922
+    },
+    {
+      "pais": "Argentina",
+      "laureado": "Carlos Saavedra Lamas",
+      "categoria": "Paz",
+      "anio": 1936
+    },
+    {
+      "pais": "Chile",
+      "laureado": "Gabriela Mistral",
+      "categoria": "Literatura",
+      "anio": 1945
+    },
+    {
+      "pais": "Argentina",
+      "laureado": "Bernardo Houssay",
+      "categoria": "Medicina",
+      "anio": 1947
+    },
+    {
+      "pais": "España",
+      "laureado": "Juan Ramón Jiménez",
+      "categoria": "Literatura",
+      "anio": 1956
+    },
+    {
+      "pais": "España",
+      "laureado": "Severo Ochoa",
+      "categoria": "Medicina",
+      "anio": 1959
+    },
+    {
+      "pais": "Guatemala",
+      "laureado": "Miguel Ángel Asturias",
+      "categoria": "Literatura",
+      "anio": 1967
+    },
+    {
+      "pais": "Argentina",
+      "laureado": "Luis Federico Leloir",
+      "categoria": "Química",
+      "anio": 1970
+    },
+    {
+      "pais": "Chile",
+      "laureado": "Pablo Neruda",
+      "categoria": "Literatura",
+      "anio": 1971
+    },
+    {
+      "pais": "España",
+      "laureado": "Vicente Aleixandre",
+      "categoria": "Literatura",
+      "anio": 1977
+    },
+    {
+      "pais": "Argentina",
+      "laureado": "Adolfo Pérez Esquivel",
+      "categoria": "Paz",
+      "anio": 1980
+    },
+    {
+      "pais": "Venezuela",
+      "laureado": "Baruj Benacerraf",
+      "categoria": "Medicina",
+      "anio": 1980
+    },
+    {
+      "pais": "Colombia",
+      "laureado": "Gabriel García Márquez",
+      "categoria": "Literatura",
+      "anio": 1982
+    },
+    {
+      "pais": "México",
+      "laureado": "Alfonso García Robles",
+      "categoria": "Paz",
+      "anio": 1982
+    },
+    {
+      "pais": "Argentina",
+      "laureado": "César Milstein",
+      "categoria": "Medicina",
+      "anio": 1984
+    },
+    {
+      "pais": "Costa Rica",
+      "laureado": "Óscar Arias Sánchez",
+      "categoria": "Paz",
+      "anio": 1987
+    },
+    {
+      "pais": "España",
+      "laureado": "Camilo José Cela",
+      "categoria": "Literatura",
+      "anio": 1989
+    },
+    {
+      "pais": "México",
+      "laureado": "Octavio Paz",
+      "categoria": "Literatura",
+      "anio": 1990
+    },
+    {
+      "pais": "Guatemala",
+      "laureado": "Rigoberta Menchú Tum",
+      "categoria": "Paz",
+      "anio": 1992
+    },
+    {
+      "pais": "México",
+      "laureado": "Mario J. Molina",
+      "categoria": "Química",
+      "anio": 1995
+    },
+    {
+      "pais": "Perú",
+      "laureado": "Mario Vargas Llosa",
+      "categoria": "Literatura",
+      "anio": 2010
+    },
+    {
+      "pais": "Colombia",
+      "laureado": "Juan Manuel Santos",
+      "categoria": "Paz",
+      "anio": 2016
+    },
+    {
+      "pais": "Venezuela",
+      "laureado": "María Corina Machado",
+      "categoria": "Paz",
+      "anio": 2025
+    }
+  ],
+  "meta": {
+    "title": "Premios Nobel de España e Hispanoamérica - Free Download",
+    "description": "Lista de laureados con el Premio Nobel nacidos en España y en los países de Hispanoamérica, con país, categoría y año del galardón. Fuente: Wikipedia en español, «Anexo:Laureados de los Premios Nobel por país». Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Premios Nobel de España e Hispanoamérica | ListBase",
+    "seo_description": "Download Premios Nobel de España e Hispanoamérica — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Laureados_de_los_Premios_Nobel_por_país"
+    ]
+  }
+}
