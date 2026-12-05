@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-05T02:16:14.740Z",
-  "total_datasets": 621,
-  "total_records": 438672,
+  "generated": "2026-12-05T02:16:24.230Z",
+  "total_datasets": 622,
+  "total_records": 438725,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "reference",
@@ -4778,6 +4778,61 @@
         "xlsx": {
           "name": "es-participacion-elecciones-generales-por-circunscripcion_ES.xlsx",
           "size": 23418
+        }
+      }
+    },
+    {
+      "id": "es-partido-mas-votado-por-circunscripcion-1977-2023",
+      "name": "Partido más votado por circunscripción en las elecciones generales de España (1977–2023)",
+      "category": "politics",
+      "record_count": 53,
+      "columns": [
+        "circunscripcion",
+        "comunidad",
+        "partido_1977",
+        "pct_1977",
+        "partido_1979",
+        "pct_1979",
+        "partido_1982",
+        "pct_1982",
+        "partido_1986",
+        "pct_1986",
+        "partido_1989",
+        "pct_1989",
+        "partido_1993",
+        "pct_1993",
+        "partido_1996",
+        "pct_1996",
+        "partido_2000",
+        "pct_2000",
+        "partido_2004",
+        "pct_2004",
+        "partido_2008",
+        "pct_2008",
+        "partido_2011",
+        "pct_2011",
+        "partido_2015",
+        "pct_2015",
+        "partido_2016",
+        "pct_2016",
+        "partido_2019_abr",
+        "pct_2019_abr",
+        "partido_2019_nov",
+        "pct_2019_nov",
+        "partido_2023",
+        "pct_2023"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Resultados_de_las_elecciones_generales_de_España",
+      "updated": "2026-12",
+      "size": 54716,
+      "files": {
+        "csv": {
+          "name": "es-partido-mas-votado-por-circunscripcion-1977-2023_ES.csv",
+          "size": 12163
+        },
+        "xlsx": {
+          "name": "es-partido-mas-votado-por-circunscripcion-1977-2023_ES.xlsx",
+          "size": 15185
         }
       }
     },
