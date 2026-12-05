@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-04T02:13:08.529Z",
-  "total_datasets": 620,
-  "total_records": 438612,
+  "generated": "2026-12-05T02:16:14.740Z",
+  "total_datasets": 621,
+  "total_records": 438672,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -17870,6 +17870,37 @@
         "xlsx": {
           "name": "es-campeones-liga-espana-entrenadores_ES.xlsx",
           "size": 10136
+        }
+      }
+    },
+    {
+      "id": "es-clasificacion-historica-liga-mx",
+      "name": "Clasificación histórica de la Primera División de México",
+      "category": "sports",
+      "record_count": 60,
+      "columns": [
+        "posicion",
+        "equipo",
+        "partidos_jugados",
+        "ganados",
+        "empatados",
+        "perdidos",
+        "goles_a_favor",
+        "goles_en_contra",
+        "diferencia",
+        "puntos"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Clasificación_histórica_de_la_Primera_División_de_México",
+      "updated": "2026-12",
+      "size": 18626,
+      "files": {
+        "csv": {
+          "name": "es-clasificacion-historica-liga-mx_ES.csv",
+          "size": 4024
+        },
+        "xlsx": {
+          "name": "es-clasificacion-historica-liga-mx_ES.xlsx",
+          "size": 10483
         }
       }
     },
