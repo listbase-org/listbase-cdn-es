@@ -1,0 +1,256 @@
+{
+  "id": "es-viajeros-pernoctaciones-hoteleras-por-comunidad-2025",
+  "name": "Viajeros y pernoctaciones en establecimientos hoteleros por comunidad autónoma (2025)",
+  "title": "Viajeros y pernoctaciones en establecimientos hoteleros por comunidad autónoma (2025)",
+  "description": "Viajeros alojados y pernoctaciones en establecimientos hoteleros de cada comunidad y ciudad autónoma en 2025, desglosados por residentes en España y en el extranjero, con la estancia media calculada. Fuente: INE, Encuesta de Ocupación Hotelera (suma de datos mensuales).",
+  "category": "tourism",
+  "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=2941",
+  "source_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=2941",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "comunidad_autónoma",
+      "label": "Comunidad AutóNoma",
+      "type": "string"
+    },
+    {
+      "key": "viajeros_total",
+      "label": "Viajeros Total",
+      "type": "number"
+    },
+    {
+      "key": "pernoctaciones_total",
+      "label": "Pernoctaciones Total",
+      "type": "number"
+    },
+    {
+      "key": "viajeros_residentes_españa",
+      "label": "Viajeros Residentes EspañA",
+      "type": "number"
+    },
+    {
+      "key": "pernoctaciones_residentes_españa",
+      "label": "Pernoctaciones Residentes EspañA",
+      "type": "number"
+    },
+    {
+      "key": "viajeros_residentes_extranjero",
+      "label": "Viajeros Residentes Extranjero",
+      "type": "number"
+    },
+    {
+      "key": "pernoctaciones_residentes_extranjero",
+      "label": "Pernoctaciones Residentes Extranjero",
+      "type": "number"
+    },
+    {
+      "key": "estancia_media_noches",
+      "label": "Estancia Media Noches",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "comunidad_autónoma": "Andalucía",
+      "viajeros_total": 20334166,
+      "pernoctaciones_total": 57127262,
+      "viajeros_residentes_españa": 10593169,
+      "pernoctaciones_residentes_españa": 25405673,
+      "viajeros_residentes_extranjero": 9740997,
+      "pernoctaciones_residentes_extranjero": 31721589,
+      "estancia_media_noches": 2.81
+    },
+    {
+      "comunidad_autónoma": "Aragón",
+      "viajeros_total": 3045590,
+      "pernoctaciones_total": 5926302,
+      "viajeros_residentes_españa": 2420253,
+      "pernoctaciones_residentes_españa": 4732315,
+      "viajeros_residentes_extranjero": 625337,
+      "pernoctaciones_residentes_extranjero": 1193988,
+      "estancia_media_noches": 1.95
+    },
+    {
+      "comunidad_autónoma": "Asturias (Principado de)",
+      "viajeros_total": 1963827,
+      "pernoctaciones_total": 3844621,
+      "viajeros_residentes_españa": 1554786,
+      "pernoctaciones_residentes_españa": 3092734,
+      "viajeros_residentes_extranjero": 409040,
+      "pernoctaciones_residentes_extranjero": 751888,
+      "estancia_media_noches": 1.96
+    },
+    {
+      "comunidad_autónoma": "Baleares (Illes)",
+      "viajeros_total": 12452052,
+      "pernoctaciones_total": 63392214,
+      "viajeros_residentes_españa": 1499410,
+      "pernoctaciones_residentes_españa": 5184311,
+      "viajeros_residentes_extranjero": 10952642,
+      "pernoctaciones_residentes_extranjero": 58207902,
+      "estancia_media_noches": 5.09
+    },
+    {
+      "comunidad_autónoma": "Canarias",
+      "viajeros_total": 11322717,
+      "pernoctaciones_total": 72956848,
+      "viajeros_residentes_españa": 2436744,
+      "pernoctaciones_residentes_españa": 9373371,
+      "viajeros_residentes_extranjero": 8885977,
+      "pernoctaciones_residentes_extranjero": 63583477,
+      "estancia_media_noches": 6.44
+    },
+    {
+      "comunidad_autónoma": "Cantabria",
+      "viajeros_total": 1377335,
+      "pernoctaciones_total": 2954731,
+      "viajeros_residentes_españa": 1048862,
+      "pernoctaciones_residentes_españa": 2321078,
+      "viajeros_residentes_extranjero": 328474,
+      "pernoctaciones_residentes_extranjero": 633651,
+      "estancia_media_noches": 2.15
+    },
+    {
+      "comunidad_autónoma": "Castilla y León",
+      "viajeros_total": 5300796,
+      "pernoctaciones_total": 8857061,
+      "viajeros_residentes_españa": 3916797,
+      "pernoctaciones_residentes_españa": 6757285,
+      "viajeros_residentes_extranjero": 1384002,
+      "pernoctaciones_residentes_extranjero": 2099777,
+      "estancia_media_noches": 1.67
+    },
+    {
+      "comunidad_autónoma": "Castilla - La Mancha",
+      "viajeros_total": 2416357,
+      "pernoctaciones_total": 4283191,
+      "viajeros_residentes_españa": 2013373,
+      "pernoctaciones_residentes_españa": 3553115,
+      "viajeros_residentes_extranjero": 402982,
+      "pernoctaciones_residentes_extranjero": 730077,
+      "estancia_media_noches": 1.77
+    },
+    {
+      "comunidad_autónoma": "Cataluña",
+      "viajeros_total": 22635099,
+      "pernoctaciones_total": 60559648,
+      "viajeros_residentes_españa": 8023640,
+      "pernoctaciones_residentes_españa": 16804334,
+      "viajeros_residentes_extranjero": 14611459,
+      "pernoctaciones_residentes_extranjero": 43755318,
+      "estancia_media_noches": 2.68
+    },
+    {
+      "comunidad_autónoma": "Comunitat Valenciana",
+      "viajeros_total": 10052252,
+      "pernoctaciones_total": 31489696,
+      "viajeros_residentes_españa": 5486931,
+      "pernoctaciones_residentes_españa": 15005891,
+      "viajeros_residentes_extranjero": 4565323,
+      "pernoctaciones_residentes_extranjero": 16483808,
+      "estancia_media_noches": 3.13
+    },
+    {
+      "comunidad_autónoma": "Extremadura",
+      "viajeros_total": 1416822,
+      "pernoctaciones_total": 2491364,
+      "viajeros_residentes_españa": 1139339,
+      "pernoctaciones_residentes_españa": 2065596,
+      "viajeros_residentes_extranjero": 277485,
+      "pernoctaciones_residentes_extranjero": 425769,
+      "estancia_media_noches": 1.76
+    },
+    {
+      "comunidad_autónoma": "Galicia",
+      "viajeros_total": 5361261,
+      "pernoctaciones_total": 9850330,
+      "viajeros_residentes_españa": 3563905,
+      "pernoctaciones_residentes_españa": 7046986,
+      "viajeros_residentes_extranjero": 1797358,
+      "pernoctaciones_residentes_extranjero": 2803345,
+      "estancia_media_noches": 1.84
+    },
+    {
+      "comunidad_autónoma": "Madrid (Comunidad de)",
+      "viajeros_total": 13273721,
+      "pernoctaciones_total": 27451778,
+      "viajeros_residentes_españa": 6311688,
+      "pernoctaciones_residentes_españa": 11353668,
+      "viajeros_residentes_extranjero": 6962031,
+      "pernoctaciones_residentes_extranjero": 16098111,
+      "estancia_media_noches": 2.07
+    },
+    {
+      "comunidad_autónoma": "Murcia (Región de)",
+      "viajeros_total": 1543358,
+      "pernoctaciones_total": 3565824,
+      "viajeros_residentes_españa": 1178910,
+      "pernoctaciones_residentes_españa": 2607686,
+      "viajeros_residentes_extranjero": 364446,
+      "pernoctaciones_residentes_extranjero": 958140,
+      "estancia_media_noches": 2.31
+    },
+    {
+      "comunidad_autónoma": "Navarra (Comunidad Foral de)",
+      "viajeros_total": 1113614,
+      "pernoctaciones_total": 2161430,
+      "viajeros_residentes_españa": 788575,
+      "pernoctaciones_residentes_españa": 1588169,
+      "viajeros_residentes_extranjero": 325040,
+      "pernoctaciones_residentes_extranjero": 573261,
+      "estancia_media_noches": 1.94
+    },
+    {
+      "comunidad_autónoma": "País Vasco",
+      "viajeros_total": 3909736,
+      "pernoctaciones_total": 7800060,
+      "viajeros_residentes_españa": 2050091,
+      "pernoctaciones_residentes_españa": 4005844,
+      "viajeros_residentes_extranjero": 1859645,
+      "pernoctaciones_residentes_extranjero": 3794217,
+      "estancia_media_noches": 2
+    },
+    {
+      "comunidad_autónoma": "Rioja (La)",
+      "viajeros_total": 667955,
+      "pernoctaciones_total": 1152435,
+      "viajeros_residentes_españa": 515537,
+      "pernoctaciones_residentes_españa": 893695,
+      "viajeros_residentes_extranjero": 152417,
+      "pernoctaciones_residentes_extranjero": 258741,
+      "estancia_media_noches": 1.73
+    },
+    {
+      "comunidad_autónoma": "Ceuta",
+      "viajeros_total": 75974,
+      "pernoctaciones_total": 144454,
+      "viajeros_residentes_españa": 48648,
+      "pernoctaciones_residentes_españa": 93976,
+      "viajeros_residentes_extranjero": 27325,
+      "pernoctaciones_residentes_extranjero": 50477,
+      "estancia_media_noches": 1.9
+    },
+    {
+      "comunidad_autónoma": "Melilla",
+      "viajeros_total": 64444,
+      "pernoctaciones_total": 137585,
+      "viajeros_residentes_españa": 47377,
+      "pernoctaciones_residentes_españa": 110826,
+      "viajeros_residentes_extranjero": 17067,
+      "pernoctaciones_residentes_extranjero": 26756,
+      "estancia_media_noches": 2.13
+    }
+  ],
+  "meta": {
+    "title": "Viajeros y pernoctaciones en establecimientos hoteleros por comunidad autónoma (2025) - Free Download",
+    "description": "Viajeros alojados y pernoctaciones en establecimientos hoteleros de cada comunidad y ciudad autónoma en 2025, desglosados por residentes en España y en el extranjero, con la estancia media calculada. Fuente: INE, Encuesta de Ocupación Hotelera (suma de datos mensuales). Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Viajeros y pernoctaciones en establecimientos hoteleros por comunidad autónoma (2025) | ListBase",
+    "seo_description": "Download Viajeros y pernoctaciones en establecimientos hoteleros por comunidad autónoma (2025) — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ine.es/jaxiT3/Tabla.htm?t=2941"
+    ]
+  }
+}

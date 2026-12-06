@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-06T02:22:04.068Z",
-  "total_datasets": 625,
-  "total_records": 438789,
+  "generated": "2026-12-06T02:22:13.437Z",
+  "total_datasets": 626,
+  "total_records": 438808,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -19021,6 +19021,35 @@
         "xlsx": {
           "name": "es-turistas-internacionales-por-pais-de-residencia-2025_ES.xlsx",
           "size": 7290
+        }
+      }
+    },
+    {
+      "id": "es-viajeros-pernoctaciones-hoteleras-por-comunidad-2025",
+      "name": "Viajeros y pernoctaciones en establecimientos hoteleros por comunidad autónoma (2025)",
+      "category": "tourism",
+      "record_count": 19,
+      "columns": [
+        "comunidad_autónoma",
+        "viajeros_total",
+        "pernoctaciones_total",
+        "viajeros_residentes_españa",
+        "pernoctaciones_residentes_españa",
+        "viajeros_residentes_extranjero",
+        "pernoctaciones_residentes_extranjero",
+        "estancia_media_noches"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=2941",
+      "updated": "2026-12",
+      "size": 9760,
+      "files": {
+        "csv": {
+          "name": "es-viajeros-pernoctaciones-hoteleras-por-comunidad-2025_ES.csv",
+          "size": 1795
+        },
+        "xlsx": {
+          "name": "es-viajeros-pernoctaciones-hoteleras-por-comunidad-2025_ES.xlsx",
+          "size": 8207
         }
       }
     },
