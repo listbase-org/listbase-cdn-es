@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-05T02:16:33.339Z",
-  "total_datasets": 623,
-  "total_records": 438750,
+  "generated": "2026-12-06T02:21:53.830Z",
+  "total_datasets": 624,
+  "total_records": 438775,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -3683,6 +3683,33 @@
         "xlsx": {
           "name": "es-batallas-independencia-de-mexico_ES.xlsx",
           "size": 8352
+        }
+      }
+    },
+    {
+      "id": "es-golpes-de-estado-en-espana",
+      "name": "Golpes de Estado y pronunciamientos en España (1807–1981)",
+      "category": "history",
+      "record_count": 25,
+      "columns": [
+        "fecha",
+        "año",
+        "nombre",
+        "periodo",
+        "autor",
+        "resultado"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Golpes_de_Estado_en_España",
+      "updated": "2026-12",
+      "size": 8385,
+      "files": {
+        "csv": {
+          "name": "es-golpes-de-estado-en-espana_ES.csv",
+          "size": 3575
+        },
+        "xlsx": {
+          "name": "es-golpes-de-estado-en-espana_ES.xlsx",
+          "size": 8666
         }
       }
     },

@@ -1,0 +1,256 @@
+{
+  "id": "es-golpes-de-estado-en-espana",
+  "name": "Golpes de Estado y pronunciamientos en España (1807–1981)",
+  "title": "Golpes de Estado y pronunciamientos en España (1807–1981)",
+  "description": "Golpes de Estado, pronunciamientos militares y conspiraciones en la historia contemporánea de España: fecha, nombre, periodo histórico, autores y resultado (exitoso o fallido). Fuente: Wikipedia en español.",
+  "category": "history",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Golpes_de_Estado_en_España",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Golpes_de_Estado_en_España",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "fecha",
+      "label": "Fecha",
+      "type": "number"
+    },
+    {
+      "key": "año",
+      "label": "AñO",
+      "type": "number"
+    },
+    {
+      "key": "nombre",
+      "label": "Nombre",
+      "type": "string"
+    },
+    {
+      "key": "periodo",
+      "label": "Periodo",
+      "type": "string"
+    },
+    {
+      "key": "autor",
+      "label": "Autor",
+      "type": "string"
+    },
+    {
+      "key": "resultado",
+      "label": "Resultado",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "fecha": "1807",
+      "año": 1807,
+      "nombre": "Complot de El Escorial",
+      "periodo": "Reinado de Carlos IV",
+      "autor": "Fernando de Borbón, príncipe de Asturias",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "4 de mayo de 1814",
+      "año": 1814,
+      "nombre": "Golpe de Estado de mayo de 1814",
+      "periodo": "Reinado de Fernando VII",
+      "autor": "Fernando VII",
+      "resultado": "Exitoso"
+    },
+    {
+      "fecha": "25 de septiembre de 1814",
+      "año": 1814,
+      "nombre": "Pronunciamiento de Espoz y Mina",
+      "periodo": "Reinado de Fernando VII",
+      "autor": "Francisco Espoz y Mina",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "17 de septiembre de 1815",
+      "año": 1815,
+      "nombre": "Pronunciamiento de Porlier",
+      "periodo": "Sexenio absolutista",
+      "autor": "Juan Díaz Porlier",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "febrero de 1816",
+      "año": 1816,
+      "nombre": "Conspiración del Triángulo",
+      "periodo": "Sexenio absolutista",
+      "autor": "Vicente Richart",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "1 de enero de 1820",
+      "año": 1820,
+      "nombre": "Pronunciamiento de Riego",
+      "periodo": "Sexenio absolutista",
+      "autor": "Rafael del Riego",
+      "resultado": "Exitoso"
+    },
+    {
+      "fecha": "7 de julio de 1822",
+      "año": 1822,
+      "nombre": "Golpe de Estado de julio de 1822",
+      "periodo": "Trienio Liberal",
+      "autor": "Guardia Real",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "2 de diciembre de 1831",
+      "año": 1831,
+      "nombre": "Pronunciamiento de Torrijos",
+      "periodo": "Década Ominosa",
+      "autor": "José María Torrijos",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "18 de enero de 1835",
+      "año": 1835,
+      "nombre": "Pronunciamiento de Cardero",
+      "periodo": "Regencia de María Cristina de Borbón",
+      "autor": "Cayetano Cardero",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "12 de agosto de 1836",
+      "año": 1836,
+      "nombre": "Motín de La Granja de San Ildefonso",
+      "periodo": "Regencia de María Cristina de Borbón",
+      "autor": "Un grupo de sargentos de la guarnición y de la guardia real del palacio de La Granja de San Ildefonso",
+      "resultado": "Exitoso"
+    },
+    {
+      "fecha": "27 de septiembre de 1841",
+      "año": 1841,
+      "nombre": "Pronunciamiento de 1841",
+      "periodo": "Regencia de Espartero",
+      "autor": "María Cristina de Borbón y su marido, Fernando Muñoz, junto con elementos del Partido Moderado también en el exilio, y militares afines",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "3 de enero de 1874",
+      "año": 1874,
+      "nombre": "Golpe de Estado de Pavía",
+      "periodo": "Primera República Española",
+      "autor": "Manuel Pavía",
+      "resultado": "Exitoso"
+    },
+    {
+      "fecha": "29 de diciembre de 1874",
+      "año": 1874,
+      "nombre": "Pronunciamiento de Sagunto",
+      "periodo": "Sexenio Democrático",
+      "autor": "Arsenio Martínez Campos",
+      "resultado": "Exitoso"
+    },
+    {
+      "fecha": "19 de septiembre de 1886",
+      "año": 1886,
+      "nombre": "Pronunciamiento de Villacampa",
+      "periodo": "Restauración borbónica en España",
+      "autor": "Manuel Villacampa del Castillo",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "13 de septiembre de 1923",
+      "año": 1923,
+      "nombre": "Golpe de Estado de Primo de Rivera",
+      "periodo": "Restauración borbónica en España",
+      "autor": "Miguel Primo de Rivera",
+      "resultado": "Exitoso"
+    },
+    {
+      "fecha": "24 de junio de 1926",
+      "año": 1926,
+      "nombre": "Sanjuanada",
+      "periodo": "Dictadura de Primo de Rivera",
+      "autor": "Segundo García García",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "28 de enero de 1929",
+      "año": 1929,
+      "nombre": "Golpe de Estado en España de 1929",
+      "periodo": "Dictadura de Primo de Rivera",
+      "autor": "José Sánchez Guerra",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "12 de diciembre de 1930",
+      "año": 1930,
+      "nombre": "Sublevación de Jaca",
+      "periodo": "Dictablanda de Dámaso Berenguer",
+      "autor": "Fermín Galán Rodríguez y Ángel García Hernández",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "15 de diciembre de 1930",
+      "año": 1930,
+      "nombre": "Sublevación del aeródromo de Cuatro Vientos",
+      "periodo": "Dictablanda de Dámaso Berenguer",
+      "autor": "Gonzalo Queipo de Llano y Ramón Franco",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "10 de agosto de 1932",
+      "año": 1932,
+      "nombre": "La Sanjurjada",
+      "periodo": "Segunda República Española",
+      "autor": "José Sanjurjo",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "5 de octubre de 1934",
+      "año": 1934,
+      "nombre": "Revolución de 1934 / Proclamación del Estado Catalán de 1934",
+      "periodo": "Segunda República Española",
+      "autor": "Francisco Largo Caballero y Lluís Companys",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "17 de julio de 1936",
+      "año": 1936,
+      "nombre": "Golpe de Estado en España de julio de 1936",
+      "periodo": "Segunda República Española",
+      "autor": "Emilio Mola, José Sanjurjo, Gonzalo Queipo de Llano, Miguel Cabanellas, Francisco Franco, Manuel Goded y Joaquín Fanjul",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "5 de marzo de 1939",
+      "año": 1939,
+      "nombre": "Golpe de Estado de Casado",
+      "periodo": "Guerra civil española",
+      "autor": "Segismundo Casado",
+      "resultado": "Exitoso"
+    },
+    {
+      "fecha": "noviembre de 1978",
+      "año": 1978,
+      "nombre": "Operación Galaxia",
+      "periodo": "Transición española",
+      "autor": "Antonio Tejero Molina y Ricardo Sáenz de Ynestrillas Martínez",
+      "resultado": "Fallido"
+    },
+    {
+      "fecha": "23 de febrero de 1981",
+      "año": 1981,
+      "nombre": "23F",
+      "periodo": "Transición española",
+      "autor": "Antonio Tejero Molina, Jaime Milans del Bosch y el general Alfonso Armada",
+      "resultado": "Fallido"
+    }
+  ],
+  "meta": {
+    "title": "Golpes de Estado y pronunciamientos en España (1807–1981) - Free Download",
+    "description": "Golpes de Estado, pronunciamientos militares y conspiraciones en la historia contemporánea de España: fecha, nombre, periodo histórico, autores y resultado (exitoso o fallido). Fuente: Wikipedia en español. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Golpes de Estado y pronunciamientos en España (1807–1981) | ListBase",
+    "seo_description": "Download Golpes de Estado y pronunciamientos en España (1807–1981) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Golpes_de_Estado_en_España"
+    ]
+  }
+}
