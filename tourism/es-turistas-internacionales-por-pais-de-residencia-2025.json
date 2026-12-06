@@ -1,0 +1,130 @@
+{
+  "id": "es-turistas-internacionales-por-pais-de-residencia-2025",
+  "name": "Llegadas de turistas internacionales a España por país de residencia (2024–2025)",
+  "title": "Llegadas de turistas internacionales a España por país de residencia (2024–2025)",
+  "description": "Número de turistas internacionales que visitaron España en 2024 y 2025 según su país de residencia (suma de los datos mensuales de la encuesta Frontur del INE) y variación anual en porcentaje.",
+  "category": "tourism",
+  "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=10822",
+  "source_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=10822",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "país_de_residencia",
+      "label": "PaíS De Residencia",
+      "type": "string"
+    },
+    {
+      "key": "turistas_2024",
+      "label": "Turistas 2024",
+      "type": "number"
+    },
+    {
+      "key": "turistas_2025",
+      "label": "Turistas 2025",
+      "type": "number"
+    },
+    {
+      "key": "variación_pct",
+      "label": "VariacióN Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "país_de_residencia": "Alemania",
+      "turistas_2024": 11939029,
+      "turistas_2025": 12050835,
+      "variación_pct": 0.94
+    },
+    {
+      "país_de_residencia": "Bélgica",
+      "turistas_2024": 3060121,
+      "turistas_2025": 3082337,
+      "variación_pct": 0.73
+    },
+    {
+      "país_de_residencia": "Francia",
+      "turistas_2024": 12923000,
+      "turistas_2025": 12767489,
+      "variación_pct": -1.2
+    },
+    {
+      "país_de_residencia": "Irlanda",
+      "turistas_2024": 2768496,
+      "turistas_2025": 3051009,
+      "variación_pct": 10.2
+    },
+    {
+      "país_de_residencia": "Italia",
+      "turistas_2024": 5497603,
+      "turistas_2025": 5704989,
+      "variación_pct": 3.77
+    },
+    {
+      "país_de_residencia": "Países Bajos",
+      "turistas_2024": 4785045,
+      "turistas_2025": 5007643,
+      "variación_pct": 4.65
+    },
+    {
+      "país_de_residencia": "Países Nórdicos",
+      "turistas_2024": 5126212,
+      "turistas_2025": 5123954,
+      "variación_pct": -0.04
+    },
+    {
+      "país_de_residencia": "Portugal",
+      "turistas_2024": 2983889,
+      "turistas_2025": 3383482,
+      "variación_pct": 13.39
+    },
+    {
+      "país_de_residencia": "Reino Unido",
+      "turistas_2024": 18382262,
+      "turistas_2025": 19084422,
+      "variación_pct": 3.82
+    },
+    {
+      "país_de_residencia": "Suiza",
+      "turistas_2024": 2123050,
+      "turistas_2025": 2253751,
+      "variación_pct": 6.16
+    },
+    {
+      "país_de_residencia": "Resto de Europa",
+      "turistas_2024": 9126271,
+      "turistas_2025": 9711785,
+      "variación_pct": 6.42
+    },
+    {
+      "país_de_residencia": "Estados Unidos de América",
+      "turistas_2024": 4266937,
+      "turistas_2025": 4456665,
+      "variación_pct": 4.45
+    },
+    {
+      "país_de_residencia": "Resto América",
+      "turistas_2024": 5162033,
+      "turistas_2025": 5325709,
+      "variación_pct": 3.17
+    },
+    {
+      "país_de_residencia": "Resto del Mundo",
+      "turistas_2024": 5615354,
+      "turistas_2025": 5799828,
+      "variación_pct": 3.29
+    }
+  ],
+  "meta": {
+    "title": "Llegadas de turistas internacionales a España por país de residencia (2024–2025) - Free Download",
+    "description": "Número de turistas internacionales que visitaron España en 2024 y 2025 según su país de residencia (suma de los datos mensuales de la encuesta Frontur del INE) y variación anual en porcentaje. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Llegadas de turistas internacionales a España por país de residencia (2024–2025) | ListBase",
+    "seo_description": "Download Llegadas de turistas internacionales a España por país de residencia (2024–2025) — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ine.es/jaxiT3/Tabla.htm?t=10822"
+    ]
+  }
+}

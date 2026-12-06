@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-06T02:21:53.830Z",
-  "total_datasets": 624,
-  "total_records": 438775,
+  "generated": "2026-12-06T02:22:04.068Z",
+  "total_datasets": 625,
+  "total_records": 438789,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -18996,6 +18996,31 @@
         "xlsx": {
           "name": "es-pueblos-mas-bonitos-de-espana_ES.xlsx",
           "size": 10422
+        }
+      }
+    },
+    {
+      "id": "es-turistas-internacionales-por-pais-de-residencia-2025",
+      "name": "Llegadas de turistas internacionales a España por país de residencia (2024–2025)",
+      "category": "tourism",
+      "record_count": 14,
+      "columns": [
+        "país_de_residencia",
+        "turistas_2024",
+        "turistas_2025",
+        "variación_pct"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=10822",
+      "updated": "2026-12",
+      "size": 4142,
+      "files": {
+        "csv": {
+          "name": "es-turistas-internacionales-por-pais-de-residencia-2025_ES.csv",
+          "size": 661
+        },
+        "xlsx": {
+          "name": "es-turistas-internacionales-por-pais-de-residencia-2025_ES.xlsx",
+          "size": 7290
         }
       }
     },
