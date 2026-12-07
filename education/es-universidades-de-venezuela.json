@@ -1,0 +1,786 @@
+{
+  "id": "es-universidades-de-venezuela",
+  "name": "Universidades de Venezuela",
+  "title": "Universidades de Venezuela",
+  "description": "Universidades e institutos universitarios de Venezuela (autónomas, nacionales experimentales y privadas) con siglas, sedes y fecha de fundación, según Wikipedia en español.",
+  "category": "education",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Universidades_de_Venezuela",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Universidades_de_Venezuela",
+  "updated": "2026-12",
+  "record_count": 105,
+  "columns": [
+    {
+      "key": "universidad",
+      "label": "Universidad",
+      "type": "string"
+    },
+    {
+      "key": "siglas",
+      "label": "Siglas",
+      "type": "string"
+    },
+    {
+      "key": "tipo",
+      "label": "Tipo",
+      "type": "string"
+    },
+    {
+      "key": "sedes",
+      "label": "Sedes",
+      "type": "string"
+    },
+    {
+      "key": "fundacion",
+      "label": "Fundacion",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "universidad": "Universidad Central de Venezuela",
+      "siglas": "UCV",
+      "tipo": "Autónoma",
+      "sedes": "Región Capital (Caracas, Maracay, Cagua)",
+      "fundacion": "22 de diciembre de 1721"
+    },
+    {
+      "universidad": "Universidad de Los Andes",
+      "siglas": "ULA",
+      "tipo": "Autónoma",
+      "sedes": "Región Andina (Mérida, San Cristóbal, Trujillo, Tovar, El Vigía)",
+      "fundacion": "29 de marzo de 1785"
+    },
+    {
+      "universidad": "Universidad de Carabobo",
+      "siglas": "UC",
+      "tipo": "Autónoma",
+      "sedes": "Región Central (Valencia, Naguanagua, Santa Rita, San Carlos)",
+      "fundacion": "15 de noviembre de 1892"
+    },
+    {
+      "universidad": "Universidad de Oriente",
+      "siglas": "UDO",
+      "tipo": "Autónoma",
+      "sedes": "Región Oriental (Cumaná, Carúpano, Barcelona, Maturín, Anaco, Ciudad Bolívar, Puerto Ordaz, Porlamar)",
+      "fundacion": "21 de noviembre de 1958"
+    },
+    {
+      "universidad": "Universidad del Zulia",
+      "siglas": "LUZ",
+      "tipo": "Autónoma",
+      "sedes": "Región Zuliana (Maracaibo, Cabimas, Punto Fijo)",
+      "fundacion": "11 de septiembre de 1891"
+    },
+    {
+      "universidad": "Universidad Centroccidental Lisandro Alvarado",
+      "siglas": "UCLA",
+      "tipo": "Autónoma",
+      "sedes": "Región Centroccidental (Barquisimeto, Cabudare, El Tocuyo, Carora)",
+      "fundacion": "22 de septiembre de 1962"
+    },
+    {
+      "universidad": "Universidad Simón Bolívar",
+      "siglas": "USB",
+      "tipo": "Autónoma",
+      "sedes": "Región Capital (Caracas, Camurí Grande)",
+      "fundacion": "18 de julio de 1967"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental Politécnica de la Fuerza Armada Nacional Bolivariana",
+      "siglas": "UNEFA",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas, Maracaibo, Valencia, Bejuma, San Cristóbal, Coro, Naguanagua, Guacara, Punto Fijo, La Fría, Barinas, Porlamar",
+      "fundacion": "16 de agosto de 1973"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental de la Seguridad",
+      "siglas": "UNES",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas, Valencia, Barquisimeto, Maracay",
+      "fundacion": "13 de febrero de 2009"
+    },
+    {
+      "universidad": "Universidad Pedagógica Experimental Libertador",
+      "siglas": "UPEL",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas, Maracay, Valencia, Barquisimeto, Los Teques, Maturín",
+      "fundacion": "28 de julio de 1983"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental de las Artes",
+      "siglas": "UNEARTE",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas",
+      "fundacion": "6 de mayo de 2008"
+    },
+    {
+      "universidad": "Universidad Central de Diseño",
+      "siglas": "VENEDI",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas",
+      "fundacion": "1989"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental de Guayana",
+      "siglas": "UNEG",
+      "tipo": "Nacional experimental",
+      "sedes": "Puerto Ordaz, Ciudad Guayana",
+      "fundacion": "9 de marzo de 1982"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental de los Llanos Centrales Rómulo Gallegos",
+      "siglas": "UNERG",
+      "tipo": "Nacional experimental",
+      "sedes": "San Juan de los Morros, Calabozo, Valle de la Pascua, Zaraza, Altagracia de Orituco, El Sombrero, Mapire, Ortiz, Maturín",
+      "fundacion": "25 de julio de 1977"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental de los Llanos Occidentales Ezequiel Zamora",
+      "siglas": "UNELLEZ",
+      "tipo": "Nacional experimental",
+      "sedes": "Barinas, Guanare, San Carlos, San Fernando de Apure, Santa Bárbara, Guasdualito, Tinaquillo",
+      "fundacion": "7 de octubre de 1975"
+    },
+    {
+      "universidad": "Universidad Experimental Venezolana de los Hidrocarburos",
+      "siglas": "UEVH",
+      "tipo": "Nacional experimental",
+      "sedes": "Ciudad Bolívar",
+      "fundacion": "2009"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental del Táchira",
+      "siglas": "UNET",
+      "tipo": "Nacional experimental",
+      "sedes": "San Cristóbal",
+      "fundacion": "27 de febrero de 1974"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental Francisco de Miranda",
+      "siglas": "UNEFM",
+      "tipo": "Nacional experimental",
+      "sedes": "Coro, Punto Fijo",
+      "fundacion": "25 de julio de 1977"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental Politécnica Antonio José de Sucre",
+      "siglas": "UNEXPO",
+      "tipo": "Nacional experimental",
+      "sedes": "Barquisimeto, Carora, Caracas, Ciudad Guayana, Guarenas, Charallave",
+      "fundacion": "20 de febrero de 1979"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental Rafael María Baralt",
+      "siglas": "UNERMB",
+      "tipo": "Nacional experimental",
+      "sedes": "Cabimas, Ciudad Ojeda, Mene Grande, Bachaquero, Los Puertos de Altagracia",
+      "fundacion": "15 de marzo de 1982"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental Simón Rodríguez",
+      "siglas": "UNESR",
+      "tipo": "Nacional experimental",
+      "sedes": "Distrito Capital (Caricuao, Palo Verde, El Valle), Valles del Tuy, Los Teques, Santa Fe, Maracay, Bejuma, San Carlos, San Juan de Los Morros, Valle de la Pascua, Zaraza, La Grita, El Vigía, Mucuchíes, Valera, Barquisimeto, Coro, Araure, Barcelona, Maturín, Ciudad Bolívar",
+      "fundacion": "24 de enero de 1974"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental Marítima del Caribe",
+      "siglas": "UMC",
+      "tipo": "Nacional experimental",
+      "sedes": "Catia La Mar",
+      "fundacion": "7 de julio de 2000"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental de Yaracuy",
+      "siglas": "UNEY",
+      "tipo": "Nacional experimental",
+      "sedes": "San Felipe",
+      "fundacion": "29 de enero de 1999"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental Sur del Lago Jesús María Semprúm",
+      "siglas": "UNESUR",
+      "tipo": "Nacional experimental",
+      "sedes": "Santa Bárbara del Zulia, Pueblo Nuevo - El Chivo, La Victoria, Casigua - El Cubo, Encontrados, Trujillo",
+      "fundacion": "8 de mayo de 2000"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental del Magisterio Samuel Robinson",
+      "siglas": "UNEM",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas, Maracaibo, Valencia, Barquisimeto, Maracay, Guacara, Puerto Cabello, Barcelona, San Cristóbal, Coro, Mérida, Maturín, Cumaná, Cabimas, Ciudad Bolívar, Puerto La Cruz, Puerto Ordaz, La Guaira, Barinas, Acarigua, San Felipe, Punto Fijo, Trujillo",
+      "fundacion": "1 de noviembre de 2018"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental de la Gran Caracas",
+      "siglas": "UNEXCA",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas",
+      "fundacion": "27 de febrero de 2018"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental de las Telecomunicaciones e Informática",
+      "siglas": "UNETI",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas",
+      "fundacion": "2018"
+    },
+    {
+      "universidad": "Universidad Nacional Experimental del Transporte",
+      "siglas": "UNETR",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas",
+      "fundacion": "2018"
+    },
+    {
+      "universidad": "Colegio Universitario de Rehabilitación May Hamilton",
+      "siglas": "CURMH",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas",
+      "fundacion": "1959"
+    },
+    {
+      "universidad": "Universidad Bolivariana de Venezuela",
+      "siglas": "UBV",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas, Maracaibo, Valencia, Barquisimeto, Maracay, Punto Fijo",
+      "fundacion": "1 de julio de 2003"
+    },
+    {
+      "universidad": "Universidad Nacional Abierta",
+      "siglas": "UNA",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas, Maracaibo, Valencia, Barquisimeto, Maracay, Barcelona, Maturín, San Cristóbal, Punto Fijo, Los Teques, La Guaira, Coro, Mérida, El Tigre Ciudad Bolívar, Puerto Ayacucho, Cumaná, Barinas, Tovar",
+      "fundacion": "27 de septiembre de 1977"
+    },
+    {
+      "universidad": "Universidad de los Pueblos del Sur",
+      "siglas": "UNISUR",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas",
+      "fundacion": "2013"
+    },
+    {
+      "universidad": "Universidad Indígena de Venezuela",
+      "siglas": "UIV",
+      "tipo": "Nacional experimental",
+      "sedes": "Ciudad Bolívar",
+      "fundacion": "27 de marzo de 2010"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial de Falcón Alonso Gamero",
+      "siglas": "UPTAG",
+      "tipo": "Nacional experimental",
+      "sedes": "Coro",
+      "fundacion": "21 de julio de 1971"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial del Norte de Monagas Ludovico Silva",
+      "siglas": "UMLS",
+      "tipo": "Nacional experimental",
+      "sedes": "Maturín",
+      "fundacion": "2012"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial del estado Portuguesa Juan de Jesús Montilla",
+      "siglas": "UPJM",
+      "tipo": "Nacional experimental",
+      "sedes": "Acarigua",
+      "fundacion": "2012"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial del Oeste de Sucre Clodosbaldo Russián",
+      "siglas": "UPTO",
+      "tipo": "Nacional experimental",
+      "sedes": "Cumaná",
+      "fundacion": "2012"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial de Paria Luis Mariano Rivera",
+      "siglas": "UPTP",
+      "tipo": "Nacional experimental",
+      "sedes": "Carúpano",
+      "fundacion": "7 de febrero de 1973"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial de Lara Andrés Eloy Blanco",
+      "siglas": "UPTAEB",
+      "tipo": "Nacional experimental",
+      "sedes": "Barquisimeto",
+      "fundacion": "1972"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial Agroindustrial del Estado Táchira",
+      "siglas": "UPTAIET",
+      "tipo": "Nacional experimental",
+      "sedes": "San Cristóbal, Michelena, Colón, Piñal y Ureña",
+      "fundacion": "23 de noviembre de 1971"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial del estado Mérida Kléber Ramírez",
+      "siglas": "UPTM",
+      "tipo": "Nacional experimental",
+      "sedes": "Ejido, Bailadores, Tucaní, El Vigía, Caño El Tigre",
+      "fundacion": "25 de noviembre de 1981"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial de Yaracuy Arístides Bastidas",
+      "siglas": "UPTYAB",
+      "tipo": "Nacional experimental",
+      "sedes": "San Felipe",
+      "fundacion": "5 de marzo de 1974"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial José Antonio Anzoátegui",
+      "siglas": "UPTJAA",
+      "tipo": "Nacional experimental",
+      "sedes": "El Tigre, Barcelona, Anaco, Pariaguan",
+      "fundacion": "9 de junio de 1978"
+    },
+    {
+      "universidad": "Universidad Territorial Deltaica Francisco Tamayo",
+      "siglas": "UTDFT",
+      "tipo": "Nacional experimental",
+      "sedes": "Tucupita, Monagas",
+      "fundacion": "24 de noviembre de 2014"
+    },
+    {
+      "universidad": "Universidad Militar Bolivariana de Venezuela",
+      "siglas": "UMBV",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas, Catia La Mar, Charallave, Maracay, Michelena",
+      "fundacion": "3 de septiembre de 2010"
+    },
+    {
+      "universidad": "Universidad Internacional de las Comunicaciones",
+      "siglas": "LAUICOM",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas",
+      "fundacion": "4 de diciembre de 2019"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial del Zulia",
+      "siglas": "UPTZ",
+      "tipo": "Nacional experimental",
+      "sedes": "Cabimas, estado Zulia",
+      "fundacion": "27 de diciembre de 1974"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial de Maracaibo",
+      "siglas": "UPTMA",
+      "tipo": "Nacional experimental",
+      "sedes": "Maracaibo, estado Zulia",
+      "fundacion": "27 de diciembre de 1974"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial del estado Trujillo Mario Briceño Iragorry",
+      "siglas": "UPTTMBI",
+      "tipo": "Nacional experimental",
+      "sedes": "Boconó, El Dividive, Trujillo, Valera, estado Trujillo",
+      "fundacion": "02 de mayo de 2014"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial del Norte del Táchira Manuela Sáenz",
+      "siglas": "UPTNTMS",
+      "tipo": "Nacional experimental",
+      "sedes": "La Fría",
+      "fundacion": "2 de septiembre de 2002"
+    },
+    {
+      "universidad": "Universidad Deportiva del Sur",
+      "siglas": "UDS",
+      "tipo": "Nacional experimental",
+      "sedes": "San Carlos, estado Cojedes",
+      "fundacion": "3 de febrero de 2006"
+    },
+    {
+      "universidad": "Universidad de las Ciencias de la Salud Hugo Chávez Frías",
+      "siglas": "UCS",
+      "tipo": "Nacional experimental",
+      "sedes": "Caracas, Distrito Capital y extensiones alrededor de los diferentes estados de Venezuela",
+      "fundacion": "08 de octubre de 2014"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial de Puerto Cabello",
+      "siglas": "UPTPC",
+      "tipo": "Nacional experimental",
+      "sedes": "Puerto Cabello Estado Carabobo, Chichiriviche, Estado Falcón",
+      "fundacion": "21 de diciembre de 1976 mediante Decreto N° 1978, publicado en la Gaceta Oficial N° 3140"
+    },
+    {
+      "universidad": "Universidad Politécnica Territorial del estado Aragua Federico Brito Figueroa",
+      "siglas": "UPTAFBF",
+      "tipo": "Nacional experimental",
+      "sedes": "La Victoria, Maracay, Barbacoas",
+      "fundacion": "12 de diciembre de 1976"
+    },
+    {
+      "universidad": "Universidad Gran Mariscal de Ayacucho",
+      "siglas": "UGMA",
+      "tipo": "Privada",
+      "sedes": "Barcelona, El Tigre",
+      "fundacion": "1987"
+    },
+    {
+      "universidad": "Universidad Alejandro de Humboldt",
+      "siglas": "UAH",
+      "tipo": "Privada",
+      "sedes": "Caracas, Valencia",
+      "fundacion": "28 de julio de 1997"
+    },
+    {
+      "universidad": "Universidad Alonso de Ojeda",
+      "siglas": "UNIOJEDA",
+      "tipo": "Privada",
+      "sedes": "Ciudad Ojeda",
+      "fundacion": "4 de noviembre de 2002"
+    },
+    {
+      "universidad": "Universidad Arturo Michelena",
+      "siglas": "UAM",
+      "tipo": "Privada",
+      "sedes": "Valencia",
+      "fundacion": "5 de noviembre de 2001"
+    },
+    {
+      "universidad": "Universidad Bicentenaria de Aragua",
+      "siglas": "UBA",
+      "tipo": "Privada",
+      "sedes": "Turmero, San Antonio de los Altos, San Fernando de Apure, San Félix",
+      "fundacion": "16 de junio de 1986"
+    },
+    {
+      "universidad": "Universidad Rafael Urdaneta",
+      "siglas": "URU",
+      "tipo": "Privada",
+      "sedes": "Maracaibo",
+      "fundacion": "24 de octubre de 1973"
+    },
+    {
+      "universidad": "Universidad Católica Andrés Bello",
+      "siglas": "UCAB",
+      "tipo": "Privada",
+      "sedes": "Caracas, Los Teques, Coro, Ciudad Guayana",
+      "fundacion": "24 de octubre de 1953"
+    },
+    {
+      "universidad": "Universidad Católica Cecilio Acosta",
+      "siglas": "UNICA",
+      "tipo": "Privada",
+      "sedes": "Maracaibo",
+      "fundacion": "1 de septiembre de 1983"
+    },
+    {
+      "universidad": "Universidad Católica del Táchira",
+      "siglas": "UCAT",
+      "tipo": "Privada",
+      "sedes": "San Cristóbal",
+      "fundacion": "10 de julio de 1962"
+    },
+    {
+      "universidad": "Universidad Católica Santa Rosa",
+      "siglas": "UCSAR",
+      "tipo": "Privada",
+      "sedes": "Caracas",
+      "fundacion": "30 de junio de 1999"
+    },
+    {
+      "universidad": "Universidad de Falcón",
+      "siglas": "UDEFA",
+      "tipo": "Privada",
+      "sedes": "Punto Fijo",
+      "fundacion": "7 de enero de 2004"
+    },
+    {
+      "universidad": "Universidad de Margarita",
+      "siglas": "UNIMAR",
+      "tipo": "Privada",
+      "sedes": "Porlamar",
+      "fundacion": "20 de noviembre de 1998"
+    },
+    {
+      "universidad": "Universidad del Norte",
+      "siglas": "UNINORTE",
+      "tipo": "Privada",
+      "sedes": "Valencia",
+      "fundacion": "2013"
+    },
+    {
+      "universidad": "Universidad Dr. José Gregorio Hernández",
+      "siglas": "UJGH",
+      "tipo": "Privada",
+      "sedes": "Maracaibo",
+      "fundacion": "2003"
+    },
+    {
+      "universidad": "Universidad Dr. Rafael Belloso Chacín",
+      "siglas": "URBE",
+      "tipo": "Privada",
+      "sedes": "Maracaibo",
+      "fundacion": "5 de octubre de 1989"
+    },
+    {
+      "universidad": "Universidad Fermín Toro",
+      "siglas": "UFT",
+      "tipo": "Privada",
+      "sedes": "Barquisimeto, Cabudare",
+      "fundacion": "1989"
+    },
+    {
+      "universidad": "Universidad José Antonio Páez",
+      "siglas": "UJAP",
+      "tipo": "Privada",
+      "sedes": "Valencia",
+      "fundacion": "17 de septiembre de 1997"
+    },
+    {
+      "universidad": "Universidad José María Vargas",
+      "siglas": "UJMV",
+      "tipo": "Privada",
+      "sedes": "Caracas",
+      "fundacion": "1 de junio de 1983"
+    },
+    {
+      "universidad": "Universidad Politécnica de Valencia",
+      "siglas": "UPV",
+      "tipo": "Privada",
+      "sedes": "Valencia",
+      "fundacion": "2003"
+    },
+    {
+      "universidad": "Universidad Metropolitana",
+      "siglas": "UNIMET",
+      "tipo": "Privada",
+      "sedes": "Caracas, Valencia, Maracaibo, Puerto La Cruz, Guatire",
+      "fundacion": "22 de octubre de 1970"
+    },
+    {
+      "universidad": "Universidad Monteávila",
+      "siglas": "UMA",
+      "tipo": "Privada",
+      "sedes": "Caracas",
+      "fundacion": "2 de octubre de 1998"
+    },
+    {
+      "universidad": "Universidad Nueva Esparta",
+      "siglas": "UNE",
+      "tipo": "Privada",
+      "sedes": "Caracas",
+      "fundacion": "20 de septiembre de 1954"
+    },
+    {
+      "universidad": "Universidad Panamericana del Puerto",
+      "siglas": "UNIPAP",
+      "tipo": "Privada",
+      "sedes": "Puerto Cabello",
+      "fundacion": "2002"
+    },
+    {
+      "universidad": "Universidad Santa Inés",
+      "siglas": "USI",
+      "tipo": "Privada",
+      "sedes": "Barinas",
+      "fundacion": "2005"
+    },
+    {
+      "universidad": "Universidad Santa María",
+      "siglas": "USM",
+      "tipo": "Privada",
+      "sedes": "Caracas, Puerto Ayacucho, Puerto La Cruz, Barinas",
+      "fundacion": "13 de octubre de 1953"
+    },
+    {
+      "universidad": "Universidad Tecnológica del Centro",
+      "siglas": "UNITEC",
+      "tipo": "Privada",
+      "sedes": "Valencia, Guacara",
+      "fundacion": "27 de septiembre de 1981"
+    },
+    {
+      "universidad": "Universidad Valle del Momboy",
+      "siglas": "UVM",
+      "tipo": "Privada",
+      "sedes": "Trujillo",
+      "fundacion": "17 de octubre de 1997"
+    },
+    {
+      "universidad": "Universidad Yacambú",
+      "siglas": "UNY",
+      "tipo": "Privada",
+      "sedes": "Barquisimeto, Acarigua, Cabudare",
+      "fundacion": "1989"
+    },
+    {
+      "universidad": "Instituto Universitario Eclesiástico Santo Tomás de Aquino",
+      "siglas": "IUESTA",
+      "tipo": "Privada",
+      "sedes": "Palmira, Táchira",
+      "fundacion": "30 de septiembre de 1981"
+    },
+    {
+      "universidad": "Instituto Universitario de Tecnología Industrial",
+      "siglas": "IUTI",
+      "tipo": "Privada",
+      "sedes": "Valencia, Guacara, Caracas, Maracay, San Cristóbal, Maracaibo",
+      "fundacion": "1999"
+    },
+    {
+      "universidad": "Instituto Universitario Politécnico Santiago Mariño",
+      "siglas": "IUPSM",
+      "tipo": "Privada",
+      "sedes": "Barcelona, Barinas, Cabimas, Caracas, Ciudad Ojeda, Maracaibo, Maracay, Maturín, Mérida, Porlamar, Puerto Ordaz, San Cristóbal, Tovar, Valencia",
+      "fundacion": "17 de septiembre de 1981"
+    },
+    {
+      "universidad": "Instituto Universitario de Tecnología de Valencia",
+      "siglas": "IUTVAL",
+      "tipo": "Privada",
+      "sedes": "Valencia",
+      "fundacion": "1999"
+    },
+    {
+      "universidad": "Instituto Universitario de Tecnología Juan Pablo Pérez Alfonso",
+      "siglas": "IUTEPAL",
+      "tipo": "Privada",
+      "sedes": "Valencia, Puerto Cabello, Maracaibo, Maracay, Cabimas, San Cristóbal, Puerto La Cruz",
+      "fundacion": "2001"
+    },
+    {
+      "universidad": "Instituto Universitario de Tecnología de Administración",
+      "siglas": "IUTA",
+      "tipo": "Privada",
+      "sedes": "Valencia, Puerto La Cruz, Caracas, Maracay",
+      "fundacion": "1998"
+    },
+    {
+      "universidad": "Instituto Universitario de Tecnología Antonio Ricaurte",
+      "siglas": "IUTAR",
+      "tipo": "Privada",
+      "sedes": "La Victoria, Cagua, Maracay",
+      "fundacion": "1992"
+    },
+    {
+      "universidad": "Instituto Universitario Tecnológico Américo Vespucio",
+      "siglas": "IUTAV",
+      "tipo": "Privada",
+      "sedes": "Caracas",
+      "fundacion": "1988"
+    },
+    {
+      "universidad": "Instituto Universitario de Tecnología Industrial Rodolfo Loero Arismendi",
+      "siglas": "IUTIRLA",
+      "tipo": "Privada",
+      "sedes": "Caracas, La Guaira, Barquisimeto, Punto Fijo, Barcelona, Cumaná, Maturín, Porlamar, Valera, Ciudad Bolívar, Ciudad Guayana",
+      "fundacion": "12 de diciembre de 1978"
+    },
+    {
+      "universidad": "Instituto Universitario de Mercadotecnia",
+      "siglas": "ISUM",
+      "tipo": "Privada",
+      "sedes": "Caracas",
+      "fundacion": "1969"
+    },
+    {
+      "universidad": "Instituto Universitario de Nuevas Profesiones",
+      "siglas": "IUNP",
+      "tipo": "Privada",
+      "sedes": "Caracas, Valencia,",
+      "fundacion": "04 de mayo de 1973"
+    },
+    {
+      "universidad": "Instituto Universitario Tecnológico de Seguridad Industrial",
+      "siglas": "IUTSI",
+      "tipo": "Privada",
+      "sedes": "Valencia,",
+      "fundacion": "2002"
+    },
+    {
+      "universidad": "Instituto Universitario de Tecnología Antonio José de Sucre",
+      "siglas": "IUTAJS",
+      "tipo": "Privada",
+      "sedes": "Caracas, Maracaibo, Valencia, Barquisimeto, Guarenas, Maracay, Mérida, Barcelona, Porlamar, Punto Fijo, San Cristóbal, San Felipe",
+      "fundacion": "2001"
+    },
+    {
+      "universidad": "Instituto Universitario Carlos Soublette",
+      "siglas": "IUNICS",
+      "tipo": "Privada",
+      "sedes": "Valencia, Maracay",
+      "fundacion": "2003"
+    },
+    {
+      "universidad": "Colegio Universitario de Administración y Mercadeo",
+      "siglas": "CUAM",
+      "tipo": "Privada",
+      "sedes": "Caracas, Valencia, Naguanagua, Puerto Cabello, Guacara, Cagua., San Felipe",
+      "fundacion": "1997"
+    },
+    {
+      "universidad": "Colegio Universitario Fermín Toro",
+      "siglas": "CUFT",
+      "tipo": "Privada",
+      "sedes": "Acarigua, Barquisimeto, Caracas",
+      "fundacion": "1975"
+    },
+    {
+      "universidad": "Colegio Universitario Monseñor de Talavera",
+      "siglas": "CUMT",
+      "tipo": "Privada",
+      "sedes": "Caracas, Valencia, Maracaibo, Puerto Ordaz, San Cristóbal, Acarigua, Cabimas",
+      "fundacion": "2002"
+    },
+    {
+      "universidad": "Instituto de Especialidades Aeronáuticas",
+      "siglas": "IDEA",
+      "tipo": "Privada",
+      "sedes": "Barquisimeto",
+      "fundacion": "1989"
+    },
+    {
+      "universidad": "Instituto Universitario de Tecnología Rufino Blanco Fombona",
+      "siglas": "IUTRBF",
+      "tipo": "Privada",
+      "sedes": "Guatire, Los Teques",
+      "fundacion": "1998"
+    },
+    {
+      "universidad": "Instituto Universitario de Tecnología Readic",
+      "siglas": "UNIR",
+      "tipo": "Privada",
+      "sedes": "Maracaibo, Cabimas,",
+      "fundacion": "20 de septiembre de 1990"
+    },
+    {
+      "universidad": "Instituto Universitario de Profesiones Gerenciales",
+      "siglas": "IUPG",
+      "tipo": "Privada",
+      "sedes": "Caracas",
+      "fundacion": "19 de diciembre de 1996"
+    },
+    {
+      "universidad": "Universidad Internacional Abierta Generalísimo Sebastián Francisco de Miranda",
+      "siglas": "UNIAGSFMI",
+      "tipo": "Privada",
+      "sedes": "Barcelona, Anzoátegui",
+      "fundacion": "19 de enero de 2009"
+    },
+    {
+      "universidad": "Instituto Universitario de Tecnología Dr Cristóbal Mendoza",
+      "siglas": "IUTCM",
+      "tipo": "Privada",
+      "sedes": "Mérida, El Vigía",
+      "fundacion": "17 de septiembre de 1991"
+    }
+  ],
+  "meta": {
+    "title": "Universidades de Venezuela - Free Download",
+    "description": "Universidades e institutos universitarios de Venezuela (autónomas, nacionales experimentales y privadas) con siglas, sedes y fecha de fundación, según Wikipedia en español. Contains 105 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Universidades de Venezuela | ListBase",
+    "seo_description": "Download Universidades de Venezuela — 105 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 105 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Universidades_de_Venezuela"
+    ]
+  }
+}

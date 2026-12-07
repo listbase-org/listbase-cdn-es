@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-07T02:17:24.590Z",
-  "total_datasets": 629,
-  "total_records": 438935,
+  "generated": "2026-12-07T02:17:33.488Z",
+  "total_datasets": 630,
+  "total_records": 439040,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1204,6 +1204,32 @@
         "xlsx": {
           "name": "es-universidades-de-paraguay_ES.xlsx",
           "size": 9031
+        }
+      }
+    },
+    {
+      "id": "es-universidades-de-venezuela",
+      "name": "Universidades de Venezuela",
+      "category": "education",
+      "record_count": 105,
+      "columns": [
+        "universidad",
+        "siglas",
+        "tipo",
+        "sedes",
+        "fundacion"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Universidades_de_Venezuela",
+      "updated": "2026-12",
+      "size": 26693,
+      "files": {
+        "csv": {
+          "name": "es-universidades-de-venezuela_ES.csv",
+          "size": 14278
+        },
+        "xlsx": {
+          "name": "es-universidades-de-venezuela_ES.xlsx",
+          "size": 13150
         }
       }
     },
