@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-07T02:17:07.296Z",
-  "total_datasets": 627,
-  "total_records": 438827,
+  "generated": "2026-12-07T02:17:16.305Z",
+  "total_datasets": 628,
+  "total_records": 438879,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -905,6 +905,34 @@
         "xlsx": {
           "name": "es-salario-minimo-colombia-historico_ES.xlsx",
           "size": 8807
+        }
+      }
+    },
+    {
+      "id": "es-sociedades-mercantiles-constituidas-por-provincia-2025",
+      "name": "Sociedades mercantiles constituidas por provincia (2024–2025)",
+      "category": "economy",
+      "record_count": 52,
+      "columns": [
+        "provincia",
+        "comunidad_autonoma",
+        "sociedades_constituidas_2024",
+        "sociedades_constituidas_2025",
+        "sociedades_limitadas_2025",
+        "sociedades_anonimas_2025",
+        "capital_suscrito_miles_eur_2025"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=49259",
+      "updated": "2026-12",
+      "size": 18090,
+      "files": {
+        "csv": {
+          "name": "es-sociedades-mercantiles-constituidas-por-provincia-2025_ES.csv",
+          "size": 3259
+        },
+        "xlsx": {
+          "name": "es-sociedades-mercantiles-constituidas-por-provincia-2025_ES.xlsx",
+          "size": 9268
         }
       }
     },

@@ -1,0 +1,529 @@
+{
+  "id": "es-sociedades-mercantiles-constituidas-por-provincia-2025",
+  "name": "Sociedades mercantiles constituidas por provincia (2024–2025)",
+  "title": "Sociedades mercantiles constituidas por provincia (2024–2025)",
+  "description": "Número de sociedades mercantiles creadas en cada provincia de España en 2024 y 2025, con el desglose de sociedades limitadas y anónimas y el capital suscrito en 2025 (miles de euros). Fuente: INE, Estadística de Sociedades Mercantiles.",
+  "category": "economy",
+  "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=49259",
+  "source_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=49259",
+  "updated": "2026-12",
+  "record_count": 52,
+  "columns": [
+    {
+      "key": "provincia",
+      "label": "Provincia",
+      "type": "string"
+    },
+    {
+      "key": "comunidad_autonoma",
+      "label": "Comunidad Autonoma",
+      "type": "string"
+    },
+    {
+      "key": "sociedades_constituidas_2024",
+      "label": "Sociedades Constituidas 2024",
+      "type": "number"
+    },
+    {
+      "key": "sociedades_constituidas_2025",
+      "label": "Sociedades Constituidas 2025",
+      "type": "number"
+    },
+    {
+      "key": "sociedades_limitadas_2025",
+      "label": "Sociedades Limitadas 2025",
+      "type": "number"
+    },
+    {
+      "key": "sociedades_anonimas_2025",
+      "label": "Sociedades Anonimas 2025",
+      "type": "number"
+    },
+    {
+      "key": "capital_suscrito_miles_eur_2025",
+      "label": "Capital Suscrito Miles Eur 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "provincia": "Almería",
+      "comunidad_autonoma": "Andalucía",
+      "sociedades_constituidas_2024": 1629,
+      "sociedades_constituidas_2025": 1771,
+      "sociedades_limitadas_2025": 1769,
+      "sociedades_anonimas_2025": 2,
+      "capital_suscrito_miles_eur_2025": 65114
+    },
+    {
+      "provincia": "Cádiz",
+      "comunidad_autonoma": "Andalucía",
+      "sociedades_constituidas_2024": 1896,
+      "sociedades_constituidas_2025": 2173,
+      "sociedades_limitadas_2025": 2169,
+      "sociedades_anonimas_2025": 4,
+      "capital_suscrito_miles_eur_2025": 503554
+    },
+    {
+      "provincia": "Córdoba",
+      "comunidad_autonoma": "Andalucía",
+      "sociedades_constituidas_2024": 1254,
+      "sociedades_constituidas_2025": 1355,
+      "sociedades_limitadas_2025": 1355,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 65239
+    },
+    {
+      "provincia": "Granada",
+      "comunidad_autonoma": "Andalucía",
+      "sociedades_constituidas_2024": 1736,
+      "sociedades_constituidas_2025": 1851,
+      "sociedades_limitadas_2025": 1850,
+      "sociedades_anonimas_2025": 1,
+      "capital_suscrito_miles_eur_2025": 68463
+    },
+    {
+      "provincia": "Huelva",
+      "comunidad_autonoma": "Andalucía",
+      "sociedades_constituidas_2024": 772,
+      "sociedades_constituidas_2025": 839,
+      "sociedades_limitadas_2025": 838,
+      "sociedades_anonimas_2025": 1,
+      "capital_suscrito_miles_eur_2025": 20977
+    },
+    {
+      "provincia": "Jaén",
+      "comunidad_autonoma": "Andalucía",
+      "sociedades_constituidas_2024": 618,
+      "sociedades_constituidas_2025": 665,
+      "sociedades_limitadas_2025": 665,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 14361
+    },
+    {
+      "provincia": "Málaga",
+      "comunidad_autonoma": "Andalucía",
+      "sociedades_constituidas_2024": 7541,
+      "sociedades_constituidas_2025": 8018,
+      "sociedades_limitadas_2025": 8007,
+      "sociedades_anonimas_2025": 11,
+      "capital_suscrito_miles_eur_2025": 282410
+    },
+    {
+      "provincia": "Sevilla",
+      "comunidad_autonoma": "Andalucía",
+      "sociedades_constituidas_2024": 4645,
+      "sociedades_constituidas_2025": 4838,
+      "sociedades_limitadas_2025": 4828,
+      "sociedades_anonimas_2025": 10,
+      "capital_suscrito_miles_eur_2025": 160353
+    },
+    {
+      "provincia": "Huesca",
+      "comunidad_autonoma": "Aragón",
+      "sociedades_constituidas_2024": 321,
+      "sociedades_constituidas_2025": 395,
+      "sociedades_limitadas_2025": 390,
+      "sociedades_anonimas_2025": 3,
+      "capital_suscrito_miles_eur_2025": 16322
+    },
+    {
+      "provincia": "Teruel",
+      "comunidad_autonoma": "Aragón",
+      "sociedades_constituidas_2024": 189,
+      "sociedades_constituidas_2025": 186,
+      "sociedades_limitadas_2025": 186,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 7998
+    },
+    {
+      "provincia": "Zaragoza",
+      "comunidad_autonoma": "Aragón",
+      "sociedades_constituidas_2024": 1723,
+      "sociedades_constituidas_2025": 1973,
+      "sociedades_limitadas_2025": 1968,
+      "sociedades_anonimas_2025": 5,
+      "capital_suscrito_miles_eur_2025": 95682
+    },
+    {
+      "provincia": "Asturias",
+      "comunidad_autonoma": "Asturias, Principado de",
+      "sociedades_constituidas_2024": 1498,
+      "sociedades_constituidas_2025": 1527,
+      "sociedades_limitadas_2025": 1524,
+      "sociedades_anonimas_2025": 3,
+      "capital_suscrito_miles_eur_2025": 47964
+    },
+    {
+      "provincia": "Balears, Illes",
+      "comunidad_autonoma": "Balears, Illes",
+      "sociedades_constituidas_2024": 4340,
+      "sociedades_constituidas_2025": 4714,
+      "sociedades_limitadas_2025": 4709,
+      "sociedades_anonimas_2025": 4,
+      "capital_suscrito_miles_eur_2025": 103300
+    },
+    {
+      "provincia": "Palmas, Las",
+      "comunidad_autonoma": "Canarias",
+      "sociedades_constituidas_2024": 2225,
+      "sociedades_constituidas_2025": 2446,
+      "sociedades_limitadas_2025": 2444,
+      "sociedades_anonimas_2025": 2,
+      "capital_suscrito_miles_eur_2025": 43655
+    },
+    {
+      "provincia": "Santa Cruz de Tenerife",
+      "comunidad_autonoma": "Canarias",
+      "sociedades_constituidas_2024": 2099,
+      "sociedades_constituidas_2025": 2367,
+      "sociedades_limitadas_2025": 2355,
+      "sociedades_anonimas_2025": 12,
+      "capital_suscrito_miles_eur_2025": 51363
+    },
+    {
+      "provincia": "Cantabria",
+      "comunidad_autonoma": "Cantabria",
+      "sociedades_constituidas_2024": 897,
+      "sociedades_constituidas_2025": 970,
+      "sociedades_limitadas_2025": 969,
+      "sociedades_anonimas_2025": 1,
+      "capital_suscrito_miles_eur_2025": 47354
+    },
+    {
+      "provincia": "Ávila",
+      "comunidad_autonoma": "Castilla y León",
+      "sociedades_constituidas_2024": 154,
+      "sociedades_constituidas_2025": 162,
+      "sociedades_limitadas_2025": 162,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 2990
+    },
+    {
+      "provincia": "Burgos",
+      "comunidad_autonoma": "Castilla y León",
+      "sociedades_constituidas_2024": 432,
+      "sociedades_constituidas_2025": 467,
+      "sociedades_limitadas_2025": 467,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 15712
+    },
+    {
+      "provincia": "León",
+      "comunidad_autonoma": "Castilla y León",
+      "sociedades_constituidas_2024": 512,
+      "sociedades_constituidas_2025": 545,
+      "sociedades_limitadas_2025": 544,
+      "sociedades_anonimas_2025": 1,
+      "capital_suscrito_miles_eur_2025": 18465
+    },
+    {
+      "provincia": "Palencia",
+      "comunidad_autonoma": "Castilla y León",
+      "sociedades_constituidas_2024": 143,
+      "sociedades_constituidas_2025": 175,
+      "sociedades_limitadas_2025": 175,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 12547
+    },
+    {
+      "provincia": "Salamanca",
+      "comunidad_autonoma": "Castilla y León",
+      "sociedades_constituidas_2024": 423,
+      "sociedades_constituidas_2025": 487,
+      "sociedades_limitadas_2025": 487,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 15687
+    },
+    {
+      "provincia": "Segovia",
+      "comunidad_autonoma": "Castilla y León",
+      "sociedades_constituidas_2024": 224,
+      "sociedades_constituidas_2025": 235,
+      "sociedades_limitadas_2025": 235,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 8997
+    },
+    {
+      "provincia": "Soria",
+      "comunidad_autonoma": "Castilla y León",
+      "sociedades_constituidas_2024": 126,
+      "sociedades_constituidas_2025": 120,
+      "sociedades_limitadas_2025": 120,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 2979
+    },
+    {
+      "provincia": "Valladolid",
+      "comunidad_autonoma": "Castilla y León",
+      "sociedades_constituidas_2024": 756,
+      "sociedades_constituidas_2025": 854,
+      "sociedades_limitadas_2025": 852,
+      "sociedades_anonimas_2025": 2,
+      "capital_suscrito_miles_eur_2025": 47423
+    },
+    {
+      "provincia": "Zamora",
+      "comunidad_autonoma": "Castilla y León",
+      "sociedades_constituidas_2024": 187,
+      "sociedades_constituidas_2025": 244,
+      "sociedades_limitadas_2025": 244,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 8542
+    },
+    {
+      "provincia": "Albacete",
+      "comunidad_autonoma": "Castilla - La Mancha",
+      "sociedades_constituidas_2024": 647,
+      "sociedades_constituidas_2025": 766,
+      "sociedades_limitadas_2025": 766,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 30185
+    },
+    {
+      "provincia": "Ciudad Real",
+      "comunidad_autonoma": "Castilla - La Mancha",
+      "sociedades_constituidas_2024": 783,
+      "sociedades_constituidas_2025": 806,
+      "sociedades_limitadas_2025": 805,
+      "sociedades_anonimas_2025": 1,
+      "capital_suscrito_miles_eur_2025": 30387
+    },
+    {
+      "provincia": "Cuenca",
+      "comunidad_autonoma": "Castilla - La Mancha",
+      "sociedades_constituidas_2024": 320,
+      "sociedades_constituidas_2025": 298,
+      "sociedades_limitadas_2025": 298,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 7011
+    },
+    {
+      "provincia": "Guadalajara",
+      "comunidad_autonoma": "Castilla - La Mancha",
+      "sociedades_constituidas_2024": 333,
+      "sociedades_constituidas_2025": 379,
+      "sociedades_limitadas_2025": 377,
+      "sociedades_anonimas_2025": 2,
+      "capital_suscrito_miles_eur_2025": 27406
+    },
+    {
+      "provincia": "Toledo",
+      "comunidad_autonoma": "Castilla - La Mancha",
+      "sociedades_constituidas_2024": 1295,
+      "sociedades_constituidas_2025": 1459,
+      "sociedades_limitadas_2025": 1457,
+      "sociedades_anonimas_2025": 2,
+      "capital_suscrito_miles_eur_2025": 36667
+    },
+    {
+      "provincia": "Barcelona",
+      "comunidad_autonoma": "Cataluña",
+      "sociedades_constituidas_2024": 18337,
+      "sociedades_constituidas_2025": 19867,
+      "sociedades_limitadas_2025": 19797,
+      "sociedades_anonimas_2025": 69,
+      "capital_suscrito_miles_eur_2025": 768715
+    },
+    {
+      "provincia": "Girona",
+      "comunidad_autonoma": "Cataluña",
+      "sociedades_constituidas_2024": 1974,
+      "sociedades_constituidas_2025": 2099,
+      "sociedades_limitadas_2025": 2093,
+      "sociedades_anonimas_2025": 1,
+      "capital_suscrito_miles_eur_2025": 135374
+    },
+    {
+      "provincia": "Lleida",
+      "comunidad_autonoma": "Cataluña",
+      "sociedades_constituidas_2024": 879,
+      "sociedades_constituidas_2025": 933,
+      "sociedades_limitadas_2025": 930,
+      "sociedades_anonimas_2025": 3,
+      "capital_suscrito_miles_eur_2025": 64848
+    },
+    {
+      "provincia": "Tarragona",
+      "comunidad_autonoma": "Cataluña",
+      "sociedades_constituidas_2024": 1665,
+      "sociedades_constituidas_2025": 2013,
+      "sociedades_limitadas_2025": 2010,
+      "sociedades_anonimas_2025": 3,
+      "capital_suscrito_miles_eur_2025": 74601
+    },
+    {
+      "provincia": "Alicante/Alacant",
+      "comunidad_autonoma": "Comunitat Valenciana",
+      "sociedades_constituidas_2024": 6246,
+      "sociedades_constituidas_2025": 6910,
+      "sociedades_limitadas_2025": 6900,
+      "sociedades_anonimas_2025": 9,
+      "capital_suscrito_miles_eur_2025": 278127
+    },
+    {
+      "provincia": "Castellón/Castelló",
+      "comunidad_autonoma": "Comunitat Valenciana",
+      "sociedades_constituidas_2024": 1385,
+      "sociedades_constituidas_2025": 1548,
+      "sociedades_limitadas_2025": 1548,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 41434
+    },
+    {
+      "provincia": "Valencia/València",
+      "comunidad_autonoma": "Comunitat Valenciana",
+      "sociedades_constituidas_2024": 7287,
+      "sociedades_constituidas_2025": 7952,
+      "sociedades_limitadas_2025": 7934,
+      "sociedades_anonimas_2025": 18,
+      "capital_suscrito_miles_eur_2025": 375808
+    },
+    {
+      "provincia": "Badajoz",
+      "comunidad_autonoma": "Extremadura",
+      "sociedades_constituidas_2024": 914,
+      "sociedades_constituidas_2025": 990,
+      "sociedades_limitadas_2025": 989,
+      "sociedades_anonimas_2025": 1,
+      "capital_suscrito_miles_eur_2025": 31597
+    },
+    {
+      "provincia": "Cáceres",
+      "comunidad_autonoma": "Extremadura",
+      "sociedades_constituidas_2024": 438,
+      "sociedades_constituidas_2025": 426,
+      "sociedades_limitadas_2025": 426,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 15760
+    },
+    {
+      "provincia": "Coruña, A",
+      "comunidad_autonoma": "Galicia",
+      "sociedades_constituidas_2024": 1943,
+      "sociedades_constituidas_2025": 2016,
+      "sociedades_limitadas_2025": 2014,
+      "sociedades_anonimas_2025": 2,
+      "capital_suscrito_miles_eur_2025": 98319
+    },
+    {
+      "provincia": "Lugo",
+      "comunidad_autonoma": "Galicia",
+      "sociedades_constituidas_2024": 393,
+      "sociedades_constituidas_2025": 490,
+      "sociedades_limitadas_2025": 485,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 11460
+    },
+    {
+      "provincia": "Ourense",
+      "comunidad_autonoma": "Galicia",
+      "sociedades_constituidas_2024": 363,
+      "sociedades_constituidas_2025": 412,
+      "sociedades_limitadas_2025": 411,
+      "sociedades_anonimas_2025": 1,
+      "capital_suscrito_miles_eur_2025": 14554
+    },
+    {
+      "provincia": "Pontevedra",
+      "comunidad_autonoma": "Galicia",
+      "sociedades_constituidas_2024": 1612,
+      "sociedades_constituidas_2025": 1756,
+      "sociedades_limitadas_2025": 1756,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 59902
+    },
+    {
+      "provincia": "Madrid",
+      "comunidad_autonoma": "Madrid, Comunidad de",
+      "sociedades_constituidas_2024": 27100,
+      "sociedades_constituidas_2025": 28349,
+      "sociedades_limitadas_2025": 28098,
+      "sociedades_anonimas_2025": 251,
+      "capital_suscrito_miles_eur_2025": 1003203
+    },
+    {
+      "provincia": "Murcia",
+      "comunidad_autonoma": "Murcia, Región de",
+      "sociedades_constituidas_2024": 2867,
+      "sociedades_constituidas_2025": 3073,
+      "sociedades_limitadas_2025": 3066,
+      "sociedades_anonimas_2025": 7,
+      "capital_suscrito_miles_eur_2025": 205581
+    },
+    {
+      "provincia": "Navarra",
+      "comunidad_autonoma": "Navarra, Comunidad Foral de",
+      "sociedades_constituidas_2024": 1004,
+      "sociedades_constituidas_2025": 1033,
+      "sociedades_limitadas_2025": 1031,
+      "sociedades_anonimas_2025": 2,
+      "capital_suscrito_miles_eur_2025": 76554
+    },
+    {
+      "provincia": "Araba/Álava",
+      "comunidad_autonoma": "País Vasco",
+      "sociedades_constituidas_2024": 406,
+      "sociedades_constituidas_2025": 528,
+      "sociedades_limitadas_2025": 527,
+      "sociedades_anonimas_2025": 1,
+      "capital_suscrito_miles_eur_2025": 29542
+    },
+    {
+      "provincia": "Bizkaia",
+      "comunidad_autonoma": "País Vasco",
+      "sociedades_constituidas_2024": 1941,
+      "sociedades_constituidas_2025": 2156,
+      "sociedades_limitadas_2025": 2145,
+      "sociedades_anonimas_2025": 11,
+      "capital_suscrito_miles_eur_2025": 477068
+    },
+    {
+      "provincia": "Gipuzkoa",
+      "comunidad_autonoma": "País Vasco",
+      "sociedades_constituidas_2024": 1091,
+      "sociedades_constituidas_2025": 1272,
+      "sociedades_limitadas_2025": 1259,
+      "sociedades_anonimas_2025": 13,
+      "capital_suscrito_miles_eur_2025": 116961
+    },
+    {
+      "provincia": "Rioja, La",
+      "comunidad_autonoma": "Rioja, La",
+      "sociedades_constituidas_2024": 430,
+      "sociedades_constituidas_2025": 481,
+      "sociedades_limitadas_2025": 479,
+      "sociedades_anonimas_2025": 2,
+      "capital_suscrito_miles_eur_2025": 17996
+    },
+    {
+      "provincia": "Ceuta",
+      "comunidad_autonoma": "Ceuta",
+      "sociedades_constituidas_2024": 62,
+      "sociedades_constituidas_2025": 78,
+      "sociedades_limitadas_2025": 73,
+      "sociedades_anonimas_2025": 5,
+      "capital_suscrito_miles_eur_2025": 9170
+    },
+    {
+      "provincia": "Melilla",
+      "comunidad_autonoma": "Melilla",
+      "sociedades_constituidas_2024": 111,
+      "sociedades_constituidas_2025": 93,
+      "sociedades_limitadas_2025": 93,
+      "sociedades_anonimas_2025": 0,
+      "capital_suscrito_miles_eur_2025": 2072
+    }
+  ],
+  "meta": {
+    "title": "Sociedades mercantiles constituidas por provincia (2024–2025) - Free Download",
+    "description": "Número de sociedades mercantiles creadas en cada provincia de España en 2024 y 2025, con el desglose de sociedades limitadas y anónimas y el capital suscrito en 2025 (miles de euros). Fuente: INE, Estadística de Sociedades Mercantiles. Contains 52 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sociedades mercantiles constituidas por provincia (2024–2025) | ListBase",
+    "seo_description": "Download Sociedades mercantiles constituidas por provincia (2024–2025) — 52 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 52 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ine.es/jaxiT3/Tabla.htm?t=49259"
+    ]
+  }
+}
