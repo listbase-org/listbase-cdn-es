@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-06T02:22:13.437Z",
-  "total_datasets": 626,
-  "total_records": 438808,
+  "generated": "2026-12-07T02:17:07.296Z",
+  "total_datasets": 627,
+  "total_records": 438827,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -17925,6 +17925,33 @@
         "xlsx": {
           "name": "es-provincias-por-poblacion_ES.xlsx",
           "size": 9910
+        }
+      }
+    },
+    {
+      "id": "es-riesgo-pobreza-exclusion-social-por-comunidad-2025",
+      "name": "Riesgo de pobreza o exclusión social (AROPE) por comunidad autónoma (2025)",
+      "category": "society",
+      "record_count": 19,
+      "columns": [
+        "comunidad_autonoma",
+        "tasa_arope_pct_2025",
+        "tasa_arope_pct_2024",
+        "riesgo_pobreza_pct_2025",
+        "carencia_material_social_severa_pct_2025",
+        "baja_intensidad_trabajo_pct_2025"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=60264",
+      "updated": "2026-12",
+      "size": 7567,
+      "files": {
+        "csv": {
+          "name": "es-riesgo-pobreza-exclusion-social-por-comunidad-2025_ES.csv",
+          "size": 1089
+        },
+        "xlsx": {
+          "name": "es-riesgo-pobreza-exclusion-social-por-comunidad-2025_ES.xlsx",
+          "size": 7648
         }
       }
     },

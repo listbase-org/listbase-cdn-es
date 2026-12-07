@@ -1,0 +1,208 @@
+{
+  "id": "es-riesgo-pobreza-exclusion-social-por-comunidad-2025",
+  "name": "Riesgo de pobreza o exclusión social (AROPE) por comunidad autónoma (2025)",
+  "title": "Riesgo de pobreza o exclusión social (AROPE) por comunidad autónoma (2025)",
+  "description": "Tasa AROPE de riesgo de pobreza o exclusión social y sus componentes (riesgo de pobreza, carencia material y social severa y baja intensidad en el empleo) por comunidad y ciudad autónoma, en porcentaje, 2025 (con la tasa AROPE de 2024). Fuente: INE, Encuesta de Condiciones de Vida.",
+  "category": "society",
+  "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=60264",
+  "source_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=60264",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "comunidad_autonoma",
+      "label": "Comunidad Autonoma",
+      "type": "string"
+    },
+    {
+      "key": "tasa_arope_pct_2025",
+      "label": "Tasa Arope Pct 2025",
+      "type": "number"
+    },
+    {
+      "key": "tasa_arope_pct_2024",
+      "label": "Tasa Arope Pct 2024",
+      "type": "number"
+    },
+    {
+      "key": "riesgo_pobreza_pct_2025",
+      "label": "Riesgo Pobreza Pct 2025",
+      "type": "number"
+    },
+    {
+      "key": "carencia_material_social_severa_pct_2025",
+      "label": "Carencia Material Social Severa Pct 2025",
+      "type": "number"
+    },
+    {
+      "key": "baja_intensidad_trabajo_pct_2025",
+      "label": "Baja Intensidad Trabajo Pct 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "comunidad_autonoma": "Andalucía",
+      "tasa_arope_pct_2025": 34.7,
+      "tasa_arope_pct_2024": 35.6,
+      "riesgo_pobreza_pct_2025": 27.7,
+      "carencia_material_social_severa_pct_2025": 10.9,
+      "baja_intensidad_trabajo_pct_2025": 12
+    },
+    {
+      "comunidad_autonoma": "Aragón",
+      "tasa_arope_pct_2025": 19.1,
+      "tasa_arope_pct_2024": 21,
+      "riesgo_pobreza_pct_2025": 13.6,
+      "carencia_material_social_severa_pct_2025": 6.5,
+      "baja_intensidad_trabajo_pct_2025": 4.9
+    },
+    {
+      "comunidad_autonoma": "Asturias, Principado de",
+      "tasa_arope_pct_2025": 22.4,
+      "tasa_arope_pct_2024": 20.9,
+      "riesgo_pobreza_pct_2025": 17.2,
+      "carencia_material_social_severa_pct_2025": 6.7,
+      "baja_intensidad_trabajo_pct_2025": 11.1
+    },
+    {
+      "comunidad_autonoma": "Balears, Illes",
+      "tasa_arope_pct_2025": 15.2,
+      "tasa_arope_pct_2024": 16.2,
+      "riesgo_pobreza_pct_2025": 11.6,
+      "carencia_material_social_severa_pct_2025": 3.6,
+      "baja_intensidad_trabajo_pct_2025": 4.6
+    },
+    {
+      "comunidad_autonoma": "Canarias",
+      "tasa_arope_pct_2025": 31.2,
+      "tasa_arope_pct_2024": 31.2,
+      "riesgo_pobreza_pct_2025": 22.9,
+      "carencia_material_social_severa_pct_2025": 9.3,
+      "baja_intensidad_trabajo_pct_2025": 11.6
+    },
+    {
+      "comunidad_autonoma": "Cantabria",
+      "tasa_arope_pct_2025": 19.2,
+      "tasa_arope_pct_2024": 22.2,
+      "riesgo_pobreza_pct_2025": 13.9,
+      "carencia_material_social_severa_pct_2025": 5,
+      "baja_intensidad_trabajo_pct_2025": 9
+    },
+    {
+      "comunidad_autonoma": "Castilla y León",
+      "tasa_arope_pct_2025": 24.1,
+      "tasa_arope_pct_2024": 24,
+      "riesgo_pobreza_pct_2025": 19.8,
+      "carencia_material_social_severa_pct_2025": 6.7,
+      "baja_intensidad_trabajo_pct_2025": 9.5
+    },
+    {
+      "comunidad_autonoma": "Castilla - La Mancha",
+      "tasa_arope_pct_2025": 34,
+      "tasa_arope_pct_2024": 34.2,
+      "riesgo_pobreza_pct_2025": 25.9,
+      "carencia_material_social_severa_pct_2025": 9.8,
+      "baja_intensidad_trabajo_pct_2025": 10
+    },
+    {
+      "comunidad_autonoma": "Cataluña",
+      "tasa_arope_pct_2025": 21.3,
+      "tasa_arope_pct_2024": 20.5,
+      "riesgo_pobreza_pct_2025": 14.3,
+      "carencia_material_social_severa_pct_2025": 8.9,
+      "baja_intensidad_trabajo_pct_2025": 5.9
+    },
+    {
+      "comunidad_autonoma": "Comunitat Valenciana",
+      "tasa_arope_pct_2025": 30.7,
+      "tasa_arope_pct_2024": 29.9,
+      "riesgo_pobreza_pct_2025": 26,
+      "carencia_material_social_severa_pct_2025": 6.9,
+      "baja_intensidad_trabajo_pct_2025": 7.9
+    },
+    {
+      "comunidad_autonoma": "Extremadura",
+      "tasa_arope_pct_2025": 30.4,
+      "tasa_arope_pct_2024": 32.4,
+      "riesgo_pobreza_pct_2025": 26.2,
+      "carencia_material_social_severa_pct_2025": 6.3,
+      "baja_intensidad_trabajo_pct_2025": 7.7
+    },
+    {
+      "comunidad_autonoma": "Galicia",
+      "tasa_arope_pct_2025": 22.1,
+      "tasa_arope_pct_2024": 18.8,
+      "riesgo_pobreza_pct_2025": 16,
+      "carencia_material_social_severa_pct_2025": 7.1,
+      "baja_intensidad_trabajo_pct_2025": 7.6
+    },
+    {
+      "comunidad_autonoma": "Madrid, Comunidad de",
+      "tasa_arope_pct_2025": 19.4,
+      "tasa_arope_pct_2024": 20.9,
+      "riesgo_pobreza_pct_2025": 12.7,
+      "carencia_material_social_severa_pct_2025": 8.4,
+      "baja_intensidad_trabajo_pct_2025": 3.5
+    },
+    {
+      "comunidad_autonoma": "Murcia, Región de",
+      "tasa_arope_pct_2025": 32.5,
+      "tasa_arope_pct_2024": 32.4,
+      "riesgo_pobreza_pct_2025": 26.7,
+      "carencia_material_social_severa_pct_2025": 9.6,
+      "baja_intensidad_trabajo_pct_2025": 10
+    },
+    {
+      "comunidad_autonoma": "Navarra, Comunidad Foral de",
+      "tasa_arope_pct_2025": 16.5,
+      "tasa_arope_pct_2024": 18.3,
+      "riesgo_pobreza_pct_2025": 12.3,
+      "carencia_material_social_severa_pct_2025": 4.8,
+      "baja_intensidad_trabajo_pct_2025": 7.4
+    },
+    {
+      "comunidad_autonoma": "País Vasco",
+      "tasa_arope_pct_2025": 14.7,
+      "tasa_arope_pct_2024": 14.8,
+      "riesgo_pobreza_pct_2025": 9.3,
+      "carencia_material_social_severa_pct_2025": 3,
+      "baja_intensidad_trabajo_pct_2025": 7.3
+    },
+    {
+      "comunidad_autonoma": "Rioja, La",
+      "tasa_arope_pct_2025": 22.8,
+      "tasa_arope_pct_2024": 22.6,
+      "riesgo_pobreza_pct_2025": 18.4,
+      "carencia_material_social_severa_pct_2025": 4.3,
+      "baja_intensidad_trabajo_pct_2025": 7.4
+    },
+    {
+      "comunidad_autonoma": "Ceuta",
+      "tasa_arope_pct_2025": 40.8,
+      "tasa_arope_pct_2024": 42.2,
+      "riesgo_pobreza_pct_2025": 37,
+      "carencia_material_social_severa_pct_2025": 11,
+      "baja_intensidad_trabajo_pct_2025": 27.5
+    },
+    {
+      "comunidad_autonoma": "Melilla",
+      "tasa_arope_pct_2025": 43.7,
+      "tasa_arope_pct_2024": 44.5,
+      "riesgo_pobreza_pct_2025": 39.3,
+      "carencia_material_social_severa_pct_2025": 11.8,
+      "baja_intensidad_trabajo_pct_2025": 23.9
+    }
+  ],
+  "meta": {
+    "title": "Riesgo de pobreza o exclusión social (AROPE) por comunidad autónoma (2025) - Free Download",
+    "description": "Tasa AROPE de riesgo de pobreza o exclusión social y sus componentes (riesgo de pobreza, carencia material y social severa y baja intensidad en el empleo) por comunidad y ciudad autónoma, en porcentaje, 2025 (con la tasa AROPE de 2024). Fuente: INE, Encuesta de Condiciones de Vida. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Riesgo de pobreza o exclusión social (AROPE) por comunidad autónoma (2025) | ListBase",
+    "seo_description": "Download Riesgo de pobreza o exclusión social (AROPE) por comunidad autónoma (2025) — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ine.es/jaxiT3/Tabla.htm?t=60264"
+    ]
+  }
+}
