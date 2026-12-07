@@ -1,0 +1,443 @@
+{
+  "id": "es-universidades-de-paraguay",
+  "name": "Universidades de Paraguay",
+  "title": "Universidades de Paraguay",
+  "description": "Universidades públicas y privadas de Paraguay con siglas, año de creación y ciudad de la sede central, según Wikipedia en español.",
+  "category": "education",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Universidades_de_Paraguay",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Universidades_de_Paraguay",
+  "updated": "2026-12",
+  "record_count": 56,
+  "columns": [
+    {
+      "key": "universidad",
+      "label": "Universidad",
+      "type": "string"
+    },
+    {
+      "key": "siglas",
+      "label": "Siglas",
+      "type": "string"
+    },
+    {
+      "key": "tipo",
+      "label": "Tipo",
+      "type": "string"
+    },
+    {
+      "key": "ano_creacion",
+      "label": "Ano Creacion",
+      "type": "number"
+    },
+    {
+      "key": "sede_central",
+      "label": "Sede Central",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "universidad": "Universidad Nacional de Asunción",
+      "siglas": "UNA",
+      "tipo": "Pública",
+      "ano_creacion": 1889,
+      "sede_central": "San Lorenzo"
+    },
+    {
+      "universidad": "Universidad Nacional de Pilar",
+      "siglas": "UNP",
+      "tipo": "Pública",
+      "ano_creacion": 1991,
+      "sede_central": "Pilar"
+    },
+    {
+      "universidad": "Universidad Nacional del Este",
+      "siglas": "UNE",
+      "tipo": "Pública",
+      "ano_creacion": 1993,
+      "sede_central": "Ciudad del Este"
+    },
+    {
+      "universidad": "Universidad Nacional de Itapúa",
+      "siglas": "UNI",
+      "tipo": "Pública",
+      "ano_creacion": 1996,
+      "sede_central": "Encarnación"
+    },
+    {
+      "universidad": "Universidad Nacional de Caaguazú",
+      "siglas": "Unca",
+      "tipo": "Pública",
+      "ano_creacion": 2007,
+      "sede_central": "Coronel Oviedo"
+    },
+    {
+      "universidad": "Universidad Nacional de Concepción",
+      "siglas": "UNC",
+      "tipo": "Pública",
+      "ano_creacion": 2007,
+      "sede_central": "Concepción"
+    },
+    {
+      "universidad": "Universidad Nacional de Villarrica",
+      "siglas": "Unves",
+      "tipo": "Pública",
+      "ano_creacion": 2007,
+      "sede_central": "Villarrica"
+    },
+    {
+      "universidad": "Universidad Nacional de Canindeyú",
+      "siglas": "Unican",
+      "tipo": "Pública",
+      "ano_creacion": 2010,
+      "sede_central": "Salto del Guairá"
+    },
+    {
+      "universidad": "Universidad Politécnica Taiwán-Paraguay",
+      "siglas": "UPTP",
+      "tipo": "Pública",
+      "ano_creacion": 2018,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Nacional de Misiones",
+      "siglas": "Unamis",
+      "tipo": "Pública",
+      "ano_creacion": 2020,
+      "sede_central": "San Juan Bautista"
+    },
+    {
+      "universidad": "Universidad Católica Nuestra Señora de la Asunción",
+      "siglas": "UCA",
+      "tipo": "Privada",
+      "ano_creacion": 1960,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Columbia del Paraguay",
+      "siglas": "UCP",
+      "tipo": "Privada",
+      "ano_creacion": 1991,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad del Norte",
+      "siglas": "Uninorte",
+      "tipo": "Privada",
+      "ano_creacion": 1991,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Autónoma de Asunción",
+      "siglas": "UAA",
+      "tipo": "Privada",
+      "ano_creacion": 1991,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Privada del Este",
+      "siglas": "UPE",
+      "tipo": "Privada",
+      "ano_creacion": 1992,
+      "sede_central": "Presidente Franco"
+    },
+    {
+      "universidad": "Universidad Autónoma del Paraguay",
+      "siglas": "UAP",
+      "tipo": "Privada",
+      "ano_creacion": 1992,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Comunera",
+      "siglas": "Ucom",
+      "tipo": "Privada",
+      "ano_creacion": 1992,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Americana",
+      "siglas": "UA",
+      "tipo": "Privada",
+      "ano_creacion": 1994,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Evangélica del Paraguay",
+      "siglas": "UEP",
+      "tipo": "Privada",
+      "ano_creacion": 1994,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad del Pacífico",
+      "siglas": "UP",
+      "tipo": "Privada",
+      "ano_creacion": 1994,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Tecnológica Intercontinental",
+      "siglas": "Utic",
+      "tipo": "Privada",
+      "ano_creacion": 1996,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Técnica de Comercialización y Desarrollo",
+      "siglas": "UTCD",
+      "tipo": "Privada",
+      "ano_creacion": 1996,
+      "sede_central": "Fernando de la Mora"
+    },
+    {
+      "universidad": "Universidad Politécnica y Artística del Paraguay - UPAP",
+      "siglas": "Upap",
+      "tipo": "Privada",
+      "ano_creacion": 1996,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad del Cono Sur de Las Américas",
+      "siglas": "Ucsa",
+      "tipo": "Privada",
+      "ano_creacion": 1996,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Autónoma de Luque",
+      "siglas": "UAL",
+      "tipo": "Privada",
+      "ano_creacion": 1999,
+      "sede_central": "Luque"
+    },
+    {
+      "universidad": "Universidad Iberoamericana",
+      "siglas": "Unibe",
+      "tipo": "Privada",
+      "ano_creacion": 2001,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Metropolitana de Asunción",
+      "siglas": "UMA",
+      "tipo": "Privada",
+      "ano_creacion": 2003,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad de la Integración de las Américas",
+      "siglas": "Unida",
+      "tipo": "Privada",
+      "ano_creacion": 2003,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Internacional Tres Fronteras",
+      "siglas": "Uninter",
+      "tipo": "Privada",
+      "ano_creacion": 2003,
+      "sede_central": "Ciudad del Este"
+    },
+    {
+      "universidad": "Universidad La Paz",
+      "siglas": "",
+      "tipo": "Privada",
+      "ano_creacion": 2006,
+      "sede_central": "Ciudad del Este"
+    },
+    {
+      "universidad": "Universidad Central del Paraguay",
+      "siglas": "UCP",
+      "tipo": "Privada",
+      "ano_creacion": 2006,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad San Ignacio de Loyola",
+      "siglas": "Usil",
+      "tipo": "Privada",
+      "ano_creacion": 2006,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Autónoma San Sebastián",
+      "siglas": "UASS",
+      "tipo": "Privada",
+      "ano_creacion": 2007,
+      "sede_central": "San Lorenzo"
+    },
+    {
+      "universidad": "Universidad Privada del Guairá",
+      "siglas": "UPG",
+      "tipo": "Privada",
+      "ano_creacion": 2007,
+      "sede_central": "Villarrica"
+    },
+    {
+      "universidad": "Universidad del Nordeste del Paraguay",
+      "siglas": "",
+      "tipo": "Privada",
+      "ano_creacion": 2007,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad de Desarrollo Sustentable",
+      "siglas": "UDS",
+      "tipo": "Privada",
+      "ano_creacion": 2007,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad San Carlos",
+      "siglas": "",
+      "tipo": "Privada",
+      "ano_creacion": 2007,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad San Lorenzo",
+      "siglas": "Unisal",
+      "tipo": "Privada",
+      "ano_creacion": 2007,
+      "sede_central": "San Lorenzo"
+    },
+    {
+      "universidad": "Universidad Autónoma de Encarnación (UNAE)",
+      "siglas": "Unae",
+      "tipo": "Privada",
+      "ano_creacion": 2007,
+      "sede_central": "Encarnación"
+    },
+    {
+      "universidad": "Universidad Autónoma del Sur",
+      "siglas": "Unasur",
+      "tipo": "Privada",
+      "ano_creacion": 2007,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad María Auxiliadora",
+      "siglas": "Umax",
+      "tipo": "Privada",
+      "ano_creacion": 2008,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Superior Hernando Arias de Saavedra",
+      "siglas": "",
+      "tipo": "Privada",
+      "ano_creacion": 2008,
+      "sede_central": "Luque"
+    },
+    {
+      "universidad": "Universidad Española",
+      "siglas": "UE",
+      "tipo": "Privada",
+      "ano_creacion": 2008,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Leonardo Da Vinci",
+      "siglas": "ULDV",
+      "tipo": "Privada",
+      "ano_creacion": 2008,
+      "sede_central": "Luque"
+    },
+    {
+      "universidad": "Universidad Nihon Gako",
+      "siglas": "UNG",
+      "tipo": "Privada",
+      "ano_creacion": 2008,
+      "sede_central": "Fernando de la Mora"
+    },
+    {
+      "universidad": "Universidad María Serrana",
+      "siglas": "UMS",
+      "tipo": "Privada",
+      "ano_creacion": 2008,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Hispano Guarani",
+      "siglas": "UHG",
+      "tipo": "Privada",
+      "ano_creacion": 2008,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Centro Médico Bautista",
+      "siglas": "UCMB",
+      "tipo": "Privada",
+      "ano_creacion": 2009,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Santa Clara de Asís",
+      "siglas": "Usca",
+      "tipo": "Privada",
+      "ano_creacion": 2009,
+      "sede_central": "Caaguazú"
+    },
+    {
+      "universidad": "Universidad Sudamericana",
+      "siglas": "US",
+      "tipo": "Privada",
+      "ano_creacion": 2009,
+      "sede_central": "Pedro Juan Caballero (Paraguay)"
+    },
+    {
+      "universidad": "Universidad del Chaco",
+      "siglas": "Unichaco",
+      "tipo": "Privada",
+      "ano_creacion": 2009,
+      "sede_central": "Villa Hayes"
+    },
+    {
+      "universidad": "Universidad Gran Asunción",
+      "siglas": "Unigran",
+      "tipo": "Privada",
+      "ano_creacion": 2009,
+      "sede_central": "Capiatá"
+    },
+    {
+      "universidad": "Universidad Adventista del Paraguay",
+      "siglas": "Unapy",
+      "tipo": "Privada",
+      "ano_creacion": 2009,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Interamericana",
+      "siglas": "",
+      "tipo": "Privada",
+      "ano_creacion": 2010,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad del Sol",
+      "siglas": "Unades",
+      "tipo": "Privada",
+      "ano_creacion": 2011,
+      "sede_central": "Asunción"
+    },
+    {
+      "universidad": "Universidad Paraguayo Alemana",
+      "siglas": "UPA",
+      "tipo": "Privada",
+      "ano_creacion": 2013,
+      "sede_central": "San Lorenzo"
+    }
+  ],
+  "meta": {
+    "title": "Universidades de Paraguay - Free Download",
+    "description": "Universidades públicas y privadas de Paraguay con siglas, año de creación y ciudad de la sede central, según Wikipedia en español. Contains 56 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Universidades de Paraguay | ListBase",
+    "seo_description": "Download Universidades de Paraguay — 56 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 56 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Universidades_de_Paraguay"
+    ]
+  }
+}

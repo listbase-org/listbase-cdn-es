@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-07T02:17:16.305Z",
-  "total_datasets": 628,
-  "total_records": 438879,
+  "generated": "2026-12-07T02:17:24.590Z",
+  "total_datasets": 629,
+  "total_records": 438935,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -1178,6 +1178,32 @@
         "xlsx": {
           "name": "es-universidades-de-mexico_ES.xlsx",
           "size": 10411
+        }
+      }
+    },
+    {
+      "id": "es-universidades-de-paraguay",
+      "name": "Universidades de Paraguay",
+      "category": "education",
+      "record_count": 56,
+      "columns": [
+        "universidad",
+        "siglas",
+        "tipo",
+        "ano_creacion",
+        "sede_central"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Universidades_de_Paraguay",
+      "updated": "2026-12",
+      "size": 11909,
+      "files": {
+        "csv": {
+          "name": "es-universidades-de-paraguay_ES.csv",
+          "size": 4129
+        },
+        "xlsx": {
+          "name": "es-universidades-de-paraguay_ES.xlsx",
+          "size": 9031
         }
       }
     },
