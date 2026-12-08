@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-08T02:09:59.471Z",
-  "total_datasets": 631,
-  "total_records": 439053,
+  "generated": "2026-12-08T02:10:08.994Z",
+  "total_datasets": 632,
+  "total_records": 439107,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -1674,6 +1674,32 @@
         "xlsx": {
           "name": "es-parques-nacionales-de-argentina_ES.xlsx",
           "size": 9882
+        }
+      }
+    },
+    {
+      "id": "es-parques-nacionales-de-chile",
+      "name": "Parques nacionales de Chile",
+      "category": "environment",
+      "record_count": 54,
+      "columns": [
+        "nombre",
+        "anio_creacion",
+        "region",
+        "provincia",
+        "superficie_ha"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Parques_nacionales_de_Chile",
+      "updated": "2026-12",
+      "size": 12064,
+      "files": {
+        "csv": {
+          "name": "es-parques-nacionales-de-chile_ES.csv",
+          "size": 4558
+        },
+        "xlsx": {
+          "name": "es-parques-nacionales-de-chile_ES.xlsx",
+          "size": 9345
         }
       }
     },

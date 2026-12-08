@@ -1,0 +1,429 @@
+{
+  "id": "es-parques-nacionales-de-chile",
+  "name": "Parques nacionales de Chile",
+  "title": "Parques nacionales de Chile",
+  "description": "Parques nacionales de Chile con año de creación, región, provincia y superficie en hectáreas.",
+  "category": "environment",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Parques_nacionales_de_Chile",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Parques_nacionales_de_Chile",
+  "updated": "2026-12",
+  "record_count": 54,
+  "columns": [
+    {
+      "key": "nombre",
+      "label": "Nombre",
+      "type": "string"
+    },
+    {
+      "key": "anio_creacion",
+      "label": "Anio Creacion",
+      "type": "number"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "provincia",
+      "label": "Provincia",
+      "type": "string"
+    },
+    {
+      "key": "superficie_ha",
+      "label": "Superficie Ha",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "nombre": "Parque nacional Vicente Pérez Rosales",
+      "anio_creacion": 1926,
+      "region": "Los Lagos",
+      "provincia": "Llanquihue",
+      "superficie_ha": 253780
+    },
+    {
+      "nombre": "Parque nacional Archipiélago de Juan Fernández",
+      "anio_creacion": 1935,
+      "region": "Valparaíso",
+      "provincia": "Valparaíso",
+      "superficie_ha": 9571
+    },
+    {
+      "nombre": "Parque nacional Rapa Nui",
+      "anio_creacion": 1935,
+      "region": "Valparaíso",
+      "provincia": "Isla de Pascua",
+      "superficie_ha": 7130
+    },
+    {
+      "nombre": "Parque nacional Tolhuaca",
+      "anio_creacion": 1935,
+      "region": "La Araucanía",
+      "provincia": "Malleco",
+      "superficie_ha": 6474
+    },
+    {
+      "nombre": "Parque nacional Nahuelbuta",
+      "anio_creacion": 1939,
+      "region": "La Araucanía",
+      "provincia": "Malleco",
+      "superficie_ha": 6832
+    },
+    {
+      "nombre": "Parque nacional Villarrica",
+      "anio_creacion": 1940,
+      "region": "La Araucanía Los Ríos",
+      "provincia": "Cautín Valdivia",
+      "superficie_ha": 61000
+    },
+    {
+      "nombre": "Parque nacional Bosque Fray Jorge",
+      "anio_creacion": 1941,
+      "region": "Coquimbo",
+      "provincia": "Limarí",
+      "superficie_ha": 9959
+    },
+    {
+      "nombre": "Parque nacional Puyehue",
+      "anio_creacion": 1941,
+      "region": "Los Ríos Los Lagos",
+      "provincia": "Ranco Osorno",
+      "superficie_ha": 107000
+    },
+    {
+      "nombre": "Parque nacional Cabo de Hornos",
+      "anio_creacion": 1945,
+      "region": "Magallanes y Antártica Chilena",
+      "provincia": "Antártica Chilena",
+      "superficie_ha": 63093
+    },
+    {
+      "nombre": "Parque nacional Laguna del Laja",
+      "anio_creacion": 1958,
+      "region": "Biobío",
+      "provincia": "Biobío",
+      "superficie_ha": 11600
+    },
+    {
+      "nombre": "Parque nacional Laguna San Rafael",
+      "anio_creacion": 1959,
+      "region": "Aysén",
+      "provincia": "Aysén",
+      "superficie_ha": 1742000
+    },
+    {
+      "nombre": "Parque nacional Torres del Paine",
+      "anio_creacion": 1959,
+      "region": "Magallanes y Antártica Chilena",
+      "provincia": "Última Esperanza",
+      "superficie_ha": 242242
+    },
+    {
+      "nombre": "Parque nacional Alberto de Agostini",
+      "anio_creacion": 1965,
+      "region": "Magallanes y Antártica Chilena",
+      "provincia": "Magallanes Tierra del Fuego Antártica Chilena",
+      "superficie_ha": 1460000
+    },
+    {
+      "nombre": "Parque nacional Huerquehue",
+      "anio_creacion": 1967,
+      "region": "La Araucanía",
+      "provincia": "Cautín",
+      "superficie_ha": 12500
+    },
+    {
+      "nombre": "Parque nacional Isla Guamblin",
+      "anio_creacion": 1967,
+      "region": "Aysén",
+      "provincia": "Aysén",
+      "superficie_ha": 10625
+    },
+    {
+      "nombre": "Parque nacional La Campana",
+      "anio_creacion": 1967,
+      "region": "Valparaíso",
+      "provincia": "Marga Marga Quillota",
+      "superficie_ha": 8000
+    },
+    {
+      "nombre": "Parque nacional Volcán Isluga",
+      "anio_creacion": 1967,
+      "region": "Tarapacá",
+      "provincia": "Tamarugal",
+      "superficie_ha": 174744
+    },
+    {
+      "nombre": "Parque nacional Bernardo O'Higgins",
+      "anio_creacion": 1969,
+      "region": "Aysén Magallanes y Antártica Chilena",
+      "provincia": "Capitán Prat Última Esperanza",
+      "superficie_ha": 3524648
+    },
+    {
+      "nombre": "Parque nacional Lauca",
+      "anio_creacion": 1970,
+      "region": "Arica y Parinacota",
+      "provincia": "Parinacota",
+      "superficie_ha": 137883
+    },
+    {
+      "nombre": "Parque nacional Cerro Castillo",
+      "anio_creacion": 1970,
+      "region": "Aysén",
+      "provincia": "Coyhaique General Carrera",
+      "superficie_ha": 143502
+    },
+    {
+      "nombre": "Parque nacional Pali Aike",
+      "anio_creacion": 1970,
+      "region": "Magallanes y Antártica Chilena",
+      "provincia": "Magallanes",
+      "superficie_ha": 5030
+    },
+    {
+      "nombre": "Parque nacional Radal Siete Tazas",
+      "anio_creacion": 1981,
+      "region": "Maule",
+      "provincia": "Curicó",
+      "superficie_ha": 5026
+    },
+    {
+      "nombre": "Parque nacional Alerce Andino",
+      "anio_creacion": 1982,
+      "region": "Los Lagos",
+      "provincia": "Llanquihue",
+      "superficie_ha": 39255
+    },
+    {
+      "nombre": "Parque nacional Chiloé",
+      "anio_creacion": 1982,
+      "region": "Los Lagos",
+      "provincia": "Chiloé",
+      "superficie_ha": 43057
+    },
+    {
+      "nombre": "Parque nacional Isla Magdalena",
+      "anio_creacion": 1983,
+      "region": "Aysén",
+      "provincia": "Aysén",
+      "superficie_ha": 157616
+    },
+    {
+      "nombre": "Parque nacional Queulat",
+      "anio_creacion": 1983,
+      "region": "Aysén",
+      "provincia": "Aysén Coihaique",
+      "superficie_ha": 154093
+    },
+    {
+      "nombre": "Parque nacional Pan de Azúcar",
+      "anio_creacion": 1985,
+      "region": "Antofagasta Atacama",
+      "provincia": "Antofagasta Chañaral",
+      "superficie_ha": 43754
+    },
+    {
+      "nombre": "Parque nacional Conguillío",
+      "anio_creacion": 1987,
+      "region": "La Araucanía",
+      "provincia": "Malleco Cautín",
+      "superficie_ha": 60832
+    },
+    {
+      "nombre": "Parque nacional Hornopirén",
+      "anio_creacion": 1988,
+      "region": "Los Lagos",
+      "provincia": "Llanquihue Palena",
+      "superficie_ha": 48232
+    },
+    {
+      "nombre": "Parque nacional Las Palmas de Cocalán",
+      "anio_creacion": 1989,
+      "region": "O'Higgins",
+      "provincia": "Cachapoal",
+      "superficie_ha": 3709
+    },
+    {
+      "nombre": "Parque nacional Llanos de Challe",
+      "anio_creacion": 1994,
+      "region": "Atacama",
+      "provincia": "Huasco",
+      "superficie_ha": 45708
+    },
+    {
+      "nombre": "Parque nacional Nevado Tres Cruces",
+      "anio_creacion": 1994,
+      "region": "Atacama",
+      "provincia": "Copiapó",
+      "superficie_ha": 59081
+    },
+    {
+      "nombre": "Parque nacional Llullaillaco",
+      "anio_creacion": 1995,
+      "region": "Antofagasta",
+      "provincia": "Antofagasta",
+      "superficie_ha": 268670
+    },
+    {
+      "nombre": "Parque marino Francisco Coloane",
+      "anio_creacion": 2003,
+      "region": "Magallanes y Antártica Chilena",
+      "provincia": "Magallanes",
+      "superficie_ha": 1506
+    },
+    {
+      "nombre": "Parque nacional Corcovado",
+      "anio_creacion": 2005,
+      "region": "Los Lagos Aysén",
+      "provincia": "Palena Aysén",
+      "superficie_ha": 400010
+    },
+    {
+      "nombre": "Parque nacional Alerce Costero",
+      "anio_creacion": 2010,
+      "region": "Los Ríos",
+      "provincia": "Valdivia Ranco",
+      "superficie_ha": 13975
+    },
+    {
+      "nombre": "Parque nacional Morro Moreno",
+      "anio_creacion": 2010,
+      "region": "Antofagasta",
+      "provincia": "Antofagasta",
+      "superficie_ha": 7314
+    },
+    {
+      "nombre": "Parque marino Motu Motiro Hiva",
+      "anio_creacion": 2010,
+      "region": "Valparaíso",
+      "provincia": "Isla de Pascua",
+      "superficie_ha": 15000000
+    },
+    {
+      "nombre": "Parque nacional Yendegaia",
+      "anio_creacion": 2013,
+      "region": "Magallanes y Antártica Chilena",
+      "provincia": "Tierra del Fuego Antártica Chilena",
+      "superficie_ha": 150612
+    },
+    {
+      "nombre": "Parque marino Nazca-Desventuradas",
+      "anio_creacion": 2016,
+      "region": "Valparaíso",
+      "provincia": "Valparaíso",
+      "superficie_ha": 30003500
+    },
+    {
+      "nombre": "Parque Marino Montes submarinos Crusoe y Selkirk",
+      "anio_creacion": 2016,
+      "region": "Valparaíso",
+      "provincia": "Valparaíso",
+      "superficie_ha": 107800
+    },
+    {
+      "nombre": "Red de Parques marinos Lobería Selkirk, El Arenal, Tierra Blanca y El Palillo",
+      "anio_creacion": 2016,
+      "region": "Valparaíso",
+      "provincia": "Valparaíso",
+      "superficie_ha": 345
+    },
+    {
+      "nombre": "Parque marino Mar de Juan Fernández",
+      "anio_creacion": 2018,
+      "region": "Valparaíso",
+      "provincia": "Valparaíso",
+      "superficie_ha": 26200000
+    },
+    {
+      "nombre": "Parque marino Islas Diego Ramírez y Paso Drake",
+      "anio_creacion": 2018,
+      "region": "Magallanes y Antártica Chilena",
+      "provincia": "Antártica",
+      "superficie_ha": 14439060
+    },
+    {
+      "nombre": "Parque nacional Melimoyu",
+      "anio_creacion": 2018,
+      "region": "Aysén",
+      "provincia": "Aysén",
+      "superficie_ha": 104499
+    },
+    {
+      "nombre": "Parque nacional Pumalín Douglas Tompkins",
+      "anio_creacion": 2018,
+      "region": "Los Lagos",
+      "provincia": "Palena",
+      "superficie_ha": 402392
+    },
+    {
+      "nombre": "Parque nacional Patagonia",
+      "anio_creacion": 2018,
+      "region": "Aysén",
+      "provincia": "General Carrera Capitán Prat",
+      "superficie_ha": 304527
+    },
+    {
+      "nombre": "Parque nacional Kawésqar",
+      "anio_creacion": 2019,
+      "region": "Magallanes y Antártica Chilena",
+      "provincia": "Última Esperanza Magallanes",
+      "superficie_ha": 2842329
+    },
+    {
+      "nombre": "Parque nacional Río Clarillo",
+      "anio_creacion": 2019,
+      "region": "Metropolitana de Santiago",
+      "provincia": "Cordillera",
+      "superficie_ha": 13134
+    },
+    {
+      "nombre": "Parque nacional Nonguén",
+      "anio_creacion": 2021,
+      "region": "Biobío",
+      "provincia": "Concepción",
+      "superficie_ha": 3036
+    },
+    {
+      "nombre": "Parque marino Tictoc – Golfo Corcovado",
+      "anio_creacion": 2022,
+      "region": "Los Lagos",
+      "provincia": "Palena",
+      "superficie_ha": 10191600
+    },
+    {
+      "nombre": "Parque nacional Salar de Huasco",
+      "anio_creacion": 2022,
+      "region": "Tarapacá",
+      "provincia": "Tamarugal",
+      "superficie_ha": 110049
+    },
+    {
+      "nombre": "Parque nacional Desierto Florido",
+      "anio_creacion": 2023,
+      "region": "Atacama",
+      "provincia": "Copiapó",
+      "superficie_ha": 57108
+    },
+    {
+      "nombre": "Parque nacional Glaciares de Santiago",
+      "anio_creacion": 2023,
+      "region": "Metropolitana de Santiago",
+      "provincia": "Cordillera",
+      "superficie_ha": 75114
+    }
+  ],
+  "meta": {
+    "title": "Parques nacionales de Chile - Free Download",
+    "description": "Parques nacionales de Chile con año de creación, región, provincia y superficie en hectáreas. Contains 54 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Parques nacionales de Chile | ListBase",
+    "seo_description": "Download Parques nacionales de Chile — 54 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 54 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Parques_nacionales_de_Chile"
+    ]
+  }
+}
