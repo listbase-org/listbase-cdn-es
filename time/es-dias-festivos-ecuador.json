@@ -1,0 +1,124 @@
+{
+  "id": "es-dias-festivos-ecuador",
+  "name": "Días festivos en Ecuador",
+  "title": "Días festivos en Ecuador",
+  "description": "Días festivos oficiales (feriados nacionales) de Ecuador y celebraciones no oficiales destacadas, con su fecha.",
+  "category": "time",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Días_festivos_en_Ecuador",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Días_festivos_en_Ecuador",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "fecha",
+      "label": "Fecha",
+      "type": "string"
+    },
+    {
+      "key": "celebracion",
+      "label": "Celebracion",
+      "type": "string"
+    },
+    {
+      "key": "tipo",
+      "label": "Tipo",
+      "type": "string"
+    },
+    {
+      "key": "nota",
+      "label": "Nota",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "fecha": "1 de enero",
+      "celebracion": "Año Nuevo",
+      "tipo": "oficial",
+      "nota": ""
+    },
+    {
+      "fecha": "Febrero o marzo",
+      "celebracion": "Carnaval",
+      "tipo": "oficial",
+      "nota": ""
+    },
+    {
+      "fecha": "Febrero o marzo",
+      "celebracion": "Viernes Santo",
+      "tipo": "oficial",
+      "nota": ""
+    },
+    {
+      "fecha": "Marzo o abril",
+      "celebracion": "Domingo de Pascua",
+      "tipo": "oficial",
+      "nota": ""
+    },
+    {
+      "fecha": "1 de mayo",
+      "celebracion": "Día del Trabajo",
+      "tipo": "oficial",
+      "nota": ""
+    },
+    {
+      "fecha": "24 de mayo",
+      "celebracion": "Aniversario de la Batalla de Pichincha",
+      "tipo": "oficial",
+      "nota": ""
+    },
+    {
+      "fecha": "11 de agosto",
+      "celebracion": "Día de la Independencia",
+      "tipo": "oficial",
+      "nota": ""
+    },
+    {
+      "fecha": "9 de octubre",
+      "celebracion": "Independencia de Guayaquil",
+      "tipo": "oficial",
+      "nota": ""
+    },
+    {
+      "fecha": "2 de noviembre",
+      "celebracion": "Día de los Difuntos o Día de Muertos",
+      "tipo": "oficial",
+      "nota": ""
+    },
+    {
+      "fecha": "3 de noviembre",
+      "celebracion": "Independencia de Cuenca",
+      "tipo": "oficial",
+      "nota": ""
+    },
+    {
+      "fecha": "25 de diciembre",
+      "celebracion": "Navidad",
+      "tipo": "oficial",
+      "nota": ""
+    },
+    {
+      "fecha": "24 de julio",
+      "celebracion": "Natalicio de Simón Bolívar",
+      "tipo": "no oficial",
+      "nota": ""
+    },
+    {
+      "fecha": "7 de diciembre",
+      "celebracion": "Día de la Fundación de Quito",
+      "tipo": "no oficial",
+      "nota": "Su celebración solo aplica para la propia ciudad y no a nivel nacional."
+    }
+  ],
+  "meta": {
+    "title": "Días festivos en Ecuador - Free Download",
+    "description": "Días festivos oficiales (feriados nacionales) de Ecuador y celebraciones no oficiales destacadas, con su fecha. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Días festivos en Ecuador | ListBase",
+    "seo_description": "Download Días festivos en Ecuador — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Días_festivos_en_Ecuador"
+    ]
+  }
+}

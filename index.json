@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-07T02:17:33.488Z",
-  "total_datasets": 630,
-  "total_records": 439040,
+  "generated": "2026-12-08T02:09:59.471Z",
+  "total_datasets": 631,
+  "total_records": 439053,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -18757,6 +18757,31 @@
         "xlsx": {
           "name": "es-dias-festivos-de-colombia_ES.xlsx",
           "size": 7897
+        }
+      }
+    },
+    {
+      "id": "es-dias-festivos-ecuador",
+      "name": "Días festivos en Ecuador",
+      "category": "time",
+      "record_count": 13,
+      "columns": [
+        "fecha",
+        "celebracion",
+        "tipo",
+        "nota"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Días_festivos_en_Ecuador",
+      "updated": "2026-12",
+      "size": 3320,
+      "files": {
+        "csv": {
+          "name": "es-dias-festivos-ecuador_ES.csv",
+          "size": 805
+        },
+        "xlsx": {
+          "name": "es-dias-festivos-ecuador_ES.xlsx",
+          "size": 7284
         }
       }
     },
