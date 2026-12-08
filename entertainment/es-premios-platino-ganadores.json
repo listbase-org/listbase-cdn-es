@@ -1,0 +1,250 @@
+{
+  "id": "es-premios-platino-ganadores",
+  "name": "Premios Platino del Cine Iberoamericano: principales ganadores",
+  "title": "Premios Platino del Cine Iberoamericano: principales ganadores",
+  "description": "Ediciones de los Premios Platino del Cine Iberoamericano con fecha, sede y ganadores de mejor película, dirección, actriz y actor.",
+  "category": "entertainment",
+  "source": "https://es.wikipedia.org/wiki/Premios_Platino",
+  "source_url": "https://es.wikipedia.org/wiki/Premios_Platino",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "edicion",
+      "label": "Edicion",
+      "type": "string"
+    },
+    {
+      "key": "fecha",
+      "label": "Fecha",
+      "type": "string"
+    },
+    {
+      "key": "anio",
+      "label": "Anio",
+      "type": "number"
+    },
+    {
+      "key": "lugar",
+      "label": "Lugar",
+      "type": "string"
+    },
+    {
+      "key": "mejor_pelicula",
+      "label": "Mejor Pelicula",
+      "type": "string"
+    },
+    {
+      "key": "mejor_direccion",
+      "label": "Mejor Direccion",
+      "type": "string"
+    },
+    {
+      "key": "pelicula_direccion",
+      "label": "Pelicula Direccion",
+      "type": "string"
+    },
+    {
+      "key": "mejor_actriz",
+      "label": "Mejor Actriz",
+      "type": "string"
+    },
+    {
+      "key": "pelicula_actriz",
+      "label": "Pelicula Actriz",
+      "type": "string"
+    },
+    {
+      "key": "mejor_actor",
+      "label": "Mejor Actor",
+      "type": "string"
+    },
+    {
+      "key": "pelicula_actor",
+      "label": "Pelicula Actor",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edicion": "1.ª",
+      "fecha": "5 de abril de 2014",
+      "anio": 2014,
+      "lugar": "Ciudad de Panamá",
+      "mejor_pelicula": "Gloria",
+      "mejor_direccion": "Amat Escalante",
+      "pelicula_direccion": "Heli",
+      "mejor_actriz": "Paulina García",
+      "pelicula_actriz": "Gloria",
+      "mejor_actor": "Eugenio Derbez",
+      "pelicula_actor": "No se aceptan devoluciones"
+    },
+    {
+      "edicion": "2.ª",
+      "fecha": "18 de julio de 2015",
+      "anio": 2015,
+      "lugar": "Marbella",
+      "mejor_pelicula": "Relatos salvajes",
+      "mejor_direccion": "Damián Szifron",
+      "pelicula_direccion": "Relatos salvajes",
+      "mejor_actriz": "Érica Rivas",
+      "pelicula_actriz": "Relatos salvajes",
+      "mejor_actor": "Óscar Jaenada",
+      "pelicula_actor": "Cantinflas"
+    },
+    {
+      "edicion": "3.ª",
+      "fecha": "24 de julio de 2016",
+      "anio": 2016,
+      "lugar": "Punta del Este",
+      "mejor_pelicula": "El abrazo de la serpiente",
+      "mejor_direccion": "Ciro Guerra",
+      "pelicula_direccion": "El abrazo de la serpiente",
+      "mejor_actriz": "Dolores Fonzi",
+      "pelicula_actriz": "La patota",
+      "mejor_actor": "Guillermo Francella",
+      "pelicula_actor": "El Clan"
+    },
+    {
+      "edicion": "4.ª",
+      "fecha": "22 de julio de 2017",
+      "anio": 2017,
+      "lugar": "Madrid",
+      "mejor_pelicula": "El ciudadano ilustre",
+      "mejor_direccion": "Pedro Almodóvar",
+      "pelicula_direccion": "Julieta",
+      "mejor_actriz": "Sônia Braga",
+      "pelicula_actriz": "Aquarius",
+      "mejor_actor": "Oscar Martínez",
+      "pelicula_actor": "El ciudadano ilustre"
+    },
+    {
+      "edicion": "5.ª",
+      "fecha": "29 de abril de 2018",
+      "anio": 2018,
+      "lugar": "Playa del Carmen",
+      "mejor_pelicula": "Una mujer fantástica",
+      "mejor_direccion": "Sebastián Lelio",
+      "pelicula_direccion": "Una mujer fantástica",
+      "mejor_actriz": "Daniela Vega",
+      "pelicula_actriz": "Una mujer fantástica",
+      "mejor_actor": "Alfredo Castro",
+      "pelicula_actor": "Los perros"
+    },
+    {
+      "edicion": "6.ª",
+      "fecha": "12 de mayo de 2019",
+      "anio": 2019,
+      "lugar": "Playa del Carmen",
+      "mejor_pelicula": "Roma",
+      "mejor_direccion": "Alfonso Cuarón",
+      "pelicula_direccion": "Roma",
+      "mejor_actriz": "Ana Brun",
+      "pelicula_actriz": "Las herederas",
+      "mejor_actor": "Antonio de la Torre",
+      "pelicula_actor": "El reino"
+    },
+    {
+      "edicion": "7.ª",
+      "fecha": "29 de junio de 2020",
+      "anio": 2020,
+      "lugar": "Ceremonia virtual",
+      "mejor_pelicula": "Dolor y gloria",
+      "mejor_direccion": "Pedro Almodóvar",
+      "pelicula_direccion": "Dolor y gloria",
+      "mejor_actriz": "Carol Duarte",
+      "pelicula_actriz": "A Vida Invisível",
+      "mejor_actor": "Antonio Banderas",
+      "pelicula_actor": "Dolor y gloria"
+    },
+    {
+      "edicion": "8.ª",
+      "fecha": "3 de octubre de 2021",
+      "anio": 2021,
+      "lugar": "Madrid",
+      "mejor_pelicula": "El olvido que seremos",
+      "mejor_direccion": "Fernando Trueba",
+      "pelicula_direccion": "El olvido que seremos",
+      "mejor_actriz": "Candela Peña",
+      "pelicula_actriz": "La boda de Rosa",
+      "mejor_actor": "Javier Cámara",
+      "pelicula_actor": "El olvido que seremos"
+    },
+    {
+      "edicion": "9.ª",
+      "fecha": "1 de mayo de 2022",
+      "anio": 2022,
+      "lugar": "Madrid",
+      "mejor_pelicula": "El buen patrón",
+      "mejor_direccion": "Fernando León de Aranoa",
+      "pelicula_direccion": "El buen patrón",
+      "mejor_actriz": "Blanca Portillo",
+      "pelicula_actriz": "Maixabel",
+      "mejor_actor": "Javier Bardem",
+      "pelicula_actor": "El buen patrón"
+    },
+    {
+      "edicion": "10.ª",
+      "fecha": "22 de abril de 2023",
+      "anio": 2023,
+      "lugar": "Madrid",
+      "mejor_pelicula": "Argentina, 1985",
+      "mejor_direccion": "Rodrigo Sorogoyen",
+      "pelicula_direccion": "As bestas",
+      "mejor_actriz": "Laia Costa",
+      "pelicula_actriz": "Cinco lobitos",
+      "mejor_actor": "Ricardo Darín",
+      "pelicula_actor": "Argentina, 1985"
+    },
+    {
+      "edicion": "11.ª",
+      "fecha": "20 de abril de 2024",
+      "anio": 2024,
+      "lugar": "Playa del Carmen",
+      "mejor_pelicula": "La sociedad de la nieve",
+      "mejor_direccion": "Juan Antonio Bayona",
+      "pelicula_direccion": "La sociedad de la nieve",
+      "mejor_actriz": "Laia Costa",
+      "pelicula_actriz": "Un amor",
+      "mejor_actor": "Enzo Vogrincic",
+      "pelicula_actor": "La sociedad de la nieve"
+    },
+    {
+      "edicion": "12.ª",
+      "fecha": "27 de abril de 2025",
+      "anio": 2025,
+      "lugar": "Madrid",
+      "mejor_pelicula": "Aún estoy aquí",
+      "mejor_direccion": "Walter Salles",
+      "pelicula_direccion": "Aún estoy aquí",
+      "mejor_actriz": "Fernanda Torres",
+      "pelicula_actriz": "Aún estoy aquí",
+      "mejor_actor": "Eduard Fernández",
+      "pelicula_actor": "Marco"
+    },
+    {
+      "edicion": "13.ª",
+      "fecha": "9 de mayo de 2026",
+      "anio": 2026,
+      "lugar": "Playa del Carmen",
+      "mejor_pelicula": "El agente secreto",
+      "mejor_direccion": "Kleber Mendonça Filho",
+      "pelicula_direccion": "El agente secreto",
+      "mejor_actriz": "Blanca Soroa",
+      "pelicula_actriz": "Los domingos",
+      "mejor_actor": "Wagner Moura",
+      "pelicula_actor": "El agente secreto"
+    }
+  ],
+  "meta": {
+    "title": "Premios Platino del Cine Iberoamericano: principales ganadores - Free Download",
+    "description": "Ediciones de los Premios Platino del Cine Iberoamericano con fecha, sede y ganadores de mejor película, dirección, actriz y actor. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Premios Platino del Cine Iberoamericano: principales ganadores | ListBase",
+    "seo_description": "Download Premios Platino del Cine Iberoamericano: principales ganadores — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Premios_Platino"
+    ]
+  }
+}

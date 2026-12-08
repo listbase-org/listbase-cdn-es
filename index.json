@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-08T02:10:08.994Z",
-  "total_datasets": 632,
-  "total_records": 439107,
+  "generated": "2026-12-08T02:10:17.484Z",
+  "total_datasets": 633,
+  "total_records": 439120,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -1518,6 +1518,38 @@
         "xlsx": {
           "name": "es-premio-goya-mejor-pelicula_ES.xlsx",
           "size": 13968
+        }
+      }
+    },
+    {
+      "id": "es-premios-platino-ganadores",
+      "name": "Premios Platino del Cine Iberoamericano: principales ganadores",
+      "category": "entertainment",
+      "record_count": 13,
+      "columns": [
+        "edicion",
+        "fecha",
+        "anio",
+        "lugar",
+        "mejor_pelicula",
+        "mejor_direccion",
+        "pelicula_direccion",
+        "mejor_actriz",
+        "pelicula_actriz",
+        "mejor_actor",
+        "pelicula_actor"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Premios_Platino",
+      "updated": "2026-12",
+      "size": 7916,
+      "files": {
+        "csv": {
+          "name": "es-premios-platino-ganadores_ES.csv",
+          "size": 2408
+        },
+        "xlsx": {
+          "name": "es-premios-platino-ganadores_ES.xlsx",
+          "size": 8404
         }
       }
     },
