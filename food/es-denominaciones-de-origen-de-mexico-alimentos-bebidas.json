@@ -1,0 +1,136 @@
+{
+  "id": "es-denominaciones-de-origen-de-mexico-alimentos-bebidas",
+  "name": "Denominaciones de origen de México: alimentos y bebidas",
+  "title": "Denominaciones de origen de México: alimentos y bebidas",
+  "description": "Alimentos y bebidas mexicanos con denominación de origen (café, chile habanero, vainilla, tequila, mezcal, etc.), con el año de la primera declaratoria y la región protegida.",
+  "category": "food",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Denominaciones_de_origen_de_México",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Denominaciones_de_origen_de_México",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "denominacion",
+      "label": "Denominacion",
+      "type": "string"
+    },
+    {
+      "key": "tipo",
+      "label": "Tipo",
+      "type": "string"
+    },
+    {
+      "key": "anio_declaratoria",
+      "label": "Anio Declaratoria",
+      "type": "number"
+    },
+    {
+      "key": "region_protegida",
+      "label": "Region Protegida",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "denominacion": "DO Café Veracruz",
+      "tipo": "Alimentos",
+      "anio_declaratoria": 2000,
+      "region_protegida": "82 municipios en Veracruz"
+    },
+    {
+      "denominacion": "DO Café de Chiapas",
+      "tipo": "Alimentos",
+      "anio_declaratoria": 2003,
+      "region_protegida": "77 municipios en Chiapas"
+    },
+    {
+      "denominacion": "DO Mango Ataúlfo",
+      "tipo": "Alimentos",
+      "anio_declaratoria": 2003,
+      "region_protegida": "13 municipios en Chiapas"
+    },
+    {
+      "denominacion": "DO Vainilla de Papantla",
+      "tipo": "Alimentos",
+      "anio_declaratoria": 2003,
+      "region_protegida": "38 municipios en total, 19 en Veracruz y 19 en Puebla"
+    },
+    {
+      "denominacion": "DO Chile habanero de Yucatán",
+      "tipo": "Alimentos",
+      "anio_declaratoria": 2008,
+      "region_protegida": "Todos los 106 municipios que conforman el Estado de Yucatán"
+    },
+    {
+      "denominacion": "DO Arroz de Morelos",
+      "tipo": "Alimentos",
+      "anio_declaratoria": 2012,
+      "region_protegida": "22 municipios en Morelos"
+    },
+    {
+      "denominacion": "DO Cacao Grijalva",
+      "tipo": "Alimentos",
+      "anio_declaratoria": 2016,
+      "region_protegida": "11 municipios en Tabasco"
+    },
+    {
+      "denominacion": "DO Chile de Yahualica",
+      "tipo": "Alimentos",
+      "anio_declaratoria": 2018,
+      "region_protegida": "11 municipios, 9 en Jalisco y 2 en Zacatecas"
+    },
+    {
+      "denominacion": "DO Café Pluma",
+      "tipo": "Alimentos",
+      "anio_declaratoria": 2020,
+      "region_protegida": "30 municipios en Oaxaca"
+    },
+    {
+      "denominacion": "DO Bacanora",
+      "tipo": "Bebidas",
+      "anio_declaratoria": 1969,
+      "region_protegida": "35 municipios en Sonora"
+    },
+    {
+      "denominacion": "DO Tequila",
+      "tipo": "Bebidas",
+      "anio_declaratoria": 1974,
+      "region_protegida": "181 municipios en total, de los cuales: 125 municipios en Jalisco. 30 municipios en Michoacán. 11 municipios en Tamaulipas. 8 municipios en Nayarit. 7 municipios en Guanajuato"
+    },
+    {
+      "denominacion": "DO Mezcal",
+      "tipo": "Bebidas",
+      "anio_declaratoria": 1994,
+      "region_protegida": "1009 municipios en total, de los cuales: 116 municipios en Puebla. 39 municipios en Durango. 29 municipios en Michoacán. 23 municipios en Morelos. 15 municipios en Estado de México. 11 municipios en Tamaulipas. 7 municipios en Aguascalientes. 2 municipios en Guanajuato Así como, todos los municipios de Durango (39), Guerrero (81), Oaxaca (570), San Luis Potosí (58) y Zacatecas (58)"
+    },
+    {
+      "denominacion": "DO Sotol",
+      "tipo": "Bebidas",
+      "anio_declaratoria": 2002,
+      "region_protegida": "Todos los municipios que conforman Chihuahua (67), Coahuila (38) y Durango (39)"
+    },
+    {
+      "denominacion": "DO Charanda",
+      "tipo": "Bebidas",
+      "anio_declaratoria": 2002,
+      "region_protegida": "16 municipios en Michoacán"
+    },
+    {
+      "denominacion": "DO Raicilla",
+      "tipo": "Bebidas",
+      "anio_declaratoria": 2019,
+      "region_protegida": "17 municipios en total, 16 en Jalisco y 1 en Nayarit"
+    }
+  ],
+  "meta": {
+    "title": "Denominaciones de origen de México: alimentos y bebidas - Free Download",
+    "description": "Alimentos y bebidas mexicanos con denominación de origen (café, chile habanero, vainilla, tequila, mezcal, etc.), con el año de la primera declaratoria y la región protegida. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Denominaciones de origen de México: alimentos y bebidas | ListBase",
+    "seo_description": "Download Denominaciones de origen de México: alimentos y bebidas — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Denominaciones_de_origen_de_México"
+    ]
+  }
+}

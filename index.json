@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-08T02:10:17.484Z",
-  "total_datasets": 633,
-  "total_records": 439120,
+  "generated": "2026-12-09T02:19:08.067Z",
+  "total_datasets": 634,
+  "total_records": 439135,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -2443,6 +2443,31 @@
         "xlsx": {
           "name": "es-zaragoza-bancos_ES.xlsx",
           "size": 7085
+        }
+      }
+    },
+    {
+      "id": "es-denominaciones-de-origen-de-mexico-alimentos-bebidas",
+      "name": "Denominaciones de origen de México: alimentos y bebidas",
+      "category": "food",
+      "record_count": 15,
+      "columns": [
+        "denominacion",
+        "tipo",
+        "anio_declaratoria",
+        "region_protegida"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Denominaciones_de_origen_de_México",
+      "updated": "2026-12",
+      "size": 5101,
+      "files": {
+        "csv": {
+          "name": "es-denominaciones-de-origen-de-mexico-alimentos-bebidas_ES.csv",
+          "size": 1708
+        },
+        "xlsx": {
+          "name": "es-denominaciones-de-origen-de-mexico-alimentos-bebidas_ES.xlsx",
+          "size": 7621
         }
       }
     },
