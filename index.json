@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-09T02:19:17.891Z",
-  "total_datasets": 635,
-  "total_records": 439160,
+  "generated": "2026-12-09T02:19:26.460Z",
+  "total_datasets": 636,
+  "total_records": 439411,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -4608,6 +4608,31 @@
         "xlsx": {
           "name": "es-presidentes-tribunal-supremo_ES.xlsx",
           "size": 11443
+        }
+      }
+    },
+    {
+      "id": "es-reformas-constitucion-mexicana-1921-2021",
+      "name": "Reformas a la Constitución mexicana (1921–2021)",
+      "category": "law",
+      "record_count": 251,
+      "columns": [
+        "numero",
+        "fecha",
+        "decreto",
+        "contenido"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Reformas_a_la_Constitución_Política_de_los_Estados_Unidos_Mexicanos",
+      "updated": "2026-12",
+      "size": 129685,
+      "files": {
+        "csv": {
+          "name": "es-reformas-constitucion-mexicana-1921-2021_ES.csv",
+          "size": 107435
+        },
+        "xlsx": {
+          "name": "es-reformas-constitucion-mexicana-1921-2021_ES.xlsx",
+          "size": 38067
         }
       }
     },
