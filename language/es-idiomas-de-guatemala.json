@@ -1,0 +1,196 @@
+{
+  "id": "es-idiomas-de-guatemala",
+  "name": "Idiomas de Guatemala por número de hablantes",
+  "title": "Idiomas de Guatemala por número de hablantes",
+  "description": "Los idiomas hablados en Guatemala (español, 22 idiomas mayas, garífuna y xinca) con su familia lingüística, rama y número de hablantes maternos según el censo de 2018.",
+  "category": "language",
+  "source": "https://es.wikipedia.org/wiki/Idiomas_de_Guatemala",
+  "source_url": "https://es.wikipedia.org/wiki/Idiomas_de_Guatemala",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "idioma",
+      "label": "Idioma",
+      "type": "string"
+    },
+    {
+      "key": "familia",
+      "label": "Familia",
+      "type": "string"
+    },
+    {
+      "key": "rama",
+      "label": "Rama",
+      "type": "string"
+    },
+    {
+      "key": "hablantes_maternos_2018",
+      "label": "Hablantes Maternos 2018",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "idioma": "Español",
+      "familia": "Indoeuropeo",
+      "rama": "Iberorromance",
+      "hablantes_maternos_2018": 9488838
+    },
+    {
+      "idioma": "Q'eqchi'",
+      "familia": "Maya",
+      "rama": "K'iche'",
+      "hablantes_maternos_2018": 1127387
+    },
+    {
+      "idioma": "K'iche'",
+      "familia": "Maya",
+      "rama": "K'iche'",
+      "hablantes_maternos_2018": 1054818
+    },
+    {
+      "idioma": "Mam",
+      "familia": "Maya",
+      "rama": "Mam",
+      "hablantes_maternos_2018": 590641
+    },
+    {
+      "idioma": "Kaqchikel",
+      "familia": "Maya",
+      "rama": "K'iche'",
+      "hablantes_maternos_2018": 411089
+    },
+    {
+      "idioma": "Q’anjob’al",
+      "familia": "Maya",
+      "rama": "Q'anjob'al",
+      "hablantes_maternos_2018": 166261
+    },
+    {
+      "idioma": "Poqomchi'",
+      "familia": "Maya",
+      "rama": "K'iche'",
+      "hablantes_maternos_2018": 133074
+    },
+    {
+      "idioma": "Achi",
+      "familia": "Maya",
+      "rama": "K'iche'",
+      "hablantes_maternos_2018": 124338
+    },
+    {
+      "idioma": "Ixil",
+      "familia": "Maya",
+      "rama": "Mam",
+      "hablantes_maternos_2018": 114997
+    },
+    {
+      "idioma": "Tz'utujil",
+      "familia": "Maya",
+      "rama": "K'iche'",
+      "hablantes_maternos_2018": 72436
+    },
+    {
+      "idioma": "Chuj",
+      "familia": "Maya",
+      "rama": "Q'anjob'al",
+      "hablantes_maternos_2018": 58592
+    },
+    {
+      "idioma": "Akateko",
+      "familia": "Maya",
+      "rama": "Q'anjob'al",
+      "hablantes_maternos_2018": 55290
+    },
+    {
+      "idioma": "Jakalteco (o Popti')",
+      "familia": "Maya",
+      "rama": "Q'anjob'al",
+      "hablantes_maternos_2018": 32568
+    },
+    {
+      "idioma": "Chalchiteko",
+      "familia": "Maya",
+      "rama": "Mam",
+      "hablantes_maternos_2018": 21550
+    },
+    {
+      "idioma": "Ch'orti'",
+      "familia": "Maya",
+      "rama": "Chol",
+      "hablantes_maternos_2018": 16663
+    },
+    {
+      "idioma": "Poqomam",
+      "familia": "Maya",
+      "rama": "K'iche'",
+      "hablantes_maternos_2018": 10787
+    },
+    {
+      "idioma": "Awakateko",
+      "familia": "Maya",
+      "rama": "Mam",
+      "hablantes_maternos_2018": 10145
+    },
+    {
+      "idioma": "Sakapulteko",
+      "familia": "Maya",
+      "rama": "K'iche'",
+      "hablantes_maternos_2018": 6528
+    },
+    {
+      "idioma": "Uspanteko",
+      "familia": "Maya",
+      "rama": "K'iche'",
+      "hablantes_maternos_2018": 5125
+    },
+    {
+      "idioma": "Sipakapense",
+      "familia": "Maya",
+      "rama": "K'iche'",
+      "hablantes_maternos_2018": 4155
+    },
+    {
+      "idioma": "Tektiteko",
+      "familia": "Maya",
+      "rama": "Mam",
+      "hablantes_maternos_2018": 3009
+    },
+    {
+      "idioma": "Garífuna",
+      "familia": "Arahuaca",
+      "rama": "Caribeña",
+      "hablantes_maternos_2018": 2856
+    },
+    {
+      "idioma": "Xinca",
+      "familia": "Aislada",
+      "rama": "Lenguas xinca",
+      "hablantes_maternos_2018": 2755
+    },
+    {
+      "idioma": "Mopan",
+      "familia": "Maya",
+      "rama": "Yucateca",
+      "hablantes_maternos_2018": 2011
+    },
+    {
+      "idioma": "Itza'",
+      "familia": "Maya",
+      "rama": "Yucateca",
+      "hablantes_maternos_2018": 406
+    }
+  ],
+  "meta": {
+    "title": "Idiomas de Guatemala por número de hablantes - Free Download",
+    "description": "Los idiomas hablados en Guatemala (español, 22 idiomas mayas, garífuna y xinca) con su familia lingüística, rama y número de hablantes maternos según el censo de 2018. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Idiomas de Guatemala por número de hablantes | ListBase",
+    "seo_description": "Download Idiomas de Guatemala por número de hablantes — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Idiomas_de_Guatemala"
+    ]
+  }
+}
