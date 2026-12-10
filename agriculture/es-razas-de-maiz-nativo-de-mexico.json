@@ -1,0 +1,499 @@
+{
+  "id": "es-razas-de-maiz-nativo-de-mexico",
+  "name": "Razas de maíz nativo de México",
+  "title": "Razas de maíz nativo de México",
+  "description": "Razas de maíz nativas de México agrupadas por complejo racial, con sus características (mazorca, grano, color), distribución geográfica y usos tradicionales.",
+  "category": "agriculture",
+  "source": "https://es.wikipedia.org/wiki/Razas_de_maíz_en_México",
+  "source_url": "https://es.wikipedia.org/wiki/Razas_de_maíz_en_México",
+  "updated": "2026-12",
+  "record_count": 64,
+  "columns": [
+    {
+      "key": "raza",
+      "label": "Raza",
+      "type": "string"
+    },
+    {
+      "key": "grupo",
+      "label": "Grupo",
+      "type": "string"
+    },
+    {
+      "key": "caracteristicas",
+      "label": "Caracteristicas",
+      "type": "string"
+    },
+    {
+      "key": "distribucion",
+      "label": "Distribucion",
+      "type": "string"
+    },
+    {
+      "key": "usos",
+      "label": "Usos",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "raza": "Arrocillo",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "Mazorcas pequeñas Grano semi-cristalino, piculado (puntiagudo) a semi-dentado. Color predominante amarillo, aunque hay grano blanco.",
+      "distribucion": "Se da en regiones templadas-frías con alta nubosidad de la Sierra Norte de Puebla y en zonas aledañas a Veracruz. Mesa central: partes altas de Tlaxcala, Hidalgo, Estado de México y Michoacán, así como en Oaxaca.",
+      "usos": "Alimentación, para hacer tortillas. Las variantes oscuras, se utilizan para antojitos y como variación a la dieta. También hay una variante reventador que sirve para hacer palomitas."
+    },
+    {
+      "raza": "Cacahuacintle",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "Grano grande y harinoso. Grano blanco, con variantes azules y rosas. Hojas péndulas (caídas), que le otorgan tolerancia a las granizadas.",
+      "distribucion": "Valle de Toluca por los suelos volcánicos. También se cultiva en Puebla, en los \"Llanos de Serdán\". Se encuentra también en los valles altos del centro: Tlaxcala, Hidalgo y Puebla, por sus temperaturas bajas.",
+      "usos": "Alimentación: Para realizar pozole, elotes, pinole, galltitas, atole y harinas. Es muy valorado sobre todo por ser el elote característico del pozole."
+    },
+    {
+      "raza": "Cónico",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "Forma cónica o piramidal. Variación amplia en el color del grano (blanco, amarillo, morado y rojo). El grano es semicristalino y semidentado. Longitud del ciclo de vida: de medio a precoz. Tolerancia al frío.",
+      "distribucion": "Mesa central: Estado de México, Puebla, Hidalgo y Tlaxcala. Desde los 950 a 3000 m s. n. m., predominando los 1800 a 2800 m. Se encuentra en las faldas de los volcanes del centro del país.",
+      "usos": "Alimentación: tortillas, antojitos, elotes y forraje para animales. Se usa como fuente para mejorar materiales y como base genética en el mejoramiento de otros maíces en el mundo."
+    },
+    {
+      "raza": "Cónico Norteño",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "Adaptación del Cónico en la zona templada semiárida del país. Planta de porte bajo. Mazorca cónica. Grano con textura semidentada. Color blanco y ocasionalmente amarillo y morado.",
+      "distribucion": "Altiplano mexicano: regiones semiáridas-templadas de altitudes que van de los 1800 a 2500 m. Estados de Guanajuato, hasta Chihuahua (pasando por Aguascalientes, Zacatecas y Durango). Se puede extender hasta el norte de San Luis Potosí, el sureste de Coahuila y el sur de Nuevo León.",
+      "usos": ""
+    },
+    {
+      "raza": "Chalqueño",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "Muy productiva. Porte alto de las plantas. Mazorca grande y cónica. Muchas hileras. Alto vigor en la germinación y emergencia. Ciclo largo. Resistencia a la seguía en etapas medias de crecimiento.",
+      "distribucion": "Partes altas (más de 1800 m) de suelos volcánicos con humedad. Se da en el centro de México. También se encuentra en los suelos húmedos de lugares altos en Zacatecas, Durango y la Mixteca de Oaxaca.",
+      "usos": "Tipo crema: Tortillas. Palomo: Harina de tamal. Azul y rojo: antojitos, golosinas, pinole. Amarillos: Tortillas y forraje. La planta de todas las variantes se usan para forraje, tanto la planta como en rastrojo. Totomoxtle se utiliza para envoltura de tamales y elaboración de artesanías."
+    },
+    {
+      "raza": "Dulce",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "Mazorca cónica a semicilíndrica. Granos de coloración diversa con alto contenido de sacarosa. Apariencia rugosa cuando se seca.",
+      "distribucion": "Occidente de México: Jalisco, Michoacán, Guanajuato y Zacatecas, a altitudes de 1500 a 2400 m.",
+      "usos": "Alimento: Por su dulzor, se utiliza sobre todo para el pinole, \"ponteduro\", esquites, elote, así como en caldos."
+    },
+    {
+      "raza": "Elotes Cónicos",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "Granos semi-harinosos. Color rojizo, morado o negro en la aleurona o el pericarpio. Poseen un pedúnculo (estructura entre la mazorca y el tallo). Pequeño o delgado.",
+      "distribucion": "Mesa central: Puebla, Tlaxcala, Hidalgo, Estado de México y Michoacán. También en partes frías y altas de la Mixteca oaxaqueña y Veracruz. Alturas de 1700 a 3000 m s. n. m.",
+      "usos": "Alimentación: Elotes, antojitos, pinoles, atoles de colores. y tortillas de colores. Pigmentos."
+    },
+    {
+      "raza": "Mixteco",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "Ciclo vegetativo muy tardío (hasta nueve meses). Planta de porte. Mazorcas grandes.",
+      "distribucion": "Sur de Puebla, Mixteca Alta en Oaxaca.",
+      "usos": ""
+    },
+    {
+      "raza": "Mushito",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "No está bien definida. Tiene similitudes con razas de maduración tardía (Coscomatepec y Comiteco). También comparte relación con el Chalqueño.",
+      "distribucion": "Se ha encontrado en Suchixtepec, Oaxaca (2400 m), también en las partes altas de la Sierra Madre del Sur (Oaxaca y Guerrero), también en Michoacán (Meseta Tarasca).",
+      "usos": ""
+    },
+    {
+      "raza": "Mushito de Michoacán",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "Plantas de 3 metros o más. Vainas de las hojas pubescentes. Granos de diferente color. Producen varios macollos o hijuelos. Espiga poco ramificada. Maíz tardío y muy productivo. Se cultiva en parcelas, pero el grano morado se tiende a cultivar en huertos y solares.",
+      "distribucion": "Meseta Tarasca de Michoacán, regiones serranas de alrededor de 2000 metros o más.",
+      "usos": ""
+    },
+    {
+      "raza": "Negrito",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "No bien identificada. Mazorcas cónicas a semicilíndricas. Grano de textura dentada a cristalina. Color azul oscuro y negro.",
+      "distribucion": "Zonas altas de la Mixteca y los Valles centrales de Oaxaca. Región huasteca de Hidalgo.",
+      "usos": ""
+    },
+    {
+      "raza": "Palomero de Chihuahua",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "Mazorcas alargadas a cónicas. Grano cristalino y reventador. Colores amarillo y blanco. Parecido al Palomero Toluqueño. Raza rara y en riesgo por la erosión genética.",
+      "distribucion": "Zonas de precipitación y bajas temperaturas de la Alta Babícora y la Sierra Tarahumara, 1,900 m s. n. m., en el estado de Chihuahua.",
+      "usos": "Alimentación: Elaboración de tortillas y también para forraje."
+    },
+    {
+      "raza": "Palomero de Jalisco",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "Características similares al Palomero Toluqueño (se le consideraba una subraza) Planta vigorosa. Sistema radicular fuerte. Menos cónicas que el Palomero Toluqueño.",
+      "distribucion": "Regiones montañosas de Jalisco y las laderas del Volcán de Colima (2600 a 2700 m).",
+      "usos": ""
+    },
+    {
+      "raza": "Palomero Toluqueño",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "De las razas más antiguas de México. Mazorcas pequeñas. Numerosas hileras. Grano puntiagudo y reventador.",
+      "distribucion": "Se considera aparentemente al Valle de Toluca (2600 m) como el centro de su distribución. También se encuentra en la Mesa Central, en los estados de Puebla y Michoacán, en altitudes que rondan los 2000 y 2800 m s. n. m.",
+      "usos": "Alimentación: Se considera adecuado para elaborar palomitas, por su grano reventador."
+    },
+    {
+      "raza": "Uruapeño",
+      "grupo": "Grupo Cónico o razas de las partes altas del centro de México",
+      "caracteristicas": "Planta de porte bajo. Mazorca cónica de grano semidentado.",
+      "distribucion": "Se han colectado en el municipio de Atoyac, Jalisco.",
+      "usos": ""
+    },
+    {
+      "raza": "Apachito",
+      "grupo": "Grupo Sierra de Chihuahua o Razas de las partes altas del norte de México",
+      "caracteristicas": "Ciclo vegetativo muy corto y de baja altura. Produce tallos secundarios. Mazorcas alargadas y cilíndricas. Granos semicristalinos a cristalinos. Colores amarillo, blanco y rosado.",
+      "distribucion": "Endémica de Chihuahua. Se da en las regiones Alta y Baja Babícora y en la Sierra Tarahumara.",
+      "usos": "Alimentación: Pinole, elote, atole, tortilla. Las variantes de grano rosado sirven para prepara tesgüino."
+    },
+    {
+      "raza": "Azul",
+      "grupo": "Grupo Sierra de Chihuahua o Razas de las partes altas del norte de México",
+      "caracteristicas": "Mazorca alargada. Granos cristalinos y semi harinosos. Color azul a violáceo en la aleurona.",
+      "distribucion": "Variante endémica del estado de Chihuahua. Se encuentra en la Alta y Baja Babícora y en la Sierra Tarahumara.",
+      "usos": "Alimentación: atole, pinole, tortillas, y tesgüino. Totopos y frituras en Estados Unidos. También se usa para crear pigmentos para alimentos que se exportan a Estados Unidos y Europa."
+    },
+    {
+      "raza": "Complejo Serrano de Jalisco",
+      "grupo": "Grupo Sierra de Chihuahua o Razas de las partes altas del norte de México",
+      "caracteristicas": "Mazorca cónica, alargada y con picas hileras (8 a 14). Granos con textura cristalina a semi-dentada. Colores blanco, amarillo, rojo y tonalidades de anaranjado.",
+      "distribucion": "Se encuentra en la zona serrana del centro-sur del estado de Jalisco y también al norte de Colima, a 2700 m s. n. m. También se encuentra a 1500 m en las zonas limítrofes de las montañas y los llanos de Jalisco.",
+      "usos": ""
+    },
+    {
+      "raza": "Cristalino de Chihuahua",
+      "grupo": "Grupo Sierra de Chihuahua o Razas de las partes altas del norte de México",
+      "caracteristicas": "Mazorcas alargadas y cilíndricas. Grano con textura cristalina y semicristalina. Color amarillo y blanco.",
+      "distribucion": "Se encuentra a altitudes de entre 1900 a 2200 m en el centro-oeste y el noreste de Chihuahua, y en el a sierra Tarahumara.",
+      "usos": "Alimentación: Tortillas."
+    },
+    {
+      "raza": "Gordo",
+      "grupo": "Grupo Sierra de Chihuahua o Razas de las partes altas del norte de México",
+      "caracteristicas": "Mazorcas alargadas y semielípticas. Grano grande con textura harinosa. Color blanco.",
+      "distribucion": "Endémica de Chihuahua, se encuentra en la Alta y Baja Babícora y la sierra Tarahumara a altitudes de 2,000 a 2,500 m.",
+      "usos": "Alimentación: Por su grano, apta para gallinas y harinillas en Semana Santa. También se usa en sopas, guisos similares al pozole y el \"menudo norteño\"."
+    },
+    {
+      "raza": "Mountain Yellow (Amarillo de Montaña)",
+      "grupo": "Grupo Sierra de Chihuahua o Razas de las partes altas del norte de México",
+      "caracteristicas": "Mazorcas cónicas. Grano cristalino. Endosermo de color amarillo.",
+      "distribucion": "Región montañosa al sur de Jalisco, en la Sierra de Tapalpa. Región colindante con Michoacán.",
+      "usos": ""
+    },
+    {
+      "raza": "Ancho",
+      "grupo": "Grupos Ocho hileras o razas del occidente de México",
+      "caracteristicas": "Mazorcas semicilíndricas. Granos muy grandes. Granos anchos en longitud, pero menor grosor. Generalmente dentados.",
+      "distribucion": "Se encuentra en Guerrero principalmente, aunque también se distribuye por Morelos, Michoacán, Jalisco y Puebla, a altitudes entre 800 y 1800 m.",
+      "usos": "Alimentación: Se usa para preparar el pozole guerrerense."
+    },
+    {
+      "raza": "Blando",
+      "grupo": "Grupos Ocho hileras o razas del occidente de México",
+      "caracteristicas": "Harinoso Granos de color blanco esmalte",
+      "distribucion": "Se encuentran en el valle del Yaqui y zonas serranas de Sonora, a altitudes de 500 metros. También se ha encontrado al sureste de Sonora, al norte de Sinaloa (a 1500 m) y en la región baja en Bahía de Banderas y en la sierra de Nayarit.",
+      "usos": "Alimentación: Pinole, elaboración de coricos (galleta tradicional). También se usa para pozole, menudo norteño y tortillas (en menor grado)."
+    },
+    {
+      "raza": "Bofo",
+      "grupo": "Grupos Ocho hileras o razas del occidente de México",
+      "caracteristicas": "Maíz sagrado de los pueblos Wixárika. Mazorcas alargadas y semielípticas. Grano multicolor. Hay variantes de 4 o 5 colores. Textura harinosa.",
+      "distribucion": "Se encuentra en Jalisco, Durango y Nayarit, así como en Zacatecas y Chihuahua.",
+      "usos": "Alimento (pozole, \"gordas\", \"huajatole\" o atole fermentado, \"huachales\", tesgüino), uso ritual y religioso."
+    },
+    {
+      "raza": "Bolita",
+      "grupo": "Grupos Ocho hileras o razas del occidente de México",
+      "caracteristicas": "Plantas de porte bajo Maduración precoz Mazorcas cortas con buena cobertura Granos de tamaño mediano Granos redondos Colores variados",
+      "distribucion": "Valles centrales de Oaxaca, de donde es originario. También hay en la región mixteca, y en estados colindantes (Guerrero y Puebla). Se han introducido a Jalisco y al norte del país.",
+      "usos": "Alimentación: Tlayudas, tortillas blandas, téjate (bebida refrescante)."
+    },
+    {
+      "raza": "Elotes occidentales",
+      "grupo": "Grupos Ocho hileras o razas del occidente de México",
+      "caracteristicas": "Mazorcas alargadas. Bajo número de hileras. Granos grandes con textura harinosa. Color que va del rosa al morado, pasando por el violáceo y el rojo.",
+      "distribucion": "Occidente de México: Jalisco, Nayarit, Michoacán, Guanajuato; también en el centro-norte: Zacatecas y San Luis Potosí; y en el centro-sur: Puebla, Morelos, Guerrero y Oaxaca. Se da especialmente entre los 1000 y 1600 metros, aunque también se ha encontrado alrededor de los 2000 metros.",
+      "usos": "Alimentos y usos especiales en el Bajío y occidente: Elite, \"chicales\", pozole. En el centro del país se suele usar para elites, atoles y pinoles de color."
+    },
+    {
+      "raza": "Harinoso de Ocho",
+      "grupo": "Grupos Ocho hileras o razas del occidente de México",
+      "caracteristicas": "Mazorcas alargadas en forma de puro. Bajo número de hileras de grano. Grano grande, con textura harinosa.",
+      "distribucion": "Se encuentran en el occidente y noroeste del país, pero de manera poco representada. En la década de 1940 se reportó en el Valle del Yaqui y Ures, Sonora, así como al norte de Nayarit. En Tecuala, Nayarit también se ha encontrado.",
+      "usos": "Alimentación: Atoles, tortillas, sopas, atoles y pozole. También sirve como harina para hacer \"coricos\"."
+    },
+    {
+      "raza": "Jala",
+      "grupo": "Grupos Ocho hileras o razas del occidente de México",
+      "caracteristicas": "Gran longitud. Ciclo de vida largo. Porte alto (4 a 5 m). Tamaño de mazorca grande (se considera la más grande del mundo), de 30 cm Grano dentado y suave.",
+      "distribucion": "Valle de Jala, Nayarit, así como en otros lugares del estado, y también en Jalisco y Sinaloa. Sólo en el Valle de Jala, sin embargo, la variedad expresa sus características únicas.",
+      "usos": "Alimentación: Elotes, gorditas, pozole y tortillas. También se usa para forraje. También son muy apreciadas las hojas. Se realiza un concurso anual para premiar las mazorcas más grandes, lo que podría favorecer el tamaño de las mismas."
+    },
+    {
+      "raza": "Onaveño",
+      "grupo": "Grupos Ocho hileras o razas del occidente de México",
+      "caracteristicas": "Cristalino. Color blanco y amarillo. Se da en regiones bajas y secas.",
+      "distribucion": "Se ha encontrado de 0 a 800 m s. n. m. en Sonora y Sinaloa. También se encuentra en Baja California Sur, Michoacán y Nayarit.",
+      "usos": "Se puede usar para tortilla y pinole, así como forraje de buena calidad."
+    },
+    {
+      "raza": "Tablilla de Ocho",
+      "grupo": "Grupos Ocho hileras o razas del occidente de México",
+      "caracteristicas": "Mazorca cónica, alargada y delgada en la parte terminal. Número de hileras reducido. Grano semidentado.",
+      "distribucion": "Valles del oeste de la Sierra Madre Occidental, entre los 800 y 1200 m s. n. m. Sobre todo en Nayarit, aunque también en Durango, Zacatecas y Jalisco. También se ha encontrado en Aguascalientes, Guanajuato y Chihuahua.",
+      "usos": "Alimentación: tortillas y elote de buen sabor; también para tesgüino y pinole."
+    },
+    {
+      "raza": "Tabloncillo",
+      "grupo": "Grupos Ocho hileras o razas del occidente de México",
+      "caracteristicas": "Mazorcas alargados. Grano dentado a semicristalino. Color blanco, amarillo, \"ahumado\", anaranjado. Gradiente en el tamaño de la planta. Plantas bajas y precoces, hasta altas y tardías.",
+      "distribucion": "Se distribuye al occidente y noroeste de México, pasando por Michoacán, Jalisco, Nayarit y Sinaloa, y también en zonas bajas de Chihuahua, Sonora y Baja California Sur.",
+      "usos": "Alimentación: tortilla, elote, pozole, y para piznate (Bebida fermentada)."
+    },
+    {
+      "raza": "Tabloncillo Perla",
+      "grupo": "Grupos Ocho hileras o razas del occidente de México",
+      "caracteristicas": "Mazorcas alargadas y elípticas. Grano cristalino. En ocasiones con número de hileras reducido. Adaptado a lugares secos y bajos.",
+      "distribucion": "Estados de Nayarit y Sinaloa principalmente. También se extiende a Colima, Jalisco y Michoacán, así como en Sonora y Baja California Sur.",
+      "usos": "Alimentación: Tortillas, pinole, botanas o frituras."
+    },
+    {
+      "raza": "Zamorano Amarillo",
+      "grupo": "Grupos Ocho hileras o razas del occidente de México",
+      "caracteristicas": "Mazorcas grandes, cónicas. Grano cristalino a semidentado. Color del endospermo amarillo.",
+      "distribucion": "Se encuentra en Michoacán, en el Valle de Zamora. También en los Altos de Jalisco.",
+      "usos": "Se utiliza para el forraje."
+    },
+    {
+      "raza": "Chapalote",
+      "grupo": "Grupo Chapalote",
+      "caracteristicas": "Raza antigua de México. Mazorcas en forma de puro. Grano cristalino y reventador. Color café, aunque se convierte en rosado o rojo cuando se cruza con otras variantes.",
+      "distribucion": "Zonas bajas del noroeste del país, en Sonora y Sinaloa. También se adapta en zonas altas, a 2200 m s. n. m.",
+      "usos": "Alimentación: Ponteduro (maíz tostado y esponjado con jarabe), pinole, atole, esquites, palomitas, coricos."
+    },
+    {
+      "raza": "Dulcillo del Noroeste",
+      "grupo": "Grupo Chapalote",
+      "caracteristicas": "Mazorcas en forma de puro. Grano de textura dulce y rugosa cuando maduran. Color amarillo y rojo. Granos de baja absorción de agua.",
+      "distribucion": "Noroeste de México, en estados de Sinaloa, Sonora, Durango y Chihuahua; así como en Nayarit. Se encuentra a altitudes entre los 70 a 1000 metros; aunque hay muestras de altitudes de 2000 metros.",
+      "usos": "Alimentación: Pinole, esquites y elotes. También para el rastrojo."
+    },
+    {
+      "raza": "Elotero de Sinaloa",
+      "grupo": "Grupo Chapalote",
+      "caracteristicas": "Mazorcas alargadas y semielípticas. Grano azul con textura de harinosa a semicristalina.",
+      "distribucion": "Se encuentra al occidente del país, en los estados de Sinaloa, Nayarit, Colima, Jalisco, Michoacán y Guerrero.",
+      "usos": "Alimentación: Elote asado o hervido, tortillas."
+    },
+    {
+      "raza": "Reventador",
+      "grupo": "Grupo Chapalote",
+      "caracteristicas": "Mazorcas cortas, delgadas y largas. Tienen forma de puro. Grano pequeño. Grano cristalino y reventador.",
+      "distribucion": "Se encuentra en el occidente y noroeste del país, adaptándose a alturas que van de los 80 a los 1500 m s. n. m. También se han encontrado en Guerrero y Michoacán, pero con un grano y mazorcas más grandes.",
+      "usos": "Alimentación: pinole, palomitas y ponteduro"
+    },
+    {
+      "raza": "Conejo",
+      "grupo": "Razas de maíces tropicales precoces o de maduración temprana",
+      "caracteristicas": "Maduración temprana. Prolífico. Mazorcas delgadas y semicilíndricas. Grano cristalino a semidentado. Colores azules, blancos y con una variación de color.",
+      "distribucion": "Se da en regiones costeras y en las laderas de lugares secos y calientes. En los estados de Guerrero, Michoacán y Oaxaca, en altitudes menores a los 1000 metros.",
+      "usos": "Elotes y grano."
+    },
+    {
+      "raza": "Nal-Tel",
+      "grupo": "Razas de maíces tropicales precoces o de maduración temprana",
+      "caracteristicas": "Granos cristalinos y semidentados. Color amarillo y blanco, con variaciones azules y rojos. Maduración precoz (62 días)",
+      "distribucion": "Sureste del país. Península de Yucatán, en Oaxaca y Chiapas.",
+      "usos": "Elotes, dulces, atole. Proteína de buena calidad para tortilla y pozol. Se puede usar para fibra y germen. También se cultiva para tener grano rápidamente, en la espera de que otros maíces alcance la madurez."
+    },
+    {
+      "raza": "Ratón",
+      "grupo": "Razas de maíces tropicales precoces o de maduración temprana",
+      "caracteristicas": "Maduración temprana. Mazorcas semicilíndricas. Grano dentado y semidentado. Color blanco, con variantes de amarillo y azul.",
+      "distribucion": "Regiones semidesérticas y clima subtropical, con áreas de riego y temporal. Se da en altitudes que van desde el nivel del mar hasta los 1800 metros. Se encuentra en Nuevo León, Tamaulipas, Chihuahua, Coahuila, Zacatecas, Durango y San Luis Potosí. Se le ha encontrado también en algunas zonas de Guerrero, Morelos y Veracruz.",
+      "usos": ""
+    },
+    {
+      "raza": "Zapalote Chico",
+      "grupo": "Razas de maíces tropicales precoces o de maduración temprana",
+      "caracteristicas": "Plantas bajas. Mazorcas cortas Número reducido de hileras. Granos semiharinosos. Índice bajo de gluma/grano.",
+      "distribucion": "Endémica de la planicie costera del Istmo de Tehuantepec. También se extiende en las zonas costeras del estado y Chiapas. Se da en altitudes de 600 m, aunque también se encuentra a 1550 y 1900 metros.",
+      "usos": "Base alimenticia de la población zapoteca de Oaxaca. Totopos del Istmo, elote, atole y tortilla."
+    },
+    {
+      "raza": "Celaya",
+      "grupo": "Grupo de maíces dentados tropicales",
+      "caracteristicas": "Considerada como uno de los mejores germoplsmas de América. Alto rendimiento, aptitud para combinarse y adaptación. Raza muy productiva. Mazorcas cilíndricas y grandes. Alto número de hileras. Grano dentado. Color predominantemente blanco.",
+      "distribucion": "Se da en altitudes que van de los 800 a los 1800 metros. Se encuentra en el Bajío y Jalisco.",
+      "usos": "Usos comunes y también apreciada en la industria de las harinas."
+    },
+    {
+      "raza": "Chiquito",
+      "grupo": "Grupo de maíces dentados tropicales",
+      "caracteristicas": "No bien definido. Cónico a semicilíndrico con la punta sin grano. Mazorcas de 15 a 17 cm con 12 a 14 hileras. Grano de textura cristalina a dentada. Colores diversos: blanco, amarillo, anaranjado y azul. Ciclo tardío.",
+      "distribucion": "Sierra Norte y Cañada de Oaxaca, a altitudes de 1700 a 2170 metros. También se ha encontrado en Tlahuitoltepec, en la Sierra Mixe.",
+      "usos": ""
+    },
+    {
+      "raza": "Choapaneco",
+      "grupo": "Grupo de maíces dentados tropicales",
+      "caracteristicas": "Mazorcas semicilíndricas. Granos dentados. Color amarillo, rojo o azul en la aleurona. Punta de la mazorca aguzada y sin granos.",
+      "distribucion": "Región Chinanteca-Zapoteca al noroeste del estado de Oaxaca, en las comunidades de San Juan Comaltepec y Santiago Choápam.",
+      "usos": ""
+    },
+    {
+      "raza": "Cubano amarillo (Cuban Flint)",
+      "grupo": "Grupo de maíces dentados tropicales",
+      "caracteristicas": "Mazorcas semcilíndricas. Grano cristalino. Color amarillo intenso o anaranjado.",
+      "distribucion": "Fue colectado en Chiapas en 1970.",
+      "usos": ""
+    },
+    {
+      "raza": "Nal-Tel de Altura",
+      "grupo": "Grupo de maíces dentados tropicales",
+      "caracteristicas": "Mazorcas semicónicas. Grano cristalino a semidentado.",
+      "distribucion": "Áreas de montaña de Chiapas y Oaxaca.",
+      "usos": ""
+    },
+    {
+      "raza": "Pepitilla",
+      "grupo": "Grupo de maíces dentados tropicales",
+      "caracteristicas": "Mazorca cónica. Olote delgado. Numerosas hileras de granos. Granos alargados y puntiagudos (como pepitas de calabaza). Amplia variación morfológica en el grosor de la mazorca, número de hileras, tamaño y color de grano.",
+      "distribucion": "Sur de Morelos, norte de Guerrero y suroeste de Puebla. Se encuentra en suelos marginales, delgados y en laderas.",
+      "usos": "Alto contenido proteico y de aceite. Se usa para tortillas (la de mejor calidad), atole, elote y tamales."
+    },
+    {
+      "raza": "Tepecintle",
+      "grupo": "Grupo de maíces dentados tropicales",
+      "caracteristicas": "Mazorca cilíndrica. Grano dentado. Puntas de olotes descubiertas y sin grano. Gran variedad de colores: blanco, amarillo y anaranjado.",
+      "distribucion": "Laderas de Chiapas y Oaxaca.",
+      "usos": "Se usa para elaborar pozol en el sureste."
+    },
+    {
+      "raza": "Tuxpeño",
+      "grupo": "Grupo de maíces dentados tropicales",
+      "caracteristicas": "Mazorcas grandes, cilíndricas. Grano dentado. Color blanco y diversos colores. Número de hileras alto. Raza muy productiva.",
+      "distribucion": "Áreas tropicales bajas de bajo temporal y subtropicales de bajo riego. Se ha encontrado en el Golfo de México.",
+      "usos": "Alimentación: tortillas, elote, pozol, tamales, etc."
+    },
+    {
+      "raza": "Tuxpeño Norteño",
+      "grupo": "Grupo de maíces dentados tropicales",
+      "caracteristicas": "Similar al Tuxpeño No es tan tardío como el Tuxpeño Su mazorca tiene menor cobertura",
+      "distribucion": "Se distribuye predominantemente en el norte-centro de México, en los estados de Durango, Chihuahua, San Luis Potosí, Coahuila, Nuevo León y Tamaulipas.",
+      "usos": "Buen rendimiento para realizar tortillas."
+    },
+    {
+      "raza": "Vandeño",
+      "grupo": "Grupo de maíces dentados tropicales",
+      "caracteristicas": "Mazorcas cilíndricas, como el Tuxpeño Olote grueso y un número alto de hileras Grano dentado, blando a semiduro Color blanco en el grano, pero también hay casos de azul, amarillo y rojo",
+      "distribucion": "Costas y la vertiente del Pacífico. Se ha encontrado desde Sonora hasta Chiapas.",
+      "usos": "Produce una masa blanca apta para harinas industriales."
+    },
+    {
+      "raza": "Zapalote Grande",
+      "grupo": "Grupo de maíces dentados tropicales",
+      "caracteristicas": "Su ciclo de vida es de precoz a intermedio. Planta poco alta. Mazorcas cortas y un poco cilíndricas. Grano detando. Color blanco, pero también amarillo y azul.",
+      "distribucion": "Se encuentra en áreas cálidas semi-húmedas en altitudes de 0 a 1200 metros. Sobre todo se encuentra en el istmo de Tehuantepec, Oaxaca y en Chiapas. También llega a regiones semi-cálidas de Veracruz y Guerrero.",
+      "usos": "Alimentación: tortillas, elotes y atole, también para pozol y totopos en el istmo de Tehuantepec."
+    },
+    {
+      "raza": "Dzit-Bacal",
+      "grupo": "Grupo de maíces de maduración tardía",
+      "caracteristicas": "Mazorcas delgadas. Bajo número de hileras. Olote flexible. Granos relativamente pequeños, dentados a semicristalinos. Color amarillo y blanco.",
+      "distribucion": "Península de Yucatán, en suelos pedregosos, con un sistema roza-tumba y quema.",
+      "usos": "Debido a su alta cantidad de germen, se suele usar para crear aceites. También se hacen tortillas suaves."
+    },
+    {
+      "raza": "Comiteco",
+      "grupo": "Grupo de maíces de maduración tardía",
+      "caracteristicas": "Raza productiva. Ciclo de maduración tardío. Planta alta (4 a 5 metros). Mazorca larga. Grano semicristalino a dentado. Color blanco, amarillo, azul y rojo.",
+      "distribucion": "Se encuentra en Comitán de Domínguez, sobre todo en la meseta y la Ciénega, así como en otras zonas de alturas intermedias en Chiapas. También se ha encontrado en la sierra sur de Oaxaca.",
+      "usos": "Alimento: elote, tortilla, pozol y atole. También se usa para el forraje."
+    },
+    {
+      "raza": "Coscomatepec",
+      "grupo": "Grupo de maíces de maduración tardía",
+      "caracteristicas": "Maduración tardía. Planta robusta y alta. Mazorca grande y semicilíndrica. Granos dentados. Color blanco, amarillo, rojo y azul. Buen rendimiento.",
+      "distribucion": "Zona serrana de barlovento en el centro de Veracruz, también en la Sierra Norte de Puebla.",
+      "usos": "Alimento: tortilla, elote, tamales y atole."
+    },
+    {
+      "raza": "Mixeño",
+      "grupo": "Grupo de maíces de maduración tardía",
+      "caracteristicas": "Mazorca semicilíndrica. Textura de los granos cristalina. Ligeramente dentado. Color de la aleurona amarillo y a veces azul oscuro.",
+      "distribucion": "Variantes de la Sierra Mixe de Oaxaca, particularmente en las laderas de Totontepec y el cerro de Zempoaltépetl. También se ha encontrado en la Sierra Mixteca de Oaxaca.",
+      "usos": ""
+    },
+    {
+      "raza": "Motozinteco",
+      "grupo": "Grupo de maíces de maduración tardía",
+      "caracteristicas": "Maduración tardía. Grano dentado a semicristalino. Color blanco y con tonos rosados y anaranjados. Relación con Comiteco, Tehua y Otolón.",
+      "distribucion": "Sur de Chiapas, en Motozintla, cerca de Guatemala. Se en elevaciones de 950 a 1800 metros.",
+      "usos": ""
+    },
+    {
+      "raza": "Negro Chimaltenango",
+      "grupo": "Grupo de maíces de maduración tardía",
+      "caracteristicas": "Grano grande. Color negro.",
+      "distribucion": "Altos de Chiapas. Fue descrita también en la zona central de Guatemala.",
+      "usos": ""
+    },
+    {
+      "raza": "Olotillo",
+      "grupo": "Grupo de maíces de maduración tardía",
+      "caracteristicas": "Mazorcas alargadas. Olote delgado y flexible. Grano de dentado a semiharinoso. Muchas variantes de color.",
+      "distribucion": "Se encuentra sobre todo en Grijalva, Chiapas. También se encuentra en la costera y laderas de la vertiente del Pacífico en Oaxaca y Guerrero. Se extiende al Golfo de México, a Veracruz, Puebla, Hidalgo y San Luis Potosí.",
+      "usos": "Alimentación: Particularmente tortillas."
+    },
+    {
+      "raza": "Olotón",
+      "grupo": "Grupo de maíces de maduración tardía",
+      "caracteristicas": "Mazorcas con base abultada. Variación de color amplia. Tamaño de grano variable. Números e hileras diverso. Textura del grano cristalina.",
+      "distribucion": "Zonas altas del sureste, arriba de los 1900 metros. Se encuentra sobre todo en los Altos y el Soconusco, Chiapas; y también en Oaxaca (Sierras Norte y Sur). Llega hasta a Guatemala.",
+      "usos": "Alimentación: tortilla, atole, tamales, elote, pozol. También se emplea como forraje y combustible."
+    },
+    {
+      "raza": "Quicheño",
+      "grupo": "Grupo de maíces de maduración tardía",
+      "caracteristicas": "Raza poco representada. Similar a Olotón. Variación amplia en el tamaño del grano y la forma de la mazorca.",
+      "distribucion": "Chiapas, tanto en San Cristóbal de las Casas como en el Cerro Malé.",
+      "usos": ""
+    },
+    {
+      "raza": "Serrano",
+      "grupo": "Grupo de maíces de maduración tardía",
+      "caracteristicas": "Mazorca pequeña. Semicilíndrica. Grano redondo y cristalino. Características morfológicas similares al Olotón.",
+      "distribucion": "Se ha registrado en el centro de Guatemala, en su zona serrana. En México se lo ha detectado en Oaxaca, en la sierra Mixteca y sierra Norte.",
+      "usos": ""
+    },
+    {
+      "raza": "Serrano Mixe",
+      "grupo": "Grupo de maíces de maduración tardía",
+      "caracteristicas": "Mazorca alargada y delgada. Pocas hileras. Grano redondo y cristalino. Coloraciones variadas. Similar al Olotón.",
+      "distribucion": "Oaxaca, en la Sierra Mixe, particularmente en las laderas y en donde hay temperaturas bajas.",
+      "usos": "Es el sustento de las comunidades ayuujk (mixe)."
+    },
+    {
+      "raza": "Tehua",
+      "grupo": "Grupo de maíces de maduración tardía",
+      "caracteristicas": "Raza casi extinta. Maduración tardía. Sensible al fotoperiodo. Las plantas más altas (6 metros) y mayor diámetro en el tallo y olote. La mazorca es abultada en su base. Grano grande, semicristalino y dentado. Coloración blanca, amarilla y morada.",
+      "distribucion": "Se encuentra sólo en el estado de Chiapas.",
+      "usos": ""
+    }
+  ],
+  "meta": {
+    "title": "Razas de maíz nativo de México - Free Download",
+    "description": "Razas de maíz nativas de México agrupadas por complejo racial, con sus características (mazorca, grano, color), distribución geográfica y usos tradicionales. Contains 64 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Razas de maíz nativo de México | ListBase",
+    "seo_description": "Download Razas de maíz nativo de México — 64 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 64 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Razas_de_maíz_en_México"
+    ]
+  }
+}

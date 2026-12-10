@@ -1,12 +1,12 @@
 {
   "lang": "es",
-  "generated": "2026-12-09T02:19:26.460Z",
-  "total_datasets": 636,
-  "total_records": 439411,
+  "generated": "2026-12-10T02:10:11.269Z",
+  "total_datasets": 637,
+  "total_records": 439475,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -280,6 +280,32 @@
         "xlsx": {
           "name": "es-ganaderias-bravas-peru_ES.xlsx",
           "size": 9956
+        }
+      }
+    },
+    {
+      "id": "es-razas-de-maiz-nativo-de-mexico",
+      "name": "Razas de maíz nativo de México",
+      "category": "agriculture",
+      "record_count": 64,
+      "columns": [
+        "raza",
+        "grupo",
+        "caracteristicas",
+        "distribucion",
+        "usos"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Razas_de_maíz_en_México",
+      "updated": "2026-12",
+      "size": 35531,
+      "files": {
+        "csv": {
+          "name": "es-razas-de-maiz-nativo-de-mexico_ES.csv",
+          "size": 26990
+        },
+        "xlsx": {
+          "name": "es-razas-de-maiz-nativo-de-mexico_ES.xlsx",
+          "size": 16256
         }
       }
     },
