@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-10T02:10:11.269Z",
-  "total_datasets": 637,
-  "total_records": 439475,
+  "generated": "2026-12-10T02:10:20.855Z",
+  "total_datasets": 638,
+  "total_records": 439496,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -17662,6 +17662,32 @@
         "xlsx": {
           "name": "es-aves-de-espana_ES.xlsx",
           "size": 35149
+        }
+      }
+    },
+    {
+      "id": "es-erupciones-historicas-de-canarias",
+      "name": "Erupciones volcánicas históricas en Canarias",
+      "category": "science",
+      "record_count": 21,
+      "columns": [
+        "anio",
+        "erupcion_volcan",
+        "isla",
+        "fecha_inicio_cese",
+        "duracion_dias"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Volcanes_en_España",
+      "updated": "2026-12",
+      "size": 5840,
+      "files": {
+        "csv": {
+          "name": "es-erupciones-historicas-de-canarias_ES.csv",
+          "size": 1519
+        },
+        "xlsx": {
+          "name": "es-erupciones-historicas-de-canarias_ES.xlsx",
+          "size": 7878
         }
       }
     },

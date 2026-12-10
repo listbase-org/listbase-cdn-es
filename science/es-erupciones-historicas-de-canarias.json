@@ -1,0 +1,198 @@
+{
+  "id": "es-erupciones-historicas-de-canarias",
+  "name": "Erupciones volcánicas históricas en Canarias",
+  "title": "Erupciones volcánicas históricas en Canarias",
+  "description": "Erupciones volcánicas subaéreas documentadas en las Islas Canarias desde el siglo XV hasta el volcán de Tajogaite (2021): año, volcán, isla, fechas de inicio y cese y duración en días.",
+  "category": "science",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Volcanes_en_España",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Volcanes_en_España",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "anio",
+      "label": "Anio",
+      "type": "string"
+    },
+    {
+      "key": "erupcion_volcan",
+      "label": "Erupcion Volcan",
+      "type": "string"
+    },
+    {
+      "key": "isla",
+      "label": "Isla",
+      "type": "string"
+    },
+    {
+      "key": "fecha_inicio_cese",
+      "label": "Fecha Inicio Cese",
+      "type": "string"
+    },
+    {
+      "key": "duracion_dias",
+      "label": "Duracion Dias",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "anio": "1430/1440",
+      "erupcion_volcan": "Tacande o Montaña Quemada",
+      "isla": "La Palma",
+      "fecha_inicio_cese": "",
+      "duracion_dias": ""
+    },
+    {
+      "anio": "1492",
+      "erupcion_volcan": "Erupción de Colón",
+      "isla": "Tenerife",
+      "fecha_inicio_cese": "",
+      "duracion_dias": ""
+    },
+    {
+      "anio": "1500",
+      "erupcion_volcan": "Erupción de Lomo Negro",
+      "isla": "El Hierro",
+      "fecha_inicio_cese": "",
+      "duracion_dias": ""
+    },
+    {
+      "anio": "1585",
+      "erupcion_volcan": "Tehuya",
+      "isla": "La Palma",
+      "fecha_inicio_cese": "19 mayo / 10 agosto",
+      "duracion_dias": 84
+    },
+    {
+      "anio": "1646",
+      "erupcion_volcan": "V. Martín o de Tigalate",
+      "isla": "La Palma",
+      "fecha_inicio_cese": "2 oct / 21 dic",
+      "duracion_dias": 82
+    },
+    {
+      "anio": "1667/1678",
+      "erupcion_volcan": "V. de San Antonio",
+      "isla": "La Palma",
+      "fecha_inicio_cese": "17 nov / 21 ene",
+      "duracion_dias": 66
+    },
+    {
+      "anio": "1704/1705",
+      "erupcion_volcan": "V. de Sietefuentes",
+      "isla": "Tenerife",
+      "fecha_inicio_cese": "31 dic / 4 o 5 ene",
+      "duracion_dias": 5
+    },
+    {
+      "anio": "1704/1705",
+      "erupcion_volcan": "V. de Fasnia",
+      "isla": "Tenerife",
+      "fecha_inicio_cese": "5 ene / 16 ene",
+      "duracion_dias": 12
+    },
+    {
+      "anio": "1704/1705",
+      "erupcion_volcan": "V. de Arafo",
+      "isla": "Tenerife",
+      "fecha_inicio_cese": "2 feb / 27 mar",
+      "duracion_dias": 54
+    },
+    {
+      "anio": "1706",
+      "erupcion_volcan": "E. de Garachico / V. de Arenas Negras",
+      "isla": "Tenerife",
+      "fecha_inicio_cese": "5 de mayo / 13 de junio",
+      "duracion_dias": 40
+    },
+    {
+      "anio": "1712",
+      "erupcion_volcan": "E. del Charco",
+      "isla": "La Palma",
+      "fecha_inicio_cese": "9 oct / 3 dic",
+      "duracion_dias": 56
+    },
+    {
+      "anio": "1730/1736",
+      "erupcion_volcan": "E. de Timanfaya",
+      "isla": "Lanzarote",
+      "fecha_inicio_cese": "1 sep 1730/16 abr 1736",
+      "duracion_dias": 2055
+    },
+    {
+      "anio": "1798",
+      "erupcion_volcan": "E. Narices del Teide / V. de Chahorra",
+      "isla": "Tenerife",
+      "fecha_inicio_cese": "9 jun / 14-15 sep",
+      "duracion_dias": 99
+    },
+    {
+      "anio": "1824",
+      "erupcion_volcan": "V. de Tao o del Clérigo / Duarte",
+      "isla": "Lanzarote",
+      "fecha_inicio_cese": "31 jul / 31 jul",
+      "duracion_dias": 86
+    },
+    {
+      "anio": "1824",
+      "erupcion_volcan": "V. Nuevo del Fuego o del Chinero",
+      "isla": "Lanzarote",
+      "fecha_inicio_cese": "29 sep / 5 oct",
+      "duracion_dias": ""
+    },
+    {
+      "anio": "1824",
+      "erupcion_volcan": "V. Nuevo o de Tinguatón",
+      "isla": "Lanzarote",
+      "fecha_inicio_cese": "10 oct / 24 oct",
+      "duracion_dias": ""
+    },
+    {
+      "anio": "1909",
+      "erupcion_volcan": "V. del Chinyero",
+      "isla": "Tenerife",
+      "fecha_inicio_cese": "18 nov / 27 nov",
+      "duracion_dias": 10
+    },
+    {
+      "anio": "1949",
+      "erupcion_volcan": "E. de San Juan V. de Nambroque / Duraznero / Hoyo Negro / Llano del Banco",
+      "isla": "La Palma",
+      "fecha_inicio_cese": "24 jun / 30 jul",
+      "duracion_dias": 47
+    },
+    {
+      "anio": "1971",
+      "erupcion_volcan": "V. del Teneguía",
+      "isla": "La Palma",
+      "fecha_inicio_cese": "26 oct / 18 nov",
+      "duracion_dias": 24
+    },
+    {
+      "anio": "2011",
+      "erupcion_volcan": "Erupción de El Hierro de 2011 /V. Tagoro",
+      "isla": "El Hierro",
+      "fecha_inicio_cese": "10 oct / 5 de marzo de 2012",
+      "duracion_dias": 148
+    },
+    {
+      "anio": "2021",
+      "erupcion_volcan": "Volcán de Tajogaite",
+      "isla": "La Palma",
+      "fecha_inicio_cese": "19 sep / 13 dic",
+      "duracion_dias": 85
+    }
+  ],
+  "meta": {
+    "title": "Erupciones volcánicas históricas en Canarias - Free Download",
+    "description": "Erupciones volcánicas subaéreas documentadas en las Islas Canarias desde el siglo XV hasta el volcán de Tajogaite (2021): año, volcán, isla, fechas de inicio y cese y duración en días. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Erupciones volcánicas históricas en Canarias | ListBase",
+    "seo_description": "Download Erupciones volcánicas históricas en Canarias — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Volcanes_en_España"
+    ]
+  }
+}
