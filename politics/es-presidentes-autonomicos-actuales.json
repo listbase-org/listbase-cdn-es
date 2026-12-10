@@ -1,0 +1,208 @@
+{
+  "id": "es-presidentes-autonomicos-actuales",
+  "name": "Presidentes actuales de las comunidades y ciudades autónomas de España",
+  "title": "Presidentes actuales de las comunidades y ciudades autónomas de España",
+  "description": "Presidentes y presidentas en ejercicio de las 17 comunidades autónomas y las 2 ciudades autónomas de España: gobierno, cargo, partido y años de investidura.",
+  "category": "politics",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Presidencias_autonómicas_españolas",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Presidencias_autonómicas_españolas",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "comunidad_o_ciudad_autonoma",
+      "label": "Comunidad O Ciudad Autonoma",
+      "type": "string"
+    },
+    {
+      "key": "gobierno",
+      "label": "Gobierno",
+      "type": "string"
+    },
+    {
+      "key": "presidente",
+      "label": "Presidente",
+      "type": "string"
+    },
+    {
+      "key": "cargo",
+      "label": "Cargo",
+      "type": "string"
+    },
+    {
+      "key": "partido",
+      "label": "Partido",
+      "type": "string"
+    },
+    {
+      "key": "anios_de_investidura",
+      "label": "Anios De Investidura",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "comunidad_o_ciudad_autonoma": "Andalucía",
+      "gobierno": "Junta de Andalucía",
+      "presidente": "Juanma Moreno",
+      "cargo": "Presidente de la Junta de Andalucía",
+      "partido": "PP",
+      "anios_de_investidura": "2018, 2022, 2026"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Aragón",
+      "gobierno": "Gobierno de Aragón",
+      "presidente": "Jorge Azcón",
+      "cargo": "Presidente del Gobierno de Aragón",
+      "partido": "PP",
+      "anios_de_investidura": "2023, 2026"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Principado de Asturias",
+      "gobierno": "Gobierno del Principado de Asturias",
+      "presidente": "Adrián Barbón",
+      "cargo": "Presidente del Principado de Asturias",
+      "partido": "PSOE",
+      "anios_de_investidura": "2019, 2023"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Islas Baleares",
+      "gobierno": "Gobierno de las Islas Baleares",
+      "presidente": "Marga Prohens",
+      "cargo": "Presidenta del Gobierno de las Islas Baleares",
+      "partido": "PP",
+      "anios_de_investidura": "2023"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Canarias",
+      "gobierno": "Gobierno de Canarias",
+      "presidente": "Fernando Clavijo",
+      "cargo": "Presidente del Gobierno de Canarias",
+      "partido": "CCa",
+      "anios_de_investidura": "2015, 2023"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Cantabria",
+      "gobierno": "Gobierno de Cantabria",
+      "presidente": "María José Sáenz de Buruaga",
+      "cargo": "Presidenta de Cantabria",
+      "partido": "PP",
+      "anios_de_investidura": "2023"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Castilla-La Mancha",
+      "gobierno": "Gobierno de la Junta de Castilla-La Mancha",
+      "presidente": "Emiliano García-Page",
+      "cargo": "Presidente de Castilla-La Mancha",
+      "partido": "PSOE",
+      "anios_de_investidura": "2015, 2019, 2023"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Castilla y León",
+      "gobierno": "Junta de Castilla y León",
+      "presidente": "Alfonso Fernández Mañueco",
+      "cargo": "Presidente de la Junta de Castilla y León",
+      "partido": "PP",
+      "anios_de_investidura": "2019, 2022, 2026"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Cataluña",
+      "gobierno": "Gobierno de Cataluña",
+      "presidente": "Salvador Illa",
+      "cargo": "Presidente de la Generalidad de Cataluña",
+      "partido": "PSC",
+      "anios_de_investidura": "2024"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Ceuta",
+      "gobierno": "Consejo de Gobierno de Ceuta",
+      "presidente": "Juan Jesús Vivas",
+      "cargo": "Presidente de Ceuta",
+      "partido": "PP",
+      "anios_de_investidura": "1999, 2003, 2007, 2011, 2015, 2019, 2023"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Extremadura",
+      "gobierno": "Junta de Extremadura",
+      "presidente": "María Guardiola",
+      "cargo": "Presidenta de la Junta de Extremadura",
+      "partido": "PP",
+      "anios_de_investidura": "2023, 2026"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Galicia",
+      "gobierno": "Junta de Galicia",
+      "presidente": "Alfonso Rueda",
+      "cargo": "Presidente de la Junta de Galicia",
+      "partido": "PP",
+      "anios_de_investidura": "2020, 2024"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "La Rioja",
+      "gobierno": "Gobierno de La Rioja",
+      "presidente": "Gonzalo Capellán",
+      "cargo": "Presidente de La Rioja",
+      "partido": "PP",
+      "anios_de_investidura": "2023"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Comunidad de Madrid",
+      "gobierno": "Gobierno de la Comunidad de Madrid",
+      "presidente": "Isabel Díaz Ayuso",
+      "cargo": "Presidenta de la Comunidad de Madrid",
+      "partido": "PP",
+      "anios_de_investidura": "2019, 2021, 2023"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Melilla",
+      "gobierno": "Consejo de Gobierno de Melilla",
+      "presidente": "Juan José Imbroda",
+      "cargo": "Presidente de Melilla",
+      "partido": "PP",
+      "anios_de_investidura": "1999, 2003, 2007, 2011, 2015, 2023"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Región de Murcia",
+      "gobierno": "Gobierno de la Región de Murcia",
+      "presidente": "Fernando López Miras",
+      "cargo": "Presidente de la Región de Murcia",
+      "partido": "PP",
+      "anios_de_investidura": "2019, 2023"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Comunidad Foral de Navarra",
+      "gobierno": "Gobierno de Navarra",
+      "presidente": "María Chivite",
+      "cargo": "Presidenta del Gobierno de Navarra",
+      "partido": "PSOE",
+      "anios_de_investidura": "2019, 2023"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "Comunidad Valenciana",
+      "gobierno": "Consejo de la Generalidad Valenciana",
+      "presidente": "Juanfran Pérez Llorca",
+      "cargo": "Presidente de la Generalidad Valenciana",
+      "partido": "PP",
+      "anios_de_investidura": "2025"
+    },
+    {
+      "comunidad_o_ciudad_autonoma": "País Vasco",
+      "gobierno": "Gobierno Vasco",
+      "presidente": "Imanol Pradales",
+      "cargo": "Lendakari del Gobierno Vasco",
+      "partido": "EAJ-PNV",
+      "anios_de_investidura": "2024"
+    }
+  ],
+  "meta": {
+    "title": "Presidentes actuales de las comunidades y ciudades autónomas de España - Free Download",
+    "description": "Presidentes y presidentas en ejercicio de las 17 comunidades autónomas y las 2 ciudades autónomas de España: gobierno, cargo, partido y años de investidura. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Presidentes actuales de las comunidades y ciudades autónomas de España | ListBase",
+    "seo_description": "Download Presidentes actuales de las comunidades y ciudades autónomas de España — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Presidencias_autonómicas_españolas"
+    ]
+  }
+}

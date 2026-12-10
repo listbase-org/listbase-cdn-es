@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-10T02:10:20.855Z",
-  "total_datasets": 638,
-  "total_records": 439496,
+  "generated": "2026-12-10T02:10:30.136Z",
+  "total_datasets": 639,
+  "total_records": 439515,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -5099,6 +5099,33 @@
         "xlsx": {
           "name": "es-partido-mas-votado-por-circunscripcion-1977-2023_ES.xlsx",
           "size": 15185
+        }
+      }
+    },
+    {
+      "id": "es-presidentes-autonomicos-actuales",
+      "name": "Presidentes actuales de las comunidades y ciudades autónomas de España",
+      "category": "politics",
+      "record_count": 19,
+      "columns": [
+        "comunidad_o_ciudad_autonoma",
+        "gobierno",
+        "presidente",
+        "cargo",
+        "partido",
+        "anios_de_investidura"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Presidencias_autonómicas_españolas",
+      "updated": "2026-12",
+      "size": 7396,
+      "files": {
+        "csv": {
+          "name": "es-presidentes-autonomicos-actuales_ES.csv",
+          "size": 2406
+        },
+        "xlsx": {
+          "name": "es-presidentes-autonomicos-actuales_ES.xlsx",
+          "size": 8048
         }
       }
     },
