@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-11T02:18:18.041Z",
-  "total_datasets": 641,
-  "total_records": 439656,
+  "generated": "2026-12-11T02:18:27.426Z",
+  "total_datasets": 642,
+  "total_records": 439683,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -19100,6 +19100,33 @@
         "xlsx": {
           "name": "es-dias-trimestres-eras_ES.xlsx",
           "size": 7556
+        }
+      }
+    },
+    {
+      "id": "es-horario-de-verano-mexico-por-anio",
+      "name": "Fechas del horario de verano en México por año (1996–2022)",
+      "category": "time",
+      "record_count": 27,
+      "columns": [
+        "anio",
+        "inicio_frontera_norte",
+        "inicio_resto_del_pais",
+        "fin_frontera_norte",
+        "fin_resto_del_pais",
+        "notas"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Husos_horarios_de_México",
+      "updated": "2026-12",
+      "size": 8927,
+      "files": {
+        "csv": {
+          "name": "es-horario-de-verano-mexico-por-anio_ES.csv",
+          "size": 2615
+        },
+        "xlsx": {
+          "name": "es-horario-de-verano-mexico-por-anio_ES.xlsx",
+          "size": 7838
         }
       }
     },

@@ -1,0 +1,272 @@
+{
+  "id": "es-horario-de-verano-mexico-por-anio",
+  "name": "Fechas del horario de verano en México por año (1996–2022)",
+  "title": "Fechas del horario de verano en México por año (1996–2022)",
+  "description": "Fechas de inicio y fin del horario de verano en México por año, en la frontera norte y en el resto del país, hasta su abolición en 2022.",
+  "category": "time",
+  "source": "https://es.wikipedia.org/wiki/Husos_horarios_de_México",
+  "source_url": "https://es.wikipedia.org/wiki/Husos_horarios_de_México",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "anio",
+      "label": "Anio",
+      "type": "number"
+    },
+    {
+      "key": "inicio_frontera_norte",
+      "label": "Inicio Frontera Norte",
+      "type": "string"
+    },
+    {
+      "key": "inicio_resto_del_pais",
+      "label": "Inicio Resto Del Pais",
+      "type": "string"
+    },
+    {
+      "key": "fin_frontera_norte",
+      "label": "Fin Frontera Norte",
+      "type": "string"
+    },
+    {
+      "key": "fin_resto_del_pais",
+      "label": "Fin Resto Del Pais",
+      "type": "string"
+    },
+    {
+      "key": "notas",
+      "label": "Notas",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "anio": 2022,
+      "inicio_frontera_norte": "dom, 13 de marzo",
+      "inicio_resto_del_pais": "dom, 3 de abril",
+      "fin_frontera_norte": "dom, 6 de nov",
+      "fin_resto_del_pais": "dom, 30 de oct",
+      "notas": "CHI pasa de MDT a CST."
+    },
+    {
+      "anio": 2021,
+      "inicio_frontera_norte": "dom, 14 de marzo",
+      "inicio_resto_del_pais": "dom, 4 de abril",
+      "fin_frontera_norte": "dom, 7 de nov",
+      "fin_resto_del_pais": "dom, 31 de oct",
+      "notas": ""
+    },
+    {
+      "anio": 2020,
+      "inicio_frontera_norte": "dom, 8 de marzo",
+      "inicio_resto_del_pais": "dom, 5 de abril",
+      "fin_frontera_norte": "dom, 1 de nov",
+      "fin_resto_del_pais": "dom, 25 de oct",
+      "notas": ""
+    },
+    {
+      "anio": 2019,
+      "inicio_frontera_norte": "dom, 10 de marzo",
+      "inicio_resto_del_pais": "dom, 7 de abril",
+      "fin_frontera_norte": "dom, 3 de nov",
+      "fin_resto_del_pais": "dom, 27 de oct",
+      "notas": ""
+    },
+    {
+      "anio": 2018,
+      "inicio_frontera_norte": "dom, 11 de marzo",
+      "inicio_resto_del_pais": "dom, 1 de abril",
+      "fin_frontera_norte": "dom, 4 de nov",
+      "fin_resto_del_pais": "dom, 28 de oct",
+      "notas": ""
+    },
+    {
+      "anio": 2017,
+      "inicio_frontera_norte": "dom, 12 de marzo",
+      "inicio_resto_del_pais": "dom, 2 de abril",
+      "fin_frontera_norte": "dom, 5 de nov",
+      "fin_resto_del_pais": "dom, 29 de oct",
+      "notas": ""
+    },
+    {
+      "anio": 2016,
+      "inicio_frontera_norte": "dom, 13 de marzo",
+      "inicio_resto_del_pais": "dom, 3 de abril",
+      "fin_frontera_norte": "dom, 6 de nov",
+      "fin_resto_del_pais": "dom, 30 de oct",
+      "notas": ""
+    },
+    {
+      "anio": 2015,
+      "inicio_frontera_norte": "dom, 8 de marzo",
+      "inicio_resto_del_pais": "dom, 5 de abril",
+      "fin_frontera_norte": "dom, 1 de nov",
+      "fin_resto_del_pais": "dom, 25 de oct",
+      "notas": "ROO pasa de CST a EST, también elimina DST."
+    },
+    {
+      "anio": 2014,
+      "inicio_frontera_norte": "dom, 9 de marzo",
+      "inicio_resto_del_pais": "dom, 6 de abril",
+      "fin_frontera_norte": "dom, 2 de nov",
+      "fin_resto_del_pais": "dom, 26 de oct",
+      "notas": ""
+    },
+    {
+      "anio": 2013,
+      "inicio_frontera_norte": "dom, 10 de marzo",
+      "inicio_resto_del_pais": "dom, 7 de abril",
+      "fin_frontera_norte": "dom, 3 de nov",
+      "fin_resto_del_pais": "dom, 27 de oct",
+      "notas": ""
+    },
+    {
+      "anio": 2012,
+      "inicio_frontera_norte": "dom, 11 de marzo",
+      "inicio_resto_del_pais": "dom, 1 de abril",
+      "fin_frontera_norte": "dom, 4 de nov",
+      "fin_resto_del_pais": "dom, 28 de oct",
+      "notas": ""
+    },
+    {
+      "anio": 2011,
+      "inicio_frontera_norte": "dom, 13 de marzo",
+      "inicio_resto_del_pais": "dom, 3 de abril",
+      "fin_frontera_norte": "dom, 6 de nov",
+      "fin_resto_del_pais": "dom, 30 de oct",
+      "notas": ""
+    },
+    {
+      "anio": 2010,
+      "inicio_frontera_norte": "dom, 14 de marzo",
+      "inicio_resto_del_pais": "dom, 4 de abril",
+      "fin_frontera_norte": "dom, 7 de nov",
+      "fin_resto_del_pais": "dom, 31 de oct",
+      "notas": "DST es alargado 4 semanas en la frontera norte."
+    },
+    {
+      "anio": 2009,
+      "inicio_frontera_norte": "dom, 5 de abril",
+      "inicio_resto_del_pais": "dom, 5 de abril",
+      "fin_frontera_norte": "dom, 25 de octubre",
+      "fin_resto_del_pais": "dom, 25 de octubre",
+      "notas": ""
+    },
+    {
+      "anio": 2008,
+      "inicio_frontera_norte": "dom, 6 de abril",
+      "inicio_resto_del_pais": "dom, 6 de abril",
+      "fin_frontera_norte": "dom, 26 de octubre",
+      "fin_resto_del_pais": "dom, 26 de octubre",
+      "notas": ""
+    },
+    {
+      "anio": 2007,
+      "inicio_frontera_norte": "dom, 1 de abril",
+      "inicio_resto_del_pais": "dom, 1 de abril",
+      "fin_frontera_norte": "dom, 28 de octubre",
+      "fin_resto_del_pais": "dom, 28 de octubre",
+      "notas": ""
+    },
+    {
+      "anio": 2006,
+      "inicio_frontera_norte": "dom, 2 de abril",
+      "inicio_resto_del_pais": "dom, 2 de abril",
+      "fin_frontera_norte": "dom, 29 de octubre",
+      "fin_resto_del_pais": "dom, 29 de octubre",
+      "notas": ""
+    },
+    {
+      "anio": 2005,
+      "inicio_frontera_norte": "dom, 3 de abril",
+      "inicio_resto_del_pais": "dom, 3 de abril",
+      "fin_frontera_norte": "dom, 30 de octubre",
+      "fin_resto_del_pais": "dom, 30 de octubre",
+      "notas": ""
+    },
+    {
+      "anio": 2004,
+      "inicio_frontera_norte": "dom, 4 de abril",
+      "inicio_resto_del_pais": "dom, 4 de abril",
+      "fin_frontera_norte": "dom, 31 de octubre",
+      "fin_resto_del_pais": "dom, 31 de octubre",
+      "notas": ""
+    },
+    {
+      "anio": 2003,
+      "inicio_frontera_norte": "dom, 6 de abril",
+      "inicio_resto_del_pais": "dom, 6 de abril",
+      "fin_frontera_norte": "dom, 26 de octubre",
+      "fin_resto_del_pais": "dom, 26 de octubre",
+      "notas": ""
+    },
+    {
+      "anio": 2002,
+      "inicio_frontera_norte": "dom, 7 de abril",
+      "inicio_resto_del_pais": "dom, 7 de abril",
+      "fin_frontera_norte": "dom, 27 de octubre",
+      "fin_resto_del_pais": "dom, 27 de octubre",
+      "notas": ""
+    },
+    {
+      "anio": 2001,
+      "inicio_frontera_norte": "dom, 1 de abril*",
+      "inicio_resto_del_pais": "dom, 6 de mayo",
+      "fin_frontera_norte": "dom, 28 de oct*",
+      "fin_resto_del_pais": "dom, 30 de sep",
+      "notas": "DST es puesto a prueba."
+    },
+    {
+      "anio": 2000,
+      "inicio_frontera_norte": "dom, 2 de abril",
+      "inicio_resto_del_pais": "dom, 2 de abril",
+      "fin_frontera_norte": "dom, 29 de octubre",
+      "fin_resto_del_pais": "dom, 29 de octubre",
+      "notas": ""
+    },
+    {
+      "anio": 1999,
+      "inicio_frontera_norte": "dom, 4 de abril",
+      "inicio_resto_del_pais": "dom, 4 de abril",
+      "fin_frontera_norte": "dom, 31 de octubre",
+      "fin_resto_del_pais": "dom, 31 de octubre",
+      "notas": "SON elimina DST."
+    },
+    {
+      "anio": 1998,
+      "inicio_frontera_norte": "dom, 5 de abril",
+      "inicio_resto_del_pais": "dom, 5 de abril",
+      "fin_frontera_norte": "dom, 25 de octubre",
+      "fin_resto_del_pais": "dom, 25 de octubre",
+      "notas": "CHI pasa de CST a MDT. ROO pasa de EST a CDT."
+    },
+    {
+      "anio": 1997,
+      "inicio_frontera_norte": "dom, 6 de abril",
+      "inicio_resto_del_pais": "dom, 6 de abril",
+      "fin_frontera_norte": "dom, 26 de octubre",
+      "fin_resto_del_pais": "dom, 26 de octubre",
+      "notas": "ROO pasa de CDT a EST."
+    },
+    {
+      "anio": 1996,
+      "inicio_frontera_norte": "dom, 7 de abril",
+      "inicio_resto_del_pais": "dom, 7 de abril",
+      "fin_frontera_norte": "dom, 27 de octubre",
+      "fin_resto_del_pais": "dom, 27 de octubre",
+      "notas": "DST ahora en todo el país."
+    }
+  ],
+  "meta": {
+    "title": "Fechas del horario de verano en México por año (1996–2022) - Free Download",
+    "description": "Fechas de inicio y fin del horario de verano en México por año, en la frontera norte y en el resto del país, hasta su abolición en 2022. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Fechas del horario de verano en México por año (1996–2022) | ListBase",
+    "seo_description": "Download Fechas del horario de verano en México por año (1996–2022) — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Husos_horarios_de_México"
+    ]
+  }
+}
