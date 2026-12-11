@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-11T02:18:10.028Z",
-  "total_datasets": 640,
-  "total_records": 439617,
+  "generated": "2026-12-11T02:18:18.041Z",
+  "total_datasets": 641,
+  "total_records": 439656,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -4717,6 +4717,33 @@
         "xlsx": {
           "name": "es-espana-en-eurovision_ES.xlsx",
           "size": 10478
+        }
+      }
+    },
+    {
+      "id": "es-festival-de-benidorm-ganadores",
+      "name": "Canciones ganadoras del Festival de Benidorm (1959–2006)",
+      "category": "music",
+      "record_count": 39,
+      "columns": [
+        "anio",
+        "edicion",
+        "cancion",
+        "interpretes",
+        "autores",
+        "presentadores"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Festival_de_Benidorm",
+      "updated": "2026-12",
+      "size": 10942,
+      "files": {
+        "csv": {
+          "name": "es-festival-de-benidorm-ganadores_ES.csv",
+          "size": 4249
+        },
+        "xlsx": {
+          "name": "es-festival-de-benidorm-ganadores_ES.xlsx",
+          "size": 9857
         }
       }
     },

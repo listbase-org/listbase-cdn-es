@@ -1,0 +1,368 @@
+{
+  "id": "es-festival-de-benidorm-ganadores",
+  "name": "Canciones ganadoras del Festival de Benidorm (1959–2006)",
+  "title": "Canciones ganadoras del Festival de Benidorm (1959–2006)",
+  "description": "Canciones ganadoras del Festival de la Canción de Benidorm desde 1959, con intérpretes, autores y presentadores de cada edición.",
+  "category": "music",
+  "source": "https://es.wikipedia.org/wiki/Festival_de_Benidorm",
+  "source_url": "https://es.wikipedia.org/wiki/Festival_de_Benidorm",
+  "updated": "2026-12",
+  "record_count": 39,
+  "columns": [
+    {
+      "key": "anio",
+      "label": "Anio",
+      "type": "number"
+    },
+    {
+      "key": "edicion",
+      "label": "Edicion",
+      "type": "string"
+    },
+    {
+      "key": "cancion",
+      "label": "Cancion",
+      "type": "string"
+    },
+    {
+      "key": "interpretes",
+      "label": "Interpretes",
+      "type": "string"
+    },
+    {
+      "key": "autores",
+      "label": "Autores",
+      "type": "string"
+    },
+    {
+      "key": "presentadores",
+      "label": "Presentadores",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "anio": 1959,
+      "edicion": "1.ª",
+      "cancion": "Un telegrama",
+      "interpretes": "Monna Bell Juanito Segarra",
+      "autores": "Gregorio y Alfredo García Segura",
+      "presentadores": "Bobby Deglané"
+    },
+    {
+      "anio": 1960,
+      "edicion": "2.ª",
+      "cancion": "Comunicando",
+      "interpretes": "Arturo Millán",
+      "autores": "Luis Palomar Manuel López-Quiroga",
+      "presentadores": "Antolín García"
+    },
+    {
+      "anio": 1961,
+      "edicion": "3.ª",
+      "cancion": "Enamorada",
+      "interpretes": "José Francis",
+      "autores": "Rafael de León Augusto Algueró",
+      "presentadores": ""
+    },
+    {
+      "anio": 1962,
+      "edicion": "4.ª",
+      "cancion": "Llevan",
+      "interpretes": "Raphael Margarita Cantero",
+      "autores": "Ángel Martínez Llorente Armando Reguero",
+      "presentadores": ""
+    },
+    {
+      "anio": 1963,
+      "edicion": "5.ª",
+      "cancion": "La hora",
+      "interpretes": "Alberto Pestaña Rosalía",
+      "autores": "Mario Sellés Miguel Portolés",
+      "presentadores": "Ángel de Andrés"
+    },
+    {
+      "anio": 1964,
+      "edicion": "6.ª",
+      "cancion": "Eternidad",
+      "interpretes": "José Casas Irán Eory",
+      "autores": "Juan Hernando",
+      "presentadores": "Tony Leblanc"
+    },
+    {
+      "anio": 1965,
+      "edicion": "7.ª",
+      "cancion": "Tu loca juventud",
+      "interpretes": "Federico Cabo Laura",
+      "autores": "Tomás de la Huerta José Luis Navarro",
+      "presentadores": "Ángel de Andrés"
+    },
+    {
+      "anio": 1966,
+      "edicion": "8.ª",
+      "cancion": "Nocturno",
+      "interpretes": "Alicia Granados Santy",
+      "autores": "Jorge Domingo",
+      "presentadores": "Jesús Álvarez García"
+    },
+    {
+      "anio": 1967,
+      "edicion": "9.ª",
+      "cancion": "Entre los dos",
+      "interpretes": "Tony Dallara Bettina",
+      "autores": "Alfredo Doménech",
+      "presentadores": "Joaquín Soler Serrano"
+    },
+    {
+      "anio": 1968,
+      "edicion": "10.ª",
+      "cancion": "La vida sigue igual",
+      "interpretes": "Julio Iglesias Los Gritos",
+      "autores": "Julio Iglesias",
+      "presentadores": "Antolín García"
+    },
+    {
+      "anio": 1969,
+      "edicion": "11.ª",
+      "cancion": "Ese día llegará",
+      "interpretes": "Mirla Castellanos Koldo y Los Impactos",
+      "autores": "Manuel Alejandro",
+      "presentadores": "Marisol González Antolín García"
+    },
+    {
+      "anio": 1970,
+      "edicion": "12.ª",
+      "cancion": "Tus manos",
+      "interpretes": "Donna Hightower Joe y Luis",
+      "autores": "José Luis García Gutiérrez",
+      "presentadores": "Conchita Bautista Luis del Olmo"
+    },
+    {
+      "anio": 1971,
+      "edicion": "13.ª",
+      "cancion": "Mi rincón",
+      "interpretes": "Roxana Ely Forcada",
+      "autores": "Mario Sellés Miguel Portolés",
+      "presentadores": "Marisol González Antolín García"
+    },
+    {
+      "anio": 1972,
+      "edicion": "14.ª",
+      "cancion": "A María yo encontré",
+      "interpretes": "Eduardo Rodrigo",
+      "autores": "Eduardo Rodrigo",
+      "presentadores": "Conchita Velasco"
+    },
+    {
+      "anio": 1973,
+      "edicion": "15.ª",
+      "cancion": "Soledad",
+      "interpretes": "Emilio José",
+      "autores": "José Emilio López Delgado",
+      "presentadores": "Conchita Velasco"
+    },
+    {
+      "anio": 1974,
+      "edicion": "16.ª",
+      "cancion": "Un camino hacia el amor",
+      "interpretes": "Juan Erasmo Mochi",
+      "autores": "Juan Erasmo Mochi",
+      "presentadores": "Fiorella Faltoyano"
+    },
+    {
+      "anio": 1975,
+      "edicion": "17.ª",
+      "cancion": "A ti, mujer",
+      "interpretes": "Juan Camacho",
+      "autores": "Juan Pardo Juan Camacho",
+      "presentadores": "José María Íñigo"
+    },
+    {
+      "anio": 1976,
+      "edicion": "18.ª",
+      "cancion": "Si yo fuera él",
+      "interpretes": "Dyango",
+      "autores": "Dyango",
+      "presentadores": "Teresa Gimpera"
+    },
+    {
+      "anio": 1977,
+      "edicion": "19.ª",
+      "cancion": "Aléjate",
+      "interpretes": "Alfonso Pahino",
+      "autores": "Manuel de la Calva Ramón Arcusa Jesús Gluck",
+      "presentadores": "Mónica Randall Lola Martínez Tony Guerrero"
+    },
+    {
+      "anio": 1978,
+      "edicion": "20.ª",
+      "cancion": "Toro negro",
+      "interpretes": "Yunque",
+      "autores": "Manuel Azuaga Alfonso Bueno Avilés",
+      "presentadores": "Nydia Caro Tony Guerrero Jesús Villarino"
+    },
+    {
+      "anio": 1980,
+      "edicion": "21.ª",
+      "cancion": "Quisiera",
+      "interpretes": "Jerónimo",
+      "autores": "Eleuterio Sánchez Jerónimo",
+      "presentadores": "Mayra Gómez Kemp Tony Guerrero"
+    },
+    {
+      "anio": 1981,
+      "edicion": "22.ª",
+      "cancion": "Y te quiero",
+      "interpretes": "José Umbral",
+      "autores": "Luis Fierro",
+      "presentadores": "Mari Cruz Soriano Diego Gómez"
+    },
+    {
+      "anio": 1982,
+      "edicion": "23.ª",
+      "cancion": "Yo pienso en ti",
+      "interpretes": "Fernando Ubiergo",
+      "autores": "Fernando Ubiergo",
+      "presentadores": "Marisa Medina Lola Martínez Mateo Fortuny Juan Antonio Jericó"
+    },
+    {
+      "anio": 1985,
+      "edicion": "24.ª",
+      "cancion": "Portero de noche",
+      "interpretes": "Círculo Vicioso",
+      "autores": "",
+      "presentadores": "Pastora Vega"
+    },
+    {
+      "anio": 1986,
+      "edicion": "25.ª",
+      "cancion": "Varias",
+      "interpretes": "Las Ruedas",
+      "autores": "",
+      "presentadores": "Concha García Campoy"
+    },
+    {
+      "anio": 1993,
+      "edicion": "26.ª",
+      "cancion": "Tierra del amor» «Sabed amigos»",
+      "interpretes": "El Desierto que Viene Romero y sus amigos",
+      "autores": "El Desierto que Viene Pablo Motos",
+      "presentadores": "Beatriz Rico Kike Supermix Jesús Puente"
+    },
+    {
+      "anio": 1994,
+      "edicion": "27.ª",
+      "cancion": "Fuego y miel",
+      "interpretes": "Esmeralda Grao",
+      "autores": "Rosana Arbelo",
+      "presentadores": "Pedro Rollán Victoria Vera"
+    },
+    {
+      "anio": 1995,
+      "edicion": "28.ª",
+      "cancion": "Sólo amor",
+      "interpretes": "Tábata Ley",
+      "autores": "José Manuel Molés",
+      "presentadores": "Pedro Rollán Jacqueline de la Vega"
+    },
+    {
+      "anio": 1996,
+      "edicion": "29.ª",
+      "cancion": "Y no puedo más",
+      "interpretes": "Malizzia & Malizzia",
+      "autores": "Manuel Pruaño María José Montaño",
+      "presentadores": "Pedro Rollán Elsa Anka Verónica Mengod Julio Sabala"
+    },
+    {
+      "anio": 1997,
+      "edicion": "30.ª",
+      "cancion": "Soledad (no es estar solo)",
+      "interpretes": "Diego Daniel",
+      "autores": "Juan J. Reyes Santsella",
+      "presentadores": "Pedro Rollán Ana Obregón"
+    },
+    {
+      "anio": 1998,
+      "edicion": "31.ª",
+      "cancion": "Seguramente",
+      "interpretes": "Enrique Casellas",
+      "autores": "Enrique Casellas",
+      "presentadores": "Pedro Rollán Ana Obregón"
+    },
+    {
+      "anio": 1999,
+      "edicion": "32.ª",
+      "cancion": "De manera espontánea",
+      "interpretes": "Quintaesencia",
+      "autores": "Félix Pizarro Alberto Estébanez",
+      "presentadores": "Nuria Roca Carlos Lozano"
+    },
+    {
+      "anio": 2000,
+      "edicion": "33.ª",
+      "cancion": "Alcanzarás la luna",
+      "interpretes": "Alazán",
+      "autores": "José Antonio Granados",
+      "presentadores": "Norma Duval Carlos Lozano"
+    },
+    {
+      "anio": 2001,
+      "edicion": "34.ª",
+      "cancion": "Mi razón de vivir",
+      "interpretes": "Carlos Fénix",
+      "autores": "Carlos Fénix Alejandro de Pinedo",
+      "presentadores": "Verónica Mengod Carlos Lozano"
+    },
+    {
+      "anio": 2002,
+      "edicion": "35.ª",
+      "cancion": "Vida",
+      "interpretes": "Marta Solís",
+      "autores": "Marta Solís Lorenzo Suárez",
+      "presentadores": "Jennifer Rope Sergio Dalma"
+    },
+    {
+      "anio": 2003,
+      "edicion": "36.ª",
+      "cancion": "Enséñame",
+      "interpretes": "Carlos Barroso",
+      "autores": "J. Sempere García",
+      "presentadores": "Jennifer Rope Jorge Cadaval"
+    },
+    {
+      "anio": 2004,
+      "edicion": "37.ª",
+      "cancion": "Sweet lady",
+      "interpretes": "Guy Swimmer",
+      "autores": "Guy Swimmer",
+      "presentadores": "Marta Sánchez Jorge Cadaval"
+    },
+    {
+      "anio": 2005,
+      "edicion": "38.ª",
+      "cancion": "Maldito corazón",
+      "interpretes": "Coral Segovia",
+      "autores": "David Santisteban Marco Dettoni",
+      "presentadores": "Sylvia Pantoja Miguel Ángel Tobías"
+    },
+    {
+      "anio": 2006,
+      "edicion": "39.ª",
+      "cancion": "A ti",
+      "interpretes": "La Década Prodigiosa (José Zapata, Kike Navas, Maythe Leiva y Patricia Cobos)",
+      "autores": "Santi Villar y David Villar",
+      "presentadores": "Maribel Vilaplana Carles Chova Blanca Benlloch"
+    }
+  ],
+  "meta": {
+    "title": "Canciones ganadoras del Festival de Benidorm (1959–2006) - Free Download",
+    "description": "Canciones ganadoras del Festival de la Canción de Benidorm desde 1959, con intérpretes, autores y presentadores de cada edición. Contains 39 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Canciones ganadoras del Festival de Benidorm (1959–2006) | ListBase",
+    "seo_description": "Download Canciones ganadoras del Festival de Benidorm (1959–2006) — 39 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 39 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Festival_de_Benidorm"
+    ]
+  }
+}
