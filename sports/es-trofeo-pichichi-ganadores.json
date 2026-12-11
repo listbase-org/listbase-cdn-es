@@ -1,0 +1,979 @@
+{
+  "id": "es-trofeo-pichichi-ganadores",
+  "name": "Trofeo Pichichi: máximos goleadores de la Primera División de España",
+  "title": "Trofeo Pichichi: máximos goleadores de la Primera División de España",
+  "description": "Ganadores del Trofeo Pichichi por temporada desde 1928–29, con equipo, goles, partidos y promedio goleador.",
+  "category": "sports",
+  "source": "https://es.wikipedia.org/wiki/Trofeo_Pichichi",
+  "source_url": "https://es.wikipedia.org/wiki/Trofeo_Pichichi",
+  "updated": "2026-12",
+  "record_count": 102,
+  "columns": [
+    {
+      "key": "temporada",
+      "label": "Temporada",
+      "type": "string"
+    },
+    {
+      "key": "jugador",
+      "label": "Jugador",
+      "type": "string"
+    },
+    {
+      "key": "nacionalidad",
+      "label": "Nacionalidad",
+      "type": "string"
+    },
+    {
+      "key": "equipo",
+      "label": "Equipo",
+      "type": "string"
+    },
+    {
+      "key": "goles",
+      "label": "Goles",
+      "type": "number"
+    },
+    {
+      "key": "partidos",
+      "label": "Partidos",
+      "type": "number"
+    },
+    {
+      "key": "promedio",
+      "label": "Promedio",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "temporada": "1928–29",
+      "jugador": "Paco Bienzobas",
+      "nacionalidad": "ESP",
+      "equipo": "Real Sociedad de F.",
+      "goles": 14,
+      "partidos": 18,
+      "promedio": 0.78
+    },
+    {
+      "temporada": "1929–30",
+      "jugador": "Guillermo Gorostiza",
+      "nacionalidad": "ESP",
+      "equipo": "Athletic Club",
+      "goles": 20,
+      "partidos": 18,
+      "promedio": 1.11
+    },
+    {
+      "temporada": "1930–31",
+      "jugador": "Agustín Sauto, 'Bata'",
+      "nacionalidad": "ESP",
+      "equipo": "Athletic Club",
+      "goles": 27,
+      "partidos": 17,
+      "promedio": 1.59
+    },
+    {
+      "temporada": "1931–32",
+      "jugador": "Guillermo Gorostiza",
+      "nacionalidad": "ESP",
+      "equipo": "Athletic Club",
+      "goles": 12,
+      "partidos": 15,
+      "promedio": 0.8
+    },
+    {
+      "temporada": "1932–33",
+      "jugador": "Manuel Olivares",
+      "nacionalidad": "ESP",
+      "equipo": "Real Madrid C. F.",
+      "goles": 16,
+      "partidos": 14,
+      "promedio": 1.14
+    },
+    {
+      "temporada": "1933–34",
+      "jugador": "Isidro Lángara",
+      "nacionalidad": "ESP",
+      "equipo": "Real Oviedo",
+      "goles": 27,
+      "partidos": 18,
+      "promedio": 1.5
+    },
+    {
+      "temporada": "1934–35",
+      "jugador": "Isidro Lángara",
+      "nacionalidad": "ESP",
+      "equipo": "Real Oviedo",
+      "goles": 27,
+      "partidos": 22,
+      "promedio": 1.23
+    },
+    {
+      "temporada": "1935–36",
+      "jugador": "Isidro Lángara",
+      "nacionalidad": "ESP",
+      "equipo": "Real Oviedo",
+      "goles": 27,
+      "partidos": 21,
+      "promedio": 1.29
+    },
+    {
+      "temporada": "1939–40",
+      "jugador": "Victorio Unamuno",
+      "nacionalidad": "ESP",
+      "equipo": "Athletic Club",
+      "goles": 20,
+      "partidos": 22,
+      "promedio": 0.91
+    },
+    {
+      "temporada": "1940–41",
+      "jugador": "Pruden Sánchez",
+      "nacionalidad": "ESP",
+      "equipo": "Atlético de Madrid",
+      "goles": 30,
+      "partidos": 22,
+      "promedio": 1.36
+    },
+    {
+      "temporada": "1941–42",
+      "jugador": "Edmundo Suárez, 'Mundo'",
+      "nacionalidad": "ESP",
+      "equipo": "Valencia C. F.",
+      "goles": 27,
+      "partidos": 25,
+      "promedio": 1.08
+    },
+    {
+      "temporada": "1942–43",
+      "jugador": "Mariano Martín",
+      "nacionalidad": "ESP",
+      "equipo": "F. C. Barcelona",
+      "goles": 32,
+      "partidos": 23,
+      "promedio": 1.39
+    },
+    {
+      "temporada": "1943–44",
+      "jugador": "Edmundo Suárez, 'Mundo'",
+      "nacionalidad": "ESP",
+      "equipo": "Valencia C. F.",
+      "goles": 27,
+      "partidos": 26,
+      "promedio": 1.04
+    },
+    {
+      "temporada": "1944–45",
+      "jugador": "Telmo Zarra",
+      "nacionalidad": "ESP",
+      "equipo": "Athletic Club",
+      "goles": 19,
+      "partidos": 26,
+      "promedio": 0.73
+    },
+    {
+      "temporada": "1945–46",
+      "jugador": "Telmo Zarra",
+      "nacionalidad": "ESP",
+      "equipo": "Athletic Club",
+      "goles": 24,
+      "partidos": 18,
+      "promedio": 1.33
+    },
+    {
+      "temporada": "1946–47",
+      "jugador": "Telmo Zarra",
+      "nacionalidad": "ESP",
+      "equipo": "Athletic Club",
+      "goles": 34,
+      "partidos": 24,
+      "promedio": 1.42
+    },
+    {
+      "temporada": "1947–48",
+      "jugador": "Manuel Fernández, 'Pahiño'",
+      "nacionalidad": "ESP",
+      "equipo": "R. C. Celta de Vigo",
+      "goles": 23,
+      "partidos": 22,
+      "promedio": 1.05
+    },
+    {
+      "temporada": "1948–49",
+      "jugador": "César Rodríguez",
+      "nacionalidad": "ESP",
+      "equipo": "F. C. Barcelona",
+      "goles": 28,
+      "partidos": 24,
+      "promedio": 1.17
+    },
+    {
+      "temporada": "1949–50",
+      "jugador": "Telmo Zarra",
+      "nacionalidad": "ESP",
+      "equipo": "Athletic Club",
+      "goles": 25,
+      "partidos": 26,
+      "promedio": 0.96
+    },
+    {
+      "temporada": "1950–51",
+      "jugador": "Telmo Zarra",
+      "nacionalidad": "ESP",
+      "equipo": "Athletic Club",
+      "goles": 38,
+      "partidos": 30,
+      "promedio": 1.27
+    },
+    {
+      "temporada": "1951–52",
+      "jugador": "Manuel Fernández, 'Pahiño'",
+      "nacionalidad": "ESP",
+      "equipo": "Real Madrid C. F.",
+      "goles": 28,
+      "partidos": 27,
+      "promedio": 1.04
+    },
+    {
+      "temporada": "1952–53",
+      "jugador": "Telmo Zarra",
+      "nacionalidad": "ESP",
+      "equipo": "Athletic Club",
+      "goles": 24,
+      "partidos": 29,
+      "promedio": 0.83
+    },
+    {
+      "temporada": "1953–54",
+      "jugador": "Alfredo Di Stéfano",
+      "nacionalidad": "ARG",
+      "equipo": "Real Madrid C. F.",
+      "goles": 27,
+      "partidos": 28,
+      "promedio": 0.96
+    },
+    {
+      "temporada": "1954–55",
+      "jugador": "Juan Arza",
+      "nacionalidad": "ESP",
+      "equipo": "Sevilla F. C.",
+      "goles": 29,
+      "partidos": 29,
+      "promedio": 1
+    },
+    {
+      "temporada": "1955–56",
+      "jugador": "Alfredo Di Stéfano",
+      "nacionalidad": "ARG",
+      "equipo": "Real Madrid C. F.",
+      "goles": 24,
+      "partidos": 30,
+      "promedio": 0.8
+    },
+    {
+      "temporada": "1956–57",
+      "jugador": "Alfredo Di Stéfano",
+      "nacionalidad": "ARG",
+      "equipo": "Real Madrid C. F.",
+      "goles": 31,
+      "partidos": 30,
+      "promedio": 1.03
+    },
+    {
+      "temporada": "1957–58",
+      "jugador": "Ricardo Alós",
+      "nacionalidad": "ESP",
+      "equipo": "Valencia C. F.",
+      "goles": 19,
+      "partidos": 29,
+      "promedio": 0.66
+    },
+    {
+      "temporada": "1957–58",
+      "jugador": "Manuel Badenes",
+      "nacionalidad": "ESP",
+      "equipo": "Real Valladolid C. F.",
+      "goles": 19,
+      "partidos": 29,
+      "promedio": 0.66
+    },
+    {
+      "temporada": "1957–58",
+      "jugador": "Alfredo Di Stéfano",
+      "nacionalidad": "ARG",
+      "equipo": "Real Madrid C. F.",
+      "goles": 19,
+      "partidos": 30,
+      "promedio": 0.63
+    },
+    {
+      "temporada": "1958–59",
+      "jugador": "Alfredo Di Stéfano",
+      "nacionalidad": "ARG",
+      "equipo": "Real Madrid C. F.",
+      "goles": 23,
+      "partidos": 28,
+      "promedio": 0.82
+    },
+    {
+      "temporada": "1959–60",
+      "jugador": "Ferenc Puskás",
+      "nacionalidad": "HUN",
+      "equipo": "Real Madrid C. F.",
+      "goles": 26,
+      "partidos": 24,
+      "promedio": 1.08
+    },
+    {
+      "temporada": "1960–61",
+      "jugador": "Ferenc Puskás",
+      "nacionalidad": "HUN",
+      "equipo": "Real Madrid C. F.",
+      "goles": 27,
+      "partidos": 28,
+      "promedio": 0.96
+    },
+    {
+      "temporada": "1961–62",
+      "jugador": "Juan Seminario",
+      "nacionalidad": "PER",
+      "equipo": "Real Zaragoza",
+      "goles": 25,
+      "partidos": 30,
+      "promedio": 0.83
+    },
+    {
+      "temporada": "1962–63",
+      "jugador": "Ferenc Puskás",
+      "nacionalidad": "HUN",
+      "equipo": "Real Madrid C. F.",
+      "goles": 26,
+      "partidos": 30,
+      "promedio": 0.87
+    },
+    {
+      "temporada": "1963–64",
+      "jugador": "Ferenc Puskás",
+      "nacionalidad": "HUN",
+      "equipo": "Real Madrid C. F.",
+      "goles": 20,
+      "partidos": 25,
+      "promedio": 0.8
+    },
+    {
+      "temporada": "1964–65",
+      "jugador": "Cayetano Ré",
+      "nacionalidad": "PAR",
+      "equipo": "F. C. Barcelona",
+      "goles": 25,
+      "partidos": 30,
+      "promedio": 0.83
+    },
+    {
+      "temporada": "1965–66",
+      "jugador": "Luciano Sánchez, 'Vavá II'",
+      "nacionalidad": "ESP",
+      "equipo": "Elche C. F.",
+      "goles": 19,
+      "partidos": 30,
+      "promedio": 0.63
+    },
+    {
+      "temporada": "1966–67",
+      "jugador": "Waldo Machado",
+      "nacionalidad": "BRA",
+      "equipo": "Valencia C. F.",
+      "goles": 24,
+      "partidos": 30,
+      "promedio": 0.8
+    },
+    {
+      "temporada": "1967–68",
+      "jugador": "Fidel Uriarte",
+      "nacionalidad": "ESP",
+      "equipo": "Athletic Club",
+      "goles": 22,
+      "partidos": 24,
+      "promedio": 0.92
+    },
+    {
+      "temporada": "1968–69",
+      "jugador": "Amancio Amaro",
+      "nacionalidad": "ESP",
+      "equipo": "Real Madrid C. F.",
+      "goles": 14,
+      "partidos": 29,
+      "promedio": 0.48
+    },
+    {
+      "temporada": "1968–69",
+      "jugador": "José Eulogio Gárate",
+      "nacionalidad": "ESP",
+      "equipo": "Atlético de Madrid",
+      "goles": 14,
+      "partidos": 20,
+      "promedio": 0.7
+    },
+    {
+      "temporada": "1969–70",
+      "jugador": "Amancio Amaro",
+      "nacionalidad": "ESP",
+      "equipo": "Real Madrid C. F.",
+      "goles": 16,
+      "partidos": 29,
+      "promedio": 0.55
+    },
+    {
+      "temporada": "1969–70",
+      "jugador": "Luis Aragonés",
+      "nacionalidad": "ESP",
+      "equipo": "Atlético de Madrid",
+      "goles": 16,
+      "partidos": 30,
+      "promedio": 0.53
+    },
+    {
+      "temporada": "1969–70",
+      "jugador": "José Eulogio Gárate",
+      "nacionalidad": "ESP",
+      "equipo": "Atlético de Madrid",
+      "goles": 16,
+      "partidos": 30,
+      "promedio": 0.53
+    },
+    {
+      "temporada": "1970–71",
+      "jugador": "José Eulogio Gárate",
+      "nacionalidad": "ESP",
+      "equipo": "Atlético de Madrid",
+      "goles": 17,
+      "partidos": 28,
+      "promedio": 0.61
+    },
+    {
+      "temporada": "1970–71",
+      "jugador": "Carles Rexach",
+      "nacionalidad": "ESP",
+      "equipo": "F. C. Barcelona",
+      "goles": 17,
+      "partidos": 29,
+      "promedio": 0.59
+    },
+    {
+      "temporada": "1971–72",
+      "jugador": "Enrique Porta",
+      "nacionalidad": "ESP",
+      "equipo": "Granada C. F.",
+      "goles": 20,
+      "partidos": 31,
+      "promedio": 0.65
+    },
+    {
+      "temporada": "1972–73",
+      "jugador": "Mariano Arias, 'Marianín'",
+      "nacionalidad": "ESP",
+      "equipo": "Real Oviedo",
+      "goles": 19,
+      "partidos": 32,
+      "promedio": 0.59
+    },
+    {
+      "temporada": "1973–74",
+      "jugador": "Enrique Castro, 'Quini'",
+      "nacionalidad": "ESP",
+      "equipo": "Real Sporting de Gijón",
+      "goles": 20,
+      "partidos": 34,
+      "promedio": 0.59
+    },
+    {
+      "temporada": "1974–75",
+      "jugador": "Carlos Ruiz Herrero",
+      "nacionalidad": "ESP",
+      "equipo": "Athletic Club",
+      "goles": 19,
+      "partidos": 32,
+      "promedio": 0.59
+    },
+    {
+      "temporada": "1975–76",
+      "jugador": "Enrique Castro, 'Quini'",
+      "nacionalidad": "ESP",
+      "equipo": "Real Sporting de Gijón",
+      "goles": 18,
+      "partidos": 34,
+      "promedio": 0.53
+    },
+    {
+      "temporada": "1976–77",
+      "jugador": "Mario Alberto Kempes",
+      "nacionalidad": "ARG",
+      "equipo": "Valencia C. F.",
+      "goles": 24,
+      "partidos": 34,
+      "promedio": 0.71
+    },
+    {
+      "temporada": "1977–78",
+      "jugador": "Mario Alberto Kempes",
+      "nacionalidad": "ARG",
+      "equipo": "Valencia C. F.",
+      "goles": 28,
+      "partidos": 34,
+      "promedio": 0.82
+    },
+    {
+      "temporada": "1978–79",
+      "jugador": "Hans Krankl",
+      "nacionalidad": "AUT",
+      "equipo": "F. C. Barcelona",
+      "goles": 29,
+      "partidos": 30,
+      "promedio": 0.97
+    },
+    {
+      "temporada": "1979–80",
+      "jugador": "Enrique Castro, 'Quini'",
+      "nacionalidad": "ESP",
+      "equipo": "Real Sporting de Gijón",
+      "goles": 24,
+      "partidos": 34,
+      "promedio": 0.71
+    },
+    {
+      "temporada": "1980–81",
+      "jugador": "Enrique Castro, 'Quini'",
+      "nacionalidad": "ESP",
+      "equipo": "F. C. Barcelona",
+      "goles": 20,
+      "partidos": 30,
+      "promedio": 0.67
+    },
+    {
+      "temporada": "1981–82",
+      "jugador": "Enrique Castro, 'Quini'",
+      "nacionalidad": "ESP",
+      "equipo": "F. C. Barcelona",
+      "goles": 26,
+      "partidos": 32,
+      "promedio": 0.81
+    },
+    {
+      "temporada": "1982–83",
+      "jugador": "Poli Rincón",
+      "nacionalidad": "ESP",
+      "equipo": "Real Betis Balompié",
+      "goles": 20,
+      "partidos": 30,
+      "promedio": 0.67
+    },
+    {
+      "temporada": "1983–84",
+      "jugador": "Jorge da Silva",
+      "nacionalidad": "URU",
+      "equipo": "Real Valladolid C. F.",
+      "goles": 17,
+      "partidos": 30,
+      "promedio": 0.57
+    },
+    {
+      "temporada": "1983–84",
+      "jugador": "Juan Gómez, 'Juanito'",
+      "nacionalidad": "ESP",
+      "equipo": "Real Madrid C. F.",
+      "goles": 17,
+      "partidos": 31,
+      "promedio": 0.55
+    },
+    {
+      "temporada": "1984–85",
+      "jugador": "Hugo Sánchez",
+      "nacionalidad": "MEX",
+      "equipo": "Atlético de Madrid",
+      "goles": 19,
+      "partidos": 33,
+      "promedio": 0.58
+    },
+    {
+      "temporada": "1985–86",
+      "jugador": "Hugo Sánchez",
+      "nacionalidad": "MEX",
+      "equipo": "Real Madrid C. F.",
+      "goles": 22,
+      "partidos": 33,
+      "promedio": 0.67
+    },
+    {
+      "temporada": "1986–87",
+      "jugador": "Hugo Sánchez",
+      "nacionalidad": "MEX",
+      "equipo": "Real Madrid C. F.",
+      "goles": 34,
+      "partidos": 41,
+      "promedio": 0.83
+    },
+    {
+      "temporada": "1987–88",
+      "jugador": "Hugo Sánchez",
+      "nacionalidad": "MEX",
+      "equipo": "Real Madrid C. F.",
+      "goles": 29,
+      "partidos": 36,
+      "promedio": 0.81
+    },
+    {
+      "temporada": "1988–89",
+      "jugador": "Baltazar",
+      "nacionalidad": "BRA",
+      "equipo": "Atlético de Madrid",
+      "goles": 35,
+      "partidos": 36,
+      "promedio": 0.97
+    },
+    {
+      "temporada": "1989–90",
+      "jugador": "Hugo Sánchez",
+      "nacionalidad": "MEX",
+      "equipo": "Real Madrid C. F.",
+      "goles": 38,
+      "partidos": 35,
+      "promedio": 1.09
+    },
+    {
+      "temporada": "1990–91",
+      "jugador": "Emilio Butragueño",
+      "nacionalidad": "ESP",
+      "equipo": "Real Madrid C. F.",
+      "goles": 19,
+      "partidos": 35,
+      "promedio": 0.54
+    },
+    {
+      "temporada": "1991–92",
+      "jugador": "Manuel Sánchez, 'Manolo'",
+      "nacionalidad": "ESP",
+      "equipo": "Atlético de Madrid",
+      "goles": 27,
+      "partidos": 36,
+      "promedio": 0.75
+    },
+    {
+      "temporada": "1992–93",
+      "jugador": "Bebeto",
+      "nacionalidad": "BRA",
+      "equipo": "R. C. Deportivo de La Coruña",
+      "goles": 29,
+      "partidos": 37,
+      "promedio": 0.78
+    },
+    {
+      "temporada": "1993–94",
+      "jugador": "Romário",
+      "nacionalidad": "BRA",
+      "equipo": "F. C. Barcelona",
+      "goles": 30,
+      "partidos": 33,
+      "promedio": 0.91
+    },
+    {
+      "temporada": "1994–95",
+      "jugador": "Iván Zamorano",
+      "nacionalidad": "CHI",
+      "equipo": "Real Madrid C. F.",
+      "goles": 28,
+      "partidos": 38,
+      "promedio": 0.74
+    },
+    {
+      "temporada": "1995–96",
+      "jugador": "Juan Antonio Pizzi",
+      "nacionalidad": "ARG",
+      "equipo": "C. D. Tenerife",
+      "goles": 31,
+      "partidos": 41,
+      "promedio": 0.76
+    },
+    {
+      "temporada": "1996–97",
+      "jugador": "Ronaldo",
+      "nacionalidad": "BRA",
+      "equipo": "F. C. Barcelona",
+      "goles": 34,
+      "partidos": 37,
+      "promedio": 0.92
+    },
+    {
+      "temporada": "1997–98",
+      "jugador": "Christian Vieri",
+      "nacionalidad": "ITA",
+      "equipo": "Atlético de Madrid",
+      "goles": 24,
+      "partidos": 24,
+      "promedio": 1
+    },
+    {
+      "temporada": "1998–99",
+      "jugador": "Raúl González",
+      "nacionalidad": "ESP",
+      "equipo": "Real Madrid C. F.",
+      "goles": 25,
+      "partidos": 37,
+      "promedio": 0.68
+    },
+    {
+      "temporada": "1999–00",
+      "jugador": "Salva Ballesta",
+      "nacionalidad": "ESP",
+      "equipo": "Racing de Santander",
+      "goles": 27,
+      "partidos": 36,
+      "promedio": 0.75
+    },
+    {
+      "temporada": "2000–01",
+      "jugador": "Raúl González",
+      "nacionalidad": "ESP",
+      "equipo": "Real Madrid C. F.",
+      "goles": 24,
+      "partidos": 36,
+      "promedio": 0.67
+    },
+    {
+      "temporada": "2001–02",
+      "jugador": "Diego Tristán",
+      "nacionalidad": "ESP",
+      "equipo": "R. C. Deportivo de La Coruña",
+      "goles": 21,
+      "partidos": 34,
+      "promedio": 0.62
+    },
+    {
+      "temporada": "2002–03",
+      "jugador": "Roy Makaay",
+      "nacionalidad": "NED",
+      "equipo": "R. C. Deportivo de La Coruña",
+      "goles": 29,
+      "partidos": 38,
+      "promedio": 0.76
+    },
+    {
+      "temporada": "2003–04",
+      "jugador": "Ronaldo",
+      "nacionalidad": "BRA",
+      "equipo": "Real Madrid C. F.",
+      "goles": 24,
+      "partidos": 32,
+      "promedio": 0.75
+    },
+    {
+      "temporada": "2004–05",
+      "jugador": "Diego Forlán",
+      "nacionalidad": "URU",
+      "equipo": "Villarreal C. F.",
+      "goles": 25,
+      "partidos": 38,
+      "promedio": 0.66
+    },
+    {
+      "temporada": "2005–06",
+      "jugador": "Samuel Eto'o",
+      "nacionalidad": "CMR",
+      "equipo": "F. C. Barcelona",
+      "goles": 26,
+      "partidos": 34,
+      "promedio": 0.76
+    },
+    {
+      "temporada": "2006–07",
+      "jugador": "Ruud van Nistelrooy",
+      "nacionalidad": "NED",
+      "equipo": "Real Madrid C. F.",
+      "goles": 25,
+      "partidos": 37,
+      "promedio": 0.68
+    },
+    {
+      "temporada": "2007–08",
+      "jugador": "Dani Güiza",
+      "nacionalidad": "ESP",
+      "equipo": "R. C. D. Mallorca",
+      "goles": 27,
+      "partidos": 37,
+      "promedio": 0.73
+    },
+    {
+      "temporada": "2008–09",
+      "jugador": "Diego Forlán",
+      "nacionalidad": "URU",
+      "equipo": "Atlético de Madrid",
+      "goles": 32,
+      "partidos": 33,
+      "promedio": 0.97
+    },
+    {
+      "temporada": "2009–10",
+      "jugador": "Lionel Messi",
+      "nacionalidad": "ARG",
+      "equipo": "F. C. Barcelona",
+      "goles": 34,
+      "partidos": 35,
+      "promedio": 0.97
+    },
+    {
+      "temporada": "2010–11",
+      "jugador": "Cristiano Ronaldo",
+      "nacionalidad": "POR",
+      "equipo": "Real Madrid C. F.",
+      "goles": 40,
+      "partidos": 34,
+      "promedio": 1.18
+    },
+    {
+      "temporada": "2011–12",
+      "jugador": "Lionel Messi",
+      "nacionalidad": "ARG",
+      "equipo": "F. C. Barcelona",
+      "goles": 50,
+      "partidos": 37,
+      "promedio": 1.35
+    },
+    {
+      "temporada": "2012–13",
+      "jugador": "Lionel Messi",
+      "nacionalidad": "ARG",
+      "equipo": "F. C. Barcelona",
+      "goles": 46,
+      "partidos": 32,
+      "promedio": 1.44
+    },
+    {
+      "temporada": "2013–14",
+      "jugador": "Cristiano Ronaldo",
+      "nacionalidad": "POR",
+      "equipo": "Real Madrid C. F.",
+      "goles": 31,
+      "partidos": 30,
+      "promedio": 1.03
+    },
+    {
+      "temporada": "2014–15",
+      "jugador": "Cristiano Ronaldo",
+      "nacionalidad": "POR",
+      "equipo": "Real Madrid C. F.",
+      "goles": 48,
+      "partidos": 35,
+      "promedio": 1.37
+    },
+    {
+      "temporada": "2015–16",
+      "jugador": "Luis Suárez",
+      "nacionalidad": "URU",
+      "equipo": "F. C. Barcelona",
+      "goles": 40,
+      "partidos": 35,
+      "promedio": 1.14
+    },
+    {
+      "temporada": "2016–17",
+      "jugador": "Lionel Messi",
+      "nacionalidad": "ARG",
+      "equipo": "F. C. Barcelona",
+      "goles": 37,
+      "partidos": 34,
+      "promedio": 1.08
+    },
+    {
+      "temporada": "2017-18",
+      "jugador": "Lionel Messi",
+      "nacionalidad": "ARG",
+      "equipo": "F. C. Barcelona",
+      "goles": 34,
+      "partidos": 36,
+      "promedio": 0.97
+    },
+    {
+      "temporada": "2018-19",
+      "jugador": "Lionel Messi",
+      "nacionalidad": "ARG",
+      "equipo": "F. C. Barcelona",
+      "goles": 36,
+      "partidos": 34,
+      "promedio": 1.06
+    },
+    {
+      "temporada": "2019-20",
+      "jugador": "Lionel Messi",
+      "nacionalidad": "ARG",
+      "equipo": "F. C. Barcelona",
+      "goles": 25,
+      "partidos": 33,
+      "promedio": 0.76
+    },
+    {
+      "temporada": "2020-21",
+      "jugador": "Lionel Messi",
+      "nacionalidad": "ARG",
+      "equipo": "F. C. Barcelona",
+      "goles": 30,
+      "partidos": 30,
+      "promedio": 1
+    },
+    {
+      "temporada": "2021-22",
+      "jugador": "Karim Benzema",
+      "nacionalidad": "FRA",
+      "equipo": "Real Madrid C. F.",
+      "goles": 27,
+      "partidos": 31,
+      "promedio": 0.87
+    },
+    {
+      "temporada": "2022-23",
+      "jugador": "Robert Lewandowski",
+      "nacionalidad": "POL",
+      "equipo": "F. C. Barcelona",
+      "goles": 23,
+      "partidos": 34,
+      "promedio": 0.68
+    },
+    {
+      "temporada": "2023-24",
+      "jugador": "Artem Dovbyk",
+      "nacionalidad": "UKR",
+      "equipo": "Girona F. C.",
+      "goles": 24,
+      "partidos": 36,
+      "promedio": 0.66
+    },
+    {
+      "temporada": "2024-25",
+      "jugador": "Kylian Mbappé",
+      "nacionalidad": "FRA",
+      "equipo": "Real Madrid C. F.",
+      "goles": 31,
+      "partidos": 34,
+      "promedio": 0.91
+    },
+    {
+      "temporada": "2025-26",
+      "jugador": "Kylian Mbappé",
+      "nacionalidad": "FRA",
+      "equipo": "Real Madrid C. F.",
+      "goles": 25,
+      "partidos": 31,
+      "promedio": 0.81
+    }
+  ],
+  "meta": {
+    "title": "Trofeo Pichichi: máximos goleadores de la Primera División de España - Free Download",
+    "description": "Ganadores del Trofeo Pichichi por temporada desde 1928–29, con equipo, goles, partidos y promedio goleador. Contains 102 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Trofeo Pichichi: máximos goleadores de la Primera División de España | ListBase",
+    "seo_description": "Download Trofeo Pichichi: máximos goleadores de la Primera División de España — 102 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 102 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Trofeo_Pichichi"
+    ]
+  }
+}

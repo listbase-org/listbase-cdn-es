@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-10T02:10:30.136Z",
-  "total_datasets": 639,
-  "total_records": 439515,
+  "generated": "2026-12-11T02:18:10.028Z",
+  "total_datasets": 640,
+  "total_records": 439617,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -18485,6 +18485,34 @@
         "xlsx": {
           "name": "es-records-de-espana-atletismo_ES.xlsx",
           "size": 15276
+        }
+      }
+    },
+    {
+      "id": "es-trofeo-pichichi-ganadores",
+      "name": "Trofeo Pichichi: máximos goleadores de la Primera División de España",
+      "category": "sports",
+      "record_count": 102,
+      "columns": [
+        "temporada",
+        "jugador",
+        "nacionalidad",
+        "equipo",
+        "goles",
+        "partidos",
+        "promedio"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Trofeo_Pichichi",
+      "updated": "2026-12",
+      "size": 23449,
+      "files": {
+        "csv": {
+          "name": "es-trofeo-pichichi-ganadores_ES.csv",
+          "size": 7474
+        },
+        "xlsx": {
+          "name": "es-trofeo-pichichi-ganadores_ES.xlsx",
+          "size": 11658
         }
       }
     },
