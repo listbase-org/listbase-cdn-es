@@ -1,0 +1,400 @@
+{
+  "id": "es-premio-nacional-de-las-letras-espanolas",
+  "name": "Premio Nacional de las Letras Españolas – galardonados",
+  "title": "Premio Nacional de las Letras Españolas – galardonados",
+  "description": "Ganadores del Premio Nacional de las Letras Españolas (Ministerio de Cultura) desde 1984, con años de nacimiento y fallecimiento, lengua literaria y, en su caso, año en que obtuvieron el Premio Cervantes.",
+  "category": "culture",
+  "source": "https://es.wikipedia.org/wiki/Premio_Nacional_de_las_Letras_Españolas",
+  "source_url": "https://es.wikipedia.org/wiki/Premio_Nacional_de_las_Letras_Españolas",
+  "updated": "2026-12",
+  "record_count": 43,
+  "columns": [
+    {
+      "key": "anio",
+      "label": "Anio",
+      "type": "number"
+    },
+    {
+      "key": "galardonado",
+      "label": "Galardonado",
+      "type": "string"
+    },
+    {
+      "key": "nacimiento",
+      "label": "Nacimiento",
+      "type": "number"
+    },
+    {
+      "key": "fallecimiento",
+      "label": "Fallecimiento",
+      "type": "number"
+    },
+    {
+      "key": "lengua",
+      "label": "Lengua",
+      "type": "string"
+    },
+    {
+      "key": "premio_cervantes",
+      "label": "Premio Cervantes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "anio": 1984,
+      "galardonado": "Josep Vicenç Foix (J. V. Foix)",
+      "nacimiento": 1893,
+      "fallecimiento": 1987,
+      "lengua": "catalana",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 1985,
+      "galardonado": "Julio Caro Baroja",
+      "nacimiento": 1914,
+      "fallecimiento": 1995,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 1986,
+      "galardonado": "Gabriel Celaya",
+      "nacimiento": 1911,
+      "fallecimiento": 1991,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 1987,
+      "galardonado": "Rosa Chacel",
+      "nacimiento": 1898,
+      "fallecimiento": 1994,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 1988,
+      "galardonado": "Francisco Ayala",
+      "nacimiento": 1906,
+      "fallecimiento": 2009,
+      "lengua": "española",
+      "premio_cervantes": 1991
+    },
+    {
+      "anio": 1989,
+      "galardonado": "Joan Coromines",
+      "nacimiento": 1905,
+      "fallecimiento": 1997,
+      "lengua": "española y catalana",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 1990,
+      "galardonado": "José Hierro",
+      "nacimiento": 1922,
+      "fallecimiento": 2002,
+      "lengua": "española",
+      "premio_cervantes": 1998
+    },
+    {
+      "anio": 1991,
+      "galardonado": "Miguel Delibes",
+      "nacimiento": 1920,
+      "fallecimiento": 2010,
+      "lengua": "española",
+      "premio_cervantes": 1993
+    },
+    {
+      "anio": 1992,
+      "galardonado": "José Jiménez Lozano",
+      "nacimiento": 1930,
+      "fallecimiento": 2020,
+      "lengua": "española",
+      "premio_cervantes": 2002
+    },
+    {
+      "anio": 1993,
+      "galardonado": "Carlos Bousoño",
+      "nacimiento": 1923,
+      "fallecimiento": 2015,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 1994,
+      "galardonado": "Carmen Martín Gaite",
+      "nacimiento": 1925,
+      "fallecimiento": 2000,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 1995,
+      "galardonado": "Manuel Vázquez Montalbán",
+      "nacimiento": 1939,
+      "fallecimiento": 2003,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 1996,
+      "galardonado": "Antonio Buero Vallejo",
+      "nacimiento": 1916,
+      "fallecimiento": 2000,
+      "lengua": "española",
+      "premio_cervantes": 1986
+    },
+    {
+      "anio": 1997,
+      "galardonado": "Francisco Umbral",
+      "nacimiento": 1932,
+      "fallecimiento": 2007,
+      "lengua": "española",
+      "premio_cervantes": 2000
+    },
+    {
+      "anio": 1998,
+      "galardonado": "Pere Gimferrer",
+      "nacimiento": 1945,
+      "fallecimiento": "—",
+      "lengua": "española y catalana",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 1999,
+      "galardonado": "Francisco Brines",
+      "nacimiento": 1932,
+      "fallecimiento": 2021,
+      "lengua": "española",
+      "premio_cervantes": 2020
+    },
+    {
+      "anio": 2000,
+      "galardonado": "Martín de Riquer",
+      "nacimiento": 1914,
+      "fallecimiento": 2013,
+      "lengua": "española y catalana",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2001,
+      "galardonado": "Miquel Batllori",
+      "nacimiento": 1909,
+      "fallecimiento": 2003,
+      "lengua": "española y catalana",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2002,
+      "galardonado": "Joan Perucho",
+      "nacimiento": 1920,
+      "fallecimiento": 2003,
+      "lengua": "catalana",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2003,
+      "galardonado": "Leopoldo de Luis",
+      "nacimiento": 1918,
+      "fallecimiento": 2005,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2004,
+      "galardonado": "Félix Grande",
+      "nacimiento": 1937,
+      "fallecimiento": 2014,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2005,
+      "galardonado": "José Manuel Caballero Bonald",
+      "nacimiento": 1926,
+      "fallecimiento": 2021,
+      "lengua": "española",
+      "premio_cervantes": 2012
+    },
+    {
+      "anio": 2006,
+      "galardonado": "Raúl Guerra Garrido",
+      "nacimiento": 1935,
+      "fallecimiento": 2022,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2007,
+      "galardonado": "Ana María Matute",
+      "nacimiento": 1925,
+      "fallecimiento": 2014,
+      "lengua": "española",
+      "premio_cervantes": 2010
+    },
+    {
+      "anio": 2008,
+      "galardonado": "Juan Goytisolo",
+      "nacimiento": 1931,
+      "fallecimiento": 2017,
+      "lengua": "española",
+      "premio_cervantes": 2014
+    },
+    {
+      "anio": 2009,
+      "galardonado": "Rafael Sánchez Ferlosio",
+      "nacimiento": 1927,
+      "fallecimiento": 2019,
+      "lengua": "española",
+      "premio_cervantes": 2004
+    },
+    {
+      "anio": 2010,
+      "galardonado": "Josep Maria Castellet",
+      "nacimiento": 1926,
+      "fallecimiento": 2014,
+      "lengua": "española y catalana",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2011,
+      "galardonado": "José Luis Sampedro",
+      "nacimiento": 1917,
+      "fallecimiento": 2013,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2012,
+      "galardonado": "Francisco Rodríguez Adrados",
+      "nacimiento": 1922,
+      "fallecimiento": 2020,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2013,
+      "galardonado": "Luis Goytisolo",
+      "nacimiento": 1935,
+      "fallecimiento": 2026,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2014,
+      "galardonado": "Emilio Lledó",
+      "nacimiento": 1927,
+      "fallecimiento": "—",
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2015,
+      "galardonado": "Carme Riera",
+      "nacimiento": 1948,
+      "fallecimiento": "—",
+      "lengua": "catalana y española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2016,
+      "galardonado": "Juan Eduardo Zúñiga",
+      "nacimiento": 1919,
+      "fallecimiento": 2020,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2017,
+      "galardonado": "Rosa Montero",
+      "nacimiento": 1951,
+      "fallecimiento": "—",
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2018,
+      "galardonado": "Francisca Aguirre",
+      "nacimiento": 1930,
+      "fallecimiento": 2019,
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2019,
+      "galardonado": "Bernardo Atxaga",
+      "nacimiento": 1951,
+      "fallecimiento": "—",
+      "lengua": "euskera",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2020,
+      "galardonado": "Luis Mateo Díez",
+      "nacimiento": 1942,
+      "fallecimiento": "—",
+      "lengua": "española",
+      "premio_cervantes": 2023
+    },
+    {
+      "anio": 2021,
+      "galardonado": "José María Merino",
+      "nacimiento": 1941,
+      "fallecimiento": "—",
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2022,
+      "galardonado": "Luis Landero",
+      "nacimiento": 1948,
+      "fallecimiento": "—",
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2023,
+      "galardonado": "Cristina Fernández Cubas",
+      "nacimiento": 1945,
+      "fallecimiento": "—",
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2024,
+      "galardonado": "Manuel Rivas",
+      "nacimiento": 1957,
+      "fallecimiento": "—",
+      "lengua": "gallega",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2025,
+      "galardonado": "María Victoria Atencia",
+      "nacimiento": 1931,
+      "fallecimiento": "—",
+      "lengua": "española",
+      "premio_cervantes": "—"
+    },
+    {
+      "anio": 2026,
+      "galardonado": "Enrique Vila-Matas",
+      "nacimiento": 1948,
+      "fallecimiento": "—",
+      "lengua": "española",
+      "premio_cervantes": "—"
+    }
+  ],
+  "meta": {
+    "title": "Premio Nacional de las Letras Españolas – galardonados - Free Download",
+    "description": "Ganadores del Premio Nacional de las Letras Españolas (Ministerio de Cultura) desde 1984, con años de nacimiento y fallecimiento, lengua literaria y, en su caso, año en que obtuvieron el Premio Cervantes. Contains 43 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Premio Nacional de las Letras Españolas – galardonados | ListBase",
+    "seo_description": "Download Premio Nacional de las Letras Españolas – galardonados — 43 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 43 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Premio_Nacional_de_las_Letras_Españolas"
+    ]
+  }
+}
