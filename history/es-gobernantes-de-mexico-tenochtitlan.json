@@ -1,0 +1,178 @@
+{
+  "id": "es-gobernantes-de-mexico-tenochtitlan",
+  "name": "Gobernantes mexicas de México-Tenochtitlan (cuauhtlatoque y tlatoque)",
+  "title": "Gobernantes mexicas de México-Tenochtitlan (cuauhtlatoque y tlatoque)",
+  "description": "Lista de gobernantes de los mexicas desde los cuauhtlahtohqueh (1064-1363) hasta los huey tlatoani de México-Tenochtitlan (1486-1525), con periodo, nombre en náhuatl y su significado en castellano.",
+  "category": "history",
+  "source": "https://es.wikipedia.org/wiki/Huey_tlatoani",
+  "source_url": "https://es.wikipedia.org/wiki/Huey_tlatoani",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "periodo_gobierno",
+      "label": "Periodo Gobierno",
+      "type": "string"
+    },
+    {
+      "key": "nombre_nahuatl",
+      "label": "Nombre Nahuatl",
+      "type": "string"
+    },
+    {
+      "key": "significado",
+      "label": "Significado",
+      "type": "string"
+    },
+    {
+      "key": "etapa",
+      "label": "Etapa",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "periodo_gobierno": "1064-1116",
+      "nombre_nahuatl": "Mexih (Mecihtli)",
+      "significado": "Liebre magueyera",
+      "etapa": "Cuauhtlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1116-1153",
+      "nombre_nahuatl": "Cuauhtlequetzqui",
+      "significado": "Águila alzada",
+      "etapa": "Cuauhtlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1153-1167",
+      "nombre_nahuatl": "Acacihtli",
+      "significado": "Liebre caña",
+      "etapa": "Cuauhtlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1167-1182",
+      "nombre_nahuatl": "Citlalintzin",
+      "significado": "Estrella",
+      "etapa": "Cuauhtlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1182-1184",
+      "nombre_nahuatl": "Tzimpantzin",
+      "significado": "Portaestandartes",
+      "etapa": "Cuauhtlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1184-1188",
+      "nombre_nahuatl": "Tlazohtzin",
+      "significado": "Apreciado",
+      "etapa": "Cuauhtlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1188-1233",
+      "nombre_nahuatl": "Iztacmixcoatzin",
+      "significado": "Serpiente de nubes",
+      "etapa": "Cuauhtlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1233-1272",
+      "nombre_nahuatl": "Tozcuecuextli",
+      "significado": "Loro amarillo que se mece",
+      "etapa": "Cuauhtlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1272-1299",
+      "nombre_nahuatl": "Huehueh Huitzilíhuitl",
+      "significado": "Pluma de colibrí, el Viejo",
+      "etapa": "Cuauhtlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1299-1347",
+      "nombre_nahuatl": "Ilancuéitl",
+      "significado": "Falda de anciana",
+      "etapa": "Cuauhtlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1347-1363",
+      "nombre_nahuatl": "Ténoch",
+      "significado": "Nopal, tuna de piedra",
+      "etapa": "Cuauhtlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1366-1391",
+      "nombre_nahuatl": "Acamapichtli",
+      "significado": "El que empuña la caña",
+      "etapa": "Tlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1396-1417",
+      "nombre_nahuatl": "Huitzilíhuitl",
+      "significado": "Pluma de colibrí",
+      "etapa": "Tlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1417-1427",
+      "nombre_nahuatl": "Chimalpopoca",
+      "significado": "Escudo que humea",
+      "etapa": "Tlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1428-1440",
+      "nombre_nahuatl": "Itzcóatl",
+      "significado": "Serpiente de obsidiana",
+      "etapa": "Tlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1440-1469",
+      "nombre_nahuatl": "Moctezuma I",
+      "significado": "Señor encolerizado, flechador del cielo",
+      "etapa": "Tlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1469-1481",
+      "nombre_nahuatl": "Axayácatl",
+      "significado": "Cara de agua",
+      "etapa": "Tlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1481-1486",
+      "nombre_nahuatl": "Tízoc",
+      "significado": "Pierna atravesada",
+      "etapa": "Tlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1486-1502",
+      "nombre_nahuatl": "Ahuízotl",
+      "significado": "Nutria",
+      "etapa": "Huei Tlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1502-1520",
+      "nombre_nahuatl": "Moctezuma II",
+      "significado": "Señor encolerizado, el más joven",
+      "etapa": "Huei Tlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1520-1520",
+      "nombre_nahuatl": "Cuitláhuac",
+      "significado": "Limo del lago",
+      "etapa": "Huei Tlahtohqueh"
+    },
+    {
+      "periodo_gobierno": "1520-1525",
+      "nombre_nahuatl": "Cuauhtémoc",
+      "significado": "Águila que desciende",
+      "etapa": "Huei Tlahtohqueh"
+    }
+  ],
+  "meta": {
+    "title": "Gobernantes mexicas de México-Tenochtitlan (cuauhtlatoque y tlatoque) - Free Download",
+    "description": "Lista de gobernantes de los mexicas desde los cuauhtlahtohqueh (1064-1363) hasta los huey tlatoani de México-Tenochtitlan (1486-1525), con periodo, nombre en náhuatl y su significado en castellano. Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Gobernantes mexicas de México-Tenochtitlan (cuauhtlatoque y tlatoque) | ListBase",
+    "seo_description": "Download Gobernantes mexicas de México-Tenochtitlan (cuauhtlatoque y tlatoque) — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Huey_tlatoani"
+    ]
+  }
+}

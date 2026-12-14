@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-11T02:18:27.426Z",
-  "total_datasets": 642,
-  "total_records": 439683,
+  "generated": "2026-12-14T02:19:19.586Z",
+  "total_datasets": 643,
+  "total_records": 439705,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -3872,6 +3872,31 @@
         "xlsx": {
           "name": "es-batallas-independencia-de-mexico_ES.xlsx",
           "size": 8352
+        }
+      }
+    },
+    {
+      "id": "es-gobernantes-de-mexico-tenochtitlan",
+      "name": "Gobernantes mexicas de México-Tenochtitlan (cuauhtlatoque y tlatoque)",
+      "category": "history",
+      "record_count": 22,
+      "columns": [
+        "periodo_gobierno",
+        "nombre_nahuatl",
+        "significado",
+        "etapa"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Huey_tlatoani",
+      "updated": "2026-12",
+      "size": 5603,
+      "files": {
+        "csv": {
+          "name": "es-gobernantes-de-mexico-tenochtitlan_ES.csv",
+          "size": 1501
+        },
+        "xlsx": {
+          "name": "es-gobernantes-de-mexico-tenochtitlan_ES.xlsx",
+          "size": 7805
         }
       }
     },
