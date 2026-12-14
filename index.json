@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-14T02:19:19.586Z",
-  "total_datasets": 643,
-  "total_records": 439705,
+  "generated": "2026-12-14T02:19:28.759Z",
+  "total_datasets": 644,
+  "total_records": 439758,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -18121,6 +18121,33 @@
         "xlsx": {
           "name": "es-divorcios-separaciones-por-comunidad-autonoma-2025_ES.xlsx",
           "size": 7684
+        }
+      }
+    },
+    {
+      "id": "es-indicadores-demograficos-por-provincia-2025",
+      "name": "Indicadores demográficos básicos por provincia (2025)",
+      "category": "society",
+      "record_count": 53,
+      "columns": [
+        "provincia",
+        "tasa_bruta_natalidad",
+        "tasa_bruta_mortalidad",
+        "tasa_global_fecundidad",
+        "tasa_bruta_nupcialidad",
+        "crecimiento_poblacion_por_mil"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=67223",
+      "updated": "2026-12",
+      "size": 14917,
+      "files": {
+        "csv": {
+          "name": "es-indicadores-demograficos-por-provincia-2025_ES.csv",
+          "size": 2675
+        },
+        "xlsx": {
+          "name": "es-indicadores-demograficos-por-provincia-2025_ES.xlsx",
+          "size": 9147
         }
       }
     },

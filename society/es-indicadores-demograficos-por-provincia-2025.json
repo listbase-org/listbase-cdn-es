@@ -1,0 +1,480 @@
+{
+  "id": "es-indicadores-demograficos-por-provincia-2025",
+  "name": "Indicadores demográficos básicos por provincia (2025)",
+  "title": "Indicadores demográficos básicos por provincia (2025)",
+  "description": "Tasas brutas de natalidad, mortalidad y nupcialidad (por 1.000 habitantes), tasa global de fecundidad (por 1.000 mujeres de 15-49 años) y crecimiento de la población por provincia española en 2025, según los Indicadores Demográficos Básicos del INE.",
+  "category": "society",
+  "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=67223",
+  "source_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=67223",
+  "updated": "2026-12",
+  "record_count": 53,
+  "columns": [
+    {
+      "key": "provincia",
+      "label": "Provincia",
+      "type": "string"
+    },
+    {
+      "key": "tasa_bruta_natalidad",
+      "label": "Tasa Bruta Natalidad",
+      "type": "number"
+    },
+    {
+      "key": "tasa_bruta_mortalidad",
+      "label": "Tasa Bruta Mortalidad",
+      "type": "number"
+    },
+    {
+      "key": "tasa_global_fecundidad",
+      "label": "Tasa Global Fecundidad",
+      "type": "number"
+    },
+    {
+      "key": "tasa_bruta_nupcialidad",
+      "label": "Tasa Bruta Nupcialidad",
+      "type": "number"
+    },
+    {
+      "key": "crecimiento_poblacion_por_mil",
+      "label": "Crecimiento Poblacion Por Mil",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "provincia": "Total Nacional",
+      "tasa_bruta_natalidad": 6.5,
+      "tasa_bruta_mortalidad": 8.96,
+      "tasa_global_fecundidad": 30.03,
+      "tasa_bruta_nupcialidad": 3.63,
+      "crecimiento_poblacion_por_mil": 9.93
+    },
+    {
+      "provincia": "Albacete",
+      "tasa_bruta_natalidad": 6.79,
+      "tasa_bruta_mortalidad": 9.51,
+      "tasa_global_fecundidad": 33.21,
+      "tasa_bruta_nupcialidad": 2.83,
+      "crecimiento_poblacion_por_mil": 6.99
+    },
+    {
+      "provincia": "Alicante/Alacant",
+      "tasa_bruta_natalidad": 6.46,
+      "tasa_bruta_mortalidad": 8.57,
+      "tasa_global_fecundidad": 30.27,
+      "tasa_bruta_nupcialidad": 3.45,
+      "crecimiento_poblacion_por_mil": 23.05
+    },
+    {
+      "provincia": "Almería",
+      "tasa_bruta_natalidad": 8.38,
+      "tasa_bruta_mortalidad": 7.11,
+      "tasa_global_fecundidad": 37.85,
+      "tasa_bruta_nupcialidad": 3.18,
+      "crecimiento_poblacion_por_mil": 16.8
+    },
+    {
+      "provincia": "Asturias",
+      "tasa_bruta_natalidad": 4.5,
+      "tasa_bruta_mortalidad": 12.84,
+      "tasa_global_fecundidad": 24.18,
+      "tasa_bruta_nupcialidad": 3.46,
+      "crecimiento_poblacion_por_mil": 7.26
+    },
+    {
+      "provincia": "Badajoz",
+      "tasa_bruta_natalidad": 6.48,
+      "tasa_bruta_mortalidad": 10.34,
+      "tasa_global_fecundidad": 31.15,
+      "tasa_bruta_nupcialidad": 2.96,
+      "crecimiento_poblacion_por_mil": 2.37
+    },
+    {
+      "provincia": "Balears (Illes)",
+      "tasa_bruta_natalidad": 7.17,
+      "tasa_bruta_mortalidad": 7.18,
+      "tasa_global_fecundidad": 30.27,
+      "tasa_bruta_nupcialidad": 4.93,
+      "crecimiento_poblacion_por_mil": 10.91
+    },
+    {
+      "provincia": "Barcelona",
+      "tasa_bruta_natalidad": 6.61,
+      "tasa_bruta_mortalidad": 8.32,
+      "tasa_global_fecundidad": 29.28,
+      "tasa_bruta_nupcialidad": 3.65,
+      "crecimiento_poblacion_por_mil": 8.49
+    },
+    {
+      "provincia": "Burgos",
+      "tasa_bruta_natalidad": 5.74,
+      "tasa_bruta_mortalidad": 11.34,
+      "tasa_global_fecundidad": 30.37,
+      "tasa_bruta_nupcialidad": 2.99,
+      "crecimiento_poblacion_por_mil": 7.3
+    },
+    {
+      "provincia": "Cantabria",
+      "tasa_bruta_natalidad": 4.99,
+      "tasa_bruta_mortalidad": 10.33,
+      "tasa_global_fecundidad": 24.78,
+      "tasa_bruta_nupcialidad": 3.8,
+      "crecimiento_poblacion_por_mil": 6.32
+    },
+    {
+      "provincia": "Castellón/Castelló",
+      "tasa_bruta_natalidad": 6.54,
+      "tasa_bruta_mortalidad": 9.02,
+      "tasa_global_fecundidad": 30.63,
+      "tasa_bruta_nupcialidad": 3.56,
+      "crecimiento_poblacion_por_mil": 21.26
+    },
+    {
+      "provincia": "Ceuta",
+      "tasa_bruta_natalidad": 7.98,
+      "tasa_bruta_mortalidad": 6.6,
+      "tasa_global_fecundidad": 33.17,
+      "tasa_bruta_nupcialidad": 4.03,
+      "crecimiento_poblacion_por_mil": 6.7
+    },
+    {
+      "provincia": "Ciudad Real",
+      "tasa_bruta_natalidad": 6.46,
+      "tasa_bruta_mortalidad": 10.44,
+      "tasa_global_fecundidad": 31.74,
+      "tasa_bruta_nupcialidad": 3.26,
+      "crecimiento_poblacion_por_mil": 7.36
+    },
+    {
+      "provincia": "Coruña (A)",
+      "tasa_bruta_natalidad": 5.2,
+      "tasa_bruta_mortalidad": 11.73,
+      "tasa_global_fecundidad": 26.53,
+      "tasa_bruta_nupcialidad": 3.67,
+      "crecimiento_poblacion_por_mil": 7.12
+    },
+    {
+      "provincia": "Cuenca",
+      "tasa_bruta_natalidad": 6.58,
+      "tasa_bruta_mortalidad": 12.14,
+      "tasa_global_fecundidad": 33.54,
+      "tasa_bruta_nupcialidad": 3.01,
+      "crecimiento_poblacion_por_mil": 7.65
+    },
+    {
+      "provincia": "Cáceres",
+      "tasa_bruta_natalidad": 5.56,
+      "tasa_bruta_mortalidad": 11.91,
+      "tasa_global_fecundidad": 29.25,
+      "tasa_bruta_nupcialidad": 3.06,
+      "crecimiento_poblacion_por_mil": 2.72
+    },
+    {
+      "provincia": "Cádiz",
+      "tasa_bruta_natalidad": 6.29,
+      "tasa_bruta_mortalidad": 8.92,
+      "tasa_global_fecundidad": 28.85,
+      "tasa_bruta_nupcialidad": 3.5,
+      "crecimiento_poblacion_por_mil": 4.48
+    },
+    {
+      "provincia": "Córdoba",
+      "tasa_bruta_natalidad": 6.75,
+      "tasa_bruta_mortalidad": 10.08,
+      "tasa_global_fecundidad": 32.51,
+      "tasa_bruta_nupcialidad": 3.75,
+      "crecimiento_poblacion_por_mil": 3.64
+    },
+    {
+      "provincia": "Girona",
+      "tasa_bruta_natalidad": 6.96,
+      "tasa_bruta_mortalidad": 8.02,
+      "tasa_global_fecundidad": 31.87,
+      "tasa_bruta_nupcialidad": 3.96,
+      "crecimiento_poblacion_por_mil": 10.32
+    },
+    {
+      "provincia": "Granada",
+      "tasa_bruta_natalidad": 7.18,
+      "tasa_bruta_mortalidad": 8.75,
+      "tasa_global_fecundidad": 32.98,
+      "tasa_bruta_nupcialidad": 3.38,
+      "crecimiento_poblacion_por_mil": 11.83
+    },
+    {
+      "provincia": "Guadalajara",
+      "tasa_bruta_natalidad": 6.81,
+      "tasa_bruta_mortalidad": 7.23,
+      "tasa_global_fecundidad": 30.57,
+      "tasa_bruta_nupcialidad": 3.95,
+      "crecimiento_poblacion_por_mil": 20.36
+    },
+    {
+      "provincia": "Guipúzcoa",
+      "tasa_bruta_natalidad": 6.2,
+      "tasa_bruta_mortalidad": 10.39,
+      "tasa_global_fecundidad": 31,
+      "tasa_bruta_nupcialidad": 3.51,
+      "crecimiento_poblacion_por_mil": 3.28
+    },
+    {
+      "provincia": "Huelva",
+      "tasa_bruta_natalidad": 6.8,
+      "tasa_bruta_mortalidad": 8.92,
+      "tasa_global_fecundidad": 30.74,
+      "tasa_bruta_nupcialidad": 3.15,
+      "crecimiento_poblacion_por_mil": 6.39
+    },
+    {
+      "provincia": "Huesca",
+      "tasa_bruta_natalidad": 6.32,
+      "tasa_bruta_mortalidad": 10.31,
+      "tasa_global_fecundidad": 32.31,
+      "tasa_bruta_nupcialidad": 3.64,
+      "crecimiento_poblacion_por_mil": 13.14
+    },
+    {
+      "provincia": "Jaén",
+      "tasa_bruta_natalidad": 6.47,
+      "tasa_bruta_mortalidad": 10.4,
+      "tasa_global_fecundidad": 31.54,
+      "tasa_bruta_nupcialidad": 3.43,
+      "crecimiento_poblacion_por_mil": 1.99
+    },
+    {
+      "provincia": "León",
+      "tasa_bruta_natalidad": 4.37,
+      "tasa_bruta_mortalidad": 13.47,
+      "tasa_global_fecundidad": 24.47,
+      "tasa_bruta_nupcialidad": 2.84,
+      "crecimiento_poblacion_por_mil": 5.16
+    },
+    {
+      "provincia": "Lleida",
+      "tasa_bruta_natalidad": 6.98,
+      "tasa_bruta_mortalidad": 9.15,
+      "tasa_global_fecundidad": 34.1,
+      "tasa_bruta_nupcialidad": 3.29,
+      "crecimiento_poblacion_por_mil": 16.33
+    },
+    {
+      "provincia": "Lugo",
+      "tasa_bruta_natalidad": 4.98,
+      "tasa_bruta_mortalidad": 15.16,
+      "tasa_global_fecundidad": 27.66,
+      "tasa_bruta_nupcialidad": 3.29,
+      "crecimiento_poblacion_por_mil": 6.4
+    },
+    {
+      "provincia": "Madrid",
+      "tasa_bruta_natalidad": 7.35,
+      "tasa_bruta_mortalidad": 7.07,
+      "tasa_global_fecundidad": 31.49,
+      "tasa_bruta_nupcialidad": 4.36,
+      "crecimiento_poblacion_por_mil": 6.76
+    },
+    {
+      "provincia": "Melilla",
+      "tasa_bruta_natalidad": 8.65,
+      "tasa_bruta_mortalidad": 5.77,
+      "tasa_global_fecundidad": 35.86,
+      "tasa_bruta_nupcialidad": 3.65,
+      "crecimiento_poblacion_por_mil": -4.05
+    },
+    {
+      "provincia": "Murcia",
+      "tasa_bruta_natalidad": 7.91,
+      "tasa_bruta_mortalidad": 7.63,
+      "tasa_global_fecundidad": 35.35,
+      "tasa_bruta_nupcialidad": 3.32,
+      "crecimiento_poblacion_por_mil": 11.81
+    },
+    {
+      "provincia": "Málaga",
+      "tasa_bruta_natalidad": 6.49,
+      "tasa_bruta_mortalidad": 7.97,
+      "tasa_global_fecundidad": 28.76,
+      "tasa_bruta_nupcialidad": 3.38,
+      "crecimiento_poblacion_por_mil": 12.95
+    },
+    {
+      "provincia": "Navarra",
+      "tasa_bruta_natalidad": 6.61,
+      "tasa_bruta_mortalidad": 8.72,
+      "tasa_global_fecundidad": 31.29,
+      "tasa_bruta_nupcialidad": 3.15,
+      "crecimiento_poblacion_por_mil": 8.9
+    },
+    {
+      "provincia": "Ourense",
+      "tasa_bruta_natalidad": 4.4,
+      "tasa_bruta_mortalidad": 15.84,
+      "tasa_global_fecundidad": 24.84,
+      "tasa_bruta_nupcialidad": 3,
+      "crecimiento_poblacion_por_mil": 4.53
+    },
+    {
+      "provincia": "Palencia",
+      "tasa_bruta_natalidad": 5.18,
+      "tasa_bruta_mortalidad": 12.34,
+      "tasa_global_fecundidad": 28.81,
+      "tasa_bruta_nupcialidad": 2.73,
+      "crecimiento_poblacion_por_mil": 10.09
+    },
+    {
+      "provincia": "Palmas (Las)",
+      "tasa_bruta_natalidad": 5.4,
+      "tasa_bruta_mortalidad": 7.79,
+      "tasa_global_fecundidad": 23.52,
+      "tasa_bruta_nupcialidad": 3.71,
+      "crecimiento_poblacion_por_mil": 9.6
+    },
+    {
+      "provincia": "Pontevedra",
+      "tasa_bruta_natalidad": 4.96,
+      "tasa_bruta_mortalidad": 10.82,
+      "tasa_global_fecundidad": 24.53,
+      "tasa_bruta_nupcialidad": 3.53,
+      "crecimiento_poblacion_por_mil": 3.68
+    },
+    {
+      "provincia": "Rioja (La)",
+      "tasa_bruta_natalidad": 6.27,
+      "tasa_bruta_mortalidad": 9.67,
+      "tasa_global_fecundidad": 30.28,
+      "tasa_bruta_nupcialidad": 3.71,
+      "crecimiento_poblacion_por_mil": 9.18
+    },
+    {
+      "provincia": "Salamanca",
+      "tasa_bruta_natalidad": 4.86,
+      "tasa_bruta_mortalidad": 12.07,
+      "tasa_global_fecundidad": 26.09,
+      "tasa_bruta_nupcialidad": 2.81,
+      "crecimiento_poblacion_por_mil": 5.66
+    },
+    {
+      "provincia": "Santa Cruz de Tenerife",
+      "tasa_bruta_natalidad": 5.05,
+      "tasa_bruta_mortalidad": 8.62,
+      "tasa_global_fecundidad": 22.34,
+      "tasa_bruta_nupcialidad": 3.21,
+      "crecimiento_poblacion_por_mil": 8.66
+    },
+    {
+      "provincia": "Segovia",
+      "tasa_bruta_natalidad": 5.95,
+      "tasa_bruta_mortalidad": 10.55,
+      "tasa_global_fecundidad": 30.43,
+      "tasa_bruta_nupcialidad": 3.38,
+      "crecimiento_poblacion_por_mil": 14.27
+    },
+    {
+      "provincia": "Sevilla",
+      "tasa_bruta_natalidad": 7.15,
+      "tasa_bruta_mortalidad": 8.5,
+      "tasa_global_fecundidad": 31.88,
+      "tasa_bruta_nupcialidad": 3.74,
+      "crecimiento_poblacion_por_mil": 10.11
+    },
+    {
+      "provincia": "Soria",
+      "tasa_bruta_natalidad": 5.64,
+      "tasa_bruta_mortalidad": 12.17,
+      "tasa_global_fecundidad": 30.2,
+      "tasa_bruta_nupcialidad": 3.05,
+      "crecimiento_poblacion_por_mil": 8.17
+    },
+    {
+      "provincia": "Tarragona",
+      "tasa_bruta_natalidad": 6.4,
+      "tasa_bruta_mortalidad": 8.71,
+      "tasa_global_fecundidad": 29.93,
+      "tasa_bruta_nupcialidad": 3.57,
+      "crecimiento_poblacion_por_mil": 17.16
+    },
+    {
+      "provincia": "Teruel",
+      "tasa_bruta_natalidad": 6.48,
+      "tasa_bruta_mortalidad": 12.24,
+      "tasa_global_fecundidad": 34.29,
+      "tasa_bruta_nupcialidad": 3.08,
+      "crecimiento_poblacion_por_mil": 10.26
+    },
+    {
+      "provincia": "Toledo",
+      "tasa_bruta_natalidad": 7.17,
+      "tasa_bruta_mortalidad": 8.63,
+      "tasa_global_fecundidad": 32.96,
+      "tasa_bruta_nupcialidad": 3.58,
+      "crecimiento_poblacion_por_mil": 23.31
+    },
+    {
+      "provincia": "Valencia/València",
+      "tasa_bruta_natalidad": 6.62,
+      "tasa_bruta_mortalidad": 8.75,
+      "tasa_global_fecundidad": 29.9,
+      "tasa_bruta_nupcialidad": 3.73,
+      "crecimiento_poblacion_por_mil": 16.51
+    },
+    {
+      "provincia": "Valladolid",
+      "tasa_bruta_natalidad": 5.72,
+      "tasa_bruta_mortalidad": 9.75,
+      "tasa_global_fecundidad": 29.23,
+      "tasa_bruta_nupcialidad": 3.27,
+      "crecimiento_poblacion_por_mil": 10.34
+    },
+    {
+      "provincia": "Vizcaya",
+      "tasa_bruta_natalidad": 5.67,
+      "tasa_bruta_mortalidad": 10.77,
+      "tasa_global_fecundidad": 28.6,
+      "tasa_bruta_nupcialidad": 3.04,
+      "crecimiento_poblacion_por_mil": 5.55
+    },
+    {
+      "provincia": "Zamora",
+      "tasa_bruta_natalidad": 4.48,
+      "tasa_bruta_mortalidad": 15.81,
+      "tasa_global_fecundidad": 26.86,
+      "tasa_bruta_nupcialidad": 2.17,
+      "crecimiento_poblacion_por_mil": 1.22
+    },
+    {
+      "provincia": "Zaragoza",
+      "tasa_bruta_natalidad": 6.32,
+      "tasa_bruta_mortalidad": 9.73,
+      "tasa_global_fecundidad": 30.43,
+      "tasa_bruta_nupcialidad": 3.33,
+      "crecimiento_poblacion_por_mil": 14
+    },
+    {
+      "provincia": "Álava",
+      "tasa_bruta_natalidad": 6.29,
+      "tasa_bruta_mortalidad": 9.16,
+      "tasa_global_fecundidad": 31.22,
+      "tasa_bruta_nupcialidad": 3.3,
+      "crecimiento_poblacion_por_mil": 7.79
+    },
+    {
+      "provincia": "Ávila",
+      "tasa_bruta_natalidad": 5.46,
+      "tasa_bruta_mortalidad": 13.45,
+      "tasa_global_fecundidad": 29.93,
+      "tasa_bruta_nupcialidad": 2.86,
+      "crecimiento_poblacion_por_mil": 9.84
+    }
+  ],
+  "meta": {
+    "title": "Indicadores demográficos básicos por provincia (2025) - Free Download",
+    "description": "Tasas brutas de natalidad, mortalidad y nupcialidad (por 1.000 habitantes), tasa global de fecundidad (por 1.000 mujeres de 15-49 años) y crecimiento de la población por provincia española en 2025, según los Indicadores Demográficos Básicos del INE. Contains 53 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Indicadores demográficos básicos por provincia (2025) | ListBase",
+    "seo_description": "Download Indicadores demográficos básicos por provincia (2025) — 53 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 53 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ine.es/jaxiT3/Tabla.htm?t=67223"
+    ]
+  }
+}
