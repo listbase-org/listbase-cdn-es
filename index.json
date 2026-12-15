@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-15T02:16:26.611Z",
-  "total_datasets": 646,
-  "total_records": 439823,
+  "generated": "2026-12-15T02:22:32.873Z",
+  "total_datasets": 647,
+  "total_records": 440199,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -3872,6 +3872,32 @@
         "xlsx": {
           "name": "es-pais-vasco-hospitales-diagnosticos_ES.xlsx",
           "size": 19266
+        }
+      }
+    },
+    {
+      "id": "es-batallas-en-territorio-espanol-hasta-1900",
+      "name": "Batallas libradas en territorio español (hasta 1900)",
+      "category": "history",
+      "record_count": 376,
+      "columns": [
+        "nombre",
+        "anio",
+        "lugar",
+        "guerra_o_conflicto",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/",
+      "updated": "2026-12",
+      "size": 73682,
+      "files": {
+        "csv": {
+          "name": "es-batallas-en-territorio-espanol-hasta-1900_ES.csv",
+          "size": 31994
+        },
+        "xlsx": {
+          "name": "es-batallas-en-territorio-espanol-hasta-1900_ES.xlsx",
+          "size": 24481
         }
       }
     },

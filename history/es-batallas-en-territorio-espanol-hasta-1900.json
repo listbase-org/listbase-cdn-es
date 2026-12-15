@@ -1,0 +1,2683 @@
+{
+  "id": "es-batallas-en-territorio-espanol-hasta-1900",
+  "name": "Batallas libradas en territorio español (hasta 1900)",
+  "title": "Batallas libradas en territorio español (hasta 1900)",
+  "description": "Batallas y asedios ocurridos en el territorio de la actual España desde la Antigüedad hasta 1899, con año (negativo = a. C.), lugar y guerra o conflicto al que pertenecen, según Wikidata y Wikipedia en español.",
+  "category": "history",
+  "source": "https://query.wikidata.org/",
+  "source_url": "https://query.wikidata.org/",
+  "updated": "2026-12",
+  "record_count": 376,
+  "columns": [
+    {
+      "key": "nombre",
+      "label": "Nombre",
+      "type": "string"
+    },
+    {
+      "key": "anio",
+      "label": "Anio",
+      "type": "number"
+    },
+    {
+      "key": "lugar",
+      "label": "Lugar",
+      "type": "string"
+    },
+    {
+      "key": "guerra_o_conflicto",
+      "label": "Guerra O Conflicto",
+      "type": "string"
+    },
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nombre": "Batalla de Helike",
+      "anio": -227,
+      "lugar": "Elche de la Sierra",
+      "guerra_o_conflicto": "conquista cartaginesa de Hispania",
+      "wikidata": "Q11688183"
+    },
+    {
+      "nombre": "Batalla del Tajo",
+      "anio": -219,
+      "lugar": "",
+      "guerra_o_conflicto": "campaña de Aníbal Barca contra los vacceos",
+      "wikidata": "Q16489592"
+    },
+    {
+      "nombre": "Batalla de Cissa",
+      "anio": -217,
+      "lugar": "Kesse",
+      "guerra_o_conflicto": "Segunda guerra púnica",
+      "wikidata": "Q1500211"
+    },
+    {
+      "nombre": "Batalla de Dertosa",
+      "anio": -214,
+      "lugar": "Hibera",
+      "guerra_o_conflicto": "Segunda guerra púnica",
+      "wikidata": "Q1788933"
+    },
+    {
+      "nombre": "Batalla del Betis superior",
+      "anio": -210,
+      "lugar": "Guadalquivir",
+      "guerra_o_conflicto": "Segunda guerra púnica",
+      "wikidata": "Q1458235"
+    },
+    {
+      "nombre": "Batalla de Cástulo",
+      "anio": -209,
+      "lugar": "Guadalquivir",
+      "guerra_o_conflicto": "Segunda guerra púnica",
+      "wikidata": "Q15622355"
+    },
+    {
+      "nombre": "Batalla de Cartago Nova (209 a. C.)",
+      "anio": -208,
+      "lugar": "Qart Hadasht",
+      "guerra_o_conflicto": "Segunda guerra púnica",
+      "wikidata": "Q1591145"
+    },
+    {
+      "nombre": "Batalla de Baecula",
+      "anio": -207,
+      "lugar": "",
+      "guerra_o_conflicto": "Segunda guerra púnica",
+      "wikidata": "Q728550"
+    },
+    {
+      "nombre": "Batalla de Iliturgi",
+      "anio": -205,
+      "lugar": "Iliturgi",
+      "guerra_o_conflicto": "Segunda guerra púnica",
+      "wikidata": "Q21152928"
+    },
+    {
+      "nombre": "Batalla de Ilipa",
+      "anio": -205,
+      "lugar": "Ilipa",
+      "guerra_o_conflicto": "Segunda guerra púnica",
+      "wikidata": "Q1055755"
+    },
+    {
+      "nombre": "Batalla del Guadalquivir",
+      "anio": -205,
+      "lugar": "Guadalquivir",
+      "guerra_o_conflicto": "Segunda guerra púnica",
+      "wikidata": "Q3822130"
+    },
+    {
+      "nombre": "Batalla de Carteia",
+      "anio": -205,
+      "lugar": "Carteia",
+      "guerra_o_conflicto": "Segunda guerra púnica",
+      "wikidata": "Q3822486"
+    },
+    {
+      "nombre": "Batalla de Emporion",
+      "anio": -194,
+      "lugar": "Ampurias",
+      "guerra_o_conflicto": "revuelta íbera",
+      "wikidata": "Q11908712"
+    },
+    {
+      "nombre": "Batalla de Rhode",
+      "anio": -194,
+      "lugar": "Ciudadela de Rosas",
+      "guerra_o_conflicto": "revuelta íbera",
+      "wikidata": "Q11908765"
+    },
+    {
+      "nombre": "Batalla de Laurón",
+      "anio": -75,
+      "lugar": "Lauro",
+      "guerra_o_conflicto": "guerra de Sertorio",
+      "wikidata": "Q60524412"
+    },
+    {
+      "nombre": "Batalla de Itálica",
+      "anio": -74,
+      "lugar": "Itálica",
+      "guerra_o_conflicto": "guerra de Sertorio",
+      "wikidata": "Q60524410"
+    },
+    {
+      "nombre": "Batalla del Río Sucro",
+      "anio": -74,
+      "lugar": "Júcar",
+      "guerra_o_conflicto": "guerra de Sertorio",
+      "wikidata": "Q60524449"
+    },
+    {
+      "nombre": "Batalla de Valentia",
+      "anio": -74,
+      "lugar": "Valentia Edetanorum",
+      "guerra_o_conflicto": "guerra de Sertorio",
+      "wikidata": "Q60524464"
+    },
+    {
+      "nombre": "Batalla de Ilerda",
+      "anio": -48,
+      "lugar": "Lérida",
+      "guerra_o_conflicto": "segunda guerra civil de la República romana",
+      "wikidata": "Q2291971"
+    },
+    {
+      "nombre": "Batalla de Carteia (46 a. C.)",
+      "anio": -45,
+      "lugar": "Carteia",
+      "guerra_o_conflicto": "segunda guerra civil de la República romana",
+      "wikidata": "Q9173074"
+    },
+    {
+      "nombre": "Batalla de Munda",
+      "anio": -44,
+      "lugar": "Munda",
+      "guerra_o_conflicto": "segunda guerra civil de la República romana",
+      "wikidata": "Q516760"
+    },
+    {
+      "nombre": "Batalla de Lauro",
+      "anio": -44,
+      "lugar": "Lauro",
+      "guerra_o_conflicto": "segunda guerra civil de la República romana",
+      "wikidata": "Q29513472"
+    },
+    {
+      "nombre": "Batalla de Andagoste",
+      "anio": -37,
+      "lugar": "Cuartango",
+      "guerra_o_conflicto": "conquista de Hispania",
+      "wikidata": "Q12253460"
+    },
+    {
+      "nombre": "Batalla de Vellica",
+      "anio": -24,
+      "lugar": "Vellica",
+      "guerra_o_conflicto": "guerras cántabras",
+      "wikidata": "Q4872660"
+    },
+    {
+      "nombre": "Batalla de los montes Nervasos",
+      "anio": 419,
+      "lugar": "provincia de León",
+      "guerra_o_conflicto": "guerra suevo-vándala",
+      "wikidata": "Q4872963"
+    },
+    {
+      "nombre": "Batalla del río Órbigo",
+      "anio": 456,
+      "lugar": "Órbigo",
+      "guerra_o_conflicto": "guerra gótica de 456",
+      "wikidata": "Q766072"
+    },
+    {
+      "nombre": "Batalla de Cartagena (460)",
+      "anio": 461,
+      "lugar": "Cartagena",
+      "guerra_o_conflicto": "guerra vándala de 461-468",
+      "wikidata": "Q1566468"
+    },
+    {
+      "nombre": "Batalla de Barcelona",
+      "anio": 512,
+      "lugar": "Barcino",
+      "guerra_o_conflicto": "Anexo:Reyes visigodos",
+      "wikidata": "Q20640741"
+    },
+    {
+      "nombre": "Batalla de Guadalete",
+      "anio": 711,
+      "lugar": "península ibérica",
+      "guerra_o_conflicto": "conquista omeya de Hispania",
+      "wikidata": "Q504172"
+    },
+    {
+      "nombre": "Toma de Málaga (713)",
+      "anio": 713,
+      "lugar": "Málaga",
+      "guerra_o_conflicto": "conquista omeya de Hispania",
+      "wikidata": "Q9088133"
+    },
+    {
+      "nombre": "Batalla de Covadonga",
+      "anio": 718,
+      "lugar": "Covadonga",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q957186"
+    },
+    {
+      "nombre": "Batalla de Guadalete (745)",
+      "anio": 745,
+      "lugar": "Guadalete",
+      "guerra_o_conflicto": "revuelta yemení del valiato de al-Ándalus",
+      "wikidata": "Q11908745"
+    },
+    {
+      "nombre": "Batalla de Secunda",
+      "anio": 747,
+      "lugar": "Saqunda",
+      "guerra_o_conflicto": "revuelta yemení del valiato de al-Ándalus",
+      "wikidata": "Q18008908"
+    },
+    {
+      "nombre": "Batalla de Alameda",
+      "anio": 758,
+      "lugar": "Córdoba",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q11908705"
+    },
+    {
+      "nombre": "Batalla de Montecubeiro",
+      "anio": 774,
+      "lugar": "Montecubeiro",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q5576442"
+    },
+    {
+      "nombre": "Batalla del río Burbia",
+      "anio": 791,
+      "lugar": "Villafranca del Bierzo",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q2888222"
+    },
+    {
+      "nombre": "Batalla de Lutos",
+      "anio": 794,
+      "lugar": "Grado",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q2237594"
+    },
+    {
+      "nombre": "Batalla del río Quirós",
+      "anio": 795,
+      "lugar": "Asturias",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q55664278"
+    },
+    {
+      "nombre": "Batalla de las Babias",
+      "anio": 795,
+      "lugar": "Astorga",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q11908782"
+    },
+    {
+      "nombre": "Sitio de Barcelona (800-801)",
+      "anio": 800,
+      "lugar": "Barcelona",
+      "guerra_o_conflicto": "conquista carolingia de la Marca Hispánica",
+      "wikidata": "Q11915297"
+    },
+    {
+      "nombre": "Batalla de Mallorca",
+      "anio": 813,
+      "lugar": "Mallorca",
+      "guerra_o_conflicto": "relaciones de las Islas Baleares con el Imperio carolingio",
+      "wikidata": "Q11908753"
+    },
+    {
+      "nombre": "Batalla de Pancorbo",
+      "anio": 816,
+      "lugar": "Pancorbo",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q3751377"
+    },
+    {
+      "nombre": "Segunda batalla de Roncesvalles",
+      "anio": 824,
+      "lugar": "Puerto de Ibañeta",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q4872202"
+    },
+    {
+      "nombre": "Batalla de Anceo",
+      "anio": 825,
+      "lugar": "Anceu",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q109423305"
+    },
+    {
+      "nombre": "Batalla del Puente de Cornellana",
+      "anio": 842,
+      "lugar": "Cornellana",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q4872873"
+    },
+    {
+      "nombre": "Batalla de Clavijo",
+      "anio": 844,
+      "lugar": "Clavijo",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q635213"
+    },
+    {
+      "nombre": "Batalla de Albelda",
+      "anio": 851,
+      "lugar": "Albelda de Iregua",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q3751537"
+    },
+    {
+      "nombre": "Batalla de Guadalacete",
+      "anio": 852,
+      "lugar": "Toledo",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q3751571"
+    },
+    {
+      "nombre": "Batalla de Monte Laturce",
+      "anio": 859,
+      "lugar": "Monte Laturce",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q3752313"
+    },
+    {
+      "nombre": "Batalla de la Morcuera",
+      "anio": 865,
+      "lugar": "Bugedo",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4872958"
+    },
+    {
+      "nombre": "Batalla de Polvoraria",
+      "anio": 878,
+      "lugar": "",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q17622621"
+    },
+    {
+      "nombre": "Batalla de Cellorigo",
+      "anio": 882,
+      "lugar": "Cellorigo",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4870691"
+    },
+    {
+      "nombre": "Batalla de Padura",
+      "anio": 888,
+      "lugar": "Arrigorriaga",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q2889573"
+    },
+    {
+      "nombre": "Batalla de Bayyana",
+      "anio": 891,
+      "lugar": "Pechina",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q11908720"
+    },
+    {
+      "nombre": "Batalla de San Esteban de Gormaz (917)",
+      "anio": 917,
+      "lugar": "San Esteban de Gormaz",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4872270"
+    },
+    {
+      "nombre": "Batalla de Simancas",
+      "anio": 939,
+      "lugar": "Simancas",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q1518266"
+    },
+    {
+      "nombre": "Batalla de Alhandega",
+      "anio": 939,
+      "lugar": "Fresno Alhándiga",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q125861402"
+    },
+    {
+      "nombre": "Batalla de Alhandic",
+      "anio": 939,
+      "lugar": "Zamora",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4870264"
+    },
+    {
+      "nombre": "Batalla de Estercuel",
+      "anio": 975,
+      "lugar": "Estercuel",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4870988"
+    },
+    {
+      "nombre": "Batalla de Rueda",
+      "anio": 981,
+      "lugar": "Rueda",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4872212"
+    },
+    {
+      "nombre": "Batalla de Torrevicente",
+      "anio": 981,
+      "lugar": "Torrevicente",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4872578"
+    },
+    {
+      "nombre": "Batalla de Rovirans",
+      "anio": 985,
+      "lugar": "Tarrasa",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q8244418"
+    },
+    {
+      "nombre": "Batalla de Cervera (1000)",
+      "anio": 1000,
+      "lugar": "Peña Cervera",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4870698"
+    },
+    {
+      "nombre": "Batalla de Calatañazor",
+      "anio": 1002,
+      "lugar": "Calatañazor",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q1807089"
+    },
+    {
+      "nombre": "Batalla de Albesa",
+      "anio": 1003,
+      "lugar": "Albesa",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q3781410"
+    },
+    {
+      "nombre": "Batalla de Torà",
+      "anio": 1006,
+      "lugar": "Torá",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q2890236"
+    },
+    {
+      "nombre": "Batalla de Aqbat al-Bakr",
+      "anio": 1010,
+      "lugar": "Espiel",
+      "guerra_o_conflicto": "Fitna de al-Ándalus",
+      "wikidata": "Q3302805"
+    },
+    {
+      "nombre": "Batalla de Tamarón",
+      "anio": 1037,
+      "lugar": "Tamarón",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q3544388"
+    },
+    {
+      "nombre": "Batalla de Tafalla",
+      "anio": 1043,
+      "lugar": "Tafalla",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q5723010"
+    },
+    {
+      "nombre": "Batalla de Atapuerca",
+      "anio": 1054,
+      "lugar": "Atapuerca",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q1219645"
+    },
+    {
+      "nombre": "Batalla de Graus",
+      "anio": 1063,
+      "lugar": "Graus",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q1187406"
+    },
+    {
+      "nombre": "Sitio de Barbastro (1066)",
+      "anio": 1065,
+      "lugar": "",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q11949521"
+    },
+    {
+      "nombre": "Batalla de Paterna",
+      "anio": 1065,
+      "lugar": "Paterna",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4871998"
+    },
+    {
+      "nombre": "Batalla de Llantada",
+      "anio": 1068,
+      "lugar": "Lantadilla",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q1246460"
+    },
+    {
+      "nombre": "Batalla de Golpejera",
+      "anio": 1072,
+      "lugar": "Cardeñosa de Volpejera",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q1243260"
+    },
+    {
+      "nombre": "Batalla de Cabra",
+      "anio": 1079,
+      "lugar": "Cabra",
+      "guerra_o_conflicto": "primeros reinos de taifas",
+      "wikidata": "Q2237394"
+    },
+    {
+      "nombre": "Batalla de Almenar (1082)",
+      "anio": 1082,
+      "lugar": "Almenar",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q8243982"
+    },
+    {
+      "nombre": "Batalla de Morella",
+      "anio": 1084,
+      "lugar": "Tortosa",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q2878470"
+    },
+    {
+      "nombre": "Batalla de Piedra Pisada",
+      "anio": 1084,
+      "lugar": "Naval",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4872036"
+    },
+    {
+      "nombre": "Batalla de Sagrajas",
+      "anio": 1086,
+      "lugar": "Badajoz",
+      "guerra_o_conflicto": "conquista almorávide de al-Ándalus",
+      "wikidata": "Q392538"
+    },
+    {
+      "nombre": "Batalla de Cuarte",
+      "anio": 1094,
+      "lugar": "Cuart de Poblet",
+      "guerra_o_conflicto": "conquista almorávide de al-Ándalus",
+      "wikidata": "Q8244136"
+    },
+    {
+      "nombre": "Batalla de Alcoraz",
+      "anio": 1096,
+      "lugar": "Huesca",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q2724181"
+    },
+    {
+      "nombre": "Batalla de Bairén",
+      "anio": 1097,
+      "lugar": "Gandía",
+      "guerra_o_conflicto": "conquista almorávide de al-Ándalus",
+      "wikidata": "Q2888093"
+    },
+    {
+      "nombre": "Batalla de Consuegra",
+      "anio": 1097,
+      "lugar": "Consuegra",
+      "guerra_o_conflicto": "conquista almorávide de al-Ándalus",
+      "wikidata": "Q2888347"
+    },
+    {
+      "nombre": "Batalla de Uclés (1108)",
+      "anio": 1108,
+      "lugar": "Uclés",
+      "guerra_o_conflicto": "conquista almorávide de al-Ándalus",
+      "wikidata": "Q2459925"
+    },
+    {
+      "nombre": "Batalla de Valtierra",
+      "anio": 1110,
+      "lugar": "Valtierra",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q2890297"
+    },
+    {
+      "nombre": "Batalla de Candespina",
+      "anio": 1110,
+      "lugar": "Fresno de Cantespino",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q3754937"
+    },
+    {
+      "nombre": "Batalla de Viadangos",
+      "anio": 1111,
+      "lugar": "Villadangos del Páramo",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q4872663"
+    },
+    {
+      "nombre": "Batalla de Martorell (1114)",
+      "anio": 1114,
+      "lugar": "",
+      "guerra_o_conflicto": "Expedición almorávide a Cataluña (1114)",
+      "wikidata": "Q15895729"
+    },
+    {
+      "nombre": "Batalla de Cutanda",
+      "anio": 1120,
+      "lugar": "Cutanda",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q2630913"
+    },
+    {
+      "nombre": "Batalla de Corbins",
+      "anio": 1126,
+      "lugar": "Corbins",
+      "guerra_o_conflicto": "conquista almorávide de al-Ándalus",
+      "wikidata": "Q11908733"
+    },
+    {
+      "nombre": "Batalla de Arnisol",
+      "anio": 1126,
+      "lugar": "Castillo Anzur",
+      "guerra_o_conflicto": "expedición militar de Alfonso I de Aragón por Andalucía",
+      "wikidata": "Q11908711"
+    },
+    {
+      "nombre": "Batalla de los Alcalans",
+      "anio": 1129,
+      "lugar": "Monserrat",
+      "guerra_o_conflicto": "conquista almorávide de al-Ándalus",
+      "wikidata": "Q16163580"
+    },
+    {
+      "nombre": "Batalla de Fraga",
+      "anio": 1134,
+      "lugar": "Fraga",
+      "guerra_o_conflicto": "conquista almorávide de al-Ándalus",
+      "wikidata": "Q1369629"
+    },
+    {
+      "nombre": "Batalla de Montiel (1143)",
+      "anio": 1143,
+      "lugar": "Montiel",
+      "guerra_o_conflicto": "conquista almorávide de al-Ándalus",
+      "wikidata": "Q4871780"
+    },
+    {
+      "nombre": "Batalla de al-Luŷŷ",
+      "anio": 1146,
+      "lugar": "Chinchilla de Montearagón",
+      "guerra_o_conflicto": "revuelta contra los almorávides",
+      "wikidata": "Q11908718"
+    },
+    {
+      "nombre": "Batalla de Lobregal",
+      "anio": 1160,
+      "lugar": "Villabrágima",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q4871582"
+    },
+    {
+      "nombre": "Batalla de Huete",
+      "anio": 1164,
+      "lugar": "Huete",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q4871252"
+    },
+    {
+      "nombre": "Batalla de Fahs al-Yallab",
+      "anio": 1165,
+      "lugar": "Alhama de Murcia",
+      "guerra_o_conflicto": "conquista almohade de al-Ándalus",
+      "wikidata": "Q104865053"
+    },
+    {
+      "nombre": "Batalla del Campo de Monteagudo",
+      "anio": 1190,
+      "lugar": "Cedrillas",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q20616054"
+    },
+    {
+      "nombre": "Batalla de Alarcos",
+      "anio": 1195,
+      "lugar": "Alarcos",
+      "guerra_o_conflicto": "conquista almohade de al-Ándalus",
+      "wikidata": "Q1481920"
+    },
+    {
+      "nombre": "Batalla de Arrato",
+      "anio": 1200,
+      "lugar": "sierra de Arrato",
+      "guerra_o_conflicto": "guerras de bandos",
+      "wikidata": "Q65159478"
+    },
+    {
+      "nombre": "Sitio de Al-Dāmūs",
+      "anio": 1210,
+      "lugar": "al-Dāmūs",
+      "guerra_o_conflicto": "conquista almohade de al-Ándalus",
+      "wikidata": "Q4890612"
+    },
+    {
+      "nombre": "Batalla de Úbeda",
+      "anio": 1212,
+      "lugar": "Úbeda",
+      "guerra_o_conflicto": "conquista almohade de al-Ándalus",
+      "wikidata": "Q107445561"
+    },
+    {
+      "nombre": "Batalla de Las Navas de Tolosa",
+      "anio": 1212,
+      "lugar": "Santa Elena",
+      "guerra_o_conflicto": "conquista almohade de al-Ándalus",
+      "wikidata": "Q219697"
+    },
+    {
+      "nombre": "Batalla de Portopí",
+      "anio": 1229,
+      "lugar": "Sierra de Na Burguesa",
+      "guerra_o_conflicto": "Conquista de Mallorca por Jaime I",
+      "wikidata": "Q2792009"
+    },
+    {
+      "nombre": "Batalla de Jerez",
+      "anio": 1231,
+      "lugar": "Jerez de la Frontera",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q2888869"
+    },
+    {
+      "nombre": "Batalla del Puig",
+      "anio": 1237,
+      "lugar": "El Puig de Santa Maria",
+      "guerra_o_conflicto": "conquista de Valencia por los reyes de Aragón",
+      "wikidata": "Q2890815"
+    },
+    {
+      "nombre": "Batalla de Écija",
+      "anio": 1275,
+      "lugar": "Écija",
+      "guerra_o_conflicto": "batalla del Estrecho",
+      "wikidata": "Q4118271"
+    },
+    {
+      "nombre": "Batalla de Martos",
+      "anio": 1275,
+      "lugar": "Torredonjimeno",
+      "guerra_o_conflicto": "batalla del Estrecho",
+      "wikidata": "Q49000444"
+    },
+    {
+      "nombre": "Sitio de Algeciras (1278-1279)",
+      "anio": 1278,
+      "lugar": "Algeciras",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4118683"
+    },
+    {
+      "nombre": "Batalla de Algeciras (1278)",
+      "anio": 1278,
+      "lugar": "Estrecho de Gibraltar",
+      "guerra_o_conflicto": "batalla del Estrecho",
+      "wikidata": "Q4870261"
+    },
+    {
+      "nombre": "Batalla de Moclín (1280)",
+      "anio": 1280,
+      "lugar": "Moclín",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4871751"
+    },
+    {
+      "nombre": "Combate de Santa María",
+      "anio": 1285,
+      "lugar": "Gerona",
+      "guerra_o_conflicto": "Cruzada contra la Corona de Aragón",
+      "wikidata": "Q11914880"
+    },
+    {
+      "nombre": "Batalla de Formigues",
+      "anio": 1285,
+      "lugar": "Islas Formigues",
+      "guerra_o_conflicto": "Cruzada contra la Corona de Aragón",
+      "wikidata": "Q2890678"
+    },
+    {
+      "nombre": "Asalto al castillo de Alaró",
+      "anio": 1286,
+      "lugar": "Alaró",
+      "guerra_o_conflicto": "Cruzada contra la Corona de Aragón",
+      "wikidata": "Q8206120"
+    },
+    {
+      "nombre": "Batalla de Pajarón",
+      "anio": 1289,
+      "lugar": "",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q30903023"
+    },
+    {
+      "nombre": "Sitio de Algeciras (1309-1310)",
+      "anio": 1309,
+      "lugar": "Algeciras",
+      "guerra_o_conflicto": "batalla del Estrecho",
+      "wikidata": "Q4118163"
+    },
+    {
+      "nombre": "Batalla de Ceuta (1309)",
+      "anio": 1309,
+      "lugar": "Ceuta durante la dominación musulmana",
+      "guerra_o_conflicto": "batalla del Estrecho",
+      "wikidata": "Q11949527"
+    },
+    {
+      "nombre": "Desastre de la Vega de Granada",
+      "anio": 1319,
+      "lugar": "Pinos Puente",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q5803812"
+    },
+    {
+      "nombre": "Batalla de Guadalhorce",
+      "anio": 1326,
+      "lugar": "Guadalhorce",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q6344561"
+    },
+    {
+      "nombre": "Batalla de Teba",
+      "anio": 1330,
+      "lugar": "Teba",
+      "guerra_o_conflicto": "batalla del Estrecho",
+      "wikidata": "Q914152"
+    },
+    {
+      "nombre": "Batalla de Villanueva de Barcarrota",
+      "anio": 1336,
+      "lugar": "Barcarrota",
+      "guerra_o_conflicto": "guerra luso-castellana de 1336-1339",
+      "wikidata": "Q5723140"
+    },
+    {
+      "nombre": "Batalla del Salado",
+      "anio": 1340,
+      "lugar": "Tarifa",
+      "guerra_o_conflicto": "batalla del Estrecho",
+      "wikidata": "Q1792643"
+    },
+    {
+      "nombre": "Sitio de Algeciras (1342-1344)",
+      "anio": 1342,
+      "lugar": "Algeciras",
+      "guerra_o_conflicto": "batalla del Estrecho",
+      "wikidata": "Q3066445"
+    },
+    {
+      "nombre": "Batalla de Épila (1348)",
+      "anio": 1348,
+      "lugar": "Épila",
+      "guerra_o_conflicto": "guerra de la Unión",
+      "wikidata": "Q4870973"
+    },
+    {
+      "nombre": "Batalla de Mislata",
+      "anio": 1348,
+      "lugar": "Mislata",
+      "guerra_o_conflicto": "guerra de la Unión",
+      "wikidata": "Q15899584"
+    },
+    {
+      "nombre": "Batalla de Lluchmayor",
+      "anio": 1349,
+      "lugar": "",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q2889149"
+    },
+    {
+      "nombre": "Batalla naval de Barcelona",
+      "anio": 1359,
+      "lugar": "Barcelona",
+      "guerra_o_conflicto": "Guerra de los Dos Pedros",
+      "wikidata": "Q4870420"
+    },
+    {
+      "nombre": "Batalla de Araviana (1359)",
+      "anio": 1359,
+      "lugar": "Ágreda",
+      "guerra_o_conflicto": "Guerra de los Dos Pedros",
+      "wikidata": "Q3817182"
+    },
+    {
+      "nombre": "Batalla de Linuesa",
+      "anio": 1361,
+      "lugar": "Huesa",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4871565"
+    },
+    {
+      "nombre": "Batalla de Guadix",
+      "anio": 1362,
+      "lugar": "Guadix",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q16840426"
+    },
+    {
+      "nombre": "Combate de Inglesmendi",
+      "anio": 1367,
+      "lugar": "Aríñez",
+      "guerra_o_conflicto": "primera guerra civil castellana",
+      "wikidata": "Q17625790"
+    },
+    {
+      "nombre": "Batalla de Nájera",
+      "anio": 1367,
+      "lugar": "Nájera",
+      "guerra_o_conflicto": "primera guerra civil castellana",
+      "wikidata": "Q1631158"
+    },
+    {
+      "nombre": "Batalla de Montiel",
+      "anio": 1369,
+      "lugar": "Montiel",
+      "guerra_o_conflicto": "guerra de los Cien Años",
+      "wikidata": "Q922200"
+    },
+    {
+      "nombre": "Batalla de la isla Saltés",
+      "anio": 1381,
+      "lugar": "Isla Saltés",
+      "guerra_o_conflicto": "tercera guerra fernandina",
+      "wikidata": "Q2889892"
+    },
+    {
+      "nombre": "Batalla de los Collejares",
+      "anio": 1406,
+      "lugar": "provincia de Jaén",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q4870775"
+    },
+    {
+      "nombre": "Batalla de Gibraltar (1407)",
+      "anio": 1407,
+      "lugar": "bahía de Algeciras",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q5661328"
+    },
+    {
+      "nombre": "Batalla de Morvedre",
+      "anio": 1412,
+      "lugar": "Sagunto",
+      "guerra_o_conflicto": "revuelta del conde de Urgel",
+      "wikidata": "Q15889088"
+    },
+    {
+      "nombre": "Batalla de Alcolea de Cinca",
+      "anio": 1413,
+      "lugar": "Alcolea de Cinca",
+      "guerra_o_conflicto": "revuelta del conde de Urgel",
+      "wikidata": "Q8243979"
+    },
+    {
+      "nombre": "Batalla de La Higueruela",
+      "anio": 1431,
+      "lugar": "Vega de Granada",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q1807251"
+    },
+    {
+      "nombre": "Batalla de Olmedo (1445)",
+      "anio": 1445,
+      "lugar": "Olmedo",
+      "guerra_o_conflicto": "guerra civil castellana de 1437-1445",
+      "wikidata": "Q2473814"
+    },
+    {
+      "nombre": "Batalla de Aibar",
+      "anio": 1451,
+      "lugar": "Aibar",
+      "guerra_o_conflicto": "guerra civil de Navarra",
+      "wikidata": "Q2887806"
+    },
+    {
+      "nombre": "Batalla de Los Alporchones",
+      "anio": 1452,
+      "lugar": "Lorca",
+      "guerra_o_conflicto": "Reconquista",
+      "wikidata": "Q5722659"
+    },
+    {
+      "nombre": "Batalla de Rubinat",
+      "anio": 1462,
+      "lugar": "Rubinat",
+      "guerra_o_conflicto": "guerra civil catalana",
+      "wikidata": "Q17588055"
+    },
+    {
+      "nombre": "Batalla de Calaf",
+      "anio": 1465,
+      "lugar": "Calaf",
+      "guerra_o_conflicto": "guerra civil catalana",
+      "wikidata": "Q15890877"
+    },
+    {
+      "nombre": "Batalla de Viladamat",
+      "anio": 1467,
+      "lugar": "Viladamat",
+      "guerra_o_conflicto": "guerra civil catalana",
+      "wikidata": "Q17588057"
+    },
+    {
+      "nombre": "Batalla de Elorrio",
+      "anio": 1468,
+      "lugar": "Elorrio",
+      "guerra_o_conflicto": "guerras de bandos",
+      "wikidata": "Q65159270"
+    },
+    {
+      "nombre": "Batalla de Munguía",
+      "anio": 1471,
+      "lugar": "Munguía",
+      "guerra_o_conflicto": "guerras de bandos",
+      "wikidata": "Q109423812"
+    },
+    {
+      "nombre": "Batalla de Santa Coloma de Gramanet",
+      "anio": 1471,
+      "lugar": "Torre Balldovina",
+      "guerra_o_conflicto": "guerra civil catalana",
+      "wikidata": "Q24074723"
+    },
+    {
+      "nombre": "Asedio del Castillo de Burgos (1475)",
+      "anio": 1475,
+      "lugar": "Castillo de Burgos",
+      "guerra_o_conflicto": "guerra de sucesión castellana",
+      "wikidata": "Q55633152"
+    },
+    {
+      "nombre": "Batalla de Toro",
+      "anio": 1476,
+      "lugar": "Toro",
+      "guerra_o_conflicto": "guerra de sucesión castellana",
+      "wikidata": "Q2734129"
+    },
+    {
+      "nombre": "Batalla del Guiniguada",
+      "anio": 1478,
+      "lugar": "barranco Guiniguada",
+      "guerra_o_conflicto": "Conquista de Gran Canaria (1478-1483)",
+      "wikidata": "Q122644258"
+    },
+    {
+      "nombre": "Batalla de Lucena",
+      "anio": 1483,
+      "lugar": "Lucena",
+      "guerra_o_conflicto": "guerra de Granada",
+      "wikidata": "Q20768628"
+    },
+    {
+      "nombre": "Primera batalla de Acentejo",
+      "anio": 1494,
+      "lugar": "La Matanza de Acentejo",
+      "guerra_o_conflicto": "Conquista de Tenerife (1494-1496)",
+      "wikidata": "Q5452496"
+    },
+    {
+      "nombre": "Batalla de La Laguna",
+      "anio": 1494,
+      "lugar": "San Cristóbal de La Laguna",
+      "guerra_o_conflicto": "Conquista de Tenerife (1494-1496)",
+      "wikidata": "Q1273257"
+    },
+    {
+      "nombre": "Segunda batalla de Acentejo",
+      "anio": 1495,
+      "lugar": "La Victoria de Acentejo",
+      "guerra_o_conflicto": "Conquista de Tenerife (1494-1496)",
+      "wikidata": "Q920169"
+    },
+    {
+      "nombre": "Batalla de Velate",
+      "anio": 1512,
+      "lugar": "",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q8244483"
+    },
+    {
+      "nombre": "Batalla de Villalar",
+      "anio": 1521,
+      "lugar": "Villalar de los Comuneros",
+      "guerra_o_conflicto": "guerra de las Comunidades de Castilla",
+      "wikidata": "Q2890338"
+    },
+    {
+      "nombre": "Batalla de Miñano Mayor",
+      "anio": 1521,
+      "lugar": "Miñano Mayor",
+      "guerra_o_conflicto": "guerra de las Comunidades de Castilla",
+      "wikidata": "Q46984287"
+    },
+    {
+      "nombre": "Batalla de Pamplona",
+      "anio": 1521,
+      "lugar": "Pamplona",
+      "guerra_o_conflicto": "guerra italiana de 1521-1526",
+      "wikidata": "Q3174545"
+    },
+    {
+      "nombre": "Batalla de Oropesa",
+      "anio": 1521,
+      "lugar": "Oropesa del Mar",
+      "guerra_o_conflicto": "Germanías",
+      "wikidata": "Q12156087"
+    },
+    {
+      "nombre": "Batalla de Noáin",
+      "anio": 1521,
+      "lugar": "Pamplona",
+      "guerra_o_conflicto": "guerra italiana de 1521-1526",
+      "wikidata": "Q2889540"
+    },
+    {
+      "nombre": "Batalla de Almenara (1521)",
+      "anio": 1521,
+      "lugar": "Almenara",
+      "guerra_o_conflicto": "Germanías",
+      "wikidata": "Q4870274"
+    },
+    {
+      "nombre": "Batalla de Gandía",
+      "anio": 1521,
+      "lugar": "Gandía",
+      "guerra_o_conflicto": "Germanías",
+      "wikidata": "Q8244222"
+    },
+    {
+      "nombre": "Batalla de Orihuela (1521)",
+      "anio": 1521,
+      "lugar": "Orihuela",
+      "guerra_o_conflicto": "Germanías",
+      "wikidata": "Q958133"
+    },
+    {
+      "nombre": "Batalla de Formentera",
+      "anio": 1529,
+      "lugar": "Formentera",
+      "guerra_o_conflicto": "guerra hispano-otomana de 1515-1577",
+      "wikidata": "Q4871030"
+    },
+    {
+      "nombre": "Batalla de la isla de Alborán",
+      "anio": 1540,
+      "lugar": "Isla de Alborán",
+      "guerra_o_conflicto": "guerra hispano-otomana de 1515-1577",
+      "wikidata": "Q2293284"
+    },
+    {
+      "nombre": "Batalla de Muros",
+      "anio": 1543,
+      "lugar": "Ría de Muros y Noya",
+      "guerra_o_conflicto": "Guerra italiana de 1542-1546",
+      "wikidata": "Q2744068"
+    },
+    {
+      "nombre": "Batalla del Fuerte San Luís",
+      "anio": 1557,
+      "lugar": "",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q5482387"
+    },
+    {
+      "nombre": "Batalla del Fuerte de Cañete",
+      "anio": 1558,
+      "lugar": "",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q16536804"
+    },
+    {
+      "nombre": "Batalla del Fuerte de Arauco",
+      "anio": 1559,
+      "lugar": "",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q5723320"
+    },
+    {
+      "nombre": "Batalla del Peñón de Frigiliana",
+      "anio": 1569,
+      "lugar": "Frigiliana",
+      "guerra_o_conflicto": "rebelión de las Alpujarras",
+      "wikidata": "Q2890809"
+    },
+    {
+      "nombre": "Batalla naval del Tajo",
+      "anio": 1580,
+      "lugar": "Tajo",
+      "guerra_o_conflicto": "Guerra de sucesión portuguesa",
+      "wikidata": "Q115116606"
+    },
+    {
+      "nombre": "Batalla del golfo de Almería",
+      "anio": 1591,
+      "lugar": "Golfo de Almería",
+      "guerra_o_conflicto": "Guerra de los Ochenta Años",
+      "wikidata": "Q15531357"
+    },
+    {
+      "nombre": "Toma de Zaragoza por el ejército de Felipe II",
+      "anio": 1591,
+      "lugar": "Zaragoza",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q47766640"
+    },
+    {
+      "nombre": "Batalla de la bahía de Vizcaya",
+      "anio": 1592,
+      "lugar": "golfo de Vizcaya",
+      "guerra_o_conflicto": "Guerra anglo-española de 1585-1604",
+      "wikidata": "Q16243586"
+    },
+    {
+      "nombre": "Toma de Cádiz",
+      "anio": 1596,
+      "lugar": "Bahía de Cádiz",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q2535988"
+    },
+    {
+      "nombre": "Batalla naval del Golfo de Cádiz",
+      "anio": 1604,
+      "lugar": "Golfo de Cádiz",
+      "guerra_o_conflicto": "Guerra anglo-española de 1585-1604",
+      "wikidata": "Q15197539"
+    },
+    {
+      "nombre": "Batalla de Gibraltar (1607)",
+      "anio": 1607,
+      "lugar": "bahía de Algeciras",
+      "guerra_o_conflicto": "Guerra de los Ochenta Años",
+      "wikidata": "Q667179"
+    },
+    {
+      "nombre": "Batalla del cabo de Palos (1617)",
+      "anio": 1617,
+      "lugar": "Cabo de Palos",
+      "guerra_o_conflicto": "conflictos hispano-argelinos",
+      "wikidata": "Q130244576"
+    },
+    {
+      "nombre": "Batalla de Valencia (1618)",
+      "anio": 1618,
+      "lugar": "Valencia",
+      "guerra_o_conflicto": "guerras hispano-otomanas",
+      "wikidata": "Q136800545"
+    },
+    {
+      "nombre": "Batalla de Gibraltar (1621)",
+      "anio": 1621,
+      "lugar": "bahía de Algeciras",
+      "guerra_o_conflicto": "guerra de los Treinta Años",
+      "wikidata": "Q2890865"
+    },
+    {
+      "nombre": "Defensa de Cádiz",
+      "anio": 1625,
+      "lugar": "Cádiz",
+      "guerra_o_conflicto": "Guerra de los Ochenta Años",
+      "wikidata": "Q2167774"
+    },
+    {
+      "nombre": "Batalla de la Bahía de Santoña",
+      "anio": 1639,
+      "lugar": "Bahía de Santoña",
+      "guerra_o_conflicto": "guerra franco-española de 1635-1659",
+      "wikidata": "Q15708364"
+    },
+    {
+      "nombre": "Batalla de Cádiz (1640)",
+      "anio": 1640,
+      "lugar": "Bahía de Cádiz",
+      "guerra_o_conflicto": "guerra franco-española de 1635-1659",
+      "wikidata": "Q4870826"
+    },
+    {
+      "nombre": "Batalla del collado de Balaguer",
+      "anio": 1640,
+      "lugar": "collado de Balaguer",
+      "guerra_o_conflicto": "Sublevación de Cataluña",
+      "wikidata": "Q2890883"
+    },
+    {
+      "nombre": "Batalla de Cambrils (1640)",
+      "anio": 1640,
+      "lugar": "Cambrils",
+      "guerra_o_conflicto": "Sublevación de Cataluña",
+      "wikidata": "Q2886888"
+    },
+    {
+      "nombre": "Batalla de Martorell",
+      "anio": 1641,
+      "lugar": "",
+      "guerra_o_conflicto": "guerra de los Treinta Años",
+      "wikidata": "Q2889282"
+    },
+    {
+      "nombre": "Batalla de Montjuic",
+      "anio": 1641,
+      "lugar": "Barcelona",
+      "guerra_o_conflicto": "Sublevación de Cataluña",
+      "wikidata": "Q331170"
+    },
+    {
+      "nombre": "Batalla de Constantí",
+      "anio": 1641,
+      "lugar": "Constantí",
+      "guerra_o_conflicto": "guerra de los Treinta Años",
+      "wikidata": "Q8244135"
+    },
+    {
+      "nombre": "Batalla de El Catllar",
+      "anio": 1641,
+      "lugar": "El Catllar",
+      "guerra_o_conflicto": "Sublevación de Cataluña",
+      "wikidata": "Q8244159"
+    },
+    {
+      "nombre": "Primera batalla de Tarragona",
+      "anio": 1641,
+      "lugar": "Tarragona",
+      "guerra_o_conflicto": "guerra de los Treinta Años",
+      "wikidata": "Q2890143"
+    },
+    {
+      "nombre": "Segunda batalla de Tarragona",
+      "anio": 1641,
+      "lugar": "Tarragona",
+      "guerra_o_conflicto": "Sublevación de Cataluña",
+      "wikidata": "Q577948"
+    },
+    {
+      "nombre": "Batalla de Montmeló",
+      "anio": 1642,
+      "lugar": "Montmeló",
+      "guerra_o_conflicto": "guerra franco-española de 1635-1659",
+      "wikidata": "Q4871788"
+    },
+    {
+      "nombre": "Batalla de La Granada",
+      "anio": 1642,
+      "lugar": "La Granada",
+      "guerra_o_conflicto": "Sublevación de Cataluña",
+      "wikidata": "Q5549367"
+    },
+    {
+      "nombre": "Batalla de Barcelona (1642)",
+      "anio": 1642,
+      "lugar": "Barcelona",
+      "guerra_o_conflicto": "guerra franco-española de 1635-1659",
+      "wikidata": "Q2888111"
+    },
+    {
+      "nombre": "Batalla de Lérida (1642)",
+      "anio": 1642,
+      "lugar": "Lérida",
+      "guerra_o_conflicto": "Sublevación de Cataluña",
+      "wikidata": "Q261345"
+    },
+    {
+      "nombre": "Combate de Carelmapu",
+      "anio": 1643,
+      "lugar": "",
+      "guerra_o_conflicto": "Guerra de los Ochenta Años",
+      "wikidata": "Q5398837"
+    },
+    {
+      "nombre": "Batalla de Cartagena (1643)",
+      "anio": 1643,
+      "lugar": "Cartagena",
+      "guerra_o_conflicto": "guerra franco-española de 1635-1659",
+      "wikidata": "Q2659382"
+    },
+    {
+      "nombre": "Ataque a San Martín",
+      "anio": 1644,
+      "lugar": "Fuerte Ámsterdam",
+      "guerra_o_conflicto": "Guerra de los Ochenta Años",
+      "wikidata": "Q4818004"
+    },
+    {
+      "nombre": "Batalla de Montijo",
+      "anio": 1644,
+      "lugar": "Montijo",
+      "guerra_o_conflicto": "Guerra de Restauración portuguesa",
+      "wikidata": "Q2889392"
+    },
+    {
+      "nombre": "Batalla de Montblanc",
+      "anio": 1649,
+      "lugar": "Montblanch",
+      "guerra_o_conflicto": "Sublevación de Cataluña",
+      "wikidata": "Q5792635"
+    },
+    {
+      "nombre": "Batalla de Cambrils (1650)",
+      "anio": 1650,
+      "lugar": "Cambrils",
+      "guerra_o_conflicto": "guerra franco-española de 1635-1659",
+      "wikidata": "Q2984903"
+    },
+    {
+      "nombre": "Batalla de Cádiz (1656)",
+      "anio": 1656,
+      "lugar": "Bahía de Cádiz",
+      "guerra_o_conflicto": "Guerra anglo-española de 1655-1660",
+      "wikidata": "Q4870824"
+    },
+    {
+      "nombre": "Batalla de Santa Cruz de Tenerife (1657)",
+      "anio": 1657,
+      "lugar": "Santa Cruz de Tenerife",
+      "guerra_o_conflicto": "Guerra anglo-española de 1655-1660",
+      "wikidata": "Q1325495"
+    },
+    {
+      "nombre": "Batalla de Torroella",
+      "anio": 1694,
+      "lugar": "Torroella de Montgrí",
+      "guerra_o_conflicto": "guerra de los Nueve Años",
+      "wikidata": "Q2701128"
+    },
+    {
+      "nombre": "Expedición de Cartagena (1697)",
+      "anio": 1697,
+      "lugar": "Cartagena de Indias",
+      "guerra_o_conflicto": "guerra de los Nueve Años",
+      "wikidata": "Q2663104"
+    },
+    {
+      "nombre": "Batalla de Rande",
+      "anio": 1702,
+      "lugar": "Ría de Vigo",
+      "guerra_o_conflicto": "guerra de sucesión española",
+      "wikidata": "Q311759"
+    },
+    {
+      "nombre": "Desembarco de Barcelona",
+      "anio": 1704,
+      "lugar": "Barcelona",
+      "guerra_o_conflicto": "guerra de sucesión española en Cataluña",
+      "wikidata": "Q8355041"
+    },
+    {
+      "nombre": "Batalla de Málaga (1704)",
+      "anio": 1704,
+      "lugar": "Málaga",
+      "guerra_o_conflicto": "guerra de sucesión española",
+      "wikidata": "Q694502"
+    },
+    {
+      "nombre": "Batalla de Montjuic (1705)",
+      "anio": 1705,
+      "lugar": "Montjuic",
+      "guerra_o_conflicto": "guerra de sucesión española en Cataluña",
+      "wikidata": "Q2889395"
+    },
+    {
+      "nombre": "Batalla de Marbella",
+      "anio": 1705,
+      "lugar": "Marbella",
+      "guerra_o_conflicto": "guerra de sucesión española",
+      "wikidata": "Q2889254"
+    },
+    {
+      "nombre": "Batalla del Huerto de las Bombas",
+      "anio": 1706,
+      "lugar": "Murcia",
+      "guerra_o_conflicto": "guerra de sucesión española",
+      "wikidata": "Q11908780"
+    },
+    {
+      "nombre": "Batalla de Santa Cruz de Tenerife (1706)",
+      "anio": 1706,
+      "lugar": "Santa Cruz de Tenerife",
+      "guerra_o_conflicto": "guerra de sucesión española",
+      "wikidata": "Q1915417"
+    },
+    {
+      "nombre": "Batalla de Almansa",
+      "anio": 1707,
+      "lugar": "Almansa",
+      "guerra_o_conflicto": "guerra de sucesión española",
+      "wikidata": "Q320394"
+    },
+    {
+      "nombre": "Batalla de Almenar",
+      "anio": 1710,
+      "lugar": "Almenar",
+      "guerra_o_conflicto": "guerra de sucesión española en Cataluña",
+      "wikidata": "Q697267"
+    },
+    {
+      "nombre": "Batalla de Zaragoza",
+      "anio": 1710,
+      "lugar": "monte Torrero",
+      "guerra_o_conflicto": "Guerra de Sucesión Española en el Reino de Aragón",
+      "wikidata": "Q833861"
+    },
+    {
+      "nombre": "Batalla de Brihuega",
+      "anio": 1710,
+      "lugar": "Brihuega",
+      "guerra_o_conflicto": "guerra de sucesión española",
+      "wikidata": "Q1328499"
+    },
+    {
+      "nombre": "Batalla de Villaviciosa",
+      "anio": 1710,
+      "lugar": "Villaviciosa de Tajuña",
+      "guerra_o_conflicto": "guerra de sucesión española",
+      "wikidata": "Q390286"
+    },
+    {
+      "nombre": "Batalla de Prats del Rey",
+      "anio": 1711,
+      "lugar": "Els Prats de Rei",
+      "guerra_o_conflicto": "guerra de sucesión española en Cataluña",
+      "wikidata": "Q11680166"
+    },
+    {
+      "nombre": "Batalla de Arbucias",
+      "anio": 1714,
+      "lugar": "Arbucias",
+      "guerra_o_conflicto": "guerra de sucesión española en Cataluña",
+      "wikidata": "Q11914878"
+    },
+    {
+      "nombre": "Hechos de La Gleva",
+      "anio": 1714,
+      "lugar": "",
+      "guerra_o_conflicto": "guerra de sucesión española",
+      "wikidata": "Q9002365"
+    },
+    {
+      "nombre": "Batalla de Talamanca",
+      "anio": 1714,
+      "lugar": "Talamanca",
+      "guerra_o_conflicto": "frente exterior de la campaña de Cataluña (1713-1714)",
+      "wikidata": "Q962689"
+    },
+    {
+      "nombre": "Toma borbónica de Mallorca",
+      "anio": 1715,
+      "lugar": "Mallorca",
+      "guerra_o_conflicto": "guerra de sucesión española",
+      "wikidata": "Q14928353"
+    },
+    {
+      "nombre": "Primera batalla del cabo Finisterre (1747)",
+      "anio": 1747,
+      "lugar": "cabo Finisterre",
+      "guerra_o_conflicto": "guerra de sucesión austríaca",
+      "wikidata": "Q695673"
+    },
+    {
+      "nombre": "Segunda batalla del cabo Finisterre (1747)",
+      "anio": 1747,
+      "lugar": "cabo Finisterre",
+      "guerra_o_conflicto": "guerra de sucesión austríaca",
+      "wikidata": "Q233430"
+    },
+    {
+      "nombre": "Batalla de Benidorm",
+      "anio": 1755,
+      "lugar": "Benidorm",
+      "guerra_o_conflicto": "conflictos hispano-argelinos",
+      "wikidata": "Q131686857"
+    },
+    {
+      "nombre": "Batalla de Menorca (1756)",
+      "anio": 1756,
+      "lugar": "",
+      "guerra_o_conflicto": "guerra de los Siete Años",
+      "wikidata": "Q1196554"
+    },
+    {
+      "nombre": "Batalla de Cartagena (1758)",
+      "anio": 1758,
+      "lugar": "Cartagena",
+      "guerra_o_conflicto": "guerra de los Siete Años",
+      "wikidata": "Q2888252"
+    },
+    {
+      "nombre": "Batalla del cabo de Palos (1758)",
+      "anio": 1758,
+      "lugar": "Cabo de Palos",
+      "guerra_o_conflicto": "conflictos hispano-argelinos",
+      "wikidata": "Q66968495"
+    },
+    {
+      "nombre": "Batalla del cabo Finisterre",
+      "anio": 1761,
+      "lugar": "cabo Finisterre",
+      "guerra_o_conflicto": "guerra de los Siete Años",
+      "wikidata": "Q19871866"
+    },
+    {
+      "nombre": "Sitio de Valencia de Alcántara",
+      "anio": 1762,
+      "lugar": "Valencia de Alcántara",
+      "guerra_o_conflicto": "guerra de los Siete Años",
+      "wikidata": "Q2890281"
+    },
+    {
+      "nombre": "Acción del 16 de marzo de 1782",
+      "anio": 1782,
+      "lugar": "Estrecho de Gibraltar",
+      "guerra_o_conflicto": "guerra de Independencia de los Estados Unidos",
+      "wikidata": "Q4040247"
+    },
+    {
+      "nombre": "Batalla del Cabo Espartel (1782)",
+      "anio": 1782,
+      "lugar": "Cabo Espartel",
+      "guerra_o_conflicto": "guerra de Independencia de los Estados Unidos",
+      "wikidata": "Q1781080"
+    },
+    {
+      "nombre": "Batalla del Valle de Baztán",
+      "anio": 1794,
+      "lugar": "Puerto de Izpegi",
+      "guerra_o_conflicto": "frente occidental de la guerra del Rosellón",
+      "wikidata": "Q2984742"
+    },
+    {
+      "nombre": "Batalla de Orbaiceta",
+      "anio": 1794,
+      "lugar": "Orbaiceta",
+      "guerra_o_conflicto": "frente occidental de la guerra del Rosellón",
+      "wikidata": "Q2888014"
+    },
+    {
+      "nombre": "Batalla del Roure",
+      "anio": 1794,
+      "lugar": "Pont de Molins",
+      "guerra_o_conflicto": "guerra de la Convención",
+      "wikidata": "Q16209172"
+    },
+    {
+      "nombre": "Batalla de Pontós (11 de junio de 1795)",
+      "anio": 1795,
+      "lugar": "Pontós",
+      "guerra_o_conflicto": "guerra de la Convención",
+      "wikidata": "Q11908760"
+    },
+    {
+      "nombre": "Acción del 25 de enero de 1797",
+      "anio": 1797,
+      "lugar": "Golfo de Cádiz",
+      "guerra_o_conflicto": "Guerras revolucionarias francesas",
+      "wikidata": "Q4677314"
+    },
+    {
+      "nombre": "Bloqueo de Cádiz",
+      "anio": 1797,
+      "lugar": "Cádiz",
+      "guerra_o_conflicto": "Guerras revolucionarias francesas",
+      "wikidata": "Q2866987"
+    },
+    {
+      "nombre": "Combate de Cartagena (1798)",
+      "anio": 1798,
+      "lugar": "Cartagena",
+      "guerra_o_conflicto": "campaña en el Mediterráneo de 1798",
+      "wikidata": "Q4677263"
+    },
+    {
+      "nombre": "Acción del 6 de mayo de 1801",
+      "anio": 1801,
+      "lugar": "",
+      "guerra_o_conflicto": "Guerras revolucionarias francesas",
+      "wikidata": "Q16058056"
+    },
+    {
+      "nombre": "Primera batalla de Algeciras",
+      "anio": 1801,
+      "lugar": "bahía de Algeciras",
+      "guerra_o_conflicto": "campaña de Algeciras (1801)",
+      "wikidata": "Q432515"
+    },
+    {
+      "nombre": "Segunda batalla de Algeciras",
+      "anio": 1801,
+      "lugar": "Estrecho de Gibraltar",
+      "guerra_o_conflicto": "campaña de Algeciras (1801)",
+      "wikidata": "Q124649"
+    },
+    {
+      "nombre": "Acción del 17 de junio de 1802",
+      "anio": 1802,
+      "lugar": "Cabo de Palos",
+      "guerra_o_conflicto": "guerra de Trípoli",
+      "wikidata": "Q133828701"
+    },
+    {
+      "nombre": "Batalla del cabo Finisterre",
+      "anio": 1805,
+      "lugar": "cabo Finisterre",
+      "guerra_o_conflicto": "Campaña de Trafalgar",
+      "wikidata": "Q1001479"
+    },
+    {
+      "nombre": "Batalla de Trafalgar",
+      "anio": 1805,
+      "lugar": "Cabo Trafalgar",
+      "guerra_o_conflicto": "Campaña de Trafalgar",
+      "wikidata": "Q171416"
+    },
+    {
+      "nombre": "Batalla del Cabo Ortegal",
+      "anio": 1805,
+      "lugar": "Comarca de Ortegal",
+      "guerra_o_conflicto": "guerras napoleónicas",
+      "wikidata": "Q902181"
+    },
+    {
+      "nombre": "Batalla del Bruch",
+      "anio": 1808,
+      "lugar": "El Bruc",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q640100"
+    },
+    {
+      "nombre": "Batalla del puente de Alcolea (1808)",
+      "anio": 1808,
+      "lugar": "Alcolea",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q2890927"
+    },
+    {
+      "nombre": "Batalla de la Poza de Santa Isabel",
+      "anio": 1808,
+      "lugar": "Bahía de Cádiz",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q1389655"
+    },
+    {
+      "nombre": "Batalla de Cabezón",
+      "anio": 1808,
+      "lugar": "Cabezón de Pisuerga",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q209721"
+    },
+    {
+      "nombre": "Batalla de Gerona (1808)",
+      "anio": 1808,
+      "lugar": "Gerona",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q208816"
+    },
+    {
+      "nombre": "Primera batalla de Valencia",
+      "anio": 1808,
+      "lugar": "Valencia",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q2428049"
+    },
+    {
+      "nombre": "Batalla de Medina de Rioseco",
+      "anio": 1808,
+      "lugar": "Medina de Rioseco",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q246200"
+    },
+    {
+      "nombre": "Batalla de Bailén",
+      "anio": 1808,
+      "lugar": "Bailén",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q1364346"
+    },
+    {
+      "nombre": "Batalla de Valmaseda",
+      "anio": 1808,
+      "lugar": "Valmaseda",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q2890301"
+    },
+    {
+      "nombre": "Batalla de Gamonal (1808)",
+      "anio": 1808,
+      "lugar": "Gamonal",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q2757656"
+    },
+    {
+      "nombre": "Batalla de Espinosa de los Monteros",
+      "anio": 1808,
+      "lugar": "Espinosa de los Monteros",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q761009"
+    },
+    {
+      "nombre": "Batalla de Tudela",
+      "anio": 1808,
+      "lugar": "Tudela",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q2427013"
+    },
+    {
+      "nombre": "Batalla de Bubierca",
+      "anio": 1808,
+      "lugar": "Bubierca",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q66684597"
+    },
+    {
+      "nombre": "Batalla de Somosierra",
+      "anio": 1808,
+      "lugar": "puerto de Somosierra",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q155676"
+    },
+    {
+      "nombre": "Batalla de Sahagún (1808)",
+      "anio": 1808,
+      "lugar": "Sahagún",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q2718092"
+    },
+    {
+      "nombre": "Batalla de Molins de Rey (1808)",
+      "anio": 1808,
+      "lugar": "Molins de Rey",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q8244307"
+    },
+    {
+      "nombre": "Carrera de Benavente",
+      "anio": 1808,
+      "lugar": "Benavente",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q2888133"
+    },
+    {
+      "nombre": "Batalla de Cacabelos",
+      "anio": 1809,
+      "lugar": "Cacabelos",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q15303740"
+    },
+    {
+      "nombre": "Batalla de Villagodio",
+      "anio": 1809,
+      "lugar": "Zamora",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q19359241"
+    },
+    {
+      "nombre": "Batalla de Uclés (1809)",
+      "anio": 1809,
+      "lugar": "Uclés",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q971917"
+    },
+    {
+      "nombre": "Batalla de Elviña",
+      "anio": 1809,
+      "lugar": "La Coruña",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q708088"
+    },
+    {
+      "nombre": "Batalla del Valle de Monterrey",
+      "anio": 1809,
+      "lugar": "Monterrey",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q20669735"
+    },
+    {
+      "nombre": "Batalla de Los Yébenes",
+      "anio": 1809,
+      "lugar": "Los Yébenes",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q4872782"
+    },
+    {
+      "nombre": "Batalla de Ciudad Real",
+      "anio": 1809,
+      "lugar": "Ciudad Real",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q4870755"
+    },
+    {
+      "nombre": "Batalla de Medellín",
+      "anio": 1809,
+      "lugar": "Medellín",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q639285"
+    },
+    {
+      "nombre": "Batalla de Alcañiz",
+      "anio": 1809,
+      "lugar": "Alcañiz",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q4870252"
+    },
+    {
+      "nombre": "Batalla de Puentesampayo",
+      "anio": 1809,
+      "lugar": "Puente Sampayo",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q2889664"
+    },
+    {
+      "nombre": "Batalla de Talavera (1809)",
+      "anio": 1809,
+      "lugar": "Talavera de la Reina",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q169023"
+    },
+    {
+      "nombre": "Batalla del Puente del Arzobispo",
+      "anio": 1809,
+      "lugar": "El Puente del Arzobispo",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q15197080"
+    },
+    {
+      "nombre": "Batalla de Almonacid",
+      "anio": 1809,
+      "lugar": "Almonacid de Toledo",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q601875"
+    },
+    {
+      "nombre": "Batalla del Puerto de Baños",
+      "anio": 1809,
+      "lugar": "Baños de Montemayor",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q16950658"
+    },
+    {
+      "nombre": "Batalla de Tamames",
+      "anio": 1809,
+      "lugar": "Tamames",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q4872496"
+    },
+    {
+      "nombre": "Batalla de Ocaña",
+      "anio": 1809,
+      "lugar": "Ocaña",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q601872"
+    },
+    {
+      "nombre": "Batalla de Carpio",
+      "anio": 1809,
+      "lugar": "Carpio",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q4870659"
+    },
+    {
+      "nombre": "Batalla de Alba de Tormes",
+      "anio": 1809,
+      "lugar": "Alba de Tormes",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q245773"
+    },
+    {
+      "nombre": "Batalla del Portazgo",
+      "anio": 1810,
+      "lugar": "San Fernando",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q22082527"
+    },
+    {
+      "nombre": "Batalla de San Quintín (1810)",
+      "anio": 1810,
+      "lugar": "",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q8244434"
+    },
+    {
+      "nombre": "Batalla de Fuengirola",
+      "anio": 1810,
+      "lugar": "Fuengirola",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q4871068"
+    },
+    {
+      "nombre": "Acción de la Fuensanta",
+      "anio": 1810,
+      "lugar": "Villel",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q11904077"
+    },
+    {
+      "nombre": "Batalla de Gévora",
+      "anio": 1811,
+      "lugar": "Gévora",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q1643008"
+    },
+    {
+      "nombre": "Batalla de Chiclana",
+      "anio": 1811,
+      "lugar": "lugar de la batalla de la Loma del Puerco",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q586992"
+    },
+    {
+      "nombre": "Batalla de Fuentes de Oñoro",
+      "anio": 1811,
+      "lugar": "Fuentes de Oñoro",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q569290"
+    },
+    {
+      "nombre": "Batalla de La Albuera (1811)",
+      "anio": 1811,
+      "lugar": "La Albuera",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q689471"
+    },
+    {
+      "nombre": "Sorpresa de Arlabán (1811)",
+      "anio": 1811,
+      "lugar": "puerto de Arlabán",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q4870337"
+    },
+    {
+      "nombre": "Batalla de Usagre",
+      "anio": 1811,
+      "lugar": "Usagre",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q4872634"
+    },
+    {
+      "nombre": "Batalla de Cogorderos",
+      "anio": 1811,
+      "lugar": "Cogorderos",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q4870772"
+    },
+    {
+      "nombre": "Batalla de Sagunto",
+      "anio": 1811,
+      "lugar": "Sagunto",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q2889842"
+    },
+    {
+      "nombre": "Batalla de Osonilla",
+      "anio": 1811,
+      "lugar": "Osonilla",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q17333672"
+    },
+    {
+      "nombre": "Batalla de Bornos (1812)",
+      "anio": 1812,
+      "lugar": "Bornos",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q4870523"
+    },
+    {
+      "nombre": "Batalla de los Arapiles",
+      "anio": 1812,
+      "lugar": "Arapiles",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q708580"
+    },
+    {
+      "nombre": "Batalla de García Hernández",
+      "anio": 1812,
+      "lugar": "Garcihernández",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q1432380"
+    },
+    {
+      "nombre": "Batalla de Majadahonda",
+      "anio": 1812,
+      "lugar": "Majadahonda",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q4871641"
+    },
+    {
+      "nombre": "Batalla de Villodrigo",
+      "anio": 1812,
+      "lugar": "Villodrigo",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q1497957"
+    },
+    {
+      "nombre": "Acción de Orgaz",
+      "anio": 1813,
+      "lugar": "Orgaz",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q135409851"
+    },
+    {
+      "nombre": "Batalla de Vitoria",
+      "anio": 1813,
+      "lugar": "Vitoria",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q276059"
+    },
+    {
+      "nombre": "Batalla de Roncesvalles (1813)",
+      "anio": 1813,
+      "lugar": "Puerto de Ibañeta",
+      "guerra_o_conflicto": "batalla de los Pirineos",
+      "wikidata": "Q4872203"
+    },
+    {
+      "nombre": "Batalla de Sorauren",
+      "anio": 1813,
+      "lugar": "Sorauren",
+      "guerra_o_conflicto": "batalla de los Pirineos",
+      "wikidata": "Q2890033"
+    },
+    {
+      "nombre": "Batalla de San Marcial (1813)",
+      "anio": 1813,
+      "lugar": "Irún",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q2889928"
+    },
+    {
+      "nombre": "Batalla de Ordal",
+      "anio": 1813,
+      "lugar": "Ordal",
+      "guerra_o_conflicto": "guerra de la Independencia española",
+      "wikidata": "Q4871946"
+    },
+    {
+      "nombre": "Batalla del cabo de Gata",
+      "anio": 1815,
+      "lugar": "Cabo de Gata",
+      "guerra_o_conflicto": "segunda guerra berberisca",
+      "wikidata": "Q2838431"
+    },
+    {
+      "nombre": "Batalla del cabo de Palos (1815)",
+      "anio": 1815,
+      "lugar": "Cabo de Palos",
+      "guerra_o_conflicto": "segunda guerra berberisca",
+      "wikidata": "Q4873063"
+    },
+    {
+      "nombre": "Batalla de Trocadero",
+      "anio": 1823,
+      "lugar": "Isla del Trocadero",
+      "guerra_o_conflicto": "Guerra Realista",
+      "wikidata": "Q104541845"
+    },
+    {
+      "nombre": "Batalla de Los Arcos",
+      "anio": 1833,
+      "lugar": "Los Arcos",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q11155837"
+    },
+    {
+      "nombre": "Batalla de Vargas",
+      "anio": 1833,
+      "lugar": "Vargas",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q5786803"
+    },
+    {
+      "nombre": "Batalla de Calanda",
+      "anio": 1833,
+      "lugar": "Calanda",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q20875531"
+    },
+    {
+      "nombre": "Batalla de Nazar y Asarta",
+      "anio": 1833,
+      "lugar": "Asarta",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q12264744"
+    },
+    {
+      "nombre": "Acción de Maials",
+      "anio": 1834,
+      "lugar": "Mayals",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q19368074"
+    },
+    {
+      "nombre": "Batalla de Alsasua",
+      "anio": 1834,
+      "lugar": "Alsasua",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q4870279"
+    },
+    {
+      "nombre": "Acción de Alegría de Álava",
+      "anio": 1834,
+      "lugar": "Alegría de Álava",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q3755384"
+    },
+    {
+      "nombre": "Acción de la Venta de Echavarri",
+      "anio": 1834,
+      "lugar": "Vitoria",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q3755373"
+    },
+    {
+      "nombre": "Batalla de Mendaza",
+      "anio": 1834,
+      "lugar": "Mendaza",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q3755364"
+    },
+    {
+      "nombre": "Primera Batalla de Arquijas",
+      "anio": 1834,
+      "lugar": "Arquijas",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q3755395"
+    },
+    {
+      "nombre": "Batalla de Ormáiztegui",
+      "anio": 1835,
+      "lugar": "Ormáiztegui",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q12265269"
+    },
+    {
+      "nombre": "Acción de Artaza",
+      "anio": 1835,
+      "lugar": "Artaza",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q3755370"
+    },
+    {
+      "nombre": "Acción del Puerto de Descarga",
+      "anio": 1835,
+      "lugar": "Descarga",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q12256190"
+    },
+    {
+      "nombre": "Batalla de Mendigorría",
+      "anio": 1835,
+      "lugar": "Mendigorría",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q3312369"
+    },
+    {
+      "nombre": "Batalla de Montejurra (1835)",
+      "anio": 1835,
+      "lugar": "Montejurra",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q12261165"
+    },
+    {
+      "nombre": "Batalla de Arlabán",
+      "anio": 1836,
+      "lugar": "puerto de Arlabán",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q2894154"
+    },
+    {
+      "nombre": "Batalla de Lugariz",
+      "anio": 1836,
+      "lugar": "San Sebastián",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q12262649"
+    },
+    {
+      "nombre": "Batalla de Bañón",
+      "anio": 1836,
+      "lugar": "Bañón",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q20875452"
+    },
+    {
+      "nombre": "Batalla de Soneja",
+      "anio": 1836,
+      "lugar": "Soneja",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q20876711"
+    },
+    {
+      "nombre": "Batalla de Fortanete",
+      "anio": 1836,
+      "lugar": "Fortanete",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q20875947"
+    },
+    {
+      "nombre": "Batalla de Villarluengo",
+      "anio": 1836,
+      "lugar": "Villarluengo",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q20986314"
+    },
+    {
+      "nombre": "Batalla de Villarrobledo",
+      "anio": 1836,
+      "lugar": "Villarrobledo",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q3817614"
+    },
+    {
+      "nombre": "Batalla del Majaceite",
+      "anio": 1836,
+      "lugar": "Majaceite",
+      "guerra_o_conflicto": "expedición Gómez",
+      "wikidata": "Q4871642"
+    },
+    {
+      "nombre": "Batalla de Luchana",
+      "anio": 1836,
+      "lugar": "Bilbao",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q3310734"
+    },
+    {
+      "nombre": "Batalla de Torreblanca",
+      "anio": 1837,
+      "lugar": "Torreblanca",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q20876782"
+    },
+    {
+      "nombre": "Batalla de Oriamendi",
+      "anio": 1837,
+      "lugar": "sierra de Oriamendi",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q3751485"
+    },
+    {
+      "nombre": "Batalla de Irún (1837)",
+      "anio": 1837,
+      "lugar": "Irún",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q12259786"
+    },
+    {
+      "nombre": "Batalla de Huesca",
+      "anio": 1837,
+      "lugar": "Huesca",
+      "guerra_o_conflicto": "Expedición Real",
+      "wikidata": "Q4871253"
+    },
+    {
+      "nombre": "Batalla de Barbastro",
+      "anio": 1837,
+      "lugar": "Barbastro",
+      "guerra_o_conflicto": "Expedición Real",
+      "wikidata": "Q29167542"
+    },
+    {
+      "nombre": "Batalla de Cherta",
+      "anio": 1837,
+      "lugar": "Cherta",
+      "guerra_o_conflicto": "Expedición Real",
+      "wikidata": "Q116790673"
+    },
+    {
+      "nombre": "Batalla de Castellón (1837)",
+      "anio": 1837,
+      "lugar": "Castellón de la Plana",
+      "guerra_o_conflicto": "Expedición Real",
+      "wikidata": "Q20875677"
+    },
+    {
+      "nombre": "Batalla de Villar de los Navarros",
+      "anio": 1837,
+      "lugar": "Villar de los Navarros",
+      "guerra_o_conflicto": "Expedición Real",
+      "wikidata": "Q20947759"
+    },
+    {
+      "nombre": "Batalla de Andoáin",
+      "anio": 1837,
+      "lugar": "Andoáin",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q12253485"
+    },
+    {
+      "nombre": "Batalla de Aranzueque",
+      "anio": 1837,
+      "lugar": "Aranzueque",
+      "guerra_o_conflicto": "Expedición Real",
+      "wikidata": "Q4870332"
+    },
+    {
+      "nombre": "Batalla de Belascoáin",
+      "anio": 1838,
+      "lugar": "Belascoáin",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q123377249"
+    },
+    {
+      "nombre": "Cincomarzada",
+      "anio": 1838,
+      "lugar": "Zaragoza",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q3572515"
+    },
+    {
+      "nombre": "Batalla de Peñacerrada",
+      "anio": 1838,
+      "lugar": "Peñacerrada",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q3755669"
+    },
+    {
+      "nombre": "Batalla de Maella",
+      "anio": 1838,
+      "lugar": "Maella",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q4871629"
+    },
+    {
+      "nombre": "Batalla de Cheste",
+      "anio": 1838,
+      "lugar": "Cheste",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q21086347"
+    },
+    {
+      "nombre": "Batalla de Segura",
+      "anio": 1839,
+      "lugar": "Segura de los Baños",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q21086196"
+    },
+    {
+      "nombre": "Batalla de Ramales",
+      "anio": 1839,
+      "lugar": "Ramales de la Victoria",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q4872158"
+    },
+    {
+      "nombre": "Batalla de Berga",
+      "anio": 1840,
+      "lugar": "Berga",
+      "guerra_o_conflicto": "primera guerra carlista",
+      "wikidata": "Q23504252"
+    },
+    {
+      "nombre": "Batalla de Torrejón de Ardoz",
+      "anio": 1843,
+      "lugar": "Torrejón de Ardoz",
+      "guerra_o_conflicto": "regencia de Espartero",
+      "wikidata": "Q5474999"
+    },
+    {
+      "nombre": "Batalla de Melilla (1860)",
+      "anio": 1860,
+      "lugar": "Melilla",
+      "guerra_o_conflicto": "guerra de África",
+      "wikidata": "Q111207497"
+    },
+    {
+      "nombre": "Batalla del puente de Alcolea (1868)",
+      "anio": 1868,
+      "lugar": "Alcolea",
+      "guerra_o_conflicto": "Revolución de 1868",
+      "wikidata": "Q612176"
+    },
+    {
+      "nombre": "Foc de la Bisbal",
+      "anio": 1869,
+      "lugar": "La Bisbal del Ampurdán",
+      "guerra_o_conflicto": "insurrección federalista de 1869",
+      "wikidata": "Q11922240"
+    },
+    {
+      "nombre": "Batalla de Oroquieta",
+      "anio": 1872,
+      "lugar": "Oroquieta",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q11317228"
+    },
+    {
+      "nombre": "Asalto a Tarrasa",
+      "anio": 1872,
+      "lugar": "Tarrasa",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q18008331"
+    },
+    {
+      "nombre": "Batalla de Eraul",
+      "anio": 1873,
+      "lugar": "Eraul",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q52829418"
+    },
+    {
+      "nombre": "Batalla de Udave",
+      "anio": 1873,
+      "lugar": "Udave-Beramendi",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q54847439"
+    },
+    {
+      "nombre": "Batalla de Alpens",
+      "anio": 1873,
+      "lugar": "Alpens",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q17586907"
+    },
+    {
+      "nombre": "Batalla de Chinchilla",
+      "anio": 1873,
+      "lugar": "Chinchilla de Montearagón",
+      "guerra_o_conflicto": "Rebelión cantonal",
+      "wikidata": "Q5722336"
+    },
+    {
+      "nombre": "Batalla de Orihuela (1873)",
+      "anio": 1873,
+      "lugar": "Orihuela",
+      "guerra_o_conflicto": "Rebelión cantonal",
+      "wikidata": "Q8244346"
+    },
+    {
+      "nombre": "Combate naval de Portmán",
+      "anio": 1873,
+      "lugar": "Cabo de Palos",
+      "guerra_o_conflicto": "Rebelión cantonal",
+      "wikidata": "Q5778822"
+    },
+    {
+      "nombre": "Batalla del Toix",
+      "anio": 1874,
+      "lugar": "Castellfullit de la Roca",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q20103593"
+    },
+    {
+      "nombre": "Acción de San Pedro de Abanto",
+      "anio": 1874,
+      "lugar": "Bilbao",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q8186939"
+    },
+    {
+      "nombre": "Acción de Prats de Llusanés",
+      "anio": 1874,
+      "lugar": "Prats de Llusanés",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q118323129"
+    },
+    {
+      "nombre": "Batalla de Ondárroa",
+      "anio": 1874,
+      "lugar": "Ondárroa",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q108668856"
+    },
+    {
+      "nombre": "Toma de Cuenca",
+      "anio": 1874,
+      "lugar": "Cuenca",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q20945625"
+    },
+    {
+      "nombre": "Batalla de Abárzuza",
+      "anio": 1874,
+      "lugar": "Abárzuza",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q11154483"
+    },
+    {
+      "nombre": "Batalla de Oteiza",
+      "anio": 1874,
+      "lugar": "Oteiza",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q11202938"
+    },
+    {
+      "nombre": "Batalla de Villafranca",
+      "anio": 1874,
+      "lugar": "Villafranca del Cid",
+      "guerra_o_conflicto": "",
+      "wikidata": "Q16489588"
+    },
+    {
+      "nombre": "Sorpresa de Lácar",
+      "anio": 1875,
+      "lugar": "Lácar",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q9079065"
+    },
+    {
+      "nombre": "Toma de Cantavieja",
+      "anio": 1875,
+      "lugar": "Cantavieja",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q110270994"
+    },
+    {
+      "nombre": "Batalla de Montejurra",
+      "anio": 1876,
+      "lugar": "Montejurra",
+      "guerra_o_conflicto": "Tercera guerra carlista",
+      "wikidata": "Q118951355"
+    }
+  ],
+  "meta": {
+    "title": "Batallas libradas en territorio español (hasta 1900) - Free Download",
+    "description": "Batallas y asedios ocurridos en el territorio de la actual España desde la Antigüedad hasta 1899, con año (negativo = a. C.), lugar y guerra o conflicto al que pertenecen, según Wikidata y Wikipedia en español. Contains 376 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Batallas libradas en territorio español (hasta 1900) | ListBase",
+    "seo_description": "Download Batallas libradas en territorio español (hasta 1900) — 376 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 376 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://query.wikidata.org/"
+    ]
+  }
+}
