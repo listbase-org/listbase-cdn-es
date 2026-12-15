@@ -1,0 +1,232 @@
+{
+  "id": "es-monarcas-de-leon",
+  "name": "Monarcas del Reino de León",
+  "title": "Monarcas del Reino de León",
+  "description": "Lista de los reyes y reinas del Reino de León (910-1230) con fechas de inicio y fin del reinado, causa de acceso al trono, causa del final del reinado y dinastía.",
+  "category": "history",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Monarcas_de_León",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Monarcas_de_León",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "nombre",
+      "label": "Nombre",
+      "type": "string"
+    },
+    {
+      "key": "inicio",
+      "label": "Inicio",
+      "type": "string"
+    },
+    {
+      "key": "fin",
+      "label": "Fin",
+      "type": "string"
+    },
+    {
+      "key": "causa_acceso",
+      "label": "Causa Acceso",
+      "type": "string"
+    },
+    {
+      "key": "causa_final",
+      "label": "Causa Final",
+      "type": "string"
+    },
+    {
+      "key": "dinastia",
+      "label": "Dinastia",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nombre": "García I (c. 870-914)",
+      "inicio": "20 de diciembre de 910",
+      "fin": "19 de enero de 914",
+      "causa_acceso": "Hijo primogénito de Alfonso III el Magno",
+      "causa_final": "Muerte causas naturales",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Ordoño II (c. 871- junio de 924)",
+      "inicio": "19 de enero de 914",
+      "fin": "junio de 924",
+      "causa_acceso": "Hermano de García I e hijo de Alfonso III el Magno",
+      "causa_final": "Muerte causas naturales",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Fruela II el Leproso",
+      "inicio": "junio de 924",
+      "fin": "julio de 925",
+      "causa_acceso": "Hijo de Alfonso III el Magno, se apropia del trono en oposición a los hijos de su hermano (los infantes Alfonso IV, Ramiro y Sancho)",
+      "causa_final": "Muerte causas naturales (lepra)",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Alfonso Froilaz el Jorobado",
+      "inicio": "julio de 925",
+      "fin": "926",
+      "causa_acceso": "Hijo de Fruela II",
+      "causa_final": "Derrocado por sus primos, los hijos de Ordoño II, y ejecutado por uno de ellos, Ramiro II, en 932",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Alfonso IV el Monje (c. 899-agosto de 933)",
+      "inicio": "926",
+      "fin": "931",
+      "causa_acceso": "Hijo de Ordoño II, derroca a Alfonso Froilaz",
+      "causa_final": "Abdicó y murió por causas naturales en 933",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Ramiro II el Grande",
+      "inicio": "931",
+      "fin": "951",
+      "causa_acceso": "Hijo de Ordoño II, elegido por su hermano tras su abdicación",
+      "causa_final": "Abdicó en su lecho de muerte y murió por causas naturales",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Ordoño III",
+      "inicio": "enero de 951",
+      "fin": "octubre de 956",
+      "causa_acceso": "Hijo de Ramiro II",
+      "causa_final": "Muerte causas naturales",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Sancho I el Craso (1. er reinado)",
+      "inicio": "octubre de 956",
+      "fin": "958",
+      "causa_acceso": "Hijo de Ramiro II, en oposición a su hermanastro Ordoño III",
+      "causa_final": "Derrocado",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Ordoño IV el Malo",
+      "inicio": "958",
+      "fin": "960",
+      "causa_acceso": "Hijo de Alfonso IV, expulsó del trono a su primo Sancho I el Craso",
+      "causa_final": "Derrotado por su primo Sancho I y muerto en el exilio",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Sancho I el Craso (2.º reinado)",
+      "inicio": "960",
+      "fin": "diciembre de 966",
+      "causa_acceso": "Recuperó el trono y expulsó a su primo Ordoño IV el Malo",
+      "causa_final": "Posiblemente envenenado",
+      "dinastia": ""
+    },
+    {
+      "nombre": "Ramiro III",
+      "inicio": "966",
+      "fin": "26 de junio de 985",
+      "causa_acceso": "Hijo de Sancho I",
+      "causa_final": "Muerte causas naturales",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Bermudo II el Gotoso",
+      "inicio": "26 de junio de 985",
+      "fin": "septiembre de 999",
+      "causa_acceso": "Hijo de Ordoño III, en oposición a su primo Ramiro III",
+      "causa_final": "Muerte causas naturales",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Alfonso V el Noble (c. 994-7 de agosto de 1028)",
+      "inicio": "septiembre de 999",
+      "fin": "7 de agosto de 1028",
+      "causa_acceso": "Hijo de Bermudo II",
+      "causa_final": "Muerto por un flechazo en el asedio de Viseu",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Bermudo III el Mozo (1017-4 de septiembre de 1037)",
+      "inicio": "7 de agosto de 1028",
+      "fin": "4 de septiembre de 1037",
+      "causa_acceso": "Hijo de Alfonso V",
+      "causa_final": "Muerto en la batalla de Tamarón",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Fernando I el Magno (c. 1016-27 de diciembre de 1065)",
+      "inicio": "4 de septiembre de 1037",
+      "fin": "24 de junio de 1065",
+      "causa_acceso": "Casado con Sancha de León, derrotó y mató a su cuñado Bermudo III el Mozo",
+      "causa_final": "Muerte causas naturales",
+      "dinastia": "Astur-leonesa"
+    },
+    {
+      "nombre": "Alfonso VI el Bravo (1. er reinado)",
+      "inicio": "24 de junio de 1065",
+      "fin": "11 de enero de 1072",
+      "causa_acceso": "Hijo de Fernando I el Magno",
+      "causa_final": "Derrocado tras la batalla de Golpejera",
+      "dinastia": ""
+    },
+    {
+      "nombre": "Sancho II el Fuerte (1038 o 1039- 7 de octubre de 1072)",
+      "inicio": "12 de enero de 1072",
+      "fin": "7 de octubre de 1072",
+      "causa_acceso": "Proclamación tras la victoria en la batalla de Golpejera",
+      "causa_final": "Asesinado en el Cerco de Zamora",
+      "dinastia": ""
+    },
+    {
+      "nombre": "Alfonso VI el Bravo (2.º reinado)",
+      "inicio": "octubre de 1072",
+      "fin": "1 de julio de 1109",
+      "causa_acceso": "Recupera el trono tras el asesinato de su hermano Sancho II el Fuerte",
+      "causa_final": "Muerte causas naturales",
+      "dinastia": ""
+    },
+    {
+      "nombre": "Urraca I, la Temeraria (24 de junio de 1081-8 de marzo de 1126)",
+      "inicio": "1 de julio de 1109",
+      "fin": "8 de marzo de 1126",
+      "causa_acceso": "Hija de Alfonso VI el Bravo",
+      "causa_final": "Muerte causas naturales",
+      "dinastia": ""
+    },
+    {
+      "nombre": "Alfonso VII el Emperador (1 de marzo de 1105-21 de agosto de 1157)",
+      "inicio": "8 de marzo de 1126",
+      "fin": "21 de agosto de 1157",
+      "causa_acceso": "Hijo de Urraca I",
+      "causa_final": "Muerte causas naturales",
+      "dinastia": "Casa de Borgoña"
+    },
+    {
+      "nombre": "Fernando II",
+      "inicio": "21 de agosto de 1157",
+      "fin": "22 de enero de 1188",
+      "causa_acceso": "Hijo de Alfonso VII el Emperador",
+      "causa_final": "Muerte causas naturales",
+      "dinastia": "Casa de Borgoña"
+    },
+    {
+      "nombre": "Alfonso IX (15 de agosto de 1171-24 de septiembre de 1230)",
+      "inicio": "22 de enero de 1188",
+      "fin": "24 de septiembre de 1230",
+      "causa_acceso": "Hijo de Fernando II",
+      "causa_final": "Muerte causas naturales",
+      "dinastia": "Casa de Borgoña"
+    }
+  ],
+  "meta": {
+    "title": "Monarcas del Reino de León - Free Download",
+    "description": "Lista de los reyes y reinas del Reino de León (910-1230) con fechas de inicio y fin del reinado, causa de acceso al trono, causa del final del reinado y dinastía. Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Monarcas del Reino de León | ListBase",
+    "seo_description": "Download Monarcas del Reino de León — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Monarcas_de_León"
+    ]
+  }
+}

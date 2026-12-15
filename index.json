@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-14T02:19:37.195Z",
-  "total_datasets": 645,
-  "total_records": 439801,
+  "generated": "2026-12-15T02:16:26.611Z",
+  "total_datasets": 646,
+  "total_records": 439823,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -4030,6 +4030,33 @@
         "xlsx": {
           "name": "es-monarcas-de-castilla_ES.xlsx",
           "size": 10253
+        }
+      }
+    },
+    {
+      "id": "es-monarcas-de-leon",
+      "name": "Monarcas del Reino de León",
+      "category": "history",
+      "record_count": 22,
+      "columns": [
+        "nombre",
+        "inicio",
+        "fin",
+        "causa_acceso",
+        "causa_final",
+        "dinastia"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Monarcas_de_León",
+      "updated": "2026-12",
+      "size": 8232,
+      "files": {
+        "csv": {
+          "name": "es-monarcas-de-leon_ES.csv",
+          "size": 3781
+        },
+        "xlsx": {
+          "name": "es-monarcas-de-leon_ES.xlsx",
+          "size": 8448
         }
       }
     },
