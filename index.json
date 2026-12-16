@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-15T02:22:32.873Z",
-  "total_datasets": 647,
-  "total_records": 440199,
+  "generated": "2026-12-16T02:17:06.278Z",
+  "total_datasets": 648,
+  "total_records": 440308,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "health",
@@ -3000,6 +3000,32 @@
         "xlsx": {
           "name": "es-montanas-de-colombia_ES.xlsx",
           "size": 8295
+        }
+      }
+    },
+    {
+      "id": "es-montanas-mas-altas-de-espana",
+      "name": "Montañas más altas de España",
+      "category": "geography",
+      "record_count": 109,
+      "columns": [
+        "nombre",
+        "sistema",
+        "altitud_m",
+        "prominencia_m",
+        "provincia"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Montañas_de_España",
+      "updated": "2026-12",
+      "size": 21028,
+      "files": {
+        "csv": {
+          "name": "es-montanas-mas-altas-de-espana_ES.csv",
+          "size": 7726
+        },
+        "xlsx": {
+          "name": "es-montanas-mas-altas-de-espana_ES.xlsx",
+          "size": 11484
         }
       }
     },

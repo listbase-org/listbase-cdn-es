@@ -1,0 +1,814 @@
+{
+  "id": "es-montanas-mas-altas-de-espana",
+  "name": "Montañas más altas de España",
+  "title": "Montañas más altas de España",
+  "description": "Las cumbres más altas de España con su sistema montañoso, altitud (m s. n. m.), prominencia (m) y provincia (Wikipedia).",
+  "category": "geography",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Montañas_de_España",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Montañas_de_España",
+  "updated": "2026-12",
+  "record_count": 109,
+  "columns": [
+    {
+      "key": "nombre",
+      "label": "Nombre",
+      "type": "string"
+    },
+    {
+      "key": "sistema",
+      "label": "Sistema",
+      "type": "string"
+    },
+    {
+      "key": "altitud_m",
+      "label": "Altitud M",
+      "type": "number"
+    },
+    {
+      "key": "prominencia_m",
+      "label": "Prominencia M",
+      "type": "number"
+    },
+    {
+      "key": "provincia",
+      "label": "Provincia",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nombre": "Teide",
+      "sistema": "Islas Canarias (Tenerife)",
+      "altitud_m": 3718,
+      "prominencia_m": 3718,
+      "provincia": "Santa Cruz de Tenerife"
+    },
+    {
+      "nombre": "Mulhacén",
+      "sistema": "Cordillera Penibética (Sierra Nevada)",
+      "altitud_m": 3479,
+      "prominencia_m": 3285,
+      "provincia": "Granada"
+    },
+    {
+      "nombre": "Aneto",
+      "sistema": "Pirineos",
+      "altitud_m": 3404,
+      "prominencia_m": 2812,
+      "provincia": "Huesca"
+    },
+    {
+      "nombre": "Veleta",
+      "sistema": "Cordillera Penibética (Sierra Nevada)",
+      "altitud_m": 3396,
+      "prominencia_m": 307,
+      "provincia": "Granada"
+    },
+    {
+      "nombre": "Posets o Llardana",
+      "sistema": "Pirineos",
+      "altitud_m": 3371,
+      "prominencia_m": 1125,
+      "provincia": "Huesca"
+    },
+    {
+      "nombre": "La Alcazaba",
+      "sistema": "Cordillera Penibética (Sierra Nevada)",
+      "altitud_m": 3366,
+      "prominencia_m": 186,
+      "provincia": "Granada"
+    },
+    {
+      "nombre": "Monte Perdido",
+      "sistema": "Pirineos",
+      "altitud_m": 3355,
+      "prominencia_m": 970,
+      "provincia": "Huesca"
+    },
+    {
+      "nombre": "Cilindro",
+      "sistema": "Pirineos",
+      "altitud_m": 3328,
+      "prominencia_m": 174,
+      "provincia": "Huesca"
+    },
+    {
+      "nombre": "Perdiguero",
+      "sistema": "Pirineos",
+      "altitud_m": 3321,
+      "prominencia_m": 649,
+      "provincia": "Huesca"
+    },
+    {
+      "nombre": "Maladeta",
+      "sistema": "Pirineos",
+      "altitud_m": 3308,
+      "prominencia_m": 110,
+      "provincia": "Huesca"
+    },
+    {
+      "nombre": "Viñamala",
+      "sistema": "Pirineos",
+      "altitud_m": 3299,
+      "prominencia_m": 1027,
+      "provincia": "Huesca"
+    },
+    {
+      "nombre": "Balaitus",
+      "sistema": "Pirineos",
+      "altitud_m": 3146,
+      "prominencia_m": 849,
+      "provincia": "Huesca"
+    },
+    {
+      "nombre": "Pica d'Estats",
+      "sistema": "Pirineos",
+      "altitud_m": 3143,
+      "prominencia_m": 1277,
+      "provincia": "Lérida"
+    },
+    {
+      "nombre": "Garmo Negro",
+      "sistema": "Pirineos",
+      "altitud_m": 3065,
+      "prominencia_m": 1400,
+      "provincia": "Huesca"
+    },
+    {
+      "nombre": "Puigmal",
+      "sistema": "Pirineos",
+      "altitud_m": 2913,
+      "prominencia_m": 1331,
+      "provincia": "Gerona"
+    },
+    {
+      "nombre": "Cotiella",
+      "sistema": "Pirineos",
+      "altitud_m": 2912,
+      "prominencia_m": 1196,
+      "provincia": "Huesca"
+    },
+    {
+      "nombre": "Peña Collarada",
+      "sistema": "Pirineos",
+      "altitud_m": 2883,
+      "prominencia_m": 1920,
+      "provincia": "Huesca"
+    },
+    {
+      "nombre": "Torre Cerredo",
+      "sistema": "Cordillera Cantábrica (Picos de Europa)",
+      "altitud_m": 2648,
+      "prominencia_m": 1931,
+      "provincia": "Asturias, León"
+    },
+    {
+      "nombre": "Torre del Llambrión",
+      "sistema": "Cordillera Cantábrica (Picos de Europa)",
+      "altitud_m": 2642,
+      "prominencia_m": 302,
+      "provincia": "León"
+    },
+    {
+      "nombre": "Peña Vieja",
+      "sistema": "Cordillera Cantábrica (Picos de Europa)",
+      "altitud_m": 2613,
+      "prominencia_m": 277,
+      "provincia": "Cantabria"
+    },
+    {
+      "nombre": "Chullo",
+      "sistema": "Cordillera Penibética (Sierra Nevada)",
+      "altitud_m": 2611,
+      "prominencia_m": 565,
+      "provincia": "Almería"
+    },
+    {
+      "nombre": "Torre Santa",
+      "sistema": "Cordillera Cantábrica (Picos de Europa)",
+      "altitud_m": 2596,
+      "prominencia_m": 1133,
+      "provincia": "León"
+    },
+    {
+      "nombre": "Almanzor",
+      "sistema": "Sistema Central (Sierra de Gredos)",
+      "altitud_m": 2591,
+      "prominencia_m": 1690,
+      "provincia": "Ávila"
+    },
+    {
+      "nombre": "Torre de Cadí",
+      "sistema": "Pirineos",
+      "altitud_m": 2567,
+      "prominencia_m": 13,
+      "provincia": "Lérida"
+    },
+    {
+      "nombre": "La Galana",
+      "sistema": "Sistema Central (Sierra de Gredos)",
+      "altitud_m": 2564,
+      "prominencia_m": 85,
+      "provincia": "Ávila"
+    },
+    {
+      "nombre": "Peña Prieta",
+      "sistema": "Cordillera Cantábrica",
+      "altitud_m": 2536,
+      "prominencia_m": 929,
+      "provincia": "Palencia y Cantabria"
+    },
+    {
+      "nombre": "Curavacas",
+      "sistema": "Cordillera Cantábrica",
+      "altitud_m": 2520,
+      "prominencia_m": 472,
+      "provincia": "Palencia"
+    },
+    {
+      "nombre": "Naranjo de Bulnes",
+      "sistema": "Cordillera Cantábrica (Picos de Europa)",
+      "altitud_m": 2519,
+      "prominencia_m": 500,
+      "provincia": "Asturias"
+    },
+    {
+      "nombre": "Almirez",
+      "sistema": "Cordillera Penibética (Sierra Nevada)",
+      "altitud_m": 2514,
+      "prominencia_m": 241,
+      "provincia": "Almería"
+    },
+    {
+      "nombre": "Pedraforca",
+      "sistema": "Pirineos (Sierra del Cadí)",
+      "altitud_m": 2506,
+      "prominencia_m": 654,
+      "provincia": "Barcelona"
+    },
+    {
+      "nombre": "Espigüete",
+      "sistema": "Cordillera Cantábrica",
+      "altitud_m": 2450,
+      "prominencia_m": 474,
+      "provincia": "Palencia"
+    },
+    {
+      "nombre": "Mesa de los Tres Reyes",
+      "sistema": "Pirineo",
+      "altitud_m": 2446,
+      "prominencia_m": 392,
+      "provincia": "Navarra"
+    },
+    {
+      "nombre": "Peñalara",
+      "sistema": "Sistema Central (Sierra de Guadarrama)",
+      "altitud_m": 2427,
+      "prominencia_m": 1112,
+      "provincia": "Madrid y Segovia"
+    },
+    {
+      "nombre": "Canchal de la Ceja",
+      "sistema": "Sistema Central (Sierra de Gredos)",
+      "altitud_m": 2428,
+      "prominencia_m": 1154,
+      "provincia": "Ávila y Salamanca"
+    },
+    {
+      "nombre": "Roque de los Muchachos",
+      "sistema": "Islas Canarias (La Palma)",
+      "altitud_m": 2426,
+      "prominencia_m": 2428,
+      "provincia": "Santa Cruz de Tenerife"
+    },
+    {
+      "nombre": "Peña Ubiña",
+      "sistema": "Cordillera Cantábrica (Macizo de Ubiña)",
+      "altitud_m": 2417,
+      "prominencia_m": 1118,
+      "provincia": "Asturias y Provincia de León"
+    },
+    {
+      "nombre": "La Sagra",
+      "sistema": "Cordillera Subbética",
+      "altitud_m": 2382,
+      "prominencia_m": 1408,
+      "provincia": "Granada"
+    },
+    {
+      "nombre": "Cabeza de Hierro Mayor",
+      "sistema": "Sistema Central (Sierra de Guadarrama)",
+      "altitud_m": 2381,
+      "prominencia_m": 550,
+      "provincia": "Madrid"
+    },
+    {
+      "nombre": "La Mira",
+      "sistema": "Sistema Central (Sierra de Gredos)",
+      "altitud_m": 2348,
+      "prominencia_m": 348,
+      "provincia": "Ávila"
+    },
+    {
+      "nombre": "Moncayo",
+      "sistema": "Sistema Ibérico",
+      "altitud_m": 2313,
+      "prominencia_m": 1298,
+      "provincia": "Soria y Zaragoza"
+    },
+    {
+      "nombre": "Serrota",
+      "sistema": "Sistema Central",
+      "altitud_m": 2291,
+      "prominencia_m": 722,
+      "provincia": "Ávila"
+    },
+    {
+      "nombre": "Calar de Santa Bárbara",
+      "sistema": "Cordillera Penibética (Sierra de Baza)",
+      "altitud_m": 2269,
+      "prominencia_m": 1154,
+      "provincia": "Granada"
+    },
+    {
+      "nombre": "San Lorenzo",
+      "sistema": "Sistema Ibérico (Sierra de la Demanda)",
+      "altitud_m": 2262,
+      "prominencia_m": 1118,
+      "provincia": "La Rioja"
+    },
+    {
+      "nombre": "Pico del Lobo",
+      "sistema": "Sistema Central (Sierra de Ayllón)",
+      "altitud_m": 2262,
+      "prominencia_m": 826,
+      "provincia": "Guadalajara"
+    },
+    {
+      "nombre": "Morrón de la Lagunilla",
+      "sistema": "Cordillera Penibética (Sierra de Gádor)",
+      "altitud_m": 2247,
+      "prominencia_m": 1323,
+      "provincia": "Almería"
+    },
+    {
+      "nombre": "Urbión",
+      "sistema": "Sistema Ibérico",
+      "altitud_m": 2228,
+      "prominencia_m": 987,
+      "provincia": "La Rioja y Soria"
+    },
+    {
+      "nombre": "Teleno",
+      "sistema": "Montes de León",
+      "altitud_m": 2188,
+      "prominencia_m": 1072,
+      "provincia": "León"
+    },
+    {
+      "nombre": "Pico Tres Mares",
+      "sistema": "Sierra de Híjar, Cordillera Cantábrica.",
+      "altitud_m": 2175,
+      "prominencia_m": 1275,
+      "provincia": "Cantabria"
+    },
+    {
+      "nombre": "Cuchillón",
+      "sistema": "Sierra de Híjar, Cordillera Cantábrica.",
+      "altitud_m": 2174,
+      "prominencia_m": 1274,
+      "provincia": "Cantabria"
+    },
+    {
+      "nombre": "Calar Alto",
+      "sistema": "Cordillera Penibética (Sierra de Filabres)",
+      "altitud_m": 2168,
+      "prominencia_m": 402,
+      "provincia": "Almería"
+    },
+    {
+      "nombre": "Mágina",
+      "sistema": "Cordillera Subbética",
+      "altitud_m": 2167,
+      "prominencia_m": 1130,
+      "provincia": "Jaén"
+    },
+    {
+      "nombre": "Cebollera",
+      "sistema": "Sistema Ibérico",
+      "altitud_m": 2141,
+      "prominencia_m": 50,
+      "provincia": "La Rioja y Soria"
+    },
+    {
+      "nombre": "Siete Picos",
+      "sistema": "Sistema Central (Sierra de Guadarrama)",
+      "altitud_m": 2136,
+      "prominencia_m": 278,
+      "provincia": "Madrid y Segovia"
+    },
+    {
+      "nombre": "Cabeza de la Yegua",
+      "sistema": "Montes de León",
+      "altitud_m": 2135,
+      "prominencia_m": 309,
+      "provincia": "León"
+    },
+    {
+      "nombre": "San Millán",
+      "sistema": "Sistema Ibérico",
+      "altitud_m": 2131,
+      "prominencia_m": 319,
+      "provincia": "Burgos"
+    },
+    {
+      "nombre": "Peña Cebollera",
+      "sistema": "Sistema Central (Sierra de Somosierra)",
+      "altitud_m": 2128,
+      "prominencia_m": 325,
+      "provincia": "Guadalajara, Madrid y Segovia"
+    },
+    {
+      "nombre": "Cornón",
+      "sistema": "Sierra del Cordel, Cordillera Cantábrica",
+      "altitud_m": 2125,
+      "prominencia_m": 1225,
+      "provincia": "Cantabria"
+    },
+    {
+      "nombre": "Alto de Peña Negra",
+      "sistema": "Montes de León",
+      "altitud_m": 2124,
+      "prominencia_m": "",
+      "provincia": "León y Zamora"
+    },
+    {
+      "nombre": "Peña Trevinca",
+      "sistema": "Montes de León",
+      "altitud_m": 2124,
+      "prominencia_m": 891,
+      "provincia": "León, Orense y Zamora"
+    },
+    {
+      "nombre": "Catoute",
+      "sistema": "Montes de León",
+      "altitud_m": 2117,
+      "prominencia_m": 1005,
+      "provincia": "León"
+    },
+    {
+      "nombre": "Las Hoyas",
+      "sistema": "Sierra de Híjar, Cordillera Cantábrica.",
+      "altitud_m": 2106,
+      "prominencia_m": 1206,
+      "provincia": "Las Hoyas"
+    },
+    {
+      "nombre": "Iján",
+      "sistema": "Sierra del Cordel, Cordillera Cantábrica",
+      "altitud_m": 2085,
+      "prominencia_m": 1185,
+      "provincia": "Cantabria"
+    },
+    {
+      "nombre": "Tetica de Bacares",
+      "sistema": "Cordillera Penibética",
+      "altitud_m": 2083,
+      "prominencia_m": 225,
+      "provincia": "Almería"
+    },
+    {
+      "nombre": "Maroma",
+      "sistema": "Cordillera Penibética (Sierra de Tejeda)",
+      "altitud_m": 2065,
+      "prominencia_m": 1230,
+      "provincia": "Málaga"
+    },
+    {
+      "nombre": "Pico Cordel",
+      "sistema": "Sierra del Cordel, Cordillera Cantábrica",
+      "altitud_m": 2061,
+      "prominencia_m": 1161,
+      "provincia": "Cantabria"
+    },
+    {
+      "nombre": "Pico Ocejón",
+      "sistema": "Sistema Central (sur Sierra de Ayllón)",
+      "altitud_m": 2049,
+      "prominencia_m": 1005,
+      "provincia": "Guadalajara"
+    },
+    {
+      "nombre": "Cerro Poyo",
+      "sistema": "Cordillera Subbética",
+      "altitud_m": 2045,
+      "prominencia_m": 1072,
+      "provincia": "Almería"
+    },
+    {
+      "nombre": "Peña Labra",
+      "sistema": "Sierra de Híjar, Cordillera Cantábrica.",
+      "altitud_m": 2029,
+      "prominencia_m": 77,
+      "provincia": "Cantabria"
+    },
+    {
+      "nombre": "Peñarroya",
+      "sistema": "Sistema Ibérico (Sierra de Gúdar)",
+      "altitud_m": 2024,
+      "prominencia_m": 1013,
+      "provincia": "Teruel"
+    },
+    {
+      "nombre": "Javalambre",
+      "sistema": "Sistema Ibérico",
+      "altitud_m": 2020,
+      "prominencia_m": 796,
+      "provincia": "Teruel"
+    },
+    {
+      "nombre": "Revolcadores",
+      "sistema": "Cordillera Subbética",
+      "altitud_m": 2001,
+      "prominencia_m": 27,
+      "provincia": "Murcia"
+    },
+    {
+      "nombre": "Monte Bodón",
+      "sistema": "Cordillera Cantábrica",
+      "altitud_m": 1957,
+      "prominencia_m": 422,
+      "provincia": "León"
+    },
+    {
+      "nombre": "Morro de la Agujereada",
+      "sistema": "Islas Canarias (Gran Canaria)",
+      "altitud_m": 1956,
+      "prominencia_m": 1956,
+      "provincia": "Las Palmas"
+    },
+    {
+      "nombre": "Torrecilla",
+      "sistema": "Sierra de las Nieves",
+      "altitud_m": 1919,
+      "prominencia_m": 1466,
+      "provincia": "Málaga"
+    },
+    {
+      "nombre": "Cerro Calderón",
+      "sistema": "Sistema Ibérico (Sierra de Javalambre)",
+      "altitud_m": 1839,
+      "prominencia_m": 406,
+      "provincia": "Valencia"
+    },
+    {
+      "nombre": "Peñagolosa",
+      "sistema": "Sistema Ibérico (Macizo del Peñagolosa)",
+      "altitud_m": 1813,
+      "prominencia_m": 406,
+      "provincia": "Castellón"
+    },
+    {
+      "nombre": "Pico del Almenara",
+      "sistema": "Sierra de Alcaraz",
+      "altitud_m": 1797,
+      "prominencia_m": 806,
+      "provincia": "Alcaraz"
+    },
+    {
+      "nombre": "CastroValnera",
+      "sistema": "Cordillera Cantábrica",
+      "altitud_m": 1718,
+      "prominencia_m": 646,
+      "provincia": "Burgos y Cantabria"
+    },
+    {
+      "nombre": "Turó de l'Home",
+      "sistema": "Cordilleras Costero-Catalanas (Montseny)",
+      "altitud_m": 1712,
+      "prominencia_m": 1121,
+      "provincia": "Barcelona"
+    },
+    {
+      "nombre": "Seixo",
+      "sistema": "Macizo Galaico (Serra de Queixa)",
+      "altitud_m": 1706,
+      "prominencia_m": "",
+      "provincia": "Orense"
+    },
+    {
+      "nombre": "Matagalls",
+      "sistema": "Cordilleras Costero-Catalanas",
+      "altitud_m": 1694,
+      "prominencia_m": 594,
+      "provincia": "Barcelona"
+    },
+    {
+      "nombre": "El Torreón",
+      "sistema": "Sierra de Grazalema",
+      "altitud_m": 1618,
+      "prominencia_m": 940,
+      "provincia": "Cádiz"
+    },
+    {
+      "nombre": "San Mamede",
+      "sistema": "Macizo Galaico",
+      "altitud_m": 1618,
+      "prominencia_m": 294,
+      "provincia": "Orense"
+    },
+    {
+      "nombre": "Piapaxaro",
+      "sistema": "Macizo Galaico (Serra do Courel)",
+      "altitud_m": 1601,
+      "prominencia_m": 571,
+      "provincia": "Lugo"
+    },
+    {
+      "nombre": "Las Villuercas",
+      "sistema": "Montes de Toledo",
+      "altitud_m": 1595,
+      "prominencia_m": 956,
+      "provincia": "Cáceres"
+    },
+    {
+      "nombre": "La Tiñosa",
+      "sistema": "Cordillera Subbetica (Sierra de la Horconera)",
+      "altitud_m": 1568,
+      "prominencia_m": 500,
+      "provincia": "Córdoba"
+    },
+    {
+      "nombre": "Aitana",
+      "sistema": "Cordillera Prebética",
+      "altitud_m": 1558,
+      "prominencia_m": "",
+      "provincia": "Alicante"
+    },
+    {
+      "nombre": "Malpaso",
+      "sistema": "Islas Canarias (El Hierro)",
+      "altitud_m": 1500,
+      "prominencia_m": 1501,
+      "provincia": "Santa Cruz de Tenerife"
+    },
+    {
+      "nombre": "Garajonay",
+      "sistema": "Islas Canarias (La Gomera)",
+      "altitud_m": 1487,
+      "prominencia_m": 1484,
+      "provincia": "Santa Cruz de Tenerife"
+    },
+    {
+      "nombre": "Rocigalgo",
+      "sistema": "Montes de Toledo",
+      "altitud_m": 1447,
+      "prominencia_m": 755,
+      "provincia": "Toledo"
+    },
+    {
+      "nombre": "Puig Major",
+      "sistema": "Islas Baleares (Mallorca)",
+      "altitud_m": 1445,
+      "prominencia_m": 1445,
+      "provincia": "Islas Baleares"
+    },
+    {
+      "nombre": "Los Reales de Sierra Bermeja",
+      "sistema": "Serranía de Ronda (Málaga)",
+      "altitud_m": 1450,
+      "prominencia_m": 1450,
+      "provincia": "Málaga"
+    },
+    {
+      "nombre": "Corral de Cantos",
+      "sistema": "Montes de Toledo",
+      "altitud_m": 1419,
+      "prominencia_m": 153,
+      "provincia": "Toledo"
+    },
+    {
+      "nombre": "Puig de Massanella",
+      "sistema": "Islas Baleares (Mallorca)",
+      "altitud_m": 1348,
+      "prominencia_m": 598,
+      "provincia": "Islas Baleares"
+    },
+    {
+      "nombre": "Bañuela",
+      "sistema": "Sierra Morena (Sierra Madrona)",
+      "altitud_m": 1323,
+      "prominencia_m": 649,
+      "provincia": "Ciudad Real"
+    },
+    {
+      "nombre": "Corral de Borros",
+      "sistema": "Sierra Morena (Sierra Madrona)",
+      "altitud_m": 1312,
+      "prominencia_m": "",
+      "provincia": "Ciudad Real"
+    },
+    {
+      "nombre": "Toloño",
+      "sistema": "Sierra de Cantabria (Sierra de Cantabria)",
+      "altitud_m": 1277,
+      "prominencia_m": "",
+      "provincia": "Álava y La Rioja"
+    },
+    {
+      "nombre": "San Jeroni",
+      "sistema": "Montserrat (sierra prelitoral)",
+      "altitud_m": 1236,
+      "prominencia_m": "",
+      "provincia": "Barcelona"
+    },
+    {
+      "nombre": "Pico del Terril",
+      "sistema": "Cordillera Subbética (Sierra del Tablón)",
+      "altitud_m": 1129,
+      "prominencia_m": "",
+      "provincia": "Sevilla"
+    },
+    {
+      "nombre": "Peñón de Algámitas",
+      "sistema": "Cordillera Subbética (Sierra del Tablón)",
+      "altitud_m": 1121,
+      "prominencia_m": "",
+      "provincia": "Sevilla"
+    },
+    {
+      "nombre": "Es Teix",
+      "sistema": "Islas Baleares (Mallorca)",
+      "altitud_m": 1064,
+      "prominencia_m": 561,
+      "provincia": "Islas Baleares"
+    },
+    {
+      "nombre": "El Montcau",
+      "sistema": "Sant Llorenç del Munt (Barcelona)",
+      "altitud_m": 1056,
+      "prominencia_m": "",
+      "provincia": "Barcelona"
+    },
+    {
+      "nombre": "Monte Bonales",
+      "sistema": "Sierra Morena (Sierra de Aracena y Picos de Aroche)",
+      "altitud_m": 1055,
+      "prominencia_m": "",
+      "provincia": "Huelva"
+    },
+    {
+      "nombre": "Puig des Galatzó",
+      "sistema": "Islas Baleares (Mallorca)",
+      "altitud_m": 1026,
+      "prominencia_m": 690,
+      "provincia": "Islas Baleares"
+    },
+    {
+      "nombre": "Cerro de La Capitana",
+      "sistema": "Sierra Morena (Sierra Norte de Sevilla)",
+      "altitud_m": 960,
+      "prominencia_m": "",
+      "provincia": "Sevilla"
+    },
+    {
+      "nombre": "Pico de la Zarza",
+      "sistema": "Islas Canarias (Fuerteventura)",
+      "altitud_m": 807,
+      "prominencia_m": 812,
+      "provincia": "Las Palmas"
+    },
+    {
+      "nombre": "Peñas del Chache",
+      "sistema": "Islas Canarias (Lanzarote)",
+      "altitud_m": 670,
+      "prominencia_m": 670,
+      "provincia": "Las Palmas"
+    },
+    {
+      "nombre": "Sa Talaia",
+      "sistema": "Islas Baleares (Ibiza)",
+      "altitud_m": 475,
+      "prominencia_m": 487,
+      "provincia": "Islas Baleares"
+    },
+    {
+      "nombre": "El Toro",
+      "sistema": "Islas Baleares (Menorca)",
+      "altitud_m": 358,
+      "prominencia_m": 362,
+      "provincia": ""
+    }
+  ],
+  "meta": {
+    "title": "Montañas más altas de España - Free Download",
+    "description": "Las cumbres más altas de España con su sistema montañoso, altitud (m s. n. m.), prominencia (m) y provincia (Wikipedia). Contains 109 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Montañas más altas de España | ListBase",
+    "seo_description": "Download Montañas más altas de España — 109 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 109 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Montañas_de_España"
+    ]
+  }
+}
