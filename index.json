@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-16T02:17:06.278Z",
-  "total_datasets": 648,
-  "total_records": 440308,
+  "generated": "2026-12-16T02:20:36.818Z",
+  "total_datasets": 649,
+  "total_records": 440500,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -19389,6 +19389,38 @@
         "xlsx": {
           "name": "es-destinos-turisticos-mas-visitados-mexico_ES.xlsx",
           "size": 8797
+        }
+      }
+    },
+    {
+      "id": "es-faros-de-espana",
+      "name": "Faros de España",
+      "category": "tourism",
+      "record_count": 192,
+      "columns": [
+        "faro",
+        "localidad",
+        "provincia_comunidad",
+        "autoridad_portuaria",
+        "cuerpo_de_agua",
+        "anio_construccion",
+        "altura_soporte_m",
+        "altura_plano_focal_m",
+        "alcance_millas",
+        "lat",
+        "lon"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Faros_de_España",
+      "updated": "2026-12",
+      "size": 76458,
+      "files": {
+        "csv": {
+          "name": "es-faros-de-espana_ES.csv",
+          "size": 24560
+        },
+        "xlsx": {
+          "name": "es-faros-de-espana_ES.xlsx",
+          "size": 20142
         }
       }
     },
