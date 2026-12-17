@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-17T02:18:04.830Z",
-  "total_datasets": 650,
-  "total_records": 440550,
+  "generated": "2026-12-17T02:21:21.053Z",
+  "total_datasets": 651,
+  "total_records": 440668,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -17847,6 +17847,39 @@
         "xlsx": {
           "name": "es-aves-de-espana_ES.xlsx",
           "size": 35149
+        }
+      }
+    },
+    {
+      "id": "es-elementos-quimicos",
+      "name": "Elementos químicos",
+      "category": "science",
+      "record_count": 118,
+      "columns": [
+        "z",
+        "simbolo",
+        "elemento",
+        "grupo",
+        "periodo",
+        "peso_atomico_uma",
+        "densidad_g_cm3",
+        "fusion_k",
+        "ebullicion_k",
+        "anio_descubrimiento",
+        "descubridores",
+        "origen_del_nombre"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Elementos_qu%C3%ADmicos",
+      "updated": "2026-12",
+      "size": 51303,
+      "files": {
+        "csv": {
+          "name": "es-elementos-quimicos_ES.csv",
+          "size": 17292
+        },
+        "xlsx": {
+          "name": "es-elementos-quimicos_ES.xlsx",
+          "size": 20177
         }
       }
     },
