@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-16T02:20:36.818Z",
-  "total_datasets": 649,
-  "total_records": 440500,
+  "generated": "2026-12-17T02:18:04.830Z",
+  "total_datasets": 650,
+  "total_records": 440550,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 21
+      "dataset_count": 22
     }
   ],
   "datasets": [
@@ -20627,6 +20627,34 @@
         "xlsx": {
           "name": "es-unlocode_ES.xlsx",
           "size": 440933
+        }
+      }
+    },
+    {
+      "id": "es-equivalencias-medidas-antiguas-por-provincia",
+      "name": "Equivalencias de las antiguas medidas españolas por provincia",
+      "category": "units",
+      "record_count": 50,
+      "columns": [
+        "provincia_o_isla",
+        "vara_m",
+        "libra_kg",
+        "cantara_vino_l",
+        "arroba_aceite_l",
+        "media_fanega_l",
+        "legua"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Antiguas_medidas_espa%C3%B1olas",
+      "updated": "2026-12",
+      "size": 13903,
+      "files": {
+        "csv": {
+          "name": "es-equivalencias-medidas-antiguas-por-provincia_ES.csv",
+          "size": 3456
+        },
+        "xlsx": {
+          "name": "es-equivalencias-medidas-antiguas-por-provincia_ES.xlsx",
+          "size": 9571
         }
       }
     },

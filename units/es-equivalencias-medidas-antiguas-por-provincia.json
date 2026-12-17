@@ -1,0 +1,511 @@
+{
+  "id": "es-equivalencias-medidas-antiguas-por-provincia",
+  "name": "Equivalencias de las antiguas medidas españolas por provincia",
+  "title": "Equivalencias de las antiguas medidas españolas por provincia",
+  "description": "Valor métrico de la vara, la libra, la cántara, la arroba de aceite, la media fanega y la legua en cada provincia e isla de España según las tablas oficiales de equivalencias.",
+  "category": "units",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Antiguas_medidas_espa%C3%B1olas",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Antiguas_medidas_espa%C3%B1olas",
+  "updated": "2026-12",
+  "record_count": 50,
+  "columns": [
+    {
+      "key": "provincia_o_isla",
+      "label": "Provincia O Isla",
+      "type": "string"
+    },
+    {
+      "key": "vara_m",
+      "label": "Vara M",
+      "type": "string"
+    },
+    {
+      "key": "libra_kg",
+      "label": "Libra Kg",
+      "type": "string"
+    },
+    {
+      "key": "cantara_vino_l",
+      "label": "Cantara Vino L",
+      "type": "string"
+    },
+    {
+      "key": "arroba_aceite_l",
+      "label": "Arroba Aceite L",
+      "type": "string"
+    },
+    {
+      "key": "media_fanega_l",
+      "label": "Media Fanega L",
+      "type": "string"
+    },
+    {
+      "key": "legua",
+      "label": "Legua",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "provincia_o_isla": "Álava",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 1",
+      "cantara_vino_l": "16,133",
+      "arroba_aceite_l": "12,563",
+      "media_fanega_l": "55,501 (fanega) ​",
+      "legua": "5,572 7"
+    },
+    {
+      "provincia_o_isla": "Albacete",
+      "vara_m": "0,837",
+      "libra_kg": "0,458",
+      "cantara_vino_l": "6,365",
+      "arroba_aceite_l": "",
+      "media_fanega_l": "28,325",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Alicante",
+      "vara_m": "0,912",
+      "libra_kg": "0,533 (“Libra gruesa” a 18 oz.)",
+      "cantara_vino_l": "0,60",
+      "arroba_aceite_l": "11,55",
+      "media_fanega_l": "20,775",
+      "legua": "5,555"
+    },
+    {
+      "provincia_o_isla": "Almería",
+      "vara_m": "0,833",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "8,18 (“media arroba”)",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,531",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Asturias",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 1",
+      "cantara_vino_l": "18,41",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "37,07",
+      "legua": "5,572 7"
+    },
+    {
+      "provincia_o_isla": "Ávila",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01 ​",
+      "cantara_vino_l": "7,96 (“media arroba”)",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "28,20",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Badajoz",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "8,21",
+      "arroba_aceite_l": "6,21",
+      "media_fanega_l": "27,92",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Baleares",
+      "vara_m": "0,782",
+      "libra_kg": "0,407",
+      "cantara_vino_l": "",
+      "arroba_aceite_l": "",
+      "media_fanega_l": "35,17",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Barcelona",
+      "vara_m": "1,555 (“cana”)",
+      "libra_kg": "0,400 (“medicinal”: 0,300)",
+      "cantara_vino_l": "30,35 (“barrilón”)",
+      "arroba_aceite_l": "4,15 (“cuartán”)",
+      "media_fanega_l": "34,759",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Burgos",
+      "vara_m": "0,836",
+      "libra_kg": "0,400 1",
+      "cantara_vino_l": "7,05",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,17",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Cáceres",
+      "vara_m": "0,836",
+      "libra_kg": "0,456",
+      "cantara_vino_l": "1,73 (“cuarto”)",
+      "arroba_aceite_l": "1,60 (“cuarto”)",
+      "media_fanega_l": "26,88",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Cádiz",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "7,922",
+      "arroba_aceite_l": "6,26",
+      "media_fanega_l": "",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Castellón",
+      "vara_m": "0,906",
+      "libra_kg": "0,358",
+      "cantara_vino_l": "11,27",
+      "arroba_aceite_l": "12,14",
+      "media_fanega_l": "16,60",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Ciudad Real",
+      "vara_m": "0,839",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "8,00",
+      "arroba_aceite_l": "6,22",
+      "media_fanega_l": "27,29",
+      "legua": "6,687"
+    },
+    {
+      "provincia_o_isla": "Córdoba",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "16,31",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,60",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "La Coruña",
+      "vara_m": "0,843",
+      "libra_kg": "0,575",
+      "cantara_vino_l": "15,58 (vino) 16,43 (aguardiente)",
+      "arroba_aceite_l": "12,43",
+      "media_fanega_l": "16,15 (harina)",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Cuenca",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "7,88",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,10",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Gerona",
+      "vara_m": "1,559 (“cana”)",
+      "libra_kg": "0,400",
+      "cantara_vino_l": "15,48 (“mallal”)",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "18,08",
+      "legua": "3,762 (4500 varas castellanas )"
+    },
+    {
+      "provincia_o_isla": "Granada",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "8,21",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,35",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Guadalajara",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "8,21",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,40",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Guipúzcoa",
+      "vara_m": "0,837",
+      "libra_kg": "0,492",
+      "cantara_vino_l": "",
+      "arroba_aceite_l": "",
+      "media_fanega_l": "27,65",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Huelva",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "7,89",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,531",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Huesca",
+      "vara_m": "0,772",
+      "libra_kg": "0,351",
+      "cantara_vino_l": "9,98",
+      "arroba_aceite_l": "0,37 (“medida de libra”)",
+      "media_fanega_l": "22,46",
+      "legua": "4,117 3 (“hora de camino”)"
+    },
+    {
+      "provincia_o_isla": "Jaén",
+      "vara_m": "0,839",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "8,02 (“medida arroba de vino”)",
+      "arroba_aceite_l": "7,12 (“medida arroba de aceite”)",
+      "media_fanega_l": "27,37",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "León",
+      "vara_m": "0,836",
+      "libra_kg": "0,46001",
+      "cantara_vino_l": "7,92",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "18,11",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Lérida",
+      "vara_m": "0,778",
+      "libra_kg": "0,401",
+      "cantara_vino_l": "11,38",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "18,34",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Logroño",
+      "vara_m": "0,837",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "16,04",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,47",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Lugo",
+      "vara_m": "0,855",
+      "libra_kg": "0,573",
+      "cantara_vino_l": "0,47 (“cuartillo”)",
+      "arroba_aceite_l": "",
+      "media_fanega_l": "13,13",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Madrid",
+      "vara_m": "0,843",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "8,15",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,67",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Málaga",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "8,33 (“media arroba”)",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "26,97",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Murcia",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "7,80 (“media arroba”)",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,64",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Navarra",
+      "vara_m": "0,785",
+      "libra_kg": "0,372",
+      "cantara_vino_l": "11,77",
+      "arroba_aceite_l": "0,41 (“libra para medir aceite”)",
+      "media_fanega_l": "28,13",
+      "legua": "5,495"
+    },
+    {
+      "provincia_o_isla": "Orense",
+      "vara_m": "0,836",
+      "libra_kg": "0,574",
+      "cantara_vino_l": "15,96",
+      "arroba_aceite_l": "13,88",
+      "media_fanega_l": "18,79",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Palencia",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "7,88",
+      "arroba_aceite_l": "6,12",
+      "media_fanega_l": "27,7505",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Pontevedra",
+      "vara_m": "0,836",
+      "libra_kg": "0,579",
+      "cantara_vino_l": "16,35",
+      "arroba_aceite_l": "15,58",
+      "media_fanega_l": "20,86",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Salamanca",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "7,99 (“medio”)",
+      "arroba_aceite_l": "",
+      "media_fanega_l": "27,29",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Santander",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "7,90",
+      "arroba_aceite_l": "",
+      "media_fanega_l": "27,42",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Segovia",
+      "vara_m": "0,837",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "8",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,30",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Sevilla",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "15,66",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,35",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Soria",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "7,90",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,57",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Tarragona",
+      "vara_m": "0,780 (\"media cana\")",
+      "libra_kg": "0,400",
+      "cantara_vino_l": "",
+      "arroba_aceite_l": "",
+      "media_fanega_l": "",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Teruel",
+      "vara_m": "0,768",
+      "libra_kg": "0,367",
+      "cantara_vino_l": "10,96",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "21,40",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Toledo",
+      "vara_m": "0,837",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "8,12 (“media cántara”)",
+      "arroba_aceite_l": "6,25 (“media arroba”)",
+      "media_fanega_l": "27,75",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Valencia",
+      "vara_m": "0,906",
+      "libra_kg": "0,355",
+      "cantara_vino_l": "10,77",
+      "arroba_aceite_l": "11,93",
+      "media_fanega_l": "16,75",
+      "legua": ""
+    },
+    {
+      "provincia_o_isla": "Valladolid",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "7,82",
+      "arroba_aceite_l": "---",
+      "media_fanega_l": "27,39",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Vizcaya",
+      "vara_m": "0,836",
+      "libra_kg": "0,488",
+      "cantara_vino_l": "",
+      "arroba_aceite_l": "6,74",
+      "media_fanega_l": "28,46",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Zamora",
+      "vara_m": "0,836",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "7,98",
+      "arroba_aceite_l": "",
+      "media_fanega_l": "27,64",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Zaragoza",
+      "vara_m": "0,772",
+      "libra_kg": "0,350",
+      "cantara_vino_l": "9,91",
+      "arroba_aceite_l": "13,93 (aceite) 13,33 (aguardiente)",
+      "media_fanega_l": "22,42",
+      "legua": "5,573"
+    },
+    {
+      "provincia_o_isla": "Tenerife",
+      "vara_m": "0,842",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "5,08",
+      "arroba_aceite_l": "",
+      "media_fanega_l": "31,33",
+      "legua": "5 613,33"
+    },
+    {
+      "provincia_o_isla": "Gran Canaria",
+      "vara_m": "0,842",
+      "libra_kg": "0,460 01",
+      "cantara_vino_l": "5,34",
+      "arroba_aceite_l": "",
+      "media_fanega_l": "31,33",
+      "legua": "5 613,33"
+    }
+  ],
+  "meta": {
+    "title": "Equivalencias de las antiguas medidas españolas por provincia - Free Download",
+    "description": "Valor métrico de la vara, la libra, la cántara, la arroba de aceite, la media fanega y la legua en cada provincia e isla de España según las tablas oficiales de equivalencias. Contains 50 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Equivalencias de las antiguas medidas españolas por provincia | ListBase",
+    "seo_description": "Download Equivalencias de las antiguas medidas españolas por provincia — 50 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 50 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Antiguas_medidas_espa%C3%B1olas"
+    ]
+  }
+}
