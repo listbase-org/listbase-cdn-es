@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-18T02:22:22.280Z",
-  "total_datasets": 652,
-  "total_records": 440742,
+  "generated": "2026-12-18T02:22:33.254Z",
+  "total_datasets": 653,
+  "total_records": 440777,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -781,6 +781,33 @@
         "xlsx": {
           "name": "es-gobernadores-banco-de-espana_ES.xlsx",
           "size": 11619
+        }
+      }
+    },
+    {
+      "id": "es-ibex-35-empresas",
+      "name": "Empresas del IBEX 35",
+      "category": "economy",
+      "record_count": 35,
+      "columns": [
+        "ticker",
+        "company",
+        "headquarters",
+        "entry_year",
+        "sector",
+        "isin"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8526,
+      "files": {
+        "csv": {
+          "name": "es-ibex-35-empresas_ES.csv",
+          "size": 2770
+        },
+        "xlsx": {
+          "name": "es-ibex-35-empresas_ES.xlsx",
+          "size": 8831
         }
       }
     },

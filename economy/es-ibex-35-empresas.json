@@ -1,0 +1,336 @@
+{
+  "id": "es-ibex-35-empresas",
+  "name": "Empresas del IBEX 35",
+  "title": "Empresas del IBEX 35",
+  "description": "Lista de las 35 empresas cotizadas que componen el índice bursátil IBEX 35 de la Bolsa de Madrid con ticker, sede, año de entrada, sector y código ISIN.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "ticker",
+      "label": "Ticker",
+      "type": "string"
+    },
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    },
+    {
+      "key": "headquarters",
+      "label": "Headquarters",
+      "type": "string"
+    },
+    {
+      "key": "entry_year",
+      "label": "Entry Year",
+      "type": "number"
+    },
+    {
+      "key": "sector",
+      "label": "Sector",
+      "type": "string"
+    },
+    {
+      "key": "isin",
+      "label": "Isin",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ticker": "ANA",
+      "company": "Acciona",
+      "headquarters": "Madrid",
+      "entry_year": 2015,
+      "sector": "Construcción",
+      "isin": "ES0125220311"
+    },
+    {
+      "ticker": "ANE",
+      "company": "Acciona Energía",
+      "headquarters": "Madrid",
+      "entry_year": 2022,
+      "sector": "Energías renovables",
+      "isin": "ES0105563003"
+    },
+    {
+      "ticker": "ACX",
+      "company": "Acerinox",
+      "headquarters": "Madrid",
+      "entry_year": 2015,
+      "sector": "Mineral, metales y transformación",
+      "isin": "ES0132105018"
+    },
+    {
+      "ticker": "ACS",
+      "company": "ACS",
+      "headquarters": "Madrid",
+      "entry_year": 1998,
+      "sector": "Construcción",
+      "isin": "ES0167050915"
+    },
+    {
+      "ticker": "AENA",
+      "company": "Aena",
+      "headquarters": "Madrid",
+      "entry_year": 2015,
+      "sector": "Transporte y distribución",
+      "isin": "ES0105046009"
+    },
+    {
+      "ticker": "AMS",
+      "company": "Amadeus IT Group",
+      "headquarters": "Madrid",
+      "entry_year": 2011,
+      "sector": "Electrónica y software",
+      "isin": "ES0109067019"
+    },
+    {
+      "ticker": "MTS",
+      "company": "ArcelorMittal",
+      "headquarters": "Ciudad de Luxemburgo",
+      "entry_year": 2009,
+      "sector": "Mineral, metales y transformación",
+      "isin": "LU1598757687"
+    },
+    {
+      "ticker": "SAB",
+      "company": "Banco Sabadell",
+      "headquarters": "Sabadell",
+      "entry_year": 2004,
+      "sector": "Bancos y cajas de ahorro",
+      "isin": "ES0113860A34"
+    },
+    {
+      "ticker": "BKT",
+      "company": "bankinter .",
+      "headquarters": "Madrid",
+      "entry_year": 1992,
+      "sector": "Bancos y cajas de ahorro",
+      "isin": "ES0113679I37"
+    },
+    {
+      "ticker": "BBVA",
+      "company": "BBVA",
+      "headquarters": "Bilbao",
+      "entry_year": 1992,
+      "sector": "Bancos y cajas de ahorro",
+      "isin": "ES0113211835"
+    },
+    {
+      "ticker": "CABK",
+      "company": "CaixaBank",
+      "headquarters": "Valencia",
+      "entry_year": 2009,
+      "sector": "Bancos y cajas de ahorro",
+      "isin": "ES0140609019"
+    },
+    {
+      "ticker": "CLNX",
+      "company": "Cellnex Telecom",
+      "headquarters": "Madrid",
+      "entry_year": 2016,
+      "sector": "Telecomunicaciones y otros",
+      "isin": "ES0105066007"
+    },
+    {
+      "ticker": "ENG",
+      "company": "Enagás",
+      "headquarters": "Madrid",
+      "entry_year": 2003,
+      "sector": "Electricidad y gas",
+      "isin": "ES0130960018"
+    },
+    {
+      "ticker": "ELE",
+      "company": "Endesa",
+      "headquarters": "Madrid",
+      "entry_year": 1992,
+      "sector": "Electricidad y gas",
+      "isin": "ES0130670112"
+    },
+    {
+      "ticker": "FER",
+      "company": "Ferrovial",
+      "headquarters": "Ámsterdam",
+      "entry_year": 1999,
+      "sector": "Construcción",
+      "isin": "ES0118900010"
+    },
+    {
+      "ticker": "FDR",
+      "company": "Fluidra",
+      "headquarters": "San Cugat del Vallés",
+      "entry_year": 2021,
+      "sector": "Ingeniería y otros",
+      "isin": "ES0137650018"
+    },
+    {
+      "ticker": "GRF",
+      "company": "Grifols",
+      "headquarters": "Barcelona",
+      "entry_year": 2008,
+      "sector": "Productos farmacéuticos y biotecnología",
+      "isin": "ES0171996087"
+    },
+    {
+      "ticker": "IAG",
+      "company": "International Airlines Group",
+      "headquarters": "Madrid",
+      "entry_year": 2011,
+      "sector": "Transporte y distribución",
+      "isin": "ES0177542018"
+    },
+    {
+      "ticker": "IBE",
+      "company": "Iberdrola",
+      "headquarters": "Bilbao",
+      "entry_year": 1992,
+      "sector": "Electricidad y gas",
+      "isin": "ES0144580Y14"
+    },
+    {
+      "ticker": "ITX",
+      "company": "Inditex",
+      "headquarters": "Arteijo",
+      "entry_year": 2001,
+      "sector": "Textil, vestido y calzado",
+      "isin": "ES0148396007"
+    },
+    {
+      "ticker": "IDR",
+      "company": "Indra",
+      "headquarters": "Alcobendas",
+      "entry_year": 1999,
+      "sector": "Electrónica y software",
+      "isin": "ES0118594417"
+    },
+    {
+      "ticker": "COL",
+      "company": "Inmobiliaria Colonial",
+      "headquarters": "Madrid",
+      "entry_year": 2007,
+      "sector": "SOCIMI",
+      "isin": "ES0139140174"
+    },
+    {
+      "ticker": "LOG",
+      "company": "Logista",
+      "headquarters": "Leganés",
+      "entry_year": 2022,
+      "sector": "Transporte y Distribución",
+      "isin": "ES0105027009"
+    },
+    {
+      "ticker": "MAP",
+      "company": "MAPFRE",
+      "headquarters": "Majadahonda",
+      "entry_year": 1992,
+      "sector": "Seguros",
+      "isin": "ES0124244E34"
+    },
+    {
+      "ticker": "MEL",
+      "company": "Meliá Hotels International",
+      "headquarters": "Palma de Mallorca",
+      "entry_year": 2016,
+      "sector": "Ocio, turismo y hostelería",
+      "isin": "ES0176252718"
+    },
+    {
+      "ticker": "MRL",
+      "company": "Merlin Properties",
+      "headquarters": "Madrid",
+      "entry_year": 2015,
+      "sector": "SOCIMI",
+      "isin": "ES0105025003"
+    },
+    {
+      "ticker": "NTGY",
+      "company": "Naturgy",
+      "headquarters": "Madrid",
+      "entry_year": 2018,
+      "sector": "Electricidad y gas",
+      "isin": "ES0116870314"
+    },
+    {
+      "ticker": "RED",
+      "company": "Redeia",
+      "headquarters": "Alcobendas",
+      "entry_year": 2000,
+      "sector": "Electricidad y gas",
+      "isin": "ES0173093024"
+    },
+    {
+      "ticker": "REP",
+      "company": "Repsol",
+      "headquarters": "Madrid",
+      "entry_year": 1992,
+      "sector": "Petróleo",
+      "isin": "ES0173516115"
+    },
+    {
+      "ticker": "ROVI",
+      "company": "Laboratorios Rovi",
+      "headquarters": "Pozuelo de Alarcón",
+      "entry_year": 2021,
+      "sector": "Productos farmacéuticos y biotecnología",
+      "isin": "ES0157261019"
+    },
+    {
+      "ticker": "SCYR",
+      "company": "Sacyr",
+      "headquarters": "Madrid",
+      "entry_year": 2022,
+      "sector": "Construcción",
+      "isin": "ES0182870214"
+    },
+    {
+      "ticker": "SAN",
+      "company": "Santander",
+      "headquarters": "Santander",
+      "entry_year": 1992,
+      "sector": "Bancos y cajas de ahorro",
+      "isin": "ES0113900J37"
+    },
+    {
+      "ticker": "SLR",
+      "company": "Solaria",
+      "headquarters": "Madrid",
+      "entry_year": 2020,
+      "sector": "Energías renovables",
+      "isin": "ES0165386014"
+    },
+    {
+      "ticker": "TEF",
+      "company": "Telefónica",
+      "headquarters": "Madrid",
+      "entry_year": 1992,
+      "sector": "Telecomunicaciones y otros",
+      "isin": "ES0178430E18"
+    },
+    {
+      "ticker": "UNI",
+      "company": "Unicaja",
+      "headquarters": "Málaga",
+      "entry_year": 2022,
+      "sector": "Bancos y cajas de ahorro",
+      "isin": "ES0180907000"
+    }
+  ],
+  "meta": {
+    "title": "Empresas del IBEX 35 - Free Download",
+    "description": "Lista de las 35 empresas cotizadas que componen el índice bursátil IBEX 35 de la Bolsa de Madrid con ticker, sede, año de entrada, sector y código ISIN. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Empresas del IBEX 35 | ListBase",
+    "seo_description": "Download Empresas del IBEX 35 — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
