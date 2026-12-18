@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-17T02:21:21.053Z",
-  "total_datasets": 651,
-  "total_records": 440668,
+  "generated": "2026-12-18T02:22:22.280Z",
+  "total_datasets": 652,
+  "total_records": 440742,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -1337,6 +1337,31 @@
         "xlsx": {
           "name": "es-universidades-nacionales-argentina_ES.xlsx",
           "size": 10804
+        }
+      }
+    },
+    {
+      "id": "es-concha-de-oro-san-sebastian",
+      "name": "Ganadores de la Concha de Oro (Festival de San Sebastián)",
+      "category": "entertainment",
+      "record_count": 74,
+      "columns": [
+        "year",
+        "film",
+        "director",
+        "country"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11855,
+      "files": {
+        "csv": {
+          "name": "es-concha-de-oro-san-sebastian_ES.csv",
+          "size": 4639
+        },
+        "xlsx": {
+          "name": "es-concha-de-oro-san-sebastian_ES.xlsx",
+          "size": 10371
         }
       }
     },

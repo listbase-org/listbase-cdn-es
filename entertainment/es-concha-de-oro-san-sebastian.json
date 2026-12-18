@@ -1,0 +1,490 @@
+{
+  "id": "es-concha-de-oro-san-sebastian",
+  "name": "Ganadores de la Concha de Oro (Festival de San Sebastián)",
+  "title": "Ganadores de la Concha de Oro (Festival de San Sebastián)",
+  "description": "Lista cronológica de las películas ganadoras de la Concha de Oro del Festival Internacional de Cine de San Sebastián desde 1953.",
+  "category": "entertainment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 74,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "film",
+      "label": "Film",
+      "type": "string"
+    },
+    {
+      "key": "director",
+      "label": "Director",
+      "type": "string"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1953,
+      "film": "La guerra de Dios",
+      "director": "Rafael Gil",
+      "country": "España"
+    },
+    {
+      "year": 1954,
+      "film": "Sierra maldita",
+      "director": "Antonio del Amo",
+      "country": "España"
+    },
+    {
+      "year": 1955,
+      "film": "Días de amor",
+      "director": "Giuseppe de Santis",
+      "country": "Italia"
+    },
+    {
+      "year": 1956,
+      "film": "Todos somos necesarios / El ferroviario",
+      "director": "José Antonio Nieves Conde / Pietro Germi",
+      "country": "Italia"
+    },
+    {
+      "year": 1957,
+      "film": "Sabela",
+      "director": "Dino Risi",
+      "country": "Italia"
+    },
+    {
+      "year": 1958,
+      "film": "Eva quiere dormir",
+      "director": "Tadeusz Chmielewski",
+      "country": "Polonia"
+    },
+    {
+      "year": 1959,
+      "film": "Historia de una monja",
+      "director": "Fred Zinnemann",
+      "country": "Estados Unidos"
+    },
+    {
+      "year": 1960,
+      "film": "Romeo, Juliet a Tma",
+      "director": "Jiri Weiss",
+      "country": "Checoslovaquia"
+    },
+    {
+      "year": 1961,
+      "film": "One-Eyed Jacks",
+      "director": "Marlon Brando",
+      "country": "Estados Unidos"
+    },
+    {
+      "year": 1962,
+      "film": "L’isola di Arturo",
+      "director": "Damiano Damiani",
+      "country": "Italia"
+    },
+    {
+      "year": 1963,
+      "film": "Mafioso",
+      "director": "Alberto Lattuada",
+      "country": "Italia"
+    },
+    {
+      "year": 1964,
+      "film": "América, América",
+      "director": "Elia Kazan",
+      "country": "Estados Unidos"
+    },
+    {
+      "year": 1965,
+      "film": "Mirage Zlatá reneta ( ex aequo )",
+      "director": "Edward Dmytryk Otakar Vávra",
+      "country": "Estados Unidos Checoslovaquia"
+    },
+    {
+      "year": 1966,
+      "film": "I Was Happy Here",
+      "director": "Desmond Davis",
+      "country": "Reino Unido"
+    },
+    {
+      "year": 1967,
+      "film": "Dos en la carretera",
+      "director": "Stanley Donen",
+      "country": "Estados Unidos"
+    },
+    {
+      "year": 1968,
+      "film": "The Long Day’s Dying",
+      "director": "Peter Collinson",
+      "country": "Reino Unido"
+    },
+    {
+      "year": 1969,
+      "film": "The Rain People",
+      "director": "Francis Ford Coppola",
+      "country": "Estados Unidos"
+    },
+    {
+      "year": 1970,
+      "film": "Ondata di calor",
+      "director": "Nelo Risi",
+      "country": "Italia"
+    },
+    {
+      "year": 1971,
+      "film": "La rodilla de Clara",
+      "director": "Éric Rohmer",
+      "country": "Francia"
+    },
+    {
+      "year": 1972,
+      "film": "The Glass House",
+      "director": "Tom Gries",
+      "country": "Estados Unidos"
+    },
+    {
+      "year": 1973,
+      "film": "El espíritu de la colmena",
+      "director": "Víctor Erice",
+      "country": "España"
+    },
+    {
+      "year": 1974,
+      "film": "Badlands",
+      "director": "Terrence Malick",
+      "country": "Estados Unidos"
+    },
+    {
+      "year": 1975,
+      "film": "Furtivos",
+      "director": "José Luis Borau",
+      "country": "España"
+    },
+    {
+      "year": 1976,
+      "film": "Tábor ujódit v niebo",
+      "director": "Emil Loteanu",
+      "country": "Unión Soviética"
+    },
+    {
+      "year": 1977,
+      "film": "Neokónchennaya piesa dlya mejanícheskogo pianino",
+      "director": "Nikita Mijalkov",
+      "country": "Unión Soviética"
+    },
+    {
+      "year": 1978,
+      "film": "Alambrista",
+      "director": "Robert M. Young",
+      "country": "Estados Unidos"
+    },
+    {
+      "year": 1979,
+      "film": "Ossenij marafon",
+      "director": "Gueorgui Danelia",
+      "country": "Unión Soviética"
+    },
+    {
+      "year": 1980,
+      "film": "Dyrygent",
+      "director": "Andrzej Wajda",
+      "country": "Polonia"
+    },
+    {
+      "year": 1981,
+      "film": "Storie di ordinaria follia",
+      "director": "Marco Ferreri",
+      "country": "Italia"
+    },
+    {
+      "year": 1982,
+      "film": "Demonios en el jardín",
+      "director": "Manuel Gutiérrez Aragón",
+      "country": "España"
+    },
+    {
+      "year": 1983,
+      "film": "Entre nosotras",
+      "director": "Diane Kurys",
+      "country": "Francia"
+    },
+    {
+      "year": 1984,
+      "film": "La ley de la calle",
+      "director": "Francis Ford Coppola",
+      "country": "Estados Unidos"
+    },
+    {
+      "year": 1985,
+      "film": "Yesterday",
+      "director": "Radosław Piwowarski",
+      "country": "Polonia"
+    },
+    {
+      "year": 1986,
+      "film": "La mitad del cielo",
+      "director": "Manuel Gutiérrez Aragón",
+      "country": "España"
+    },
+    {
+      "year": 1987,
+      "film": "Noce en Galilée",
+      "director": "Michel Khleifi",
+      "country": "Palestina Bélgica"
+    },
+    {
+      "year": 1988,
+      "film": "On the Black Hill",
+      "director": "Andrew Grieve",
+      "country": "Reino Unido"
+    },
+    {
+      "year": 1989,
+      "film": "Homer and Eddie La nación clandestina (ex aequo)",
+      "director": "Andréi Konchalovski Jorge Sanjinés",
+      "country": "Estados Unidos Bolivia"
+    },
+    {
+      "year": 1990,
+      "film": "Las cartas de Alou",
+      "director": "Montxo Armendáriz",
+      "country": "España"
+    },
+    {
+      "year": 1991,
+      "film": "Alas de mariposa",
+      "director": "Juanma Bajo Ulloa",
+      "country": "España"
+    },
+    {
+      "year": 1992,
+      "film": "Un lugar en el mundo",
+      "director": "Adolfo Aristarain",
+      "country": "Argentina"
+    },
+    {
+      "year": 1993,
+      "film": "Principio y fin Sara",
+      "director": "Arturo Ripstein Dariush Mehrjui",
+      "country": "México Irán"
+    },
+    {
+      "year": 1994,
+      "film": "Días contados",
+      "director": "Imanol Uribe",
+      "country": "España"
+    },
+    {
+      "year": 1995,
+      "film": "El museo de Margaret",
+      "director": "Mort Ransen",
+      "country": "Canadá Reino Unido"
+    },
+    {
+      "year": 1996,
+      "film": "Bwana Trojan Eddie (ex aequo)",
+      "director": "Imanol Uribe Gillies Mackinnon",
+      "country": "España Irlanda"
+    },
+    {
+      "year": 1997,
+      "film": "No va más",
+      "director": "Claude Chabrol",
+      "country": "Francia"
+    },
+    {
+      "year": 1998,
+      "film": "El viento se llevó lo qué",
+      "director": "Alejandro Agresti",
+      "country": "Argentina Holanda España Francia"
+    },
+    {
+      "year": 1999,
+      "film": "C'est quoi la vie?",
+      "director": "François Dupeyron",
+      "country": "Francia"
+    },
+    {
+      "year": 2000,
+      "film": "La perdición de los hombres",
+      "director": "Arturo Ripstein",
+      "country": "México España"
+    },
+    {
+      "year": 2001,
+      "film": "Taxi para tres",
+      "director": "Orlando Lübbert",
+      "country": "Chile"
+    },
+    {
+      "year": 2002,
+      "film": "Los lunes al sol",
+      "director": "Fernando León de Aranoa",
+      "country": "España Francia Italia"
+    },
+    {
+      "year": 2003,
+      "film": "Schussangst",
+      "director": "Dito Tsintsadze",
+      "country": "Alemania"
+    },
+    {
+      "year": 2004,
+      "film": "Las tortugas también vuelan",
+      "director": "Bahman Ghobadi",
+      "country": "Irán Irak"
+    },
+    {
+      "year": 2005,
+      "film": "Algo parecido a la felicidad",
+      "director": "Bohdan Sláma",
+      "country": "República Checa"
+    },
+    {
+      "year": 2006,
+      "film": "Half moon Mon fils à moi (ex aequo)",
+      "director": "Bahman Ghobadi Martial Fougeron",
+      "country": "Irán Francia"
+    },
+    {
+      "year": 2007,
+      "film": "A thousand years of good prayers",
+      "director": "Wayne Wang",
+      "country": "Estados Unidos"
+    },
+    {
+      "year": 2008,
+      "film": "Pandora's Box",
+      "director": "Yesim Ustaoglu",
+      "country": "Turquía Francia Alemania Bélgica"
+    },
+    {
+      "year": 2009,
+      "film": "Ciudad de vida y muerte",
+      "director": "Chuan Lu",
+      "country": "China Hong Kong"
+    },
+    {
+      "year": 2010,
+      "film": "Neds",
+      "director": "Peter Mullan",
+      "country": "Reino Unido Francia Italia"
+    },
+    {
+      "year": 2011,
+      "film": "Los pasos dobles",
+      "director": "Isaki Lacuesta",
+      "country": "España Suiza"
+    },
+    {
+      "year": 2012,
+      "film": "En la casa",
+      "director": "François Ozon",
+      "country": "Francia"
+    },
+    {
+      "year": 2013,
+      "film": "Pelo malo",
+      "director": "Mariana Rondón",
+      "country": "Venezuela"
+    },
+    {
+      "year": 2014,
+      "film": "Magical Girl",
+      "director": "Carlos Vermut",
+      "country": "España"
+    },
+    {
+      "year": 2015,
+      "film": "Sparrows",
+      "director": "Rúnar Rúnarsson",
+      "country": "Islandia Dinamarca"
+    },
+    {
+      "year": 2016,
+      "film": "I am not Madame Bovary",
+      "director": "Feng Xiaogang",
+      "country": "China"
+    },
+    {
+      "year": 2017,
+      "film": "The Disaster Artist",
+      "director": "James Franco",
+      "country": "Estados Unidos"
+    },
+    {
+      "year": 2018,
+      "film": "Entre dos aguas",
+      "director": "Isaki Lacuesta",
+      "country": "España"
+    },
+    {
+      "year": 2019,
+      "film": "Pacificado",
+      "director": "Paxton Winters",
+      "country": "Brasil"
+    },
+    {
+      "year": 2020,
+      "film": "Beginning",
+      "director": "Dea Kulumbegashvili",
+      "country": "Georgia Francia"
+    },
+    {
+      "year": 2021,
+      "film": "Crai Nou",
+      "director": "Alina Grigore",
+      "country": "Rumania"
+    },
+    {
+      "year": 2022,
+      "film": "Los reyes del mundo",
+      "director": "Laura Mora",
+      "country": "Colombia"
+    },
+    {
+      "year": 2023,
+      "film": "O corno",
+      "director": "Jaione Camborda",
+      "country": "España Bélgica Portugal"
+    },
+    {
+      "year": 2024,
+      "film": "Tardes de Soledad",
+      "director": "Albert Serra",
+      "country": "España Portugal Francia"
+    },
+    {
+      "year": 2025,
+      "film": "Los domingos",
+      "director": "Alauda Ruiz de Azúa",
+      "country": "España Francia"
+    },
+    {
+      "year": 2026,
+      "film": "Tender Loving Care",
+      "director": "Mike Leigh",
+      "country": "Reino Unido"
+    }
+  ],
+  "meta": {
+    "title": "Ganadores de la Concha de Oro (Festival de San Sebastián) - Free Download",
+    "description": "Lista cronológica de las películas ganadoras de la Concha de Oro del Festival Internacional de Cine de San Sebastián desde 1953. Contains 74 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ganadores de la Concha de Oro (Festival de San Sebastián) | ListBase",
+    "seo_description": "Download Ganadores de la Concha de Oro (Festival de San Sebastián) — 74 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 74 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
