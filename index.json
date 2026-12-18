@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-18T02:22:33.254Z",
-  "total_datasets": 653,
-  "total_records": 440777,
+  "generated": "2026-12-18T02:22:44.283Z",
+  "total_datasets": 654,
+  "total_records": 440793,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -1837,6 +1837,32 @@
         "xlsx": {
           "name": "es-parques-nacionales-de-chile_ES.xlsx",
           "size": 9345
+        }
+      }
+    },
+    {
+      "id": "es-parques-nacionales-de-espana",
+      "name": "Parques nacionales de España",
+      "category": "environment",
+      "record_count": 16,
+      "columns": [
+        "park",
+        "provinces",
+        "declaration_date",
+        "area_ha",
+        "elevation_m"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4806,
+      "files": {
+        "csv": {
+          "name": "es-parques-nacionales-de-espana_ES.csv",
+          "size": 1503
+        },
+        "xlsx": {
+          "name": "es-parques-nacionales-de-espana_ES.xlsx",
+          "size": 7899
         }
       }
     },

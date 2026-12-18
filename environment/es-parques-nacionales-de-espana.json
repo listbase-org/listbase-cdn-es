@@ -1,0 +1,163 @@
+{
+  "id": "es-parques-nacionales-de-espana",
+  "name": "Parques nacionales de España",
+  "title": "Parques nacionales de España",
+  "description": "Lista oficial de los parques nacionales de España con sus provincias, fecha de declaración, superficie en hectáreas y cotas de altitud.",
+  "category": "environment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "park",
+      "label": "Park",
+      "type": "string"
+    },
+    {
+      "key": "provinces",
+      "label": "Provinces",
+      "type": "string"
+    },
+    {
+      "key": "declaration_date",
+      "label": "Declaration Date",
+      "type": "string"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "string"
+    },
+    {
+      "key": "elevation_m",
+      "label": "Elevation M",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "park": "Picos de Europa",
+      "provinces": "Asturias , León , Cantabria",
+      "declaration_date": "1918/1995/2014 (Reclasificación y ampliaciones)",
+      "area_ha": "17 000/67 455",
+      "elevation_m": "2650 70"
+    },
+    {
+      "park": "Ordesa y Monte Perdido",
+      "provinces": "Huesca",
+      "declaration_date": "1918/1982 (Reclasificación y ampliación)",
+      "area_ha": "2100/15 608",
+      "elevation_m": "3335 750"
+    },
+    {
+      "park": "Teide",
+      "provinces": "Santa Cruz de Tenerife",
+      "declaration_date": "1954 1981 (Reclasificación)",
+      "area_ha": "13 571/18 990",
+      "elevation_m": "3718 1650"
+    },
+    {
+      "park": "Caldera de Taburiente",
+      "provinces": "Santa Cruz de Tenerife",
+      "declaration_date": "1954 1981 (Reclasificación)",
+      "area_ha": "4690/5956(ZPP)",
+      "elevation_m": "2426 430"
+    },
+    {
+      "park": "Aiguas Tortas y Lago de San Mauricio",
+      "provinces": "Lérida",
+      "declaration_date": "1955 1996 (Ampliación de la Generalidad de Cataluña )",
+      "area_ha": "10 230/14 119",
+      "elevation_m": "3033 1350"
+    },
+    {
+      "park": "Doñana",
+      "provinces": "Huelva , Sevilla , Cádiz",
+      "declaration_date": "1969 1978 (Reclasificación)",
+      "area_ha": "54 252/74 279 (Pp)",
+      "elevation_m": "47 0"
+    },
+    {
+      "park": "Tablas de Daimiel",
+      "provinces": "Ciudad Real",
+      "declaration_date": "1973 1980 (Reclasificación)",
+      "area_ha": "1928/5410 (Pp)",
+      "elevation_m": "618 607"
+    },
+    {
+      "park": "Timanfaya",
+      "provinces": "Las Palmas",
+      "declaration_date": "1974 1981 (Reclasificación)",
+      "area_ha": "5107",
+      "elevation_m": "510 0"
+    },
+    {
+      "park": "Garajonay",
+      "provinces": "Santa Cruz de Tenerife",
+      "declaration_date": "1981",
+      "area_ha": "3984",
+      "elevation_m": "1487 700"
+    },
+    {
+      "park": "Archipiélago de Cabrera",
+      "provinces": "Islas Baleares",
+      "declaration_date": "1991",
+      "area_ha": "10 021/8703 mar./1318 terr.",
+      "elevation_m": "172 0 (fondo marino: -118)"
+    },
+    {
+      "park": "Cabañeros",
+      "provinces": "Ciudad Real , Toledo",
+      "declaration_date": "1995",
+      "area_ha": "39 687",
+      "elevation_m": "1448 600"
+    },
+    {
+      "park": "Sierra Nevada",
+      "provinces": "Granada , Almería",
+      "declaration_date": "1999/1989 (parque natural, 71 646 ha)",
+      "area_ha": "70 953",
+      "elevation_m": "3482 1200"
+    },
+    {
+      "park": "Islas Atlánticas de Galicia",
+      "provinces": "Pontevedra , La Coruña",
+      "declaration_date": "2002",
+      "area_ha": "8400/1200 terr./7200 mar.",
+      "elevation_m": "197 Fondo marino"
+    },
+    {
+      "park": "Monfragüe",
+      "provinces": "Cáceres",
+      "declaration_date": "2007",
+      "area_ha": "17 852",
+      "elevation_m": "750 250"
+    },
+    {
+      "park": "Sierra de Guadarrama",
+      "provinces": "Madrid , Segovia",
+      "declaration_date": "2013",
+      "area_ha": "33 960",
+      "elevation_m": "2428"
+    },
+    {
+      "park": "Sierra de las Nieves",
+      "provinces": "Málaga",
+      "declaration_date": "2021",
+      "area_ha": "22 979,76",
+      "elevation_m": ""
+    }
+  ],
+  "meta": {
+    "title": "Parques nacionales de España - Free Download",
+    "description": "Lista oficial de los parques nacionales de España con sus provincias, fecha de declaración, superficie en hectáreas y cotas de altitud. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Parques nacionales de España | ListBase",
+    "seo_description": "Download Parques nacionales de España — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
