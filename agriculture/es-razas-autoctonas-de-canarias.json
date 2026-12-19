@@ -1,0 +1,96 @@
+{
+  "id": "es-razas-autoctonas-de-canarias",
+  "name": "Razas ganaderas autóctonas de Canarias",
+  "title": "Razas ganaderas autóctonas de Canarias",
+  "description": "Razas autóctonas de ganado de las Islas Canarias (cabras, ovejas, vacas, cerdos, burros, camellos y abejas) clasificadas según su situación: de fomento, de protección especial u otras.",
+  "category": "agriculture",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3ARazas_aut%C3%B3ctonas_de_Canarias",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3ARazas_aut%C3%B3ctonas_de_Canarias",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "breed",
+      "label": "Breed",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "breed": "Cabra majorera",
+      "status": "De fomento"
+    },
+    {
+      "breed": "Cabra palmera",
+      "status": "De fomento"
+    },
+    {
+      "breed": "Cabra tinerfeña (variedades del norte y del sur)",
+      "status": "De fomento"
+    },
+    {
+      "breed": "Burro majorero",
+      "status": "De protección especial (en peligro de extinción)"
+    },
+    {
+      "breed": "Cerdo negro canario",
+      "status": "De protección especial (en peligro de extinción)"
+    },
+    {
+      "breed": "Oveja canaria",
+      "status": "De protección especial (en peligro de extinción)"
+    },
+    {
+      "breed": "Oveja canaria de pelo",
+      "status": "De protección especial (en peligro de extinción)"
+    },
+    {
+      "breed": "Oveja palmera",
+      "status": "De protección especial (en peligro de extinción)"
+    },
+    {
+      "breed": "Vaca canaria",
+      "status": "De protección especial (en peligro de extinción)"
+    },
+    {
+      "breed": "Vaca palmera",
+      "status": "De protección especial (en peligro de extinción)"
+    },
+    {
+      "breed": "Abeja negra canaria",
+      "status": "Otras razas autóctonas"
+    },
+    {
+      "breed": "Camello canario",
+      "status": "Otras razas autóctonas"
+    },
+    {
+      "breed": "Pastor garafiano",
+      "status": "Otras razas autóctonas"
+    },
+    {
+      "breed": "Perro majorero",
+      "status": "Otras razas autóctonas"
+    },
+    {
+      "breed": "Presa canario",
+      "status": "Otras razas autóctonas"
+    }
+  ],
+  "meta": {
+    "title": "Razas ganaderas autóctonas de Canarias - Free Download",
+    "description": "Razas autóctonas de ganado de las Islas Canarias (cabras, ovejas, vacas, cerdos, burros, camellos y abejas) clasificadas según su situación: de fomento, de protección especial u otras. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Razas ganaderas autóctonas de Canarias | ListBase",
+    "seo_description": "Download Razas ganaderas autóctonas de Canarias — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3ARazas_aut%C3%B3ctonas_de_Canarias"
+    ]
+  }
+}

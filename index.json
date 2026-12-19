@@ -1,12 +1,12 @@
 {
   "lang": "es",
-  "generated": "2026-12-18T02:22:44.283Z",
-  "total_datasets": 654,
-  "total_records": 440793,
+  "generated": "2026-12-19T02:17:56.120Z",
+  "total_datasets": 655,
+  "total_records": 440808,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -280,6 +280,29 @@
         "xlsx": {
           "name": "es-ganaderias-bravas-peru_ES.xlsx",
           "size": 9956
+        }
+      }
+    },
+    {
+      "id": "es-razas-autoctonas-de-canarias",
+      "name": "Razas ganaderas autóctonas de Canarias",
+      "category": "agriculture",
+      "record_count": 15,
+      "columns": [
+        "breed",
+        "status"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3ARazas_aut%C3%B3ctonas_de_Canarias",
+      "updated": "2026-12",
+      "size": 3126,
+      "files": {
+        "csv": {
+          "name": "es-razas-autoctonas-de-canarias_ES.csv",
+          "size": 861
+        },
+        "xlsx": {
+          "name": "es-razas-autoctonas-de-canarias_ES.xlsx",
+          "size": 7037
         }
       }
     },
