@@ -1,0 +1,1841 @@
+{
+  "id": "es-proverbios-latinos",
+  "name": "Proverbios y locuciones latinas con su traducción al español",
+  "title": "Proverbios y locuciones latinas con su traducción al español",
+  "description": "Lista alfabética de proverbios, frases y locuciones latinas de uso común, con su traducción literal y significado en español.",
+  "category": "language",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3AProverbios_latinos",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3AProverbios_latinos",
+  "updated": "2026-12",
+  "record_count": 360,
+  "columns": [
+    {
+      "key": "latin",
+      "label": "Latin",
+      "type": "string"
+    },
+    {
+      "key": "translation",
+      "label": "Translation",
+      "type": "string"
+    },
+    {
+      "key": "meaning",
+      "label": "Meaning",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "latin": "A calvo ad calvum",
+      "translation": "de calvo a calvo",
+      "meaning": "Del primero al último. El emperador Calígula cuando, según Suetonio, al ser muy cara la carne para alimentar a la fieras cautivas, ofreció a algunos criminales. Visitando la cárcel para decidir, poniendo los reos en fila, vio que tanto el primero como el último eran calvos, y empleó la frase significando que todos fuesen arrojados a las fieras como alimento"
+    },
+    {
+      "latin": "Ab æterno",
+      "translation": "por toda la eternidad",
+      "meaning": ""
+    },
+    {
+      "latin": "Ab imo pectore",
+      "translation": "desde el fondo del pecho",
+      "meaning": "Con toda sinceridad, a pecho descubierto"
+    },
+    {
+      "latin": "Ab initio",
+      "translation": "desde el inicio",
+      "meaning": "desde tiempo inmemorial"
+    },
+    {
+      "latin": "Ab irato",
+      "translation": "por la ira",
+      "meaning": "movido por el enojo"
+    },
+    {
+      "latin": "Ab origine",
+      "translation": "desde el origen",
+      "meaning": "aborigen"
+    },
+    {
+      "latin": "Ab ovo",
+      "translation": "desde el huevo ",
+      "meaning": "; desde el principio"
+    },
+    {
+      "latin": "Ad absurdum",
+      "translation": "al absurdo",
+      "meaning": "(demostrar algo hasta llegar al absurdo)"
+    },
+    {
+      "latin": "Ad astra",
+      "translation": "hasta las estrellas",
+      "meaning": "(equivalente al máximo desafío de superación)"
+    },
+    {
+      "latin": "Ad augusta per angusta",
+      "translation": "Hacia lo grande a través de dificultades",
+      "meaning": ""
+    },
+    {
+      "latin": "Ad hoc",
+      "translation": "para esto",
+      "meaning": "hecho específicamente para un determinado fin"
+    },
+    {
+      "latin": "Alea jacta est",
+      "translation": "la suerte está echada",
+      "meaning": "atribuida a Julio César al cruzar el Rubicón"
+    },
+    {
+      "latin": "Aquila non capit muscas",
+      "translation": "El águila no caza moscas",
+      "meaning": "Quien es importante no se ocupa de pequeñas cosas"
+    },
+    {
+      "latin": "Ars longa vita brevis",
+      "translation": "La vida es corta, extenso el oficio (la medicina)",
+      "meaning": "Cita de Hipócrates , utilizada por los médicos para significar cuán corta era la vida comparada con el estudio de ella, que es la medicina"
+    },
+    {
+      "latin": "Ave Caesar, morituri te salutant",
+      "translation": "ave César, los que van a morir te saludan",
+      "meaning": "saludo de los gladiadores al emperador antes de luchar"
+    },
+    {
+      "latin": "Beati hispani, quibus bibere vivere est",
+      "translation": "bienaventurados los hispanos, para los que vivir es beber",
+      "meaning": "--> (Juego de palabras en el que se indica el gusto por beber de los españoles basado en su incapacidad para diferenciar en su pronunciación bibere (beber) y vivere (vivir)"
+    },
+    {
+      "latin": "Beati pauperes spiritu",
+      "translation": "bienaventurados los pobres de espíritu",
+      "meaning": "(texto bíblico)"
+    },
+    {
+      "latin": "Beati qui non viderunt et crediderunt",
+      "translation": "Bienaventurados los que creyeron sin haber visto",
+      "meaning": "Texto Bíblico"
+    },
+    {
+      "latin": "Beati possidentes",
+      "translation": "felices los que poseen",
+      "meaning": "Locución ocupada por Bismarck"
+    },
+    {
+      "latin": "Beatus ille qui procul negotiis",
+      "translation": "dichoso aquel alejado de los negocios",
+      "meaning": "Primer verso del segundo epodo de Horacio"
+    },
+    {
+      "latin": "Bellum omnium contra omnes",
+      "translation": "guerra de todos contra todos",
+      "meaning": "referida al estado de naturaleza que precedió al pacto social. ( Hobbes )"
+    },
+    {
+      "latin": "Bis dat qui cito dat",
+      "translation": "quien da pronto da dos veces",
+      "meaning": "Quien hace un favor prontamente merece doble agradecimiento del favorecido"
+    },
+    {
+      "latin": "Bis repetita placent",
+      "translation": "las cosas repetidas gustan",
+      "meaning": ""
+    },
+    {
+      "latin": "Bona diagnosis, bona curatio",
+      "translation": "un buen diagnóstico: una buena curación",
+      "meaning": "(para curarse es necesario saber de qué se está enfermo)"
+    },
+    {
+      "latin": "Bona fides contraria est fraudi et dolo",
+      "translation": "la buena fe es contraria al fraude y al engaño",
+      "meaning": ""
+    },
+    {
+      "latin": "Bonum vinum laetificat cor hominis",
+      "translation": "el buen vino alegra el corazón del hombre",
+      "meaning": ""
+    },
+    {
+      "latin": "Brevior saltare cum defurmibus mulieribus est vita",
+      "translation": "la vida es corta para bailar con mujeres feas",
+      "meaning": ""
+    },
+    {
+      "latin": "Caesar caesaris, Deus dei \" ‘Al César lo que es del César, a Dios lo que es de Dios’.",
+      "translation": "",
+      "meaning": ""
+    },
+    {
+      "latin": "Caelum non animum mutant qui trans mare currunt \" ‘cambian de cielo, no de espíritu, los que huyen al otro lado del mar’.",
+      "translation": "",
+      "meaning": ""
+    },
+    {
+      "latin": "Caesar, non super grammaticos",
+      "translation": "César, no [estás] sobre los gramáticos",
+      "meaning": "Se cuenta que el emperador Tiberio empleó en cierta ocasión una palabra no latina. El lingüista Ateio Capitón se lo hizo notar, a lo que el regio personaje contestó «Desde ahora pasará a serlo», por lo que el filólogo replicó con la frase citada. Ver también Ego sum rex romanus et súper grammáticam"
+    },
+    {
+      "latin": "Canes timidi vehementius latrant",
+      "translation": "Los perros más cobardes son los que más ladran",
+      "meaning": "‘perro ladrador poco mordedor’"
+    },
+    {
+      "latin": "Caret initio et fine",
+      "translation": "No tiene principio ni fin",
+      "meaning": "‘no tiene ni pies ni cabeza’"
+    },
+    {
+      "latin": "Carpe diem",
+      "translation": "disfruta el día",
+      "meaning": "vive el momento"
+    },
+    {
+      "latin": "Carpe noctem",
+      "translation": "disfruta la noche",
+      "meaning": ""
+    },
+    {
+      "latin": "Castigat ridendo mores",
+      "translation": "corrige riendo las costumbres",
+      "meaning": "Se refiere a la sátira y a la comedia , empleadas en no pocas ocasiones para denunciar los vicios de la sociedad. Esta frase fue adoptada como eslogan por dos teatros parisinos"
+    },
+    {
+      "latin": "Casus belli",
+      "translation": "caso bélico",
+      "meaning": "motivo de guerra"
+    },
+    {
+      "latin": "Caveant consules ne qüid detrimenti respública capiat",
+      "translation": "que los cónsules tengan cuidado, para que la república no sufra ningún daño",
+      "meaning": "Comienzo del llamado senatus consultum últimum , invitando a nombrar a un dictador en caso de peligro para el Estado"
+    },
+    {
+      "latin": "Cave ne cadas",
+      "translation": "cuida de no caer",
+      "meaning": "o ‘cuidado, no caigas’. Frase que le era repetida a los generales victoriosos de Roma en el triumphus (desfile triunfal) por el mismo esclavo que sostenía la corona de laureles sobre su cabeza. Se utiliza para que no olvidemos lo efímero del triunfo y no caigamos en la arrogancia, la soberbia y otros defectos productos del momento y mantengamos los pies en el suelo"
+    },
+    {
+      "latin": "Cedant arma togae",
+      "translation": "que las armas cedan a la toga",
+      "meaning": "Palabras que Cicerón escribió en alabanza de su propio consulado . Se usa para afirmar la preeminencia del poder civil sobre el militar"
+    },
+    {
+      "latin": "Ceteris paribus",
+      "translation": "el resto constante",
+      "meaning": "Método de análisis que consiste en mantener todas las variables constantes, excepto aquella que pretende analizarse"
+    },
+    {
+      "latin": "Cogitationis poenam nemo patitur",
+      "translation": "con el pensamiento no se delinque",
+      "meaning": ""
+    },
+    {
+      "latin": "Cogito ergo sum",
+      "translation": "pienso, por lo tanto soy",
+      "meaning": "(«Pienso, luego existo»). Principio básico del pensamiento cartesiano"
+    },
+    {
+      "latin": "Cogitationis poena nemo patitur",
+      "translation": "el pensamiendo no delinque",
+      "meaning": ""
+    },
+    {
+      "latin": "Conditio sine qua non ‘condición sin la cual no es posible, condición inexcusable’, se emplea para referirse a algo que no es posible sin una condición determinada, porque es aquella sin la cual no se hará una cosa o se tendrá por no hecha. Debe pronunciase",
+      "translation": "",
+      "meaning": "sinekuanón y no: sinekuánon"
+    },
+    {
+      "latin": "Consensus facit nuptias",
+      "translation": "el consenso hace las nupcias",
+      "meaning": "Principio de derecho por el cual la base fundamental del matrimonio es la voluntad libre y conjunta de las dos personas que deciden contraerlo"
+    },
+    {
+      "latin": "Constantia fundamentum est omnium virtutum",
+      "translation": "La constancia es el fundamento de todas las virtudes",
+      "meaning": ""
+    },
+    {
+      "latin": "Consumatum est",
+      "translation": "todo está acabado",
+      "meaning": "Traducción al latín de las últimas palabras de Jesús de Nazaret en la cruz. Se emplean estas palabras a propósito de un desastre, de un gran dolor, etc"
+    },
+    {
+      "latin": "Conticuere omnes, intentique ora tenebant",
+      "translation": "callaron todos, y miraban atentamente",
+      "meaning": "Así comienza el segundo libro de la Eneida , y se usa para indicar una gran expectación"
+    },
+    {
+      "latin": "Corruptio optimi péssima",
+      "translation": "la corrupción de los mejores es la peor de todas",
+      "meaning": ""
+    },
+    {
+      "latin": "Corruptissima re publica plurimae leges",
+      "translation": "la república más corrupta es la que tiene más leyes",
+      "meaning": ""
+    },
+    {
+      "latin": "Credo quia absurdum",
+      "translation": "creo porque es absurdo",
+      "meaning": "Atribuido falsamente a Tertuliano , padre de la Iglesia , sobre la existencia de Dios"
+    },
+    {
+      "latin": "Cui prodest? / Cui bono?",
+      "translation": "¿a quién beneficia?",
+      "meaning": ""
+    },
+    {
+      "latin": "Cuius est solum, eius est usque ad caelum et usque ad inferos",
+      "translation": "",
+      "meaning": "El dueño del suelo lo es también del cielo que está encima, y del subsuelo que está debajo"
+    },
+    {
+      "latin": "Cum finis est licitus, etiam media sunt licita",
+      "translation": "cuando el fin es lícito, también lo son los medios",
+      "meaning": "Frase de un manual de moral escrito en 1650 por el jesuita Busenbaum"
+    },
+    {
+      "latin": "Cum fovet fortuna, cave, namque rota rotunda",
+      "translation": "cuando la fortuna te favorece, ten cuidado, porque la rueda gira",
+      "meaning": ""
+    },
+    {
+      "latin": "Cum lupus addiscit psalmos desiderat agnos",
+      "translation": "cuando el lobo aprende salmos, echa de menos a los corderos",
+      "meaning": ""
+    },
+    {
+      "latin": "Cum Romae fueritis, Romano vivite more",
+      "translation": "si vais a Roma, vivid según la costumbre romana",
+      "meaning": "Allí donde fueres, haz lo que vieres"
+    },
+    {
+      "latin": "Cum tacent, clamant",
+      "translation": "cuando callan, gritan",
+      "meaning": "Palabras de Cicerón dirigidas a su enemigo Catilina , queriendo resaltar el valor expresivo del silencio"
+    },
+    {
+      "latin": "Currículum vítae",
+      "translation": "carrera de la vida",
+      "meaning": "Documento en el que figura la experiencia profesional, así como los estudios de una persona"
+    },
+    {
+      "latin": "Cursus honorum",
+      "translation": "",
+      "meaning": "la carrera política durante la República romana"
+    },
+    {
+      "latin": "Da mihi factum, dabo tibi ius",
+      "translation": "dame los hechos y yo te daré el Derecho",
+      "meaning": "se atribuye a la actividad del juzgador"
+    },
+    {
+      "latin": "Damnatio memoriae",
+      "translation": "condena de la memoria",
+      "meaning": "Era una práctica de la antigua Roma consistente en, como su propio nombre indica, condenar el recuerdo de un enemigo del Estado tras su muerte. Cuando el Senado Romano decretaba oficialmente la damnatio memoriae, se procedía a eliminar todo cuanto recordara al condenado: imágenes, monumentos, inscripciones, e incluso se llegaba a la prohibición de usar su nombre. Muchos emperadores también se vieron afectados por esta práctica"
+    },
+    {
+      "latin": "De facto",
+      "translation": "de hecho",
+      "meaning": "en el plano de la realidad"
+    },
+    {
+      "latin": "De iure",
+      "translation": "de derecho",
+      "meaning": "en el plano de las normas jurídicas"
+    },
+    {
+      "latin": "Delenda est Carthago",
+      "translation": "hay que destruir Cartago",
+      "meaning": "Frase con la que siempre terminaba sus discursos Catón el Censor"
+    },
+    {
+      "latin": "Deo ignoto",
+      "translation": "Al Dios desconocido",
+      "meaning": "( Hechos 17:23.)"
+    },
+    {
+      "latin": "Dei fortioribus Adsunt",
+      "translation": "",
+      "meaning": "Los dioses están con los fuertes"
+    },
+    {
+      "latin": "Deus creavit, Linnaeus diposuit",
+      "translation": "Dios creó, Linneo clasificó",
+      "meaning": "Célebre frase que sus contemporáneos dedicaron al ilustre naturalista"
+    },
+    {
+      "latin": "Deus ex máchina",
+      "translation": "dios desde la máquina",
+      "meaning": "Lo usaban los romanos refiriéndose, en el teatro, al artilugio que hacía descender al actor que interpretaba a Júpiter como si bajara del cielo"
+    },
+    {
+      "latin": "Diem dicendo consumere",
+      "translation": "consumir el día hablando",
+      "meaning": "Antiguamente, los senadores que se oponían a alguna ley tomaban la palabra y ocupaban hablando toda la sesión, para impedir su votación, ya que estos magistrados no podían ser interrumpidos"
+    },
+    {
+      "latin": "Divide et impera",
+      "translation": "divide y vencerás",
+      "meaning": ""
+    },
+    {
+      "latin": "Divina natura dedit agros, ars humana aedificavit urbes . ‘La naturaleza divina nos dio los campos, el arte humano construyó las ciudades’.",
+      "translation": "",
+      "meaning": ""
+    },
+    {
+      "latin": "Docendo discimus",
+      "translation": "aprender enseñando",
+      "meaning": "Séneca , en Epistulae morales ad Lucilium (7 y 8)"
+    },
+    {
+      "latin": "Dominium ex iure Qüiritium",
+      "translation": "",
+      "meaning": "dominio desde el derecho de los antiguos"
+    },
+    {
+      "latin": "Donec eris felix multos numerabis amicos",
+      "translation": "mientras seas feliz, tendrás muchos amigos",
+      "meaning": "Versos de Ovidio , que continúan tempora si fuerint nubila solus eris (‘si el tiempo se torna adverso, te hallarás solo’)"
+    },
+    {
+      "latin": "Do ut des",
+      "translation": "doy y das",
+      "meaning": "te doy para que me des"
+    },
+    {
+      "latin": "Dulcius Ex Asperis",
+      "translation": "Más dulce después de las dificultades",
+      "meaning": "Te recuerda que nada bueno viene fácilmente. Para alcanzar tus sueños, necesitas pasar por momentos difíciles. No es nada malo. En realidad es lo que hace que tu éxito tenga un sabor más dulce al final"
+    },
+    {
+      "latin": "Dum Romae consulitur, Saguntum expugnatur",
+      "translation": "mientras en Roma se delibera, Sagunto es asaltada",
+      "meaning": "Se refiere al abandono en que dejó Roma a su aliada Sagunto, mientras era atacada por Aníbal . Se aplica al que pierde tiempo hablando sobre lo que se debería hacer, en lugar de actuar"
+    },
+    {
+      "latin": "Dum spiro, spero",
+      "translation": "mientras respiro espero",
+      "meaning": "Equivale a «mientras hay vida, hay esperanza»"
+    },
+    {
+      "latin": "Dura lex sed lex",
+      "translation": "la ley es dura, pero es la ley",
+      "meaning": ""
+    },
+    {
+      "latin": "De mortuis nil nisi bonum",
+      "translation": "De los muertos, nada que no sea bueno",
+      "meaning": "Haciendo referencia al hecho de no decir nada peyorativo sobre personas difuntas"
+    },
+    {
+      "latin": "E plúribus únum",
+      "translation": "a partir de muchos, uno",
+      "meaning": "Una de las tres frases latinas que figuran en el escudo de Estados Unidos"
+    },
+    {
+      "latin": "Ecce homo",
+      "translation": "aquí está el hombre",
+      "meaning": "Legendaria frase de Pilatos cuando presenta a Jesús de Nazaret a la multitud. Se aplica cuando se encuentra a alguien que lleva un tiempo desaparecido"
+    },
+    {
+      "latin": "Ego primam tollo, nominor qüía leo",
+      "translation": "yo cojo la primera porque me llamo león",
+      "meaning": "Verso de una fábula de Fedro. Se refiere a que en la naturaleza, y a veces también en la sociedad, lo que impera es la ley del más fuerte. En este verso está el origen de la expresión contrato leonino"
+    },
+    {
+      "latin": "Ego sum rex Romanus et super grammaticam",
+      "translation": "yo soy el rey romano y estoy por encima de la gramática",
+      "meaning": "Frase pronunciada por el rey Segismundo I durante el Concilio de Constanza . En ese entonces, refiriéndose al cisma de Bohemia dijo: «Date óperam ut illa nefanda schisma erradicátur» (‘procurad que esa nefanda cisma sea erradicada (sic.)’). Entonces, el cardenal Braule le susurró «Dómine, schisma est géneris neutris (‘Señor, cisma es de género neutro’), a lo que el emperador contestó con la frase citada"
+    },
+    {
+      "latin": "Entia multiplicanda non sunt sine necessitate",
+      "translation": "las entidades no deben ser multiplicadas sin necesidad",
+      "meaning": "Es la famosa « navaja de Ockham », según la cual, una vez hallada una respuesta satisfactoria, no hay motivos para seguir buscando soluciones al problema"
+    },
+    {
+      "latin": "Epicuri de grege pórcum",
+      "translation": "cerdo de la piara de Epicuro",
+      "meaning": ""
+    },
+    {
+      "latin": "Et in domo iterum",
+      "translation": "una y para casa",
+      "meaning": "que no se lo cree nadie"
+    },
+    {
+      "latin": "Erga omnes",
+      "translation": "",
+      "meaning": "Que tiene efectos para todo el mundo"
+    },
+    {
+      "latin": "Ex abrupto",
+      "translation": "exabrupto",
+      "meaning": "salida de tono sin motivos"
+    },
+    {
+      "latin": "Ex aequo",
+      "translation": "por igual",
+      "meaning": ""
+    },
+    {
+      "latin": "Ex cathedra",
+      "translation": "",
+      "meaning": "cuando se habla haciendo cátedra"
+    },
+    {
+      "latin": "Excusatio non petita, accusatio manifesta",
+      "translation": "",
+      "meaning": "Excusa no pedida, manifiesta acusación o cuando alguien da una excusa que no se le ha pedido, se está acusando solo"
+    },
+    {
+      "latin": "Ex lege",
+      "translation": "",
+      "meaning": "en virtud de ley"
+    },
+    {
+      "latin": "Ex libris",
+      "translation": "de entre los libros de",
+      "meaning": "es decir, libro procedente de entre los libros de"
+    },
+    {
+      "latin": "Ex nihilo omnia",
+      "translation": "desde la nada, todo",
+      "meaning": "Se refiere al acto en el que Dios lo creó todo desde la nada"
+    },
+    {
+      "latin": "Ex novo",
+      "translation": "",
+      "meaning": "comenzar de cero"
+    },
+    {
+      "latin": "Ex nunc",
+      "translation": "",
+      "meaning": "desde ahora; hacia el futuro"
+    },
+    {
+      "latin": "Ex professo",
+      "translation": "",
+      "meaning": "aposta, intencionadamente"
+    },
+    {
+      "latin": "Ex tempore",
+      "translation": "",
+      "meaning": "fuera de momento"
+    },
+    {
+      "latin": "Ex tunc",
+      "translation": "",
+      "meaning": "desde siempre; desde el pasado"
+    },
+    {
+      "latin": "Facta, non verba",
+      "translation": "hechos, no palabras",
+      "meaning": ""
+    },
+    {
+      "latin": "Fama volat",
+      "translation": "la fama vuela",
+      "meaning": "Expresión de Virgilio que expresa la rapidez con que se extiende una noticia"
+    },
+    {
+      "latin": "Felix culpa!",
+      "translation": "¡feliz pecado!",
+      "meaning": "Palabras de san Agustín que hacen alusión al pecado de Adán y Eva"
+    },
+    {
+      "latin": "Felix qüi potuit rerum cognoscere causas",
+      "translation": "feliz quien pudo conocer las causas de las cosas",
+      "meaning": "Verso de Virgilio (Geórgicas, II, 480)"
+    },
+    {
+      "latin": "Ferre quam sortem patiuntur omnes / nemo recusat",
+      "translation": "nadie se niega a soportar lo que todos los demás soportan",
+      "meaning": ""
+    },
+    {
+      "latin": "Fertur in arva furens cumulo ‘Se precipita por los campos enfurecido por la crecida’. En estos versos de la Eneida se compara al ejército griego con un río desbordado. Se usa para referirse a una fuerza ciega e imparable.",
+      "translation": "",
+      "meaning": ""
+    },
+    {
+      "latin": "Fervet opus",
+      "translation": "el trabajo hierve",
+      "meaning": "Descripción del trabajo de las abejas"
+    },
+    {
+      "latin": "Festina lente!",
+      "translation": "apresúrate lentamente",
+      "meaning": "Palabras atribuidas a Augusto , según Suetonio : ‘Caminad lentamente si queréis llegar más pronto a un trabajo bien hecho’. Napoleón la parafraseó al decir a su ujier : «Vísteme despacio que tengo prisa»"
+    },
+    {
+      "latin": "Fiat iustitia et pereat mundus",
+      "translation": "hágase justicia [aunque] muera el mundo",
+      "meaning": ""
+    },
+    {
+      "latin": "Fiat iustitia, ruat caelum",
+      "translation": "hágase justicia y húndase el cielo",
+      "meaning": ""
+    },
+    {
+      "latin": "Fiat lux",
+      "translation": "hágase la luz",
+      "meaning": ""
+    },
+    {
+      "latin": "Fiat voluntas tua",
+      "translation": "hágase tu voluntad",
+      "meaning": ""
+    },
+    {
+      "latin": "Fides immota manet",
+      "translation": "la fe permanece inconmovible",
+      "meaning": "Lema que aparecía en una medalla de Alfonso de Valdés , secretario de Carlos V"
+    },
+    {
+      "latin": "Finis coronat opus",
+      "translation": "el fin corona la obra",
+      "meaning": "El fin de una cosa está en relación con su principio"
+    },
+    {
+      "latin": "Fluctuat nec mergitur",
+      "translation": "es batida por las olas, pero no se hunde",
+      "meaning": "Divisa de la ciudad de París, que tiene como emblema un barco"
+    },
+    {
+      "latin": "Fortes fortuna iuvat",
+      "translation": "la fortuna ayuda a los fuertes",
+      "meaning": ""
+    },
+    {
+      "latin": "Fugit irreparabile tempus",
+      "translation": "huye el irreparable tiempo",
+      "meaning": "Expresa la fugacidad del tiempo"
+    },
+    {
+      "latin": "Fumus persecutionis",
+      "translation": "humo de persecución",
+      "meaning": "Indicios o signos de persecución, en especial por motivos políticos"
+    },
+    {
+      "latin": "Gaudeamus igitur, iuvenes dum sumus",
+      "translation": "alegrémonos, pues, mientras somos jóvenes",
+      "meaning": ""
+    },
+    {
+      "latin": "Genus dei",
+      "translation": "generación de Dios",
+      "meaning": ""
+    },
+    {
+      "latin": "Genus irritabile vatum",
+      "translation": "la raza irritable de los poetas",
+      "meaning": "Expresión de Horacio ( Epístolas , 2, 2, 102) que sirve para caracterizar la gran suceptibilidad de los poetas y literatos"
+    },
+    {
+      "latin": "Gloria in excelsis Deo",
+      "translation": "gloria a Dios en las alturas",
+      "meaning": "palabras bíblicas ( Lucas 2:14)"
+    },
+    {
+      "latin": "Gloria victis!",
+      "translation": "¡gloria a los vencidos!",
+      "meaning": ""
+    },
+    {
+      "latin": "Graecia capta ferum victorem cepit",
+      "translation": "Grecia vencida venció a su fiero vencedor",
+      "meaning": "Versos de Horacio , refiriéndose al dominio cultural de los griegos sobre los latinos, a pesar de que estos tenían la primacía militar. La continuación dice et artis intulit agresti Latio (‘y llevó las artes al rústico Lacio ’)"
+    },
+    {
+      "latin": "Grammatici certant",
+      "translation": "los gramáticos discuten",
+      "meaning": "Comienzo de un verso de Horacio"
+    },
+    {
+      "latin": "Gutta cavat lapidem non vi sed saepe cadendo",
+      "translation": "La gota agujerea la piedra, no por la fuerza, sino por la constancia",
+      "meaning": ""
+    },
+    {
+      "latin": "Grosso modo",
+      "translation": "a grandes rasgos",
+      "meaning": "ampliamente difundida como 'a grosso modo': \"El lugarteniente es, grosso modo, el encargado de coordinar las tropas\""
+    },
+    {
+      "latin": "Hábeas corpus",
+      "translation": "puedes tener tu cuerpo",
+      "meaning": "Principio de Derecho, según el cual alguien que ha sido detenido ilegalmente tiene derecho, en un plazo determinado (generalmente son 72 horas) a ser liberado o puesto a disposición judicial"
+    },
+    {
+      "latin": "Habemus Papam",
+      "translation": "tenemos papa",
+      "meaning": ""
+    },
+    {
+      "latin": "habet senectus pabulum studii",
+      "translation": "lo que alimenta la vejez, es el estudio",
+      "meaning": "Frase de Cicerón"
+    },
+    {
+      "latin": "Hanníbal ante portas o Hanníbal ad portas . ‘ Aníbal está en las puertas’. Se refiere a un peligro cercano o inminente.",
+      "translation": "",
+      "meaning": ""
+    },
+    {
+      "latin": "Hic et nunc",
+      "translation": "aquí y ahora",
+      "meaning": "Según la leyenda, sería la respuesta que dio Julio César , a un galo que le amenazaba de la derrota que le iba a infringir en contiendas venideras, a lo cual César respondió que sus problemas los iban a arreglar hic at nunc"
+    },
+    {
+      "latin": "Hic iácet...",
+      "translation": "aquí yace...",
+      "meaning": ""
+    },
+    {
+      "latin": "hoc non pereo habebo fortior me",
+      "translation": "lo que no me mata, me fortalece",
+      "meaning": ""
+    },
+    {
+      "latin": "Hoc volo, sic iubeo, sit pro ratione voluntas",
+      "translation": "lo quiero, lo mando, sirva mi voluntad de razón",
+      "meaning": "Verso de Juvenal ( Sátiras , 6, 223). Cítanse al hablar de una voluntad arbitraria"
+    },
+    {
+      "latin": "Hodie mihi, cras tibi",
+      "translation": "hoy por mí, mañana por ti",
+      "meaning": "Epitafio"
+    },
+    {
+      "latin": "Homo hómini lupus",
+      "translation": "el hombre es un lobo para el hombre",
+      "meaning": "Pensamiento de Plauto ( Asinaria , 2, 4, 88), repetido por Bacon y Hobbes"
+    },
+    {
+      "latin": "Homo proponit, sed Deus disponit",
+      "translation": "el hombre propuso, pero Dios dispuso.",
+      "meaning": ""
+    },
+    {
+      "latin": "Homo sum, humani nihil a me alienum puto",
+      "translation": "soy humano, nada de lo humano me es ajeno",
+      "meaning": "Verso de Terencio . Expresa un sentimiento de solidaridad humana"
+    },
+    {
+      "latin": "Honoris causa",
+      "translation": "por causa de honor o dignidad",
+      "meaning": "Títulos honoríficos que conceden las universidades a alguien que se lo ha ganado, no por sus estudios, sino por sus méritos"
+    },
+    {
+      "latin": "Hoc signum vere regum est",
+      "translation": "Este es el verdadero signo de los reyes",
+      "meaning": "Aparece en el escudo de armas de la ciudad de Lima (Perú)"
+    },
+    {
+      "latin": "Ignis aurum probat, miseria fortes viros",
+      "translation": "el fuego sirve de prueba al oro, la miseria a los hombres fuertes",
+      "meaning": ""
+    },
+    {
+      "latin": "Ignoramus et ignorabimus",
+      "translation": "ignoramos e ignoraremos",
+      "meaning": "Se refiere a las limitaciones de la ciencia"
+    },
+    {
+      "latin": "Ignorantia iuris nocet",
+      "translation": "el error de derecho perjudica",
+      "meaning": "Doctrina jurídica, hoy en desuso, por la que el desconocimiento de una norma perjudica al que lo alega"
+    },
+    {
+      "latin": "Ignorantia legis non excúsat (originalmente ignorantia iuris non excúsat )",
+      "translation": "la ignorancia de la ley no excusa de su cumplimiento",
+      "meaning": "Es la base del precepto anterior, pero este sí es válido actualmente"
+    },
+    {
+      "latin": "Illo tempore",
+      "translation": "en aquel tiempo...",
+      "meaning": ""
+    },
+    {
+      "latin": "Imperium in imperio",
+      "translation": "1. un grupo de personas que deben fidelidad a su/sus líder/es, subordinando el interés de un grupo más grande a la autoridad del/los líder/es interno del grupo. 2. una organización tipo“ quinta columna ” operando contra la organización dentro de la cual parecen residir.",
+      "meaning": ""
+    },
+    {
+      "latin": "In diebus illis",
+      "translation": "en aquellos días...",
+      "meaning": "Comienzo frecuente de la lectura del Antiguo Testamento . Ver Busilis"
+    },
+    {
+      "latin": "In dubio pro reo",
+      "translation": "en la duda, se favorece al acusado",
+      "meaning": "Principio jurídico que está en la base de la presunción de inocencia, por la que toda persona debe ser considerada inocente en tanto no se demuestre su culpabilidad"
+    },
+    {
+      "latin": "In illo tempore",
+      "translation": "en aquel tiempo...",
+      "meaning": "Comienzo frecuente en los Evangelios"
+    },
+    {
+      "latin": "In hoc signo vinces",
+      "translation": "con este signo vencerás",
+      "meaning": "El emperador romano Constantino dijo que en un sueño se le había aparecido esta frase junto a la imagen del lábaro ; la hizo añadir a los estandartes de su ejército, y poco después hizo que el paganismo dejara de ser la religión oficial del imperio. En el edicto de Tesalónica el emperador Teodosio hizo del cristianismo la religión oficial del estado"
+    },
+    {
+      "latin": "In medias res",
+      "translation": "en medio de la cosa",
+      "meaning": "Recurso literario que consiste en comenzar el relato no por los primeros acontecimientos, sino en algún momento posterior de la historia"
+    },
+    {
+      "latin": "In medio stat virtus",
+      "translation": "en medio está la virtud",
+      "meaning": "Invita a la huida de los extremismos"
+    },
+    {
+      "latin": "In puris naturabilis",
+      "translation": "en puro estado natural",
+      "meaning": "Usado también para indicar que se está completamente desnudo/a"
+    },
+    {
+      "latin": "Intelligenti pauca",
+      "translation": "al inteligente, poco",
+      "meaning": "Frase latina que equivale al refrán español «A buen entendedor, pocas palabras »"
+    },
+    {
+      "latin": "Inter arma enim silent leges",
+      "translation": "Entre las armas las leyes callan",
+      "meaning": "Atribuida a Cicerón , se refiere a que en épocas de violencia donde impera la posición del más fuerte, el Derecho tiene poca o nula efectividad"
+    },
+    {
+      "latin": "Intra muros",
+      "translation": "dentro de los muros",
+      "meaning": "Se dice de lo que ocurre en el interior de una población, afectando solo a ella"
+    },
+    {
+      "latin": "Intus Nero, foris Cato",
+      "translation": "por dentro Nerón , por fuera Catón",
+      "meaning": "Se refiere a la diferencia que se da en algunas personas entre intenciones y hechos"
+    },
+    {
+      "latin": "Inventa lege, inventa fraude",
+      "translation": "hecha la ley, hecha la trampa",
+      "meaning": ""
+    },
+    {
+      "latin": "In vino veritas",
+      "translation": "en el vino está la verdad",
+      "meaning": "Se refiere a la obnubilación de los ebrios, que les hace decir verdades que de otro modo se callarían"
+    },
+    {
+      "latin": "In vitro",
+      "translation": "en vidrio",
+      "meaning": "En el laboratorio"
+    },
+    {
+      "latin": "In péctore",
+      "translation": "",
+      "meaning": "En el pecho. Se refiere a una idea que uno guarda en su fuero interno, sin revelarla"
+    },
+    {
+      "latin": "Inaudita áltera parte",
+      "translation": "sin oír a la otra parte",
+      "meaning": "Principio jurídico por el que no se puede dictar sentencia sin que hayan sido oídas todas las partes implicadas"
+    },
+    {
+      "latin": "INRI",
+      "translation": "",
+      "meaning": "(Iesus Nazarenus Rex Iudaeorum): ‘ Jesús de Nazaret , rey de los judíos’. Cartel que se colgó en la cruz de Jesús de Nazaret, para ridiculizarlo. Se emplea para referirse a acciones cuyo único móvil es el de causar escarnio a alguien"
+    },
+    {
+      "latin": "Interpósita persona",
+      "translation": "",
+      "meaning": "actuando en nombre y representación de un tercero"
+    },
+    {
+      "latin": "Ira furor brevis est",
+      "translation": "el furor de la ira es breve",
+      "meaning": ""
+    },
+    {
+      "latin": "Iste locus sanctus est",
+      "translation": "este lugar es santo",
+      "meaning": ""
+    },
+    {
+      "latin": "Iura novit curia",
+      "translation": "el juez conoce el Derecho",
+      "meaning": "Principio jurídico por el que el juez está obligado a conocer el derecho, de manera que en un juicio las partes no están obligadas a probar la vigencia de las leyes"
+    },
+    {
+      "latin": "Labor omnia vincit improbus",
+      "translation": "un trabajo ímprobo todo lo vence",
+      "meaning": ""
+    },
+    {
+      "latin": "Lato sensu",
+      "translation": "en sentido lato",
+      "meaning": "por extensión. Se opone a la expresión: Stricto sensu"
+    },
+    {
+      "latin": "Lege, quaeso",
+      "translation": "lee, te lo ruego",
+      "meaning": ""
+    },
+    {
+      "latin": "Lex posterior derógat priori o lex posterior derógat anterior",
+      "translation": "la ley posterior deroga a la anterior",
+      "meaning": ""
+    },
+    {
+      "latin": "Libertas nullo venditur auro",
+      "translation": "La Libertad no se vende por ningún oro",
+      "meaning": "una frase acuñada en latín que aparece en el prólogo del Quijote y en las obras de Bartolomé de las Casas, apareció en el proceso contra Antonio Nariño por proclamar los derechos del hombre y del ciudadano"
+    },
+    {
+      "latin": "Litterae non dant panem",
+      "translation": "las letras no dan pan",
+      "meaning": ""
+    },
+    {
+      "latin": "Litterarum radices amaras, fructus dulces",
+      "translation": "las raíces del estudio son amargas, sus frutos dulces",
+      "meaning": "( Cicerón )"
+    },
+    {
+      "latin": "Loci communes",
+      "translation": "lugares comunes",
+      "meaning": "o tópicos, empleados en retórica"
+    },
+    {
+      "latin": "Lócus amoenus",
+      "translation": "lugar ameno",
+      "meaning": "Referido a un lugar hermoso, paradisíaco"
+    },
+    {
+      "latin": "Lócus régit áctum",
+      "translation": "",
+      "meaning": "‘el lugar rige [las formalidades de] el acto"
+    },
+    {
+      "latin": "Magna cum laude",
+      "translation": "con gran honor",
+      "meaning": "se refiere al que finaliza sus estudios con una trayectoria brillante"
+    },
+    {
+      "latin": "Magnes amoris amor",
+      "translation": "el amor es imán del amor",
+      "meaning": ""
+    },
+    {
+      "latin": "Magni nominis umbra",
+      "translation": "la sombra de un gran nombre",
+      "meaning": "Palabras referidas a Pompeyo , quien perdió su habilidad militar cuando se dedicó a la política. Se aplica a hombres que han disfrutado de una gran gloria, de la que sin embargo solo queda el recuerdo"
+    },
+    {
+      "latin": "Manu militari",
+      "translation": "con mano militar",
+      "meaning": "obligar con la fuerza de las armas"
+    },
+    {
+      "latin": "Manus manum lavat",
+      "translation": "una mano lava a la otra",
+      "meaning": ""
+    },
+    {
+      "latin": "Margaritas ante porcos",
+      "translation": "echar perlas a los cerdos",
+      "meaning": "En latín, margarita significa ‘perla’"
+    },
+    {
+      "latin": "Memento mori",
+      "translation": "recuerda que vas a morir",
+      "meaning": ""
+    },
+    {
+      "latin": "Memoria praeteritorum bonorum",
+      "translation": "el pasado siempre se recuerda como mejor",
+      "meaning": ""
+    },
+    {
+      "latin": "Mens sana in córpore sano",
+      "translation": "mente sana en cuerpo sano",
+      "meaning": ""
+    },
+    {
+      "latin": "Morituri te salutant",
+      "translation": "los que van a morir te saludan",
+      "meaning": "En el circo romano, frase ritual con la que los gladiadores saludaban al gobernante que estuviera presente"
+    },
+    {
+      "latin": "Mors certa, sed hora incerta",
+      "translation": "la muerte es segura, pero la hora incierta",
+      "meaning": ""
+    },
+    {
+      "latin": "Mors certa, vita incerta",
+      "translation": "la muerte es segura, la vida incierta",
+      "meaning": ""
+    },
+    {
+      "latin": "Motu proprio",
+      "translation": "por propia iniciativa",
+      "meaning": ""
+    },
+    {
+      "latin": "Multum praestat liber vitae labori scientiae",
+      "translation": "mucho presta el libro de la vida al trabajo de la ciencia",
+      "meaning": ""
+    },
+    {
+      "latin": "Ne bis in ídem",
+      "translation": "no dos veces en lo mismo",
+      "meaning": "Principio jurídico por el que no se puede juzgar dos veces a la misma persona por los mismos hechos"
+    },
+    {
+      "latin": "Necéssitas non habet legem",
+      "translation": "la necesidad carece de ley",
+      "meaning": "En situaciones extremas pueden ser lícitas actuaciones reprobables"
+    },
+    {
+      "latin": "Nec plus ultra (o non plus ultra )",
+      "translation": "no más allá",
+      "meaning": "Según el mito, mensaje que Heracles escribió en las Columnas de Hércules (el estrecho de Gibraltar ) para señalizar el último extremo del mundo conocido"
+    },
+    {
+      "latin": "Nemo ante mortem beatus",
+      "translation": "Nadie es feliz ante su muerte",
+      "meaning": ""
+    },
+    {
+      "latin": "Nemo auditur qui propriam turpitúdinem alegans",
+      "translation": "no será oído quien alega su propia torpeza",
+      "meaning": "Principio jurídico en virtud del cual nadie puede alegar la propia culpa en juicio"
+    },
+    {
+      "latin": "nemo damnetur nisi per legale iudicum",
+      "translation": "nadie puede ser castigado sino en virtud de juicio legal",
+      "meaning": ""
+    },
+    {
+      "latin": "nemo iudex sine lege",
+      "translation": "Ningún juicio sin ley",
+      "meaning": ""
+    },
+    {
+      "latin": "Nemo me impune lacessit",
+      "translation": "nadie me hiere impunemente",
+      "meaning": "lema nacional de Escocia"
+    },
+    {
+      "latin": "Nemo propheta in patria (sua)",
+      "translation": "nadie es profeta en su tierra",
+      "meaning": "Es más fácil triunfar en el extranjero que en la propia patria"
+    },
+    {
+      "latin": "Nemo sua sorte contentus",
+      "translation": "nadie está contento con su suerte",
+      "meaning": ""
+    },
+    {
+      "latin": "Ne perdiderit, non cessat pérdere lussor",
+      "translation": "para no perder, no cesa de perder el jugador",
+      "meaning": ""
+    },
+    {
+      "latin": "Ne sutor ultra crépidam",
+      "translation": "el zapatero no debe ir más allá de las sandalias",
+      "meaning": "(«zapatero a tus zapatos»). Dicho atribuido a Apeles : habiendo expuesto un cuadro suyo, oyó a un zapatero haciendo una crítica sensata acerca del calzado de la pintura y arregló el error. Pero el zapatero siguió haciendo otras críticas que no estaban a su alcance"
+    },
+    {
+      "latin": "Nihil obstat (quominus imprimatur)",
+      "translation": "nada hay que objetar (por lo tanto se puede imprimir)",
+      "meaning": "Frase que, aún hoy, emplea la censura eclesiástica para significar que no se opone a la publicación de un libro"
+    },
+    {
+      "latin": "Nihil prius fide",
+      "translation": "Nada antes que la fe",
+      "meaning": ""
+    },
+    {
+      "latin": "Nihil sub sole novum o nihil novum sub sole",
+      "translation": "nada nuevo bajo el Sol",
+      "meaning": "(atribuido al rey Salomón , en la Biblia )"
+    },
+    {
+      "latin": "Nóctuas Athenas afferre",
+      "translation": "llevar lechuzas a Atenas",
+      "meaning": "Señala lo innecesario de llevar algo a allí donde lo hay en abundancia"
+    },
+    {
+      "latin": "Noli turbare círculos meos",
+      "translation": "no toque mis círculos",
+      "meaning": "Frase atribuida a Arquímedes , tan abstraído en sus estudios, que no se dio cuenta de que a quien se dirigía era al soldado que venía a darle muerte"
+    },
+    {
+      "latin": "Non multa, sed multum",
+      "translation": "no muchas cosas, sino mucho",
+      "meaning": "Dícese al hablar de resultados que valen no por su número, sino por su importancia"
+    },
+    {
+      "latin": "Non olet",
+      "translation": "no huelen a nada",
+      "meaning": "Frase del emperador romano Vespasiano , que fue recriminado por su hijo por gravar con un impuesto las letrinas públicas. Cuando recaudó las primeras tasas, el emperador le pidió a su hijo que oliera las monedas, a lo que este respondió: «No huelen a nada». El padre le replicó: «Y sin embargo son producto de la orina»"
+    },
+    {
+      "latin": "Non omnibus dórmio",
+      "translation": "no duermo para todos",
+      "meaning": "Historia de Plutarco sobre cierto ciudadano que había invitado a comer a Mecenas . Creyendo que este estaba enamorado de su mujer, fingió dormirse para ver qué sucedía. Pero, al entreabrir los ojos, descubrió que un esclavo le robaba vino, así que gritó: «¡Desgraciado! ¿no sabes que duermo sólo para Mecenas?»"
+    },
+    {
+      "latin": "Nox fugit historiae lumen dum fulget iberis",
+      "translation": "la noche huye, mientras brilla para los íberos la luz de la historia",
+      "meaning": "Leyenda de la Real Academia de la Historia"
+    },
+    {
+      "latin": "Nulla dies sine linea",
+      "translation": "ningún día sin una línea",
+      "meaning": "Esto se decía del pintor Apeles , que cada jornada añadía al menos un trazo a sus obras. Dicho de los escritores, que no deben dejar pasar un día sin escribir aunque sea un renglón"
+    },
+    {
+      "latin": "Nulla poena sine (praevia) lege y nullum crimen sine (praevia) lege",
+      "translation": "",
+      "meaning": "No hay pena (o crimen) sin ley [previa]’. Principio de legalidad penal, según el cual nadie puede ser condenado por acciones u omisiones que en el momento de realizarse no constituyeran delito, según las leyes vigentes en ese momento, ni se impondrá pena más grave que la prevista en el momento de cometerse el delito"
+    },
+    {
+      "latin": "Nulli certa domus",
+      "translation": "nadie tiene un hogar seguro",
+      "meaning": ""
+    },
+    {
+      "latin": "Obiter dictum (o en plural, obiter dicta)",
+      "translation": "dicho de paso",
+      "meaning": ""
+    },
+    {
+      "latin": "Óculum pro óculo, dentem pro dente",
+      "translation": "ojo por ojo, diente por diente",
+      "meaning": "Ley del Talión"
+    },
+    {
+      "latin": "Omnia mea mecum porto",
+      "translation": "llevo todo lo mío conmigo",
+      "meaning": "Contestación del filósofo Bías , uno de los Siete Sabios de Grecia , a sus conciudadanos de Priene , quienes, amenazados por el ejército de Ciro , abandonaban la ciudad cargados con todas sus riquezas y se admiraban al ver que el filósofo no hacía ningún preparativo. Dábales a entender que las verdaderas riquezas son las de la sabiduría"
+    },
+    {
+      "latin": "Omni tibi dabo o tibi dabo",
+      "translation": "todo esto te lo daré",
+      "meaning": "o ‘a ti te daré’. Frase con la que según la leyenda bíblica Satanás trató de tentar a Jesús , ofreciéndole todos los gobiernos del mundo a cambio de un acto de adoración"
+    },
+    {
+      "latin": "Omnia vincit amor",
+      "translation": "todo lo vence el amor",
+      "meaning": ""
+    },
+    {
+      "latin": "On ego rem, on ego hominem",
+      "translation": "",
+      "meaning": "A cada hombre lo que le corresponda"
+    },
+    {
+      "latin": "Ópera prima Primer trabajo de un autor.",
+      "translation": "",
+      "meaning": ""
+    },
+    {
+      "latin": "Óptima medicina nulla uti medicina",
+      "translation": "la mejor medicina es no usar ninguna medicina",
+      "meaning": ""
+    },
+    {
+      "latin": "Ora et labora",
+      "translation": "Reza y trabaja",
+      "meaning": "Principio rector de la Regla de san Benito"
+    },
+    {
+      "latin": "Ora pro nobis",
+      "translation": "Ruega por nosotros",
+      "meaning": "Frase muy repetida en las oraciones marianas"
+    },
+    {
+      "latin": "Pacta sunt servanda (sémper)",
+      "translation": "deben respetarse los pactos contraídos (siempre)",
+      "meaning": ""
+    },
+    {
+      "latin": "Paete, non dólet",
+      "translation": "Peto, no duele",
+      "meaning": "Palabras de Arria dirigidas a su esposo Peto tras clavarse ella misma un puñal para animarlo a él a hacer lo mismo. Peto había participado en una conjura contra el emperador Claudio"
+    },
+    {
+      "latin": "Panem et circenses",
+      "translation": "pan y circo",
+      "meaning": "Palabras de amargo desprecio dirigidas por Juvenal a los romanos de la decadencia, que en el Foro solo pedían trigo y espectáculos circenses gratuitos. En España existe la expresión «pan y toros»"
+    },
+    {
+      "latin": "Páter familias",
+      "translation": "padre de familia",
+      "meaning": "Jefe de la familia agnaticia romana, quien tenía bajo su mando y poder los bienes e incluso las personas que formaban la familia"
+    },
+    {
+      "latin": "Patiens et fortis se ipsum felicem facit",
+      "translation": "los hombres pacientes y valientes se hacen felices a sí mismos",
+      "meaning": ""
+    },
+    {
+      "latin": "Patiens quia œternus",
+      "translation": "paciente porque es eterno",
+      "meaning": ""
+    },
+    {
+      "latin": "Peccata minuta",
+      "translation": "pecado diminuto",
+      "meaning": "Se refiere a un error o falta menor"
+    },
+    {
+      "latin": "Perinde ac cadaver",
+      "translation": "disciplinado como un cadáver",
+      "meaning": "Se refiere a la exigencia de la Orden Jesuita, escrita en las Constituciones Jesuitas de absoluta abnegación y obediencia al Papa y superiores"
+    },
+    {
+      "latin": "Petrus in cunctis",
+      "translation": "pedro en todo",
+      "meaning": "Locución con la que se moteja al entrometido o al que aparenta saber mucho, opinando de todo, pero en realidad no sabe de nada"
+    },
+    {
+      "latin": "Piscem natare doces",
+      "translation": "enseñas a nadar a un pez",
+      "meaning": "Se dice sobre el ignorante que pretende enseñar a alguien que sabe más que él"
+    },
+    {
+      "latin": "Plus ultra",
+      "translation": "más allá",
+      "meaning": "Inscripción que se añadió al escudo de España, en recuerdo a la realizada por Hércules"
+    },
+    {
+      "latin": "Primum vívere, deinde philosophare",
+      "translation": "primero vivir, después filosofar",
+      "meaning": "Alude a la necesidad, en determinadas circunstancias de la vida, de dejar de pensar y comenzar a actuar"
+    },
+    {
+      "latin": "Primum non nocere",
+      "translation": "primero no hacer daño",
+      "meaning": "Uno de los cuatro principios fundamentales de la bioética"
+    },
+    {
+      "latin": "Poenam Tántali pati",
+      "translation": "sufrir el castigo de Tántalo",
+      "meaning": "Por su insolencia contra los dioses, el griego Tántalo fue castigado a vivir rodeado de árboles frutales y de un río de aguas cristalinas; sin embargo, cuando se acercaba para comer de los árboles o a beber del río, estos se alejaban de él, obligándolo a padecer hambre y sed para toda la eternidad . Se aplica a quien no puede conseguir lo que quiere, a pesar de verlo y tenerlo al alcance de la mano"
+    },
+    {
+      "latin": "Post Christum natum",
+      "translation": "",
+      "meaning": "‘después del nacimiento de Cristo ( Jesús de Nazaret ). Después del año primero de la era común (d. C.)"
+    },
+    {
+      "latin": "Post hoc non est propter hoc",
+      "translation": "«Después de algo",
+      "meaning": "no significa «provocado por algo»’. Principio lógico según el cual el hecho de que dos acontecimientos se produzcan consecutivamente no significa que necesariamente uno sea causa del otro. Contrapone \"correlación\" a \"causalidad\""
+    },
+    {
+      "latin": "Post mórtem",
+      "translation": "después de la muerte",
+      "meaning": ""
+    },
+    {
+      "latin": "Potius sero quam númquam",
+      "translation": "mejor tarde que nunca",
+      "meaning": ""
+    },
+    {
+      "latin": "Próximus sum egomet mihi",
+      "translation": "mi pariente más próximo soy yo",
+      "meaning": "La caridad comienza por casa ( Terencio )"
+    },
+    {
+      "latin": "Pro domo sua",
+      "translation": "para la casa suya",
+      "meaning": "Se aplica cuando alguien actúa egoístamente, en beneficio propio"
+    },
+    {
+      "latin": "Quae est domestica sede iucundior?",
+      "translation": "¿qué hay más placentero que el hogar?",
+      "meaning": "Cicerón , Ad familiares , 4,8,2"
+    },
+    {
+      "latin": "Qualis artifex pereo!",
+      "translation": "¡Qué artista perece conmigo!",
+      "meaning": "Palabras que Nerón pronunció en su lecho de muerte, que creía, producto de su megalomanía, que el mundo de las artes sufría una gran pérdida con su fin"
+    },
+    {
+      "latin": "Qui amat periculum, in illo peribet",
+      "translation": "quien ama el peligro, en él perecerá",
+      "meaning": "(de la Biblia )"
+    },
+    {
+      "latin": "Qui tam o qui tam pro domino rege quam pro se ipso in haec parte sequitur",
+      "translation": "quien presenta la acción al rey también la presenta para su propia causa",
+      "meaning": ""
+    },
+    {
+      "latin": "Quid faciant leges, ubi sola pecúnia regnat?",
+      "translation": "¿Qué pueden hacer las leyes donde solo el dinero reina?",
+      "meaning": ""
+    },
+    {
+      "latin": "Quid pro quo",
+      "translation": "una cosa por la otra",
+      "meaning": ""
+    },
+    {
+      "latin": "Quidquid latine dictum sit, altum videtur",
+      "translation": "cualquier cosa dicha en latín suena profunda",
+      "meaning": ""
+    },
+    {
+      "latin": "Quid rides? Mutato nomine de te fabula narratur",
+      "translation": "¿De que ríes? Cambia los nombres y la historia hablará de ti",
+      "meaning": "Horacio , Serm., I.1.69"
+    },
+    {
+      "latin": "Quis custodiet ipsos custodes?",
+      "translation": "¿Quién custodia a los propios custodios?",
+      "meaning": "Se aplica, por ejemplo, a los tribunales, quienes velan porque los demás cumplan la ley, pero ¿quién puede obligarlos a ellos a cumplirla? ( Juvenal )"
+    },
+    {
+      "latin": "Quod dixi dixi",
+      "translation": "lo que dije, dicho está",
+      "meaning": ""
+    },
+    {
+      "latin": "Quod erat demonstrandum",
+      "translation": "lo que había que demostrar",
+      "meaning": "Frase que suele pronunciarse después de una demostración y que se encuentra reproducida en los libros con las iniciales QED"
+    },
+    {
+      "latin": "Quod erat faciendum",
+      "translation": "Lo que se quería hacer",
+      "meaning": "Frase que suele pronunciarse después de la resolución de un problema"
+    },
+    {
+      "latin": "Quod natura non dat, Salmantica non præstat",
+      "translation": "Lo que la naturaleza no da, Salamanca no presta",
+      "meaning": "Si no naciste inteligente, por matricularte en la universidad, no vas a cambiar. También es conocido por ser el lema de la Universidad de Salamanca"
+    },
+    {
+      "latin": "Quod Principi placuit legis habet vigorem",
+      "translation": "lo que plugo al Príncipe tiene fuerza de ley",
+      "meaning": "Principio de la monarquía absoluta, que define la ley como el mero deseo del monarca"
+    },
+    {
+      "latin": "Quod me nutrit, me destruit",
+      "translation": "lo que me alimenta me destruye",
+      "meaning": "\""
+    },
+    {
+      "latin": "Quo vadis ?",
+      "translation": "¿A dónde vas?",
+      "meaning": ""
+    },
+    {
+      "latin": "Rara avis o Rara avis in terris",
+      "translation": "un ave rara en la Tierra",
+      "meaning": "Versos de Juvenal , que se aplican a las personas extrañas o extravagantes. Ver Avis rara"
+    },
+    {
+      "latin": "Requiescat in pace (RIP)",
+      "translation": "descansa en paz",
+      "meaning": ""
+    },
+    {
+      "latin": "Res non verba",
+      "translation": "hechos, no palabras",
+      "meaning": ""
+    },
+    {
+      "latin": "Re, non verbis",
+      "translation": "de hecho, no de palabra",
+      "meaning": ""
+    },
+    {
+      "latin": "Res nullius",
+      "translation": "cosa de nadie",
+      "meaning": "Lo que no pertenece a nadie"
+    },
+    {
+      "latin": "Res publica",
+      "translation": "cosa de todos",
+      "meaning": "Se refiere al Estado, cualquiera que sea su forma de gobierno. Por extensión se suele aplicar a la Hacienda Pública o el Fisco. De esta locución deriva la palabra república"
+    },
+    {
+      "latin": "Roma caput mundi",
+      "translation": "Roma, cabeza del mundo",
+      "meaning": "Versos, cuya continuación reza: regis órbit frena rotundi (Roma, cabeza del mundo, gobierna las riendas del orbe redondo), que figuraban en torno a la corona de Diocleciano"
+    },
+    {
+      "latin": "Roma locuta, causa finita",
+      "translation": "cuando habla Roma, termina la causa",
+      "meaning": "Se refiere a la decisión inapelable del Tribunal"
+    },
+    {
+      "latin": "Saguntina fames",
+      "translation": "hambre saguntina",
+      "meaning": "Hambre extrema. Los saguntinos, asediados por Aníbal , llegaron a comerse los unos a los otros"
+    },
+    {
+      "latin": "Salvadorum paucitas, dammandorum multitudo",
+      "translation": "pocos se salvan, muchos se condenan",
+      "meaning": ""
+    },
+    {
+      "latin": "Salus pópuli suprema lex esto",
+      "translation": "que la salud del pueblo sea la ley suprema",
+      "meaning": ""
+    },
+    {
+      "latin": "Sancta Sanctórum",
+      "translation": "santo de lo santo",
+      "meaning": "Parte interior y más sagrada del tabernáculo erigido por los hebreos en el desierto (y luego en el templo de Jerusalén ), separada del sancta por un velo. Cosa que para una persona es de singularísimo valor"
+    },
+    {
+      "latin": "Sapere aude",
+      "translation": "atrévete a saber",
+      "meaning": ""
+    },
+    {
+      "latin": "Sapientium octavo",
+      "translation": "el octavo sabio",
+      "meaning": "Expresión irónica para criticar al que presume de sabio, sin serlo (los famosos sabios de Grecia eran solo siete)"
+    },
+    {
+      "latin": "Sapientia aedificabitur domus, et prudentia roborabitur",
+      "translation": "",
+      "meaning": "La sabiduría construirá la casa, la prudencia la fortalecerá. (Proverbios 24, 3)"
+    },
+    {
+      "latin": "Scientia est potentia ‘saber es poder’. Atribuido a Sir Francis Bacon .",
+      "translation": "",
+      "meaning": ""
+    },
+    {
+      "latin": "Semper fidelis",
+      "translation": "siempre fiel",
+      "meaning": ""
+    },
+    {
+      "latin": "Senatus Populusque Romanus (SPQR)",
+      "translation": "el Senado y el pueblo de Roma",
+      "meaning": ""
+    },
+    {
+      "latin": "Servus erit qüi ducet pravam uxorem",
+      "translation": "será un esclavo quien se case con una mala mujer",
+      "meaning": ""
+    },
+    {
+      "latin": "Sic transit gloria mundi",
+      "translation": "así pasa la gloria del mundo",
+      "meaning": ""
+    },
+    {
+      "latin": "Si vis pacem, para bellum",
+      "translation": "si quieres la paz, prepárate para la guerra",
+      "meaning": ""
+    },
+    {
+      "latin": "Si vis pacem, para iustitiam",
+      "translation": "si quieres la paz, prepara [desarrolla] la justicia",
+      "meaning": ""
+    },
+    {
+      "latin": "Sine die",
+      "translation": "sin día",
+      "meaning": "sin fecha cierta de término"
+    },
+    {
+      "latin": "Sine pecunia",
+      "translation": "sin pago",
+      "meaning": "sin recibir alguna compesación"
+    },
+    {
+      "latin": "Sine qua non",
+      "translation": "sin lo cual no",
+      "meaning": "necesario. Ver ‘Conditio sine qua non’"
+    },
+    {
+      "latin": "Sint ut sunt, aut non sint",
+      "translation": "sean como son, o que no sean",
+      "meaning": "Empléase para dar a entender que se trata de un cambio sustancial, que no se puede aceptar a ningún precio"
+    },
+    {
+      "latin": "Sit divus, dum non sit vivus!",
+      "translation": "que sea divino, con tal de que no esté vivo",
+      "meaning": "Palabras del emperador romano Caracalla sobre su hermano Geta , al ordenar su muerte, y refiriéndose a la supuesta divinización de los emperadores tras su muerte"
+    },
+    {
+      "latin": "Sit tibi terra levis!",
+      "translation": "¡Que la tierra te sea leve!",
+      "meaning": ""
+    },
+    {
+      "latin": "Societas delinquere non potest",
+      "translation": "la sociedad no puede delinquir",
+      "meaning": ""
+    },
+    {
+      "latin": "Sol lucet omnibus",
+      "translation": "el sol brilla para todos",
+      "meaning": "Todo el mundo tiene derecho a gozar de ciertas ventajas naturales"
+    },
+    {
+      "latin": "Solvitur ambulando",
+      "translation": "lo resolvemos mientras caminamos",
+      "meaning": "El problema puede ser resuelto de manera experimental. Sentencia de san Agustín"
+    },
+    {
+      "latin": "Sponte sua",
+      "translation": "por propio impulso",
+      "meaning": ""
+    },
+    {
+      "latin": "Stultorum infinitus est numerus",
+      "translation": "el número de los tontos es infinito",
+      "meaning": "Frase que el Bachiller Carrasco de El Quijote atribuye, siguiendo a la Vulgata latina, al Eclesiastés para ponderar el gran número de necios que existen en todos los tiempos"
+    },
+    {
+      "latin": "Sublata causa, tollitur effectus",
+      "translation": "suprimida la causa, desaparece el efecto",
+      "meaning": "No hay efecto sin causa. Frase latina que equivale al refrán castellano «Muerto el perro, se acabó la rabia»"
+    },
+    {
+      "latin": "Súmmum ius summa iniuria",
+      "translation": "máxima justicia: máxima injusticia",
+      "meaning": "Significa que las leyes, llevadas a sus últimos extremos en su cumplimiento, pueden conducir a situaciones muy injustas"
+    },
+    {
+      "latin": "Sui géneris",
+      "translation": "único en su tipo",
+      "meaning": ""
+    },
+    {
+      "latin": "Suo tempore",
+      "translation": "a su tiempo",
+      "meaning": ""
+    },
+    {
+      "latin": "Súper flumina Babylonis",
+      "translation": "en los ríos de Babilonia",
+      "meaning": "Se recuerda para lamentar la suerte de los desterrados y los cautivos. El texto completo es: «Junto a los ríos de Babilonia, allí nos sentábamos y llorábamos, acordándonos de Sion »"
+    },
+    {
+      "latin": "Supremum vale",
+      "translation": "adiós para siempre, adiós supremo",
+      "meaning": "Palabras dichas por Orfeo , cuando pierde por segunda vez a Eurídice ( Ovidio , Metamorfosis , 10, 62)"
+    },
+    {
+      "latin": "Sursum corda",
+      "translation": "elevad los corazones",
+      "meaning": ""
+    },
+    {
+      "latin": "Sustine et abstine",
+      "translation": "soporta y abstente",
+      "meaning": "Máxima de los estoicos"
+    },
+    {
+      "latin": "Tábula rasa",
+      "translation": "tabla en blanco",
+      "meaning": "Teoría psicológica según la cual los seres humanos naceríamos sin ningún conocimiento o impronta genética"
+    },
+    {
+      "latin": "Táedium vítae",
+      "translation": "aburrimiento de la vida",
+      "meaning": ""
+    },
+    {
+      "latin": "Tantum possumus quantum scimus",
+      "translation": "Cuanto sabemos es cuanto poseemos",
+      "meaning": "Lema Universidad de Nariño. Pasto, Nariño, Colombia"
+    },
+    {
+      "latin": "Transire suum pectus mundoque potiri",
+      "translation": "Superarse uno mismo y dominar el mundo",
+      "meaning": "Frase atribuida a Arquímedes, escrita en la Medalla Fields"
+    },
+    {
+      "latin": "Tempora mutantur",
+      "translation": "",
+      "meaning": "los tiempos cambian"
+    },
+    {
+      "latin": "Tempus fugit",
+      "translation": "el tiempo huye",
+      "meaning": "irreparablemente"
+    },
+    {
+      "latin": "Tempus regit actus",
+      "translation": "el tiempo rige el acto",
+      "meaning": "(Comparar con locus regit actum )"
+    },
+    {
+      "latin": "Terrae potestas finitur ubi finitur armorum vis",
+      "translation": "El poder de la tierra acaba donde acaba el poder de sus armas",
+      "meaning": ""
+    },
+    {
+      "latin": "Testis unus, testis nullus",
+      "translation": "testigo solo, testigo nulo",
+      "meaning": ""
+    },
+    {
+      "latin": "Timeo Danaos et dona ferentes",
+      "translation": "desconfío de los griegos cuando hacen ofrendas o presentes",
+      "meaning": "Palabras dichas por Laocoonte (Eneida, II, 49), Expresan la idea de que debemos desconfiar de un enemigo por generoso que nos parezca"
+    },
+    {
+      "latin": "Tímeo hóminem uníus libri",
+      "translation": "le temo al hombre de un solo libro",
+      "meaning": "( Tomás de Aquino ). aquel que conoce un libro, pero lo conoce bien, es un enemigo formidable"
+    },
+    {
+      "latin": "Tolle, lege",
+      "translation": "toma, lee",
+      "meaning": "Palabras que decidieron la conversión de san Agustín , al leer una epístola de san Pablo"
+    },
+    {
+      "latin": "Totus tuus",
+      "translation": "Todo tuyo",
+      "meaning": "lema elegido por el papa Juan Pablo II para su pontificado"
+    },
+    {
+      "latin": "Trahit sua quemque voluptas",
+      "translation": "cada cual tiene una afición que le arrastra",
+      "meaning": "Máxima de Virgilio (Églogas, II, 65) que significa que cada cual tiene sus inclinaciones"
+    },
+    {
+      "latin": "Tune Márium áudebis occídere?",
+      "translation": "¿Te atreverás a matar a Mario ?",
+      "meaning": "Ordenada su muerte por Sila , ningún soldado quería ejecutar la sentencia. Solo un guerrero cimbrio se ofreció voluntario, pero al entrar en la oscura habitación donde estaba Mario, le pareció que sus ojos se iluminaban, y oyó una voz que le preguntaba esta frase, por lo que desistió de su intento"
+    },
+    {
+      "latin": "Tu quoque Brute fili mi",
+      "translation": "tú también Brutus , hijo mío",
+      "meaning": "Última frase atribuida a Julio César , al descubrir que entre los que le daban muerte estaba Bruto, su hijo adoptivo"
+    },
+    {
+      "latin": "Ubi alium, ibi Roma",
+      "translation": "donde [huele a] ajo, está Roma",
+      "meaning": "Se refiere al abundante uso del ajo que hacían los romanos"
+    },
+    {
+      "latin": "Ubi bene ibi patria",
+      "translation": "donde se está bien, allí está la patria",
+      "meaning": "( Cicerón hace referencia a esta sentencia en Tusculanas 5.37.108)"
+    },
+    {
+      "latin": "Ubi fumus, ibi ignis",
+      "translation": "donde hay humo, hay fuego",
+      "meaning": "(el fuego está donde se ve el humo)"
+    },
+    {
+      "latin": "Ubi homo ibi societas, ubi societas ibi ius",
+      "translation": "donde está el ser humano allí está la sociedad, donde está la sociedad allí está el derecho",
+      "meaning": "( Cicerón )"
+    },
+    {
+      "latin": "Ubi labor ibi virtus",
+      "translation": "donde hay trabajo hay virtud",
+      "meaning": ""
+    },
+    {
+      "latin": "Ubi Petrus ibi Ecclesia",
+      "translation": "donde está Pedro allí está la Iglesia",
+      "meaning": "Hace referencia a la potestad del papa sobre la Iglesia católica"
+    },
+    {
+      "latin": "Ubi societas, ibi ius",
+      "translation": "donde hay sociedad hay derecho",
+      "meaning": "Aforismo romano al que suele seguir Ubi ius, ibi societas (‘donde hay derecho, hay sociedad’), para significar la conexión intrínseca entre ambos fenómenos"
+    },
+    {
+      "latin": "Ubi solitúdinem fáciunt, pácem apéllant",
+      "translation": "ellos crean la desolación, y la llaman paz",
+      "meaning": "Palabras que Tácito pone en boca de un líder rebelde bretón, refiriéndose a la tristemente famosa pax romana. Significa que si se mata a toda la población de una ciudad, nadie quedará que pueda resistir o quejarse por la invasión"
+    },
+    {
+      "latin": "Ubi sunt",
+      "translation": "¿dónde están?",
+      "meaning": "Hace referencia a la fugacidad de las glorias mundanas, de los elementos del mundo terrenal y sensorial. Se usa para preguntar por personalidades y bienes ya desaparecidos"
+    },
+    {
+      "latin": "Última ratio régum",
+      "translation": "el último argumento de los reyes",
+      "meaning": "Frase que Luis XIV de Francia hizo grabar en sus cañones, para indicar que la guerra es el último y más extremo de los recursos de un estado"
+    },
+    {
+      "latin": "Urbem venalem et mature perituram, si emptorem inverit",
+      "translation": "ciudad venal, y que perecería prontamente si encontrara comprador",
+      "meaning": "Palabras que Salustio atribuye a Yugurta , referidas a Roma . Fueron famosas ya en la Antigüedad"
+    },
+    {
+      "latin": "Urbi et orbi",
+      "translation": "a la ciudad y al mundo",
+      "meaning": "Bendición que hace el Papa en Navidad y Domingo Santo"
+    },
+    {
+      "latin": "Ut desint vires, tamen est laudanda voluntas",
+      "translation": "aunque falten las fuerzas, sin embargo, debe alabarse la voluntad",
+      "meaning": ""
+    },
+    {
+      "latin": "Uti, non abuti",
+      "translation": "usar, pero no abusar",
+      "meaning": ""
+    },
+    {
+      "latin": "Ut plures corrigantur, rite unus perit",
+      "translation": "para corregir a la mayoría, se acostumbra a castigar a uno",
+      "meaning": ""
+    },
+    {
+      "latin": "Ut qüéant laxis resonare fibris / Mira gestorum fámuli tuorum / Solve polluti labii reatum / Sancte Iohannes",
+      "translation": "para que tus siervos puedan hacer resonar con cuerdas amplias lo admirable de tus obras, quita la mancha del labio impuro, ¡Oh, San Juan!",
+      "meaning": "Comienzo de un himno litúrgico, de las que Guido D'Arezzo extrajo las notas musicales (el actual do antiguamente era ut )"
+    },
+    {
+      "latin": "Vacátio legis",
+      "translation": "",
+      "meaning": "tiempo en que una nueva ley no entra en vigencia"
+    },
+    {
+      "latin": "Vade mécum",
+      "translation": "ven conmigo",
+      "meaning": "Libros que resumen las ciencias, de constante consulta"
+    },
+    {
+      "latin": "Vade in pace",
+      "translation": "ve en paz",
+      "meaning": ""
+    },
+    {
+      "latin": "Vade retro, Satana !",
+      "translation": "retírate, Satanás",
+      "meaning": "Se aplica para rechazar a alguno, desechando sus proposiciones"
+    },
+    {
+      "latin": "Vae soli",
+      "translation": "¡ay del hombre solo!",
+      "meaning": "Señala la posición desgraciada del hombre aislado, abandonado a sí mismo"
+    },
+    {
+      "latin": "Vae victis",
+      "translation": "¡Ay de los vencidos!",
+      "meaning": "Palabras dirigidas por Breno a los romanos. Suele recordarse para dar a entender que el vencido está a merced del vencedor"
+    },
+    {
+      "latin": "Vánitas vanitatum, et ómnia vánitas",
+      "translation": "vanidad de vanidades y todo vanidad",
+      "meaning": "( Eclesiastés ). Usadas para deplorar el vacío y la nada de las cosas de esta vida"
+    },
+    {
+      "latin": "Varium et mutabile",
+      "translation": "cosa variable y cambiante",
+      "meaning": "Palabras de Virgilio (Eneida, IV, 569)"
+    },
+    {
+      "latin": "Velis nolis",
+      "translation": "quieras o no quieras",
+      "meaning": ""
+    },
+    {
+      "latin": "Veni, vidi, vici",
+      "translation": "vine, vi, vencí",
+      "meaning": "Célebres palabras con que anunció Julio César al Senado la rapidez de la victoria que acababa de conseguir cerca de Zela contra Farnaces , rey del Ponto . Expresa la facilidad de un éxito cualquiera"
+    },
+    {
+      "latin": "Verba volant , scripta manent",
+      "translation": "las palabras vuelan, lo escrito permanece",
+      "meaning": ""
+    },
+    {
+      "latin": "Véritas ódium parit",
+      "translation": "la verdad engendra odio",
+      "meaning": "Frase de Terencio . Denota que decir la verdad suele acarrear enemistades"
+    },
+    {
+      "latin": "Vídeo barbam et pallium, philósophum nondum vídeo",
+      "translation": "veo la barba y el manto, pero no veo al filósofo",
+      "meaning": "Se aplica para referirse a los que, por llevar ropa extravagante, se creen grandes pensadores"
+    },
+    {
+      "latin": "Vídeo meliora probóque, deteriora sequor",
+      "translation": "veo el bien y lo apruebo, pero hago el mal",
+      "meaning": "Palabras dichas por Medea . Se aplica al hombre a quien su inteligencia recta muestra el camino del deber y de la verdad, pero que su debilidad le arrastra, sin embargo, hacia el mal"
+    },
+    {
+      "latin": "Víncere scis, Hannibal, victoria uti nescis",
+      "translation": "sabes vencer, Aníbal , pero no sabes aprovechar la victoria",
+      "meaning": "Palabras dirigidas al famoso general púnico por su lugarteniente Maharbal , cuando, tras la victoria de Cannas , no marchó contra Roma. Se refiere a aquellos que, teniendo el éxito al alcance de la mano, desisten en el último momento"
+    },
+    {
+      "latin": "Vir bonus, dicendi peritus",
+      "translation": "un hombre de bien, que sabe hablar",
+      "meaning": ""
+    },
+    {
+      "latin": "Vis légibus inimica",
+      "translation": "la violencia es enemiga de la ley",
+      "meaning": ""
+    },
+    {
+      "latin": "Vis cómica",
+      "translation": "fuerza cómica",
+      "meaning": "de ciertas situaciones, como cuando se ve caer a alguien en la calle"
+    },
+    {
+      "latin": "Vitam impéndere vero",
+      "translation": "consagrar su vida a la verdad",
+      "meaning": "Palabras de Juvenal ( Sátiras , IV, 91)"
+    },
+    {
+      "latin": "Vive, memor mortis",
+      "translation": "vive sin olvidar la muerte",
+      "meaning": ""
+    },
+    {
+      "latin": "Vivere parvo",
+      "translation": "vivir con poco",
+      "meaning": ""
+    },
+    {
+      "latin": "Vox clamantis in deserto",
+      "translation": "la voz del que clama en el desierto",
+      "meaning": "(referido en los Evangelios a Juan Bautista ). El que habla sin ser escuchado"
+    },
+    {
+      "latin": "Vox pópuli, vox Dei",
+      "translation": "voz del pueblo, voz de Dios",
+      "meaning": "La verdad de un hecho o la justicia de una cosa se establece sobre el acuerdo unánime de las opiniones del pueblo"
+    },
+    {
+      "latin": "Vulnerant omnes, última necat",
+      "translation": "todas hieren, la última mata",
+      "meaning": "Se refiere a las horas. Expresión que solía grabarse en los antiguos relojes europeos"
+    }
+  ],
+  "meta": {
+    "title": "Proverbios y locuciones latinas con su traducción al español - Free Download",
+    "description": "Lista alfabética de proverbios, frases y locuciones latinas de uso común, con su traducción literal y significado en español. Contains 360 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Proverbios y locuciones latinas con su traducción al español | ListBase",
+    "seo_description": "Download Proverbios y locuciones latinas con su traducción al español — 360 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 360 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3AProverbios_latinos"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-19T02:18:07.560Z",
-  "total_datasets": 656,
-  "total_records": 440848,
+  "generated": "2026-12-19T02:18:18.595Z",
+  "total_datasets": 657,
+  "total_records": 441208,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -4567,6 +4567,30 @@
         "xlsx": {
           "name": "es-nahuatlismos_ES.xlsx",
           "size": 11489
+        }
+      }
+    },
+    {
+      "id": "es-proverbios-latinos",
+      "name": "Proverbios y locuciones latinas con su traducción al español",
+      "category": "language",
+      "record_count": 360,
+      "columns": [
+        "latin",
+        "translation",
+        "meaning"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3AProverbios_latinos",
+      "updated": "2026-12",
+      "size": 73219,
+      "files": {
+        "csv": {
+          "name": "es-proverbios-latinos_ES.csv",
+          "size": 47125
+        },
+        "xlsx": {
+          "name": "es-proverbios-latinos_ES.xlsx",
+          "size": 33614
         }
       }
     },
