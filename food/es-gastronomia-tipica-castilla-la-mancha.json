@@ -1,0 +1,196 @@
+{
+  "id": "es-gastronomia-tipica-castilla-la-mancha",
+  "name": "Gastronomía típica de Castilla-La Mancha: platos, postres y bebidas",
+  "title": "Gastronomía típica de Castilla-La Mancha: platos, postres y bebidas",
+  "description": "Platos típicos, postres típicos y bebidas tradicionales de la gastronomía de Castilla-La Mancha.",
+  "category": "food",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3AGastronom%C3%ADa_t%C3%ADpica_de_Castilla-La_Mancha",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3AGastronom%C3%ADa_t%C3%ADpica_de_Castilla-La_Mancha",
+  "updated": "2026-12",
+  "record_count": 40,
+  "columns": [
+    {
+      "key": "dish",
+      "label": "Dish",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "dish": "Potaje",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Puchero de judías",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Cocido y Huevos de Relleno (o Relleno )",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Pisto manchego",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Duelos y quebrantos",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Ajoarriero",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Migas",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Atascaburras",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Morteruelo",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Cochifrito",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Lomo de orza",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Gazpachos manchegos o galianos",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Gachas",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Perdiz escabechada",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Pipirrana",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Sopa de ajo",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Zarajos",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Caldereta",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Moje",
+      "type": "Platos Típicos"
+    },
+    {
+      "dish": "Almendrados",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Alajú",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Amarguillos",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Arrope",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Arroz con leche",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Bienmesabe",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Bizcochos borrachos",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Buñuelos",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Copa imperial",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Dormido del corpus",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Hojuelas",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Leche frita",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Mantecados",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Mazapán / Mazapán de Toledo",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Miguelitos",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Pestiños",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Rosquillos",
+      "type": "Postre típicos"
+    },
+    {
+      "dish": "Vinos de Valdepeñas y La Mancha",
+      "type": "Bebidas"
+    },
+    {
+      "dish": "Denominación de Origen Almansa (vino)",
+      "type": "Bebidas"
+    },
+    {
+      "dish": "Resolí de Cuenca",
+      "type": "Bebidas"
+    },
+    {
+      "dish": "Aguardiente de Ribatajada",
+      "type": "Bebidas"
+    }
+  ],
+  "meta": {
+    "title": "Gastronomía típica de Castilla-La Mancha: platos, postres y bebidas - Free Download",
+    "description": "Platos típicos, postres típicos y bebidas tradicionales de la gastronomía de Castilla-La Mancha. Contains 40 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Gastronomía típica de Castilla-La Mancha: platos, postres y bebidas | ListBase",
+    "seo_description": "Download Gastronomía típica de Castilla-La Mancha: platos, postres y bebidas — 40 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 40 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3AGastronom%C3%ADa_t%C3%ADpica_de_Castilla-La_Mancha"
+    ]
+  }
+}

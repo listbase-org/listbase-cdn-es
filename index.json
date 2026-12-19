@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-19T02:17:56.120Z",
-  "total_datasets": 655,
-  "total_records": 440808,
+  "generated": "2026-12-19T02:18:07.560Z",
+  "total_datasets": 656,
+  "total_records": 440848,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -2622,6 +2622,29 @@
         "xlsx": {
           "name": "es-denominaciones-de-origen-de-mexico-alimentos-bebidas_ES.xlsx",
           "size": 7621
+        }
+      }
+    },
+    {
+      "id": "es-gastronomia-tipica-castilla-la-mancha",
+      "name": "Gastronomía típica de Castilla-La Mancha: platos, postres y bebidas",
+      "category": "food",
+      "record_count": 40,
+      "columns": [
+        "dish",
+        "type"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3AGastronom%C3%ADa_t%C3%ADpica_de_Castilla-La_Mancha",
+      "updated": "2026-12",
+      "size": 4682,
+      "files": {
+        "csv": {
+          "name": "es-gastronomia-tipica-castilla-la-mancha_ES.csv",
+          "size": 1390
+        },
+        "xlsx": {
+          "name": "es-gastronomia-tipica-castilla-la-mancha_ES.xlsx",
+          "size": 7578
         }
       }
     },
