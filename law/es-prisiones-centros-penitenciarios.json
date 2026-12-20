@@ -1,0 +1,466 @@
+{
+  "id": "es-prisiones-centros-penitenciarios",
+  "name": "Prisiones de España: centros penitenciarios",
+  "title": "Prisiones de España: centros penitenciarios",
+  "description": "Centros penitenciarios de España por comunidad autónoma, con sus coordenadas geográficas.",
+  "category": "law",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3APrisiones_de_Espa%C3%B1a",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3APrisiones_de_Espa%C3%B1a",
+  "updated": "2026-12",
+  "record_count": 85,
+  "columns": [
+    {
+      "key": "autonomous_community",
+      "label": "Autonomous Community",
+      "type": "string"
+    },
+    {
+      "key": "center",
+      "label": "Center",
+      "type": "string"
+    },
+    {
+      "key": "coordinates",
+      "label": "Coordinates",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario de Alcalá de Guadaíra (Sevilla Mujeres)",
+      "coordinates": "37°20′4.07″N 5°47′35.02″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario de Algeciras (Botafuego)",
+      "coordinates": "36°8′40.96″N 5°29′10.28″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario de Almería (Acebuche)",
+      "coordinates": "36°51′58.82″N 2°18′12.44″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario de Córdoba",
+      "coordinates": "37°54′13.78″N 4°40′22.34″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario de Granada (Albolote)",
+      "coordinates": "37°19′46.88″N 3°40′22.99″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario de Huelva",
+      "coordinates": "37°19′7″N 6°52′58.53″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario de Jaén",
+      "coordinates": "37°51′39.72″N 3°46′16.15″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario de Málaga",
+      "coordinates": "36°40′29.09″N 4°35′1.34″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario de Sevilla I",
+      "coordinates": "37°23′23.12″N 5°50′44.1″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario de Sevilla II - Morón de la Frontera",
+      "coordinates": "37°9′39.41″N 5°24′26.46″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario Málaga II - Archidona",
+      "coordinates": "37°3′44.25″N 4°21′44.5″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario Psiquiátrico de Sevilla",
+      "coordinates": "37°23′24.66″N 5°50′51.53″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario Puerto I",
+      "coordinates": "36°39′41.6″N 6°14′50.35″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario Puerto II",
+      "coordinates": "36°39′45.29″N 6°14′54.87″O"
+    },
+    {
+      "autonomous_community": "Andalucía",
+      "center": "Centro Penitenciario Puerto III",
+      "coordinates": "36°39′58.61″N 6°15′28.31″O"
+    },
+    {
+      "autonomous_community": "Aragón",
+      "center": "Centro Penitenciario de Daroca",
+      "coordinates": "41°6′43.06″N 1°22′33.56″O"
+    },
+    {
+      "autonomous_community": "Aragón",
+      "center": "Centro Penitenciario de Teruel",
+      "coordinates": "40°20′59.06″N 1°7′6.77″O"
+    },
+    {
+      "autonomous_community": "Aragón",
+      "center": "Centro Penitenciario de Zaragoza - Zuera",
+      "coordinates": "41°57′14.3″N 0°42′9.82″O"
+    },
+    {
+      "autonomous_community": "Islas Baleares",
+      "center": "Centro Penitenciario de Ibiza",
+      "coordinates": "38°54′35.9″N 1°24′15.95″E"
+    },
+    {
+      "autonomous_community": "Islas Baleares",
+      "center": "Centro Penitenciario de Mahón (Menorca)",
+      "coordinates": "39°52′1.86″N 4°15′29.39″E"
+    },
+    {
+      "autonomous_community": "Islas Baleares",
+      "center": "Centro Penitenciario de Palma de Mallorca",
+      "coordinates": "39°35′59.29″N 2°39′4.32″E"
+    },
+    {
+      "autonomous_community": "Canarias",
+      "center": "Centro Penitenciario de Arrecife",
+      "coordinates": "28°59′58.76″N 13°31′54.3″O"
+    },
+    {
+      "autonomous_community": "Canarias",
+      "center": "Centro Penitenciario de La Palma",
+      "coordinates": "28°40′47.9″N 17°46′10.6″O"
+    },
+    {
+      "autonomous_community": "Canarias",
+      "center": "Centro Penitenciario de Las Palmas",
+      "coordinates": "28°3′35.39″N 15°26′7.77″O"
+    },
+    {
+      "autonomous_community": "Canarias",
+      "center": "Centro Penitenciario de Las Palmas II",
+      "coordinates": "27°48′35.83″N 15°27′40.31″O"
+    },
+    {
+      "autonomous_community": "Canarias",
+      "center": "Centro Penitenciario de Tenerife II",
+      "coordinates": "28°27′12.04″N 16°20′33.11″O"
+    },
+    {
+      "autonomous_community": "Cantabria",
+      "center": "Centro Penitenciario El Dueso",
+      "coordinates": "43°27′35.25″N 3°27′22.36″O"
+    },
+    {
+      "autonomous_community": "Castilla y León",
+      "center": "Centro Penitenciario de Ávila",
+      "coordinates": "40°41′27.52″N 4°37′45.51″O"
+    },
+    {
+      "autonomous_community": "Castilla y León",
+      "center": "Centro Penitenciario de Burgos",
+      "coordinates": "42°20′58.61″N 3°45′1.16″O"
+    },
+    {
+      "autonomous_community": "Castilla y León",
+      "center": "Centro Penitenciario de Dueñas - La Moraleja",
+      "coordinates": "41°51′21.43″N 4°30′44.63″O"
+    },
+    {
+      "autonomous_community": "Castilla y León",
+      "center": "Centro Penitenciario de Mansilla de las Mulas",
+      "coordinates": "42°30′3.16″N 5°21′40.28″O"
+    },
+    {
+      "autonomous_community": "Castilla y León",
+      "center": "Centro Penitenciario de Segovia",
+      "coordinates": "40°56′4.65″N 4°9′53.26″O"
+    },
+    {
+      "autonomous_community": "Castilla y León",
+      "center": "Centro Penitenciario de Soria",
+      "coordinates": "41°47′57.81″N 2°29′52.5″O"
+    },
+    {
+      "autonomous_community": "Castilla y León",
+      "center": "Centro Penitenciario de Topas",
+      "coordinates": "41°11′49.18″N 5°41′39.44″O"
+    },
+    {
+      "autonomous_community": "Castilla y León",
+      "center": "Centro Penitenciario de Valladolid",
+      "coordinates": "41°44′18.75″N 4°49′31.42″O"
+    },
+    {
+      "autonomous_community": "Castilla-La Mancha",
+      "center": "Centro Penitenciario de Albacete («La Torrecica»)",
+      "coordinates": "39°0′38.05″N 1°47′32.05″O"
+    },
+    {
+      "autonomous_community": "Castilla-La Mancha",
+      "center": "Centro Penitenciario de Alcázar de San Juan",
+      "coordinates": "39°23′58.22″N 3°12′58.51″O"
+    },
+    {
+      "autonomous_community": "Castilla-La Mancha",
+      "center": "Centro Penitenciario de Cuenca",
+      "coordinates": "40°4′40.21″N 2°11′5.63″O"
+    },
+    {
+      "autonomous_community": "Castilla-La Mancha",
+      "center": "Centro Penitenciario de Herrera de la Mancha",
+      "coordinates": "39°3′44.44″N 3°15′36.48″O"
+    },
+    {
+      "autonomous_community": "Castilla-La Mancha",
+      "center": "Centro Penitenciario de Ocaña I",
+      "coordinates": "39°57′19.05″N 3°29′57.75″O"
+    },
+    {
+      "autonomous_community": "Castilla-La Mancha",
+      "center": "Centro Penitenciario de Ocaña II",
+      "coordinates": "39°57′7.92″N 3°29′51.61″O"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario de Brians 1",
+      "coordinates": "41°28′3.1″N 1°53′2.09″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario de Brians 2",
+      "coordinates": "41°28′21.65″N 1°52′52.7″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario de Mujeres de Barcelona (Wad-Ras)",
+      "coordinates": "41°23′37.41″N 2°11′50.18″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario Puig de les Basses",
+      "coordinates": "42°17′1.05″N 2°56′18.25″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario de Gerona",
+      "coordinates": "42°0′22.93″N 2°49′23.19″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario de Jóvenes de Barcelona",
+      "coordinates": "41°34′36.76″N 2°17′46.97″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario de Lledoners",
+      "coordinates": "41°45′38.83″N 1°48′27.53″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario de Ponent",
+      "coordinates": "41°37′24.17″N 0°36′29.37″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario Mas d'Enric",
+      "coordinates": "41°9′13.83″N 1°17′19.35″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario Abierto de Tarragona",
+      "coordinates": "41°7′21.03″N 1°14′29.24″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario Abierto de Barcelona",
+      "coordinates": "41°27′14″N 2°11′30″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario Abierto de Lérida",
+      "coordinates": "41°37′23.25″N 0°36′32.04″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Centro Penitenciario Quatre Camins",
+      "coordinates": "41°34′43.77″N 2°17′37.93″E"
+    },
+    {
+      "autonomous_community": "Cataluña",
+      "center": "Pabellón Hospitalario Penitenciario de Tarrasa",
+      "coordinates": "41°33′24.41″N 2°3′9.64″E"
+    },
+    {
+      "autonomous_community": "Ceuta",
+      "center": "Centro Penitenciario de Ceuta II",
+      "coordinates": "35°52′48.45″N 5°21′22.18″O"
+    },
+    {
+      "autonomous_community": "Comunidad de Madrid",
+      "center": "Centro Penitenciario Madrid I - Alcalá mujeres",
+      "coordinates": "40°31′19.64″N 3°19′47.81″O"
+    },
+    {
+      "autonomous_community": "Comunidad de Madrid",
+      "center": "Centro Penitenciario Madrid II - Alcalá Meco",
+      "coordinates": "40°31′24.39″N 3°19′49.24″O"
+    },
+    {
+      "autonomous_community": "Comunidad de Madrid",
+      "center": "Centro Penitenciario Madrid III - Valdemoro",
+      "coordinates": "40°13′10.37″N 3°39′32.65″O"
+    },
+    {
+      "autonomous_community": "Comunidad de Madrid",
+      "center": "Centro Penitenciario Madrid IV - Navalcarnero",
+      "coordinates": "40°17′28.02″N 3°57′36.7″O"
+    },
+    {
+      "autonomous_community": "Comunidad de Madrid",
+      "center": "Centro Penitenciario Madrid V - Soto del Real",
+      "coordinates": "40°43′8.15″N 3°46′59.79″O"
+    },
+    {
+      "autonomous_community": "Comunidad de Madrid",
+      "center": "Centro Penitenciario Madrid VI - Aranjuez",
+      "coordinates": "39°57′11.72″N 3°42′9.25″O"
+    },
+    {
+      "autonomous_community": "Comunidad de Madrid",
+      "center": "Centro Penitenciario Madrid VII - Estremera",
+      "coordinates": "40°6′51.32″N 3°4′33.6″O"
+    },
+    {
+      "autonomous_community": "Comunidad Valenciana",
+      "center": "Centro Penitenciario Castellón II - Albocácer",
+      "coordinates": "40°22′6.64″N 0°0′13.67″E"
+    },
+    {
+      "autonomous_community": "Comunidad Valenciana",
+      "center": "Centro Penitenciario de Alicante Cumplimiento",
+      "coordinates": "38°21′6.59″N 0°33′48.72″O"
+    },
+    {
+      "autonomous_community": "Comunidad Valenciana",
+      "center": "Centro Penitenciario de Alicante II - Villena",
+      "coordinates": "38°43′3.34″N 0°55′39.42″O"
+    },
+    {
+      "autonomous_community": "Comunidad Valenciana",
+      "center": "Centro Penitenciario de Alicante Psiquiátrico",
+      "coordinates": "38°21′0.69″N 0°33′48.19″O"
+    },
+    {
+      "autonomous_community": "Comunidad Valenciana",
+      "center": "Centro Penitenciario de Castellón",
+      "coordinates": "40°0′1.04″N 0°5′47.56″O"
+    },
+    {
+      "autonomous_community": "Comunidad Valenciana",
+      "center": "Centro Penitenciario de Valencia - Picasent",
+      "coordinates": "39°18′51.2″N 0°26′7.15″O"
+    },
+    {
+      "autonomous_community": "Extremadura",
+      "center": "Centro Penitenciario de Badajoz",
+      "coordinates": "38°49′49.65″N 7°2′7.91″O"
+    },
+    {
+      "autonomous_community": "Extremadura",
+      "center": "Centro Penitenciario de Cáceres",
+      "coordinates": "39°28′22.53″N 6°20′10.08″O"
+    },
+    {
+      "autonomous_community": "Galicia",
+      "center": "Centro Penitenciario de La Lama ( Pontevedra )",
+      "coordinates": "42°24′21.41″N 8°27′15.54″O"
+    },
+    {
+      "autonomous_community": "Galicia",
+      "center": "Centro Penitenciario de Bonge ( Lugo )",
+      "coordinates": "43°6′10.23″N 7°34′53.17″O"
+    },
+    {
+      "autonomous_community": "Galicia",
+      "center": "Centro Penitenciario de Monterroso ( Lugo )",
+      "coordinates": "42°48′32.01″N 7°46′10.95″O"
+    },
+    {
+      "autonomous_community": "Galicia",
+      "center": "Centro Penitenciario de Pereiro de Aguiar ( Orense )",
+      "coordinates": "42°18′0.81″N 7°45′16.04″O"
+    },
+    {
+      "autonomous_community": "Galicia",
+      "center": "Centro Penitenciario de Teijeiro ( La Coruña )",
+      "coordinates": "43°9′29.9″N 7°59′9.66″O"
+    },
+    {
+      "autonomous_community": "La Rioja",
+      "center": "Centro Penitenciario de Logroño",
+      "coordinates": "42°26′12.62″N 2°28′16.92″O"
+    },
+    {
+      "autonomous_community": "Melilla",
+      "center": "Centro Penitenciario de Melilla",
+      "coordinates": "35°18′1.89″N 2°56′36.9″O"
+    },
+    {
+      "autonomous_community": "Navarra",
+      "center": "Centro Penitenciario de Pamplona",
+      "coordinates": "42°49′36.85″N 1°40′40.15″O"
+    },
+    {
+      "autonomous_community": "País Vasco",
+      "center": "Centro Penitenciario de Álava (Zaballa)",
+      "coordinates": "42°48′3.51″N 2°47′9.93″O"
+    },
+    {
+      "autonomous_community": "País Vasco",
+      "center": "Centro Penitenciario de Bilbao (Basauri) ( Vizcaya )",
+      "coordinates": "43°14′1.15″N 2°52′28.65″O"
+    },
+    {
+      "autonomous_community": "País Vasco",
+      "center": "Centro Penitenciario de San Sebastián (Zubieta) ( Guipúzcoa )",
+      "coordinates": "43°18′12.67″N 1°57′26.49″O"
+    },
+    {
+      "autonomous_community": "Principado de Asturias",
+      "center": "Centro Penitenciario de Villabona",
+      "coordinates": "43°28′40.7″N 5°48′44.47″O"
+    },
+    {
+      "autonomous_community": "Región de Murcia",
+      "center": "Centro Penitenciario de Murcia",
+      "coordinates": "37°55′44.6″N 1°11′15.36″O"
+    },
+    {
+      "autonomous_community": "Región de Murcia",
+      "center": "Centro Penitenciario de Murcia II - Campos del Río",
+      "coordinates": "37°59′42.12″N 1°23′11.12″O"
+    }
+  ],
+  "meta": {
+    "title": "Prisiones de España: centros penitenciarios - Free Download",
+    "description": "Centros penitenciarios de España por comunidad autónoma, con sus coordenadas geográficas. Contains 85 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Prisiones de España: centros penitenciarios | ListBase",
+    "seo_description": "Download Prisiones de España: centros penitenciarios — 85 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 85 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3APrisiones_de_Espa%C3%B1a"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-20T02:19:07.938Z",
-  "total_datasets": 658,
-  "total_records": 441720,
+  "generated": "2026-12-20T02:19:20.845Z",
+  "total_datasets": 659,
+  "total_records": 441805,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -4913,6 +4913,30 @@
         "xlsx": {
           "name": "es-presidentes-tribunal-supremo_ES.xlsx",
           "size": 11443
+        }
+      }
+    },
+    {
+      "id": "es-prisiones-centros-penitenciarios",
+      "name": "Prisiones de España: centros penitenciarios",
+      "category": "law",
+      "record_count": 85,
+      "columns": [
+        "autonomous_community",
+        "center",
+        "coordinates"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3APrisiones_de_Espa%C3%B1a",
+      "updated": "2026-12",
+      "size": 16586,
+      "files": {
+        "csv": {
+          "name": "es-prisiones-centros-penitenciarios_ES.csv",
+          "size": 8129
+        },
+        "xlsx": {
+          "name": "es-prisiones-centros-penitenciarios_ES.xlsx",
+          "size": 10334
         }
       }
     },
