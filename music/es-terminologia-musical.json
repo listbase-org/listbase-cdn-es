@@ -1,0 +1,2084 @@
+{
+  "id": "es-terminologia-musical",
+  "name": "Terminología musical",
+  "title": "Terminología musical",
+  "description": "Anexo con términos musicales y sus definiciones en español, incluidos términos italianos, franceses, alemanes e ingleses usados en partituras.",
+  "category": "music",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3ATerminolog%C3%ADa_musical",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3ATerminolog%C3%ADa_musical",
+  "updated": "2026-12",
+  "record_count": 512,
+  "columns": [
+    {
+      "key": "term",
+      "label": "Term",
+      "type": "string"
+    },
+    {
+      "key": "definition_es",
+      "label": "Definition Es",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "term": "à (fr.)",
+      "definition_es": "a, en, en la forma de."
+    },
+    {
+      "term": "a 2",
+      "definition_es": "ver a due en esta lista."
+    },
+    {
+      "term": "aber (al.)",
+      "definition_es": "pero."
+    },
+    {
+      "term": "a bene placito",
+      "definition_es": "a voluntad del ejecutante."
+    },
+    {
+      "term": "a cappella",
+      "definition_es": "forma de canto sin ningún acompañamiento instrumental."
+    },
+    {
+      "term": "accarezzévole",
+      "definition_es": "suavemente."
+    },
+    {
+      "term": "accelerando , accel.",
+      "definition_es": "acelerando, dando más velocidad, aumentando el tempo"
+    },
+    {
+      "term": "acento",
+      "definition_es": "acento, arreglo de la nota que consiste en tocarla de forma más marcada de lo habitual."
+    },
+    {
+      "term": "acceso",
+      "definition_es": "encendido, en fuego."
+    },
+    {
+      "term": "acciaccatura",
+      "definition_es": "apoyatura muy rápida que se interrumpe con la nota que la sigue sin tener valor en el compás."
+    },
+    {
+      "term": "accompagnato",
+      "definition_es": "acompañado; siguiendo al solista, el cual puede aumentar o disminuir la velocidad a voluntad."
+    },
+    {
+      "term": "acorde roto , broken chord (ing.)",
+      "definition_es": "un acorde en el que las notas no se tocan todas a la vez, sino en una sucesión más o menos coherente. Se pueden suceder individualmente una tras otra, o bien dos notas seguidas por otras dos. Ver arpeggio , que como patrón de acompañamiento puede entenderse como una especie de acorde roto (ver bajo Alberti )."
+    },
+    {
+      "term": "adagietto",
+      "definition_es": "lento, menos lento que adagio ."
+    },
+    {
+      "term": "adagio",
+      "definition_es": "lento."
+    },
+    {
+      "term": "adagissimo",
+      "definition_es": "muy lento, más lento que adagio ."
+    },
+    {
+      "term": "ad libitum (abreviado comúnmente como ad lib. ; lat.)",
+      "definition_es": "a voluntad, la velocidad y la forma de ejecución de la obra se dejan a elección del ejecutante."
+    },
+    {
+      "term": "a due",
+      "definition_es": "a dúo; para dos voces o instrumentos; juntos; dos instrumentos tocando un solo pasaje."
+    },
+    {
+      "term": "affannato, affannoso",
+      "definition_es": "afanado, con gana."
+    },
+    {
+      "term": "affettuoso , affettuosamente , affectueusement (fr.)",
+      "definition_es": "con emoción."
+    },
+    {
+      "term": "affrettando",
+      "definition_es": "apresurándose, más rápido."
+    },
+    {
+      "term": "agile",
+      "definition_es": "ágil."
+    },
+    {
+      "term": "agitato",
+      "definition_es": "agitado."
+    },
+    {
+      "term": "al , alla",
+      "definition_es": "al, en el estilo de ( al antes de sustantivos masculinos, alla antes de femeninos)."
+    },
+    {
+      "term": "alla breve",
+      "definition_es": "en compás de 2/2 ; dos golpes por compás, o el equivalente."
+    },
+    {
+      "term": "alla marcia",
+      "definition_es": "en estilo de una marcha."
+    },
+    {
+      "term": "allargando",
+      "definition_es": "alargando, cada vez un poco más lento."
+    },
+    {
+      "term": "allegretto",
+      "definition_es": "moderadamente alegre, más lento que allegro ."
+    },
+    {
+      "term": "allegretto vivace",
+      "definition_es": "moderadamente alegre y más vivo."
+    },
+    {
+      "term": "allegrissimo",
+      "definition_es": "muy alegre más vivo que allegro ."
+    },
+    {
+      "term": "allegro",
+      "definition_es": "Alegre (no confundir con rápido, para esto está el \"presto\")"
+    },
+    {
+      "term": "als (al.)",
+      "definition_es": "que."
+    },
+    {
+      "term": "alt (ing.) (también alt dom o altered dominant (dominante alterada) )",
+      "definition_es": "un término de jazz que indica la ejecución de un acorde de dominante (V7) con sus tensiones alteradas (novena sostenida, oncena sostenida,etc.)."
+    },
+    {
+      "term": "altissimo",
+      "definition_es": "muy alto."
+    },
+    {
+      "term": "alto",
+      "definition_es": "alto; referido a un rango particular de voz entre el tenor y la soprano, contralto."
+    },
+    {
+      "term": "alzate sordini",
+      "definition_es": "quitar sordinas (ver senza sordina )."
+    },
+    {
+      "term": "am Steg (al.)",
+      "definition_es": "en el puente; tocar un instrumento de arco cerca del puente, lo que produce un tono más pesado y sonoro (ver sul ponticello )."
+    },
+    {
+      "term": "amabile",
+      "definition_es": "amable, agradable al oído."
+    },
+    {
+      "term": "ámbito",
+      "definition_es": "rango entre la nota más aguda y la más grave de una melodía."
+    },
+    {
+      "term": "amoroso",
+      "definition_es": "con amor, amoroso."
+    },
+    {
+      "term": "anacrusa",
+      "definition_es": "la nota o notas que predecen a la primera barra de compás."
+    },
+    {
+      "term": "andante",
+      "definition_es": "a la velocidad de andar."
+    },
+    {
+      "term": "andantino",
+      "definition_es": "un poco más rápido que andante (En algunos casos es posible encontrarse lo contrario)."
+    },
+    {
+      "term": "a niente",
+      "definition_es": "a nada; diminuendo que acaba en pppp ."
+    },
+    {
+      "term": "animato",
+      "definition_es": "animado, vivo."
+    },
+    {
+      "term": "antífona",
+      "definition_es": "composición generalmente litúrgica que consiste en respuestas corales entre dos coros."
+    },
+    {
+      "term": "apaisé (fr.)",
+      "definition_es": "apaisado, calmado."
+    },
+    {
+      "term": "a piacere",
+      "definition_es": "a placer, el ejecutante no necesita seguir el tempo estricto."
+    },
+    {
+      "term": "appassionato",
+      "definition_es": "apasionado, con pasión, con sentimiento."
+    },
+    {
+      "term": "appoggiatura",
+      "definition_es": "apoyatura, ornamento que toma parte del valor de la siguiente nota según cual sea su figura."
+    },
+    {
+      "term": "a prima vista",
+      "definition_es": "leer a primera vista una nota, pasaje u obra."
+    },
+    {
+      "term": "arco",
+      "definition_es": "el arco es un objeto que permite tocar los instrumentos de cuerda frotada , está formado por un cuerpo de madera y crines de caballo. Quiere decir tocar con el arco, en contraposición al pizzicato (pellizcar las cuerdas) en instrumentos de cuerda frotada."
+    },
+    {
+      "term": "arietta",
+      "definition_es": "un aria corta."
+    },
+    {
+      "term": "arioso",
+      "definition_es": "en el estilo de un aria."
+    },
+    {
+      "term": "armadura de clave",
+      "definition_es": "conjunto de alteraciones que escritas al principio del pentagrama indican la tonalidad específica de una pieza musical."
+    },
+    {
+      "term": "arpegio (a veces, abreviado como arp. )",
+      "definition_es": "forma de interpretar el acorde haciendo sonar las notas sucesivamente en vez de al unísono. En la música para piano se suele utilizar como alternativa al acorde dado en el que suele haber un intervalo alto entre las notas. Los arpegios son muy utilizados como acompañamiento."
+    },
+    {
+      "term": "arpeggiato",
+      "definition_es": "forma descrita anteriormente de tocar el acorde."
+    },
+    {
+      "term": "as is (Ing.",
+      "definition_es": "‘como está’): un término jazzístico que indica al ejecutante que toque lo que está escrito en vez de improvisar."
+    },
+    {
+      "term": "assai",
+      "definition_es": "muy."
+    },
+    {
+      "term": "assez (fr.)",
+      "definition_es": "bastante, suficiente, a veces sinónimo de assai"
+    },
+    {
+      "term": "a tempo",
+      "definition_es": "a tiempo, regresar al tempo anterior (tras un accelerando , ritardando , etc.); también se encuentra combinado con otros términos como a tempo giusto (en tiempo estricto) o a tempo di menuetto (a la velocidad de un minueto )."
+    },
+    {
+      "term": "attacca",
+      "definition_es": "continuar, seguir con el movimiento siguiente sin realizar una pausa."
+    },
+    {
+      "term": "Ausdruck (al.)",
+      "definition_es": "expresión."
+    },
+    {
+      "term": "ausdrucksvoll (al.)",
+      "definition_es": "expresivo."
+    },
+    {
+      "term": "avec (fr.)",
+      "definition_es": "con."
+    },
+    {
+      "term": "B (al., ing.)",
+      "definition_es": "si bemol (en alemán e islandés ); si natural (en inglés )."
+    },
+    {
+      "term": "barbaro",
+      "definition_es": "bárbaro ( Béla Bartók suele utilizarlo en la expresión allegro barbaro )."
+    },
+    {
+      "term": "bajo",
+      "definition_es": "1. la más grave de las voces humanas; 2. la línea inferior de una composición musical, que suele encargarse de definir y sustentar la armonía ; 3. en un contexto orquestal, suele aludir al contrabajo ."
+    },
+    {
+      "term": "basso continuo",
+      "definition_es": "bajo continuo, una parte de bajo interpretada de forma continua a lo largo de una pieza para conferirle la estructura armónica, empleada especialmente en el Barroco e interpretada siempre por el clave o el órgano , apoyado por un violonchelo o una mandolina ."
+    },
+    {
+      "term": "beat",
+      "definition_es": "ver pulso ."
+    },
+    {
+      "term": "becuadro",
+      "definition_es": "un símbolo (♮) que anula el efecto de una alteración anterior, como el sostenido o el bemol."
+    },
+    {
+      "term": "bellicoso",
+      "definition_es": "beligerante, agresivo."
+    },
+    {
+      "term": "bemol",
+      "definition_es": "un símbolo (♭) que disminuye la altura de una nota en un semitono."
+    },
+    {
+      "term": "ben , bene",
+      "definition_es": "bien."
+    },
+    {
+      "term": "bend",
+      "definition_es": "un término del jazz refiriéndose o bien a establecer un tono, deslizándose hacia abajo y regresando a la nota original, o deslizándose hacia arriba de la nota original."
+    },
+    {
+      "term": "beschleunigte (al.)",
+      "definition_es": "acelerado, como en mit beschleunigter Geschwindigkeit (‘en un tempo acelerado’)."
+    },
+    {
+      "term": "bewegt (al.)",
+      "definition_es": "movido, con velocidad."
+    },
+    {
+      "term": "binaria, forma",
+      "definition_es": "forma musical en dos secciones: AB."
+    },
+    {
+      "term": "bird's eye",
+      "definition_es": "término en jerga para aludir al calderón o fermata , que indica al intérprete que mantenga la nota o acorde tanto tiempo como quiera."
+    },
+    {
+      "term": "bis (lat.)",
+      "definition_es": "dos veces; es decir, repetir un pasaje."
+    },
+    {
+      "term": "bisbigliando",
+      "definition_es": "cuchicheando, en efecto especial de trémolo en el arpa , mediante el que una nota o acorde es repetida suavemente."
+    },
+    {
+      "term": "blow (ing.)",
+      "definition_es": "un término de jazz que indica a un intérprete que improvise un solo sobre la progresión de acordes de una melodía de jazz, también se puede indicar mediante blowing section o, en free jazz , open blowing ."
+    },
+    {
+      "term": "blues (ing.)",
+      "definition_es": "en un contexto de jazz, cuando aparece la indicación \"blues\" o \"solo on blues\" en el inicio de una sección solista, es una abreviatura de \"blues progression\" , que ordena al intérprete que improvise solos de sobre progresión de acordes de blues en 12 compases sobre la base de los acordes I, IV, y V7."
+    },
+    {
+      "term": "bocca chiusa",
+      "definition_es": "con la boca cerrada. En el viento metal indica que se debe tapar la campana con la mano."
+    },
+    {
+      "term": "bravura",
+      "definition_es": "valentía; como en con bravura , con valentía."
+    },
+    {
+      "term": "breit (al.)",
+      "definition_es": "amplio."
+    },
+    {
+      "term": "bridge (ing.)",
+      "definition_es": "ver puente ."
+    },
+    {
+      "term": "brillante",
+      "definition_es": "brillante, con chispa."
+    },
+    {
+      "term": "brio",
+      "definition_es": "vigor; normalmente en con brio ."
+    },
+    {
+      "term": "brioso",
+      "definition_es": "vigoroso, fuerte; lo mismo que con brio ."
+    },
+    {
+      "term": "broken chord (ing.)",
+      "definition_es": "ver acorde roto ."
+    },
+    {
+      "term": "bruscamente",
+      "definition_es": "rudo, brusco."
+    },
+    {
+      "term": "cadenza",
+      "definition_es": "una sección solista, por lo general en un concerto u otra obra similar, que se utiliza para mostrar la técnica del intérprete, a veces con considerable extensión."
+    },
+    {
+      "term": "calando",
+      "definition_es": "cayendo o descendiendo; es decir, cada vez más lento y más tranquilo; ritardando , junto con diminuendo ."
+    },
+    {
+      "term": "calderón , fermata (a veces llamado bird's eye en ing.)",
+      "definition_es": "indica que una nota o silencio debe mantenerse durante un tiempo que está a criterio del intérprete o director , un calderón al final de un movimiento o sección inicial o intermedia por lo general es moderadamente prolongado, pero un calderón al final de una sinfonía puede ser prolongado hasta dos veces la duración escrita o más para lograr un efecto dramático."
+    },
+    {
+      "term": "calore",
+      "definition_es": "calor; así pues con calore es calurosamente."
+    },
+    {
+      "term": "cambiare",
+      "definition_es": "cambiar; es decir, cualquier cambio, como por ejemplo a un instrumento nuevo."
+    },
+    {
+      "term": "canto",
+      "definition_es": "coro, coral, canto."
+    },
+    {
+      "term": "canon , kanon (al.)",
+      "definition_es": "forma musical en la que un tema es repetido, imitado y construido por otros instrumentos con cierto retraso de tiempo, creando un efecto de capas, (ver Canon de Pachelbel )."
+    },
+    {
+      "term": "cantabile , cantando",
+      "definition_es": "en un estilo cantable."
+    },
+    {
+      "term": "Capo",
+      "definition_es": "un dispositivo para cambiar de tono en guitarras y banjos."
+    },
+    {
+      "term": "capriccioso",
+      "definition_es": "caprichosamente, impredecible, volátil."
+    },
+    {
+      "term": "cédez (fr.)",
+      "definition_es": "ceder, dar paso."
+    },
+    {
+      "term": "cesura , caesura (lat.)",
+      "definition_es": "pausa, parada; es decir, una ruptura total del sonido (a veces denominado en inglés railroad tracks , \"vías de ferrocarril\", debido a su aspecto)."
+    },
+    {
+      "term": "chiuso",
+      "definition_es": "cerrado; es decir, silenciado con la mano, se utiliza para una trompa o instrumento similar. Ver bocca chiusa , que utiliza la forma femenina de este término."
+    },
+    {
+      "term": "clave",
+      "definition_es": "signo que se ubica al principio del pentagrama cuya función es indicar la altura de lo escrito en la partitura, asignando una determinada nota a una línea del pentagrama que se toma como punto de referencia para establecer el nombre del resto de las notas."
+    },
+    {
+      "term": "coda",
+      "definition_es": "una cola; es decir, una sección final anexa a un movimiento."
+    },
+    {
+      "term": "codetta",
+      "definition_es": "una coda pequeña, aunque normalmente se aplica a un pasaje anexo a una sección de un movimiento, en vez de al movimiento completo."
+    },
+    {
+      "term": "col , colla",
+      "definition_es": "con el, con la; se usa col antes de un sustantivo masculino y colla antes de uno femenino (ver colla parte para un ejemplo)."
+    },
+    {
+      "term": "colla parte",
+      "definition_es": "con el solista, es una instrucción en una partitura orquestal o particella , se indica al director o al instrumentista de la orquesta que debe seguir el ritmo y el tempo de un solista; por lo general durante un pasaje corto."
+    },
+    {
+      "term": "colla voce",
+      "definition_es": "con la voz; es una indicación en una partitura de música coral, ópera, música orquestal, se indica al director o al instrumentista de la orquesta que debe seguir el ritmo y el tempo de un cantante solista; por lo general durante un pasaje corto."
+    },
+    {
+      "term": "col legno",
+      "definition_es": "con la madera; es decir, los instrumentos de cuerda frotada como el violín, debe ser golpeados con la madera del arco , emitiendo un sonido percusivo. También col legno battuto golpeado con la madera."
+    },
+    {
+      "term": "coloratura",
+      "definition_es": "coloración, es decir, ornamentación elaborada de una línea vocal, o especialmente una voz soprano que es especialmente adecuada para dicha elaboración."
+    },
+    {
+      "term": "colossale",
+      "definition_es": "tremendamente."
+    },
+    {
+      "term": "col pugno",
+      "definition_es": "con el puño; es decir, golpear el piano con el puño."
+    },
+    {
+      "term": "come prima",
+      "definition_es": "como la primera (vez); es decir, como anteriormente, suele hacer alusión a un tempo anterior."
+    },
+    {
+      "term": "come sopra",
+      "definition_es": "como arriba; es decir, generalmente como el tempo previo."
+    },
+    {
+      "term": "compasillo , common time (ing.)",
+      "definition_es": "el compás de 4/4 : cuatro pulsos por compás, en cada pulso entra una figura de negra . El 4/4 suele representarse en el pentagrama como . Este símbolo no es una letra C como abreviatura de compasillo o de common time , sino que se trata de un círculo partido; el círculo completo históricamente se usaba para representar el compás ternario de 3/4."
+    },
+    {
+      "term": "comodo (o commodo , término más usado pero menos correcto)",
+      "definition_es": "confortable; es decir, a una velocidad moderada; también aparece junto a otros términos musicales como en allegro comodo , tempo comodo , etc."
+    },
+    {
+      "term": "con",
+      "definition_es": "con; usado en un gran número de indicaciones musicales, por ejemplo con allegrezza (con vivacidad), con amore (con ternura) (ver col, colla )."
+    },
+    {
+      "term": "con affetto",
+      "definition_es": "con afecto , es decir, con emoción."
+    },
+    {
+      "term": "con amore , con amor",
+      "definition_es": "con amor, tiernamente."
+    },
+    {
+      "term": "con anima",
+      "definition_es": "con sentimiento."
+    },
+    {
+      "term": "con brio",
+      "definition_es": "con espíritu, con vigor."
+    },
+    {
+      "term": "con dolore",
+      "definition_es": "con tristeza."
+    },
+    {
+      "term": "con forza",
+      "definition_es": "con fuerza."
+    },
+    {
+      "term": "con (gran, molto) espressione",
+      "definition_es": "con (gran, mucha) expresión."
+    },
+    {
+      "term": "con fuoco",
+      "definition_es": "con fuego, de manera fogosa."
+    },
+    {
+      "term": "con larghezza",
+      "definition_es": "con amplitud, ampliamente."
+    },
+    {
+      "term": "con moto",
+      "definition_es": "con movimiento."
+    },
+    {
+      "term": "con somma passione",
+      "definition_es": "con gran pasión."
+    },
+    {
+      "term": "con slancio",
+      "definition_es": "con entusiasmo."
+    },
+    {
+      "term": "con spirito",
+      "definition_es": "con espíritu, con sentimiento."
+    },
+    {
+      "term": "con sordina , con sordine en plural",
+      "definition_es": "con un apagador o apagadores; diversos instrumentos de la orquesta cuentan con dispositivos de plástico, madera, caucho o metal. En los instrumentos de cuerda las sordinas se sujetan al puente y en el viento metal se insertan en la campana. Nota: sordina y en plural sordine son los términos italianos estrictamente correctos, aunque las expresiones con sordino y con sordini se suele utilizar más en terminología musical (ver sordina , senza sordina )."
+    },
+    {
+      "term": "con variazioni",
+      "definition_es": "con variaciones, con cambios."
+    },
+    {
+      "term": "conjunto",
+      "definition_es": "adjetivo que se aplica a una línea melódica que se mueve por intervalos de segunda, de la que se dice que se mueve por grados conjuntos ; en contraposición a la melodía que se mueve por grados disjuntos o por saltos."
+    },
+    {
+      "term": "contralto",
+      "definition_es": "el segundo más agudo de los cuatro rangos vocales estándar (bajo, tenor, contralto, soprano)."
+    },
+    {
+      "term": "contrapuntalism",
+      "definition_es": "ver contrapunto"
+    },
+    {
+      "term": "coperti , coperto en singular",
+      "definition_es": "cubiertos, cubierto; es decir, un tambor silenciado al cubrirlo con un paño."
+    },
+    {
+      "term": "crescendo",
+      "definition_es": "creciendo; es decir, un sonido de un volumen progresivamente más alto; lo opuesto a diminuendo ."
+    },
+    {
+      "term": "cuarto de tono",
+      "definition_es": "la mitad de un semitono; una división de la altura que no se usa en la mayor parte de la música occidental, salvo en algunos tipos de música contemporánea o experimental. Sin embargo, los cuartos de tono sí se emplean en diversas formas de música popular occidental como el jazz y el blues, así como en una serie de culturas musicales no occidentales."
+    },
+    {
+      "term": "cuivré (fr.)",
+      "definition_es": "metálico, estridente. Se usa casi exclusivamente como una técnica de la trompa para indicar un tono forzado y áspero. Una nota marcada como pausada y fuerte será cuivré automáticamente."
+    },
+    {
+      "term": "cut time (ing.)",
+      "definition_es": "lo mismo que el compás de 2/2: dos pulsos de blanca por compás. Anotado e interpretado como un compasillo o common time (4/4), salvo por el pulso que dura el doble. Se indica mediante el signo , que deriva de un corte literal del signo . Por lo tanto, una negra en 2/2 dura solamente la mitad de un pulso y un compás solo tiene dos pulsos (ver alla breve )."
+    },
+    {
+      "term": "D.C. , da capo",
+      "definition_es": "desde la cabeza; es decir, desde el principio (ver capo )."
+    },
+    {
+      "term": "D.S. , dal segno",
+      "definition_es": "desde el signo; es decir, desde el punto marcado mediante el signo (ver segno )."
+    },
+    {
+      "term": "D.S. al fine , dal segno al fine",
+      "definition_es": "desde el signo hasta el final; es decir, volver a un punto marcado mediante el signo y continuar hasta el final de la pieza."
+    },
+    {
+      "term": "D.S.S. al coda , dal segno al coda",
+      "definition_es": "lo mismo que D.S. al coda , pero con un doble segno ."
+    },
+    {
+      "term": "D.S.S. al fine , dal segno al fine",
+      "definition_es": "desde el doble segno hasta el final; es decir, volver a un punto marcado mediante el doble signo y continuar hasta el final de la pieza."
+    },
+    {
+      "term": "deciso",
+      "definition_es": "decisivamente."
+    },
+    {
+      "term": "decrescendo , decresc.",
+      "definition_es": "decreciendo; es decir, con un volumen gradualmente decreciente, lo mismo que diminuendo ."
+    },
+    {
+      "term": "deest (lat.)",
+      "definition_es": "del latín deesse que significa ausente; colocado después de una abreviatura de catálogo para indicar que esta obra en particular no aparece en ella. El plural, desunt se emplea para referirse a varias obras. ​"
+    },
+    {
+      "term": "delicatamente , delicato",
+      "definition_es": "delicadamente."
+    },
+    {
+      "term": "devoto",
+      "definition_es": "religiosamente."
+    },
+    {
+      "term": "diminuendo , dim.",
+      "definition_es": "disminuyendo; es decir, con un volumen gradualmente decreciente, lo mismo que decrescendo ."
+    },
+    {
+      "term": "dinámica",
+      "definition_es": "variaciones de la intensidad del sonido."
+    },
+    {
+      "term": "dissonante",
+      "definition_es": "disonante."
+    },
+    {
+      "term": "divisi , div.",
+      "definition_es": "dividido; es decir, una parte en la que normalmente varios músicos tocarían exactamente las mismas notas que están escritas, se divide la interpretación de las notas escritas simultáneas entre ellos. Se utiliza con mayor frecuencia en instrumentos de cuerda, ya que con ellos suele ser posible otra forma de ejecución. La indicación divisi se cancela mediante el término unísono (ver en esta lista)."
+    },
+    {
+      "term": "doit",
+      "definition_es": "término de jazz relativo a una nota que se desliza ascendentemente hacia una altura cromática indefinida."
+    },
+    {
+      "term": "dolce",
+      "definition_es": "dulcemente."
+    },
+    {
+      "term": "dolcissimo",
+      "definition_es": "muy dulcemente."
+    },
+    {
+      "term": "dolente",
+      "definition_es": "dolorosamente, lastimeramente."
+    },
+    {
+      "term": "doloroso",
+      "definition_es": "dolorosamente, lastimeramente."
+    },
+    {
+      "term": "doppio movimento",
+      "definition_es": "el doble de rápido."
+    },
+    {
+      "term": "dobles cuerdas",
+      "definition_es": "designa el acto de tocar dos notas al mismo tiempo en un instrumento de cuerdas."
+    },
+    {
+      "term": "drammatico",
+      "definition_es": "dramáticamente."
+    },
+    {
+      "term": "downtempo",
+      "definition_es": "un tempo lento, cambiante o decreciente; o tocado o hecho en tal tempo. También hace referencia a un género de música electrónica basada en este downtempo ."
+    },
+    {
+      "term": "drop (ing.)",
+      "definition_es": "término de jazz que alude a una nota que se desliza descendentemente hacia una altura cromática indefinida."
+    },
+    {
+      "term": "duolo",
+      "definition_es": "dolor."
+    },
+    {
+      "term": "Dur (al.)",
+      "definition_es": "mayor; usado en la nomenclatura germana para designar las tonalidades , por ejemplo A-Dur ( la mayor ), B-Dur ( si bemol mayor ) o H-Dur ( si mayor ) (ver Moll , menor)."
+    },
+    {
+      "term": "dinámica",
+      "definition_es": "hace referencia a los volúmenes relativos en la ejecución de una pieza musical."
+    },
+    {
+      "term": "e",
+      "definition_es": "y."
+    },
+    {
+      "term": "eco",
+      "definition_es": "eco; un efecto en el que se repite un grupo de notas, por lo general más suavemente, y quizá en una octava diferente, para crear un efecto de eco."
+    },
+    {
+      "term": "ein wenig (al.)",
+      "definition_es": "un poco."
+    },
+    {
+      "term": "Empfindung (al.)",
+      "definition_es": "sentimiento."
+    },
+    {
+      "term": "encore (fr.)",
+      "definition_es": "otra vez; es decir, se interpreta el pasaje otra vez."
+    },
+    {
+      "term": "en dehors (fr.)",
+      "definition_es": "destacado."
+    },
+    {
+      "term": "energico",
+      "definition_es": "con energía, fuerte."
+    },
+    {
+      "term": "enfatico",
+      "definition_es": "enfáticamente."
+    },
+    {
+      "term": "en pressant (fr.)",
+      "definition_es": "apurándose hacia adelante."
+    },
+    {
+      "term": "en retenant (fr.)",
+      "definition_es": "deteniéndose, disminuyendo la velocidad."
+    },
+    {
+      "term": "eroico",
+      "definition_es": "heroicamente."
+    },
+    {
+      "term": "espirando",
+      "definition_es": "expirando; es decir, desvaneciéndose."
+    },
+    {
+      "term": "expressif (fr.)",
+      "definition_es": "expresivo."
+    },
+    {
+      "term": "espressivo , espr.",
+      "definition_es": "expresivamente."
+    },
+    {
+      "term": "estinto",
+      "definition_es": "extinto, extinguido; es decir, tan suave como sea posible, sin vida, apenas audible."
+    },
+    {
+      "term": "etwas (al.)",
+      "definition_es": "algo."
+    },
+    {
+      "term": "facile",
+      "definition_es": "fácilmente, sin aspavientos."
+    },
+    {
+      "term": "fall (ing.)",
+      "definition_es": "término de jazz que describe una nota de altura determinada deslizándose hacia otra nota de altura determinada."
+    },
+    {
+      "term": "falsetto",
+      "definition_es": "voz masculina por encima del registro habitual del bajo o del tenor."
+    },
+    {
+      "term": "fermata",
+      "definition_es": "ver calderón ."
+    },
+    {
+      "term": "feroce",
+      "definition_es": "con ferocidad."
+    },
+    {
+      "term": "feurig (al.)",
+      "definition_es": "fogoso."
+    },
+    {
+      "term": "festivamente",
+      "definition_es": "con alegría, festivo."
+    },
+    {
+      "term": "fieramente",
+      "definition_es": "orgullosamente."
+    },
+    {
+      "term": "fill (ing.)",
+      "definition_es": "un término de jazz o rock, que indica a los intérpretes que deben improvisar un pasaje escalar o riff para \"rellenar\" el breve tiempo que haya entre las frases con letra , las líneas melódicas o entre dos secciones."
+    },
+    {
+      "term": "fine",
+      "definition_es": "fin, final; suele aparecer en expresiones como al fine , que significa \"hasta el final\"."
+    },
+    {
+      "term": "flat (ing.)",
+      "definition_es": "ver bemol ."
+    },
+    {
+      "term": "flautando , flautendo",
+      "definition_es": "aflautada, como una flauta; se usa especialmente para indicar en instrumentos de cuerda un rápido y ligero movimiento de arco sobre el diapasón."
+    },
+    {
+      "term": "flebile",
+      "definition_es": "tristemente."
+    },
+    {
+      "term": "focoso , fuocoso",
+      "definition_es": "fogoso; es decir, apasionadamente."
+    },
+    {
+      "term": "forte , f (normalmente)",
+      "definition_es": "fuerte; es decir, debe tocarse o cantarse con fuerza."
+    },
+    {
+      "term": "fortissimo , ff",
+      "definition_es": "muy fuerte (ver nota en pianissimo )."
+    },
+    {
+      "term": "fortississimo , fff",
+      "definition_es": "tan fuerte como sea posible."
+    },
+    {
+      "term": "forza",
+      "definition_es": "fuerza musical."
+    },
+    {
+      "term": "forzando , fz",
+      "definition_es": "ver sforzando ."
+    },
+    {
+      "term": "freddo",
+      "definition_es": "fríamente; es decir, depresivo, sin emociones."
+    },
+    {
+      "term": "fresco",
+      "definition_es": "fresco."
+    },
+    {
+      "term": "fröhlich (al.)",
+      "definition_es": "vivo, alegremente."
+    },
+    {
+      "term": "fuga (lat., it.), fugue (fr.)",
+      "definition_es": "literalmente \"huida\"; es una forma contrapuntística compleja y altamente reglamentada en música. consta de un breve tema ( sujeto ) que aparece en una voz (o parte), a continuación en otras voces mediante imitación y desarrollo característico a medida que la pieza avanza."
+    },
+    {
+      "term": "funebre",
+      "definition_es": "fúnebre; suele verse como marcia fúnebre (marcha fúnebre), indicando un ritmo majestuoso y perseverante."
+    },
+    {
+      "term": "fuoco",
+      "definition_es": "fuego; con fuoco significa \"con fuego\"."
+    },
+    {
+      "term": "furia",
+      "definition_es": "con furia."
+    },
+    {
+      "term": "furioso",
+      "definition_es": "furiosamente."
+    },
+    {
+      "term": "G.P. ( Grand Pause )",
+      "definition_es": "gran pausa; indica a los intérpretes que todo el conjunto tiene un silencio de duración indeterminada, suele usarse con efecto dramático durante una sección en volumen alto."
+    },
+    {
+      "term": "gaudioso",
+      "definition_es": "con alegría."
+    },
+    {
+      "term": "gemendo",
+      "definition_es": "gimiendo."
+    },
+    {
+      "term": "gentile",
+      "definition_es": "suavemente."
+    },
+    {
+      "term": "geschwind (al.)",
+      "definition_es": "rápidamente."
+    },
+    {
+      "term": "geteilt (al.)",
+      "definition_es": "ver divisi ."
+    },
+    {
+      "term": "getragen (al.)",
+      "definition_es": "con sostenimiento."
+    },
+    {
+      "term": "giocoso , gioioso",
+      "definition_es": "alegremente."
+    },
+    {
+      "term": "giusto",
+      "definition_es": "estrictamente, exactamente; por ejemplo tempo giusto es \"en el tiempo estricto\"."
+    },
+    {
+      "term": "glissando (italiano simulado, del fr.)",
+      "definition_es": "un deslizamiento continuo de una altura a otra (glissando verdadero), o bien una escala incidental ejecutada al moverse de una nota melódica a otra (glissando efectivo). Comparar con portamento ."
+    },
+    {
+      "term": "grandioso",
+      "definition_es": "grandiosamente."
+    },
+    {
+      "term": "grave",
+      "definition_es": "lenta y seriamente."
+    },
+    {
+      "term": "grazioso",
+      "definition_es": "graciosamente."
+    },
+    {
+      "term": "gustoso",
+      "definition_es": "con alegre énfasis y contundencia."
+    },
+    {
+      "term": "H (al.)",
+      "definition_es": "Si natural en alemán ; y B se utiliza para el Si bemol ."
+    },
+    {
+      "term": "Hauptstimme (al.)",
+      "definition_es": "voz principal; es decir, línea contrapuntística de primera importancia en oposición a Nebenstimme ."
+    },
+    {
+      "term": "hemiolia , hemiola (inglés, griego)",
+      "definition_es": "supone la imposición de un patrón rítmico o de articulación distinto al que implica la indicación de compás; en concreto, en un compás ternario como el 3/4, se impone un patrón binario como si el compás fuera, por ejemplo un 2/4. Ver síncopa ."
+    },
+    {
+      "term": "hervortretend (al.)",
+      "definition_es": "prominente, prononciado."
+    },
+    {
+      "term": "homofonía , homofónico",
+      "definition_es": "una textura musical con una voz o línea melódica acompañada por acordes; también se usa como adjetivo, homofónico. Comparar con la polifonía , en la que diversas voces o líneas melódicas independientes son interpretadas al mismo tiempo."
+    },
+    {
+      "term": "ignore changes (ing.)",
+      "definition_es": "término empleado en jazz en la década de 1950 y 1960 en la época del avant-garde y el free jazz (p.e., Ornette Coleman); indica al solista que debe improvisar sin seguir los cambios de acordes están siendo aplicados por los instrumentos de la sección rítmica."
+    },
+    {
+      "term": "immer (al.)",
+      "definition_es": "siempre"
+    },
+    {
+      "term": "imperioso",
+      "definition_es": "imperiosamente."
+    },
+    {
+      "term": "impetuoso",
+      "definition_es": "impetuosamente."
+    },
+    {
+      "term": "improvvisando",
+      "definition_es": "con improvisación ."
+    },
+    {
+      "term": "improvvisato",
+      "definition_es": "improvisado o como si fuese improvisado."
+    },
+    {
+      "term": "in altissimo",
+      "definition_es": "en lo más alto; es decir, tocar o cantar una octava por encima."
+    },
+    {
+      "term": "incalzando",
+      "definition_es": "cada vez más rápido y más fuerte."
+    },
+    {
+      "term": "innig (al.)",
+      "definition_es": "íntimamente, sentido."
+    },
+    {
+      "term": "insistendo",
+      "definition_es": "insistentemente, deliberadamente."
+    },
+    {
+      "term": "in modo di",
+      "definition_es": "en la técnica de, al estilo de."
+    },
+    {
+      "term": "íntimo",
+      "definition_es": "íntimamente."
+    },
+    {
+      "term": "intro",
+      "definition_es": "sección introductoria."
+    },
+    {
+      "term": "irato",
+      "definition_es": "airadamente."
+    },
+    {
+      "term": "-issimo",
+      "definition_es": "sufijo que significa \"-ísimo, extremadamente\", por ejemplo fortissimo o prestissimo ."
+    },
+    {
+      "term": "-issimamente",
+      "definition_es": "sufijo que significa \"-ísimamente, tan...como sea posible\", por ejemplo leggerissimamente que quiere decir \"tan ligero como sea posible\"."
+    },
+    {
+      "term": "kräftig (al.)",
+      "definition_es": "enérgicamente."
+    },
+    {
+      "term": "Klangfarbenmelodie (al.)",
+      "definition_es": "\"melodía de timbres\", es la distribución de la altura o melodía entre los instrumentos, variando el timbre."
+    },
+    {
+      "term": "lacrimoso",
+      "definition_es": "llorando; es decir, tristemente."
+    },
+    {
+      "term": "lamentando",
+      "definition_es": "lamentando, melancólicamente."
+    },
+    {
+      "term": "lamentoso",
+      "definition_es": "lamentando, melancólicamente."
+    },
+    {
+      "term": "langsam (al.)",
+      "definition_es": "lentamente."
+    },
+    {
+      "term": "largamente",
+      "definition_es": "ampliamente; es decir, lentamente igual que el largo ."
+    },
+    {
+      "term": "larghetto",
+      "definition_es": "algo lentamente; no tan lento como el largo ."
+    },
+    {
+      "term": "larghissimo",
+      "definition_es": "muy lentamente; más lento que el largo ."
+    },
+    {
+      "term": "largo",
+      "definition_es": "ampliamente; es decir, lentamente."
+    },
+    {
+      "term": "Lassan",
+      "definition_es": "parte lenta de una csárdás, una danza folclórica húngara."
+    },
+    {
+      "term": "lay out",
+      "definition_es": "término jazzístico equivalente al término clásico tacet ; indica al intérprete que cese de tocar durante una sección o melodía."
+    },
+    {
+      "term": "lebhaft (al.)",
+      "definition_es": "rápidamente, animado."
+    },
+    {
+      "term": "legato",
+      "definition_es": "ligado, unido; es decir, suavemente, de manera conectada (ver articulación )."
+    },
+    {
+      "term": "leggiero",
+      "definition_es": "ligeramente, delicadamente."
+    },
+    {
+      "term": "lent (fr.)",
+      "definition_es": "lentamente."
+    },
+    {
+      "term": "lento",
+      "definition_es": "lentamente."
+    },
+    {
+      "term": "liberamente",
+      "definition_es": "libremente."
+    },
+    {
+      "term": "libero",
+      "definition_es": "libre, libremente."
+    },
+    {
+      "term": "l'istesso",
+      "definition_es": "ver lo stesso más abajo."
+    },
+    {
+      "term": "loco",
+      "definition_es": "[en] lugar; es decir, interpretar las notas en la altura escrita. Generalmente se utiliza para cancelar una indicación de 8.ª ."
+    },
+    {
+      "term": "lontano",
+      "definition_es": "desde la distancia, distante."
+    },
+    {
+      "term": "lo stesso (o comúnmente, pero antigramaticalmente l'istesso )",
+      "definition_es": "el mismo; aplicado a la manera de articulación, tempo , etc."
+    },
+    {
+      "term": "lugubre",
+      "definition_es": "lúgubre, triste."
+    },
+    {
+      "term": "luminoso",
+      "definition_es": "luminosamente."
+    },
+    {
+      "term": "lunga",
+      "definition_es": "larga, a menudo aplicado a los calderones ."
+    },
+    {
+      "term": "lusingando",
+      "definition_es": "persuasivamente."
+    },
+    {
+      "term": "M",
+      "definition_es": "mutis."
+    },
+    {
+      "term": "ma",
+      "definition_es": "pero, mas."
+    },
+    {
+      "term": "ma non troppo",
+      "definition_es": "pero no mucho."
+    },
+    {
+      "term": "maestoso",
+      "definition_es": "majestuosamente, de una manera imponente."
+    },
+    {
+      "term": "magico",
+      "definition_es": "mágicamente."
+    },
+    {
+      "term": "magnifico",
+      "definition_es": "magnífico."
+    },
+    {
+      "term": "main droite (fr.)",
+      "definition_es": "[tocado con la] mano derecha (abreviado como MD o m.d.)"
+    },
+    {
+      "term": "main gauche (fr.)",
+      "definition_es": "[tocado con la] mano izquierda (abreviado como MG o m.g.)"
+    },
+    {
+      "term": "malinconico",
+      "definition_es": "melancólico."
+    },
+    {
+      "term": "mancando",
+      "definition_es": "desvaneciéndose."
+    },
+    {
+      "term": "mano destra",
+      "definition_es": "[tocado con la] mano derecha (abreviado como MD o m.d.)"
+    },
+    {
+      "term": "mano sinistra",
+      "definition_es": "[tocado con la] mano izquierda (abreviado como MS or m.s.)"
+    },
+    {
+      "term": "marcatissimo",
+      "definition_es": "con mucha acentuación ."
+    },
+    {
+      "term": "marcato , marc.",
+      "definition_es": "marcado; es decir, con acentuación, ejecutando cada nota como si fuese acentuada."
+    },
+    {
+      "term": "marcia",
+      "definition_es": "una marcha; por ejemplo alla marcia significa a la manera de una marcha."
+    },
+    {
+      "term": "martellato",
+      "definition_es": "martilleado."
+    },
+    {
+      "term": "marziale",
+      "definition_es": "en el estilo de una marcha."
+    },
+    {
+      "term": "mässig (al.)",
+      "definition_es": "moderadamente."
+    },
+    {
+      "term": "MD",
+      "definition_es": "ver mano destra y main droite ."
+    },
+    {
+      "term": "melancolico",
+      "definition_es": "melancólico."
+    },
+    {
+      "term": "melisma",
+      "definition_es": "técnica de cambiar la nota (altura) de una sílaba de texto mientras está siendo cantada."
+    },
+    {
+      "term": "meno",
+      "definition_es": "menos; ver meno mosso que está por debajo de mosso ."
+    },
+    {
+      "term": "messa di voce",
+      "definition_es": "en canto, un crescendo controlado; es decir, crescendo después diminuendo , en una larga nota sostenida, especialmente en música barroca y en el periodo del bel canto . ​"
+    },
+    {
+      "term": "mesto",
+      "definition_es": "lastimero, triste."
+    },
+    {
+      "term": "métrica o metro",
+      "definition_es": "patrón rítmico de tiempos fuertes y débiles de una pieza musical."
+    },
+    {
+      "term": "mezza voce",
+      "definition_es": "media voz; es decir, con un volumen discreto o moderado."
+    },
+    {
+      "term": "mezzo",
+      "definition_es": "medio; usado en combinación con otros términos musicales, como en ' mezzo forte que quiere decir moderadamente fuerte."
+    },
+    {
+      "term": "mezzoforte , mf",
+      "definition_es": "medio fuerte; es decir, moderadamente fuerte (ver dinámica )."
+    },
+    {
+      "term": "mezzopiano , mp",
+      "definition_es": "medio suave; es decir, moderadamente suave (ver dinámica )."
+    },
+    {
+      "term": "mezzosoprano",
+      "definition_es": "voz femenina con un rango que normalmente se extiende desde el la por debajo del do central al fa una undécima por encima del Do central . Las mezzosopranos suelen tener un timbre más oscuro que las sopranos y su rango vocal se encuentra entre el de una soprano y el de una contralto ."
+    },
+    {
+      "term": "MG",
+      "definition_es": "ver main gauche ."
+    },
+    {
+      "term": "misterioso",
+      "definition_es": "misteriosamente."
+    },
+    {
+      "term": "mobile",
+      "definition_es": "flexible, variable."
+    },
+    {
+      "term": "moderato",
+      "definition_es": "moderado; se suele combinar con otros términos musicales, por lo general para aludir al tempo . Por ejemplo, allegro moderato ."
+    },
+    {
+      "term": "modesto",
+      "definition_es": "modesto."
+    },
+    {
+      "term": "modulación",
+      "definition_es": "es el acto o proceso de cambio de una tónica o centro tonal a otro. Esto puede ir acompañado o no de un cambio en la tonalidad."
+    },
+    {
+      "term": "Moll (al.)",
+      "definition_es": "menor; usado en la nomenclatura germana para designar las tonalidades , por ejemplo A-Moll ( la menor ), B-Moll ( si bemol menor ) o H-Moll ( si menor ) (ver Dur , mayor)."
+    },
+    {
+      "term": "molto",
+      "definition_es": "muy, mucho."
+    },
+    {
+      "term": "morendo",
+      "definition_es": "muriendo; es decir, desvaneciéndose en dinámica y posiblemente también en tempo ."
+    },
+    {
+      "term": "mosso",
+      "definition_es": "movido, moviéndose; utilizado precedido de più o meno , para indicar más rápido o más lento respectivamente."
+    },
+    {
+      "term": "MS",
+      "definition_es": "ver mano sinistra ."
+    },
+    {
+      "term": "moto",
+      "definition_es": "movimiento; normalmente aparece como con moto , que significa con movimiento o rápidamente."
+    },
+    {
+      "term": "munter (al.)",
+      "definition_es": "animado."
+    },
+    {
+      "term": "narrante",
+      "definition_es": "narrando."
+    },
+    {
+      "term": "natural (ing.)",
+      "definition_es": "ver becuadro ."
+    },
+    {
+      "term": "naturale , nat.",
+      "definition_es": "natural; es decir, suspender un efecto especial como por ejemplo col legno , sul tasto , sul ponticello o tocar en armónicos."
+    },
+    {
+      "term": "N.C. ( no chord ) (ing.)",
+      "definition_es": "sin acorde, escrito en la línea de acordes de notación musical para mostrar que no hay acorde que tocar y no hay armonía implícita."
+    },
+    {
+      "term": "Nebenstimme (al.)",
+      "definition_es": "parte subsidiaria; es decir, una parte contrapuntística secundaria que siempre ocurre simultáneamente con y subsidiaria a la parte principal o Hauptstimme ."
+    },
+    {
+      "term": "nicht (al.)",
+      "definition_es": "no."
+    },
+    {
+      "term": "niente",
+      "definition_es": "nada; apenas audible, desvaneciéndose."
+    },
+    {
+      "term": "nobile , nobilmente",
+      "definition_es": "en un estilo noble."
+    },
+    {
+      "term": "nocturne (fr.)",
+      "definition_es": "una pieza musical escrita para la noche."
+    },
+    {
+      "term": "notes inégales (fr.)",
+      "definition_es": "notas desiguales; es decir, práctica de interpretación principalmente barroca consistente en aplicar ritmos largo-corto a los pares de notas escritas como iguales."
+    },
+    {
+      "term": "notturno",
+      "definition_es": "ver nocturne ."
+    },
+    {
+      "term": "obbligato",
+      "definition_es": "requerido, indispensable. ​"
+    },
+    {
+      "term": "obertura",
+      "definition_es": "pieza sinfónica con que se da principio a una ópera, oratorio u otra composición musical. ​"
+    },
+    {
+      "term": "octava",
+      "definition_es": "intervalo entre una altura musical y otra con la mitad o el doble de su frecuencia."
+    },
+    {
+      "term": "omaggio",
+      "definition_es": "homenaje, celebración."
+    },
+    {
+      "term": "one-voice-per-part , OVPP (ing.)",
+      "definition_es": "práctica de usar una sola voz en cada línea musical o parte en música coral ."
+    },
+    {
+      "term": "ópera",
+      "definition_es": "poema dramático con acompañamiento de música y cuyo texto es todo cantado. ​"
+    },
+    {
+      "term": "oratorio",
+      "definition_es": "drama musical de asunto religioso. Ejemplo los oratorios de Haendel. ​"
+    },
+    {
+      "term": "ossia , oppure",
+      "definition_es": "en vez de; es decir, de acuerdo con alguna forma alternativa de interpretar un determinado pasaje, que está marcado con una nota al pie, notas adicionales pequeñas, o un pentagrama adicional."
+    },
+    {
+      "term": "ostinato",
+      "definition_es": "obstinado, persistente; es decir, un patrón musical breve que se repite durante toda una composición entera o parte de la misma."
+    },
+    {
+      "term": "ottava",
+      "definition_es": "octava; por ejemplo ottava bassa que significa una octava por debajo."
+    },
+    {
+      "term": "parlando , parlante",
+      "definition_es": "como un discurso, enunciado."
+    },
+    {
+      "term": "Partitur (al.)",
+      "definition_es": "partitura orquestal completa."
+    },
+    {
+      "term": "partitura vocal o partitura para piano y voz",
+      "definition_es": "una partitura para una ópera o para una pieza de música vocal o coral con orquesta como un oratorio o una cantata , donde las partes vocales están escritas completas pero el acompañamiento se reduce a dos pentagramas que recogen una adaptación para ser tocada en piano ."
+    },
+    {
+      "term": "passionato",
+      "definition_es": "apasionadamente."
+    },
+    {
+      "term": "pastorale",
+      "definition_es": "en un estilo pastoral, tranquilo y simple."
+    },
+    {
+      "term": "pausa",
+      "definition_es": "silencio."
+    },
+    {
+      "term": "pedale , ped.",
+      "definition_es": "en las partituras para piano, indica al intérprete que debe presionar el pedal de resonancia para mantener la nota o acorde que se está tocando. El ejecutante puede recibir instrucciones para soltar el pedal con un signo de asterisco (*). En las partituras para órgano, indica al organista que una sección debe ejecutarse sobre la pedalera bajo con los pies."
+    },
+    {
+      "term": "penseroso",
+      "definition_es": "pensativamente, meditativamente."
+    },
+    {
+      "term": "perdendosi",
+      "definition_es": "desvaneciéndose."
+    },
+    {
+      "term": "pesante",
+      "definition_es": "fuerte, pesado."
+    },
+    {
+      "term": "peu à peu (fr.)",
+      "definition_es": "poco a poco."
+    },
+    {
+      "term": "pezzo",
+      "definition_es": "una pieza, composición."
+    },
+    {
+      "term": "pianissimo , pp (normalmente)",
+      "definition_es": "muy suavemente; es decir, se toca o canta más suave que la indicación piano . Esta convención puede ampliarse, es decir, cuantas más p estén escritas, más suave quiere el compositor que el músico toque o cante. Por lo tanto, ppp ( pianississimo ) sería más suave que pp . Una indicación dinámica en una pieza debe ser interpretada en relación con el resto de indicaciones dinámicas de la misma pieza. Por ejemplo, pp debe tocarse tan suavemente como sea posible, pero si aparece la indicación ppp más adelante en esa pieza, pp debería ser notablemente más fuerte que ppp . Más de tres p de ( ppp ) o tres f de ( fff ) son poco frecuentes."
+    },
+    {
+      "term": "piano , p (normalmente)",
+      "definition_es": "suavemente; es decir, se toca o canta suave (ver dinámica )"
+    },
+    {
+      "term": "piacevole",
+      "definition_es": "agradable."
+    },
+    {
+      "term": "piangevole",
+      "definition_es": "lastimero."
+    },
+    {
+      "term": "pietoso",
+      "definition_es": "triste, lastimero."
+    },
+    {
+      "term": "più",
+      "definition_es": "más; ver mosso para un ejemplo."
+    },
+    {
+      "term": "piuttosto",
+      "definition_es": "más bien, un poco; por ejemplo allegro piuttosto presto ."
+    },
+    {
+      "term": "pizzicato",
+      "definition_es": "técnica de interpretación en instrumentos de cuerda frotada, que consiste en pellizcar las cuerdas con los dedos; una forma especial es el llamado pizzicato Bartók , que indica que el ejecutante debe tocar tirando de las cuerdas hacia arriba y soltándolas seguidamente, de tal manera que las cuerdas chasquean percusivamente el diapasón."
+    },
+    {
+      "term": "pochettino , poch.",
+      "definition_es": "muy poco."
+    },
+    {
+      "term": "poco",
+      "definition_es": "un poco; como en poco più allegro que significa \"un poco más rápido\"."
+    },
+    {
+      "term": "poco a poco",
+      "definition_es": "poco a poco."
+    },
+    {
+      "term": "poetico",
+      "definition_es": "discurso poético."
+    },
+    {
+      "term": "poi",
+      "definition_es": "después, indicando una instrucción posterior en una secuencia; por ejemplo diminuendo poi subito fortissimo , que quiere decir \"progresivamente más suave y de repente muy fuerte\"."
+    },
+    {
+      "term": "pomposo",
+      "definition_es": "pomposo, ceremonioso."
+    },
+    {
+      "term": "portamento",
+      "definition_es": "llevar; es decir, 1. En general, es un deslizamiento en altura entre una nota y otra, por lo general haciendo una pausa justo por encima o por debajo de la nota final, y luego deslizando rápidamente a esa altura. Si se ejecuta sin pausas, entonces es un glissando básico. 2. En música para piano, es una articulación entre legato y staccato , al igual que portato , en esta lista."
+    },
+    {
+      "term": "portato , loure",
+      "definition_es": "llevado; es decir, non-legato pero no tan separado como el staccato ."
+    },
+    {
+      "term": "posato",
+      "definition_es": "reposado, asentado."
+    },
+    {
+      "term": "potpourri , pot-pourri (fr.)",
+      "definition_es": "popurrí con el mismo sentido que en otros contextos en español; es decir, una especie de forma musical estructurada como ABCDEF, etc.; lo mismo que medley o en ocasiones fantasía ."
+    },
+    {
+      "term": "precipitato",
+      "definition_es": "precipitadamente."
+    },
+    {
+      "term": "prestissimo",
+      "definition_es": "extremadamente rápido, tan rápido como sea posible."
+    },
+    {
+      "term": "presto",
+      "definition_es": "muy rápido."
+    },
+    {
+      "term": "prima volta",
+      "definition_es": "primera vez; por ejemplo prima volta senza accompagnamento que significa \"la primera vez sin acompañamiento\"."
+    },
+    {
+      "term": "primo , prima",
+      "definition_es": "primero, primera."
+    },
+    {
+      "term": "puente , bridge (ing.)",
+      "definition_es": "pasaje de transición que conecta dos secciones de una composición, también se entiende como transición. Asimismo, es la parte de un instrumento sobre la que se sujetan las cuerdas y transmite las vibraciones a la caja de resonancia del instrumento."
+    },
+    {
+      "term": "pulso",
+      "definition_es": "1. el ritmo pronunciado de la música; 2. un solo golpe de un acento rítmico ."
+    },
+    {
+      "term": "quasi (lat. e it.)",
+      "definition_es": "como, casi; por ejemplo quasi recitativo como un recitativo en una ópera o quasi una fantasía como una fantasía ."
+    },
+    {
+      "term": "rallentando , rall.",
+      "definition_es": "ampliación del tempo , progresivamente más lento (normalmente no se distingue del ritardando )."
+    },
+    {
+      "term": "rapido",
+      "definition_es": "rápido."
+    },
+    {
+      "term": "rapide (fr.)",
+      "definition_es": "rápido."
+    },
+    {
+      "term": "rasch (al.)",
+      "definition_es": "rápido."
+    },
+    {
+      "term": "rasgueo",
+      "definition_es": "acción de tocar la guitarra u otro instrumento musical rasgueando las cuerdas."
+    },
+    {
+      "term": "ravvivando",
+      "definition_es": "acelerando el ritmo."
+    },
+    {
+      "term": "recitativo",
+      "definition_es": "recitadamente; una sola voz sin acompañamiento."
+    },
+    {
+      "term": "religioso",
+      "definition_es": "religiosamente."
+    },
+    {
+      "term": "repente",
+      "definition_es": "repentinamente."
+    },
+    {
+      "term": "restez (fr.)",
+      "definition_es": "mantenerse; es decir, permanecer en una nota o cuerda."
+    },
+    {
+      "term": "retenu (fr.)",
+      "definition_es": "contener; lo mismo que el término italiano ritenuto (ver en esta lista)."
+    },
+    {
+      "term": "ridicolosamente",
+      "definition_es": "humorística, errada, vagamente."
+    },
+    {
+      "term": "rinforzando , rf",
+      "definition_es": "reforzado; es decir, a veces enfatizado como un crescendo repentino, pero con frecuencia aplicado a una sola nota."
+    },
+    {
+      "term": "risoluto",
+      "definition_es": "decididamente."
+    },
+    {
+      "term": "rit.",
+      "definition_es": "puede ser una abreviatura del término ritardando ; o bien del término ritenuto . ​"
+    },
+    {
+      "term": "ritmo",
+      "definition_es": "forma de sucederse y alternar una serie de sonidos que se repiten periódicamente en un determinado intervalo de tiempo, especialmente la manera en que se suceden y alternan en una obra artística los sonidos diferentes en intensidad (fuertes y débiles) o duración (largos y breves)."
+    },
+    {
+      "term": "ritardando , ritard. , rit.",
+      "definition_es": "ralentizando; decelerando; opuesto a accelerando (ver en esta lista)."
+    },
+    {
+      "term": "ritenuto , riten. , rit.",
+      "definition_es": "retenido; es decir, más lento. Por lo general más lento temporalmente que el ritardando , aunque a diferencia del ritardando puede aplicarse a una sola nota."
+    },
+    {
+      "term": "ritornello",
+      "definition_es": "un pasaje recurrente para orquesta en el primer movimiento o el movimiento final de un concierto solista o aria, también en obras para coro. ​"
+    },
+    {
+      "term": "rolled chord (ing.)",
+      "definition_es": "ver arpeggiato ."
+    },
+    {
+      "term": "roulade (fr.)",
+      "definition_es": "ondulación; es decir, una frase vocal florida."
+    },
+    {
+      "term": "rondó",
+      "definition_es": "una forma musical en la que una determinada sección vuelve a aparecer repetidamente, intercalada entre otras secciones: ABACA es la estructura habitual."
+    },
+    {
+      "term": "rubato",
+      "definition_es": "robado; es decir, en tempo flexible, se aplica a las notas dentro de una frase musical con el fin de lograr un efecto expresivo."
+    },
+    {
+      "term": "ruhig (al.)",
+      "definition_es": "tranquilo."
+    },
+    {
+      "term": "ruvido",
+      "definition_es": "ásperamente."
+    },
+    {
+      "term": "saltando",
+      "definition_es": "rebotando el arco como en un arpegio staccato, significa literalmente \"saltando\"."
+    },
+    {
+      "term": "sanft (al.)",
+      "definition_es": "suavemente."
+    },
+    {
+      "term": "scherzando , scherzoso",
+      "definition_es": "juguetonamente."
+    },
+    {
+      "term": "scherzo",
+      "definition_es": "una forma musical ligera, \"en broma\" o divertida, original y generalmente escrita en compás ternario rápido. A menudo sustituye al minueto en los posteriores períodos clásico y romántico en sinfonías, sonatas, cuartetos de cuerda y formas similares. En el siglo XIX algunos scherzi eran movimientos independientes para piano, etc."
+    },
+    {
+      "term": "schleppen (al.)",
+      "definition_es": "arrastrar, por lo general schleppen nicht (\"no arrastrar\"), junto con nicht eilen (\"no apresurarse\") en partituras de Gustav Mahler ."
+    },
+    {
+      "term": "schnell (al.)",
+      "definition_es": "rápido."
+    },
+    {
+      "term": "schneller (al.)",
+      "definition_es": "más rápido."
+    },
+    {
+      "term": "schwungvoll (al.)",
+      "definition_es": "animado, oscilante, fogoso, enérgico."
+    },
+    {
+      "term": "scordatura",
+      "definition_es": "fuera de tono; es decir, una afinación alternativa utilizada para las cuerdas de un cordófono ."
+    },
+    {
+      "term": "secco , sec (fr.)",
+      "definition_es": "seco"
+    },
+    {
+      "term": "segno",
+      "definition_es": "signo, usualmente Dal segno \"desde el signo\", indicando una vuelta al punto marcado con"
+    },
+    {
+      "term": "segue",
+      "definition_es": "seguir hasta la siguiente sección sin pausa."
+    },
+    {
+      "term": "sehr (al.)",
+      "definition_es": "muy."
+    },
+    {
+      "term": "semitono",
+      "definition_es": "el intervalo musical más pequeño que se puede dar entre notas en la mayor parte de la música occidental, por ejemplo entre Fa y Fa sostenido."
+    },
+    {
+      "term": "semplice",
+      "definition_es": "simple."
+    },
+    {
+      "term": "sempre",
+      "definition_es": "siempre."
+    },
+    {
+      "term": "senza",
+      "definition_es": "sin."
+    },
+    {
+      "term": "senza misura",
+      "definition_es": "sin medida, sin compás."
+    },
+    {
+      "term": "senza sordina , senza sordine (en plural)",
+      "definition_es": "sin sordina; comparar con el término con sordina en esta lista; ver sordina . En música para piano (por ejemplo, en la Sonata Claro de luna de Beethoven), los términos senza sordini o senza sordina (u otras variantes) se emplean a veces para indicar que debe mantenerse el pedal de resonancia , ya que ese pedal levanta los apagadores de las cuerdas haciendo que todas las notas se mantengan indefinidamente. Nota: sordina y en plural sordine son los términos italianos estrictamente correctos, aunque las expresiones con sordino y con sordini se suele utilizar más en terminología musical. Ver sordina."
+    },
+    {
+      "term": "sforzando , sfz",
+      "definition_es": "hecho fuerte; es decir, un fuerte acento repentino."
+    },
+    {
+      "term": "shake (ing.)",
+      "definition_es": "un término jazzístico que describe un trino entre una nota y su tercera menor, o bien, con instrumentos de viento, entre una nota y su siguiente armónico overblown ."
+    },
+    {
+      "term": "sharp (ing.)",
+      "definition_es": "ver sostenido."
+    },
+    {
+      "term": "si (fr.)",
+      "definition_es": "séptima nota de la serie ut, re, mi, fa, sol, la, si en la solmisación de Do fijo (ver solfeo )."
+    },
+    {
+      "term": "siciliano",
+      "definition_es": "una danza siciliana en compás de 12/8 o 6/8."
+    },
+    {
+      "term": "sign",
+      "definition_es": "ver segno ."
+    },
+    {
+      "term": "silenzio",
+      "definition_es": "silencio; es decir, sin resonancias."
+    },
+    {
+      "term": "simile",
+      "definition_es": "similarmente; es decir, continuar aplicando la directiva anterior, fuera la que fuera, al pasaje siguiente."
+    },
+    {
+      "term": "sipario",
+      "definition_es": "cortina, telón (escenario)."
+    },
+    {
+      "term": "slargando , slentando , slentare",
+      "definition_es": "cada vez más amplio o más lento (es decir, cada vez más largo o más lento )."
+    },
+    {
+      "term": "smorzando , smorz.",
+      "definition_es": "muriendo, extinguiendo o atenuando; por lo general interpretado como una disminución en la dinámica y muy a menudo también en el tempo ."
+    },
+    {
+      "term": "soave",
+      "definition_es": "suavemente."
+    },
+    {
+      "term": "sognando",
+      "definition_es": "soñadoramente."
+    },
+    {
+      "term": "solo break (ing.)",
+      "definition_es": "un término de jazz que indica que un músico guía o miembro de la sección rítmica debe interpretar sin acompañamiento alguno una cadenza improvisada solo durante uno o dos compases (a veces abreviado como \"break\"). La parte solista se suele tocar de una manera rítmicamente libre, hasta que el músico toca una melodía de pickup o lead-in , momento en el que la banda vuelve a tocar en el tempo original."
+    },
+    {
+      "term": "solenne",
+      "definition_es": "solemne."
+    },
+    {
+      "term": "solo , soli en plural",
+      "definition_es": "solo; es decir, ejecutado por un único instrumento o voz. La instrucción soli requiere más de un músico o cantante; una big band de jazz hace referencia a una sección entera tocando en armonía."
+    },
+    {
+      "term": "sonatina",
+      "definition_es": "una sonata pequeña."
+    },
+    {
+      "term": "sonatine",
+      "definition_es": "una sonata pequeña, usado en algunos países en vez de sonatina ."
+    },
+    {
+      "term": "sonore",
+      "definition_es": "sonoro."
+    },
+    {
+      "term": "soprano",
+      "definition_es": "el más agudo de los cuatro rangos vocales estándar (bajo, tenor, contralto, soprano)."
+    },
+    {
+      "term": "sordina , sordine en plural",
+      "definition_es": "un apagador o un pedal de resonancia en el caso del piano . Nota: sordina y en plural sordine son los términos italianos estrictamente correctos, aunque las expresiones con sordino y con sordini se suele utilizar más en terminología musical. Ver con sordina , senza sordina ."
+    },
+    {
+      "term": "sordino",
+      "definition_es": "ver sordina ."
+    },
+    {
+      "term": "sospirando",
+      "definition_es": "suspirando."
+    },
+    {
+      "term": "sostenido",
+      "definition_es": "un símbolo (♯) que aumenta la altura de la nota en un semitono. El término también puede usarse como adjetivo para describir una situación en la que un cantante o músico está interpretando una nota en la que la afinación es un octavo o un cuarto de semitono por encima en altura."
+    },
+    {
+      "term": "sostenuto",
+      "definition_es": "mantenido, alargado."
+    },
+    {
+      "term": "sotto voce",
+      "definition_es": "en una voz baja; es decir, silenciosamente."
+    },
+    {
+      "term": "spiccato",
+      "definition_es": "destacado, separado; es decir, un modo de tocar el violín y otros instrumentos de cuerda frotada haciendo rebotar el arco sobre la cuerda lo cual da un característico efecto staccato ."
+    },
+    {
+      "term": "spiritoso",
+      "definition_es": "animosamente."
+    },
+    {
+      "term": "staccato",
+      "definition_es": "tocar cada nota breve y destacada; lo opuesto a legato . En notación musical se representa con un pequeño punto por debajo o por encima de la cabeza de la nota."
+    },
+    {
+      "term": "stanza",
+      "definition_es": "una estrofa de una canción."
+    },
+    {
+      "term": "strepitoso",
+      "definition_es": "ruidoso."
+    },
+    {
+      "term": "stretto",
+      "definition_es": "apretado, estrecho; es decir, más rápido o acelerando en delante. También es un pasaje en una fuga en el que la textura contrapuntística es más densa, con cercanos solapamientos de las entradas del sujeto en las diferentes voces. Por extensión, se utiliza en otras composiciones para designar pasajes similares con imitaciones muy cercanas."
+    },
+    {
+      "term": "stringendo",
+      "definition_es": "apretando; es decir, con una presión hacia adelante o aceleración del tempo."
+    },
+    {
+      "term": "subito",
+      "definition_es": "súbitamente, repentinamente (por ejemplo, súbito pp, indica al músico a descender hasta el pianissimo como un efecto)."
+    },
+    {
+      "term": "sul ponticello",
+      "definition_es": "sobre el puente; es decir, se indica que deben tocarse las cuerdas con el arco (o, a veces en pizzicato ) muy cerca del puente , produciendo un sonido vítreo característico, que enfatiza los armónicoss más agudos, a expensas de la frecuencia fundamental ; es lo opuesto a sul tasto ."
+    },
+    {
+      "term": "sul tasto",
+      "definition_es": "sobre el diapasión; es decir, se indica que deben tocarse las cuerdas con el arco (o, a veces en pizzicato ) sobre el diapasón , produciendo un sonido más cálido y agradable; es lo opuesto a sul ponticello ."
+    },
+    {
+      "term": "tacet",
+      "definition_es": "en silencio, no tocar"
+    },
+    {
+      "term": "tempo",
+      "definition_es": "tiempo; es decir, la velocidad total de una pieza musical."
+    },
+    {
+      "term": "tempo di marcia",
+      "definition_es": "tempo de marcha ."
+    },
+    {
+      "term": "tempo di sturb de neighbors",
+      "definition_es": "se puede ver ocasionalmente en partituras de jazz ."
+    },
+    {
+      "term": "tempo di valse",
+      "definition_es": "tempo de vals ."
+    },
+    {
+      "term": "tempo giusto",
+      "definition_es": "en el tiempo estricto."
+    },
+    {
+      "term": "tempo primo , tempo uno , tempo I (a veces escrito tempo I° )",
+      "definition_es": "retomar la velocidad original."
+    },
+    {
+      "term": "teneramente",
+      "definition_es": "tiernamente."
+    },
+    {
+      "term": "tenerezza",
+      "definition_es": "ternura."
+    },
+    {
+      "term": "tenor",
+      "definition_es": "el segundo más grave de los cuatro rangos de voz estándar (bajo, tenor, alto y soprano)."
+    },
+    {
+      "term": "tenuto",
+      "definition_es": "mantenido; es decir, tocar una nota un poco más larga de lo habitual, pero sin alterar el valor general de la nota."
+    },
+    {
+      "term": "ternario",
+      "definition_es": "que tiene tres partes. En particular, hace referencia a una forma musical de tres partes con partes representados por las letras: ABA."
+    },
+    {
+      "term": "tessitura",
+      "definition_es": "el rango de alturas \"mejor\" o más cómodo, utilizado normalmente para identificar el rango vocal más destacado o común dentro de una pieza musical."
+    },
+    {
+      "term": "timbre",
+      "definition_es": "la calidad de un sonido musical que distingue a las voces e instrumentos."
+    },
+    {
+      "term": "tonalidad relativa",
+      "definition_es": "tonalidades mayores y menores que comparten la misma armadura, es decir, las mismas alteraciones."
+    },
+    {
+      "term": "tranquillo",
+      "definition_es": "indicación de carácter que significa calmadamente, tranquilamente."
+    },
+    {
+      "term": "trémolo",
+      "definition_es": "agitando; es decir, una rápida repetición de la misma nota o alternancia entre dos o más notas (a menudo una octava en el piano). Los instrumentistas de cuerda ejecutan el trémolo mediante el rápido movimiento del arco mientras el brazo permanece tenso. También puede referirse (aunque incorrectamente) al vibrato , que es una ligera ondulación en la altura. El trémolo se indica mediante unas barras oblicuas cortas y anchas que atraviesan la plica de una nota o bien mediante unas barras que se ubican entre dos o más notas para un conjunto de notas (o para notas sin plica)."
+    },
+    {
+      "term": "tre corde , tc (o a veces erróneamente tre corda )",
+      "definition_es": "tres cuerdas; es decir, soltar el pedal suave del piano (ver una corda )."
+    },
+    {
+      "term": "très (fr.)",
+      "definition_es": "muy."
+    },
+    {
+      "term": "trino (tr.)",
+      "definition_es": "los trinos se suelen tocar en dos notas contiguas.Esto se obtiene pisando generalmente la más baja de las dos, y moviendo el dedo que pisa la siguiente nota consecutiva con gran rapidez."
+    },
+    {
+      "term": "troppo",
+      "definition_es": "muy; por lo general aparece como non troppo significando \"moderadamente\" o bien \"no demasiado\", cuando se combina con otros términos como en allegro [ma] non troppo que significa rápido pero no mucho."
+    },
+    {
+      "term": "tutti",
+      "definition_es": "todos; es decir, todos juntos, normalmente utilizado en una partitura orquestal o coral cuando la orquesta o todas las voces deben intervenir al mismo tiempo. También se puede ver en la música barroca donde dos instrumentos que comparte la misma partitura, después de que uno de ellos haya empezado a tocar de una forma más avanzada: ambos tocan juntos de nuevo en el punto señalado como tutti (ver ripieno )."
+    },
+    {
+      "term": "un , uno o una",
+      "definition_es": "uno, como por ejemplo en las indicaciones siguientes."
+    },
+    {
+      "term": "una corda",
+      "definition_es": "una cuerda; es decir, en música para piano significa presionar el pedal suave, alterando y reduciendo el volumen del sonido. En algunos pianos, esto se traduce literalmente en el martillo golpeando una cuerda en lugar de dos o tres. de hecho, en instrumentos modernos en la mayoría de las notas se golpean dos cuerdas en lugar de tres. Su indicación opuesta es tre corde (tres cuerdas; ver en esta lista), que indica que el pedal suave debe ser liberado."
+    },
+    {
+      "term": "un poco",
+      "definition_es": "un poco."
+    },
+    {
+      "term": "unísono o unis (fr.)",
+      "definition_es": "en unísono; es decir, varios intérpretes de un grupo deben tocar exactamente las mismas notas en su parte escrita, en oposición a la división de las notas simultáneas entre ellos. A menudo se utiliza para marcar la vuelta de la indicación divisi (ver en esta lista)."
+    },
+    {
+      "term": "ut (fr.)",
+      "definition_es": "primera nota de la serie ut, re, mi, fa, sol, la, si , en la solmisación de do fijo (ver solfeo )."
+    },
+    {
+      "term": "vamp till cue (ing.)",
+      "definition_es": "término utilizado en jazz , fusión y teatro musical que indica a los miembros de la sección rítmica que repitan y varíen un breve pasaje, riff o groove en ostinato hasta que el líder o director de la banda les dé instrucciones de pasar a la siguiente sección."
+    },
+    {
+      "term": "veloce",
+      "definition_es": "con velocidad."
+    },
+    {
+      "term": "velocissimo",
+      "definition_es": "tan rápido como sea posible; normalmente aplicado a la ejecución de un pasaje similar a una cadenza ."
+    },
+    {
+      "term": "vibrato",
+      "definition_es": "vibrando; es decir, una ligera alteración de altura en una nota que es repetida más o menos rápidamente. Este efecto se emplea para proporcionar un sonido más rico y también como un medio de expresión. Suele confundirse con el trémolo , que hace referencia a una variación similar en el volumen de una nota; o bien a la repetición rápida de una sola nota."
+    },
+    {
+      "term": "vittorioso",
+      "definition_es": "victoriosamente."
+    },
+    {
+      "term": "virtuoso",
+      "definition_es": "(nombre o adjetivo) interpretar con una habilidad, técnica o maestría excepcional."
+    },
+    {
+      "term": "vivo",
+      "definition_es": "animado."
+    },
+    {
+      "term": "vivace",
+      "definition_es": "muy animado, up-tempo ."
+    },
+    {
+      "term": "vivacissimo",
+      "definition_es": "muy animado."
+    },
+    {
+      "term": "voce",
+      "definition_es": "voz."
+    },
+    {
+      "term": "volante",
+      "definition_es": "volante."
+    },
+    {
+      "term": "V.S. ( volti subito )",
+      "definition_es": "voltear rápidamente; es decir, pasar la página rápidamente. Aunque esta indicación veces es añadida por los editores, es más comúnmente señalada con un lápiz por los miembros de la orquesta como un recordatorio para pasar rápidamente a la página siguiente."
+    },
+    {
+      "term": "weing (al.)",
+      "definition_es": "un poco, no mucho."
+    },
+    {
+      "term": "wolno (pol.)",
+      "definition_es": "con holgura, lento."
+    },
+    {
+      "term": "Zählzeit (al.)",
+      "definition_es": "pulso ."
+    },
+    {
+      "term": "zart (al.)",
+      "definition_es": "tierno."
+    },
+    {
+      "term": "Zartheit (al.)",
+      "definition_es": "ternura."
+    },
+    {
+      "term": "zärtlich (al.)",
+      "definition_es": "tiernamente."
+    },
+    {
+      "term": "Zeichen (al.)",
+      "definition_es": "signo."
+    },
+    {
+      "term": "Zeitmaß , Zeitmass (al.)",
+      "definition_es": "medida de tiempo; es decir, tempo ."
+    },
+    {
+      "term": "zelo , zeloso , zelosamente",
+      "definition_es": "celo, celoso, celosamente."
+    },
+    {
+      "term": "ziehen (al.)",
+      "definition_es": "extraer."
+    },
+    {
+      "term": "ziemlich (al.)",
+      "definition_es": "muy, bastante, considerable o más bien."
+    },
+    {
+      "term": "zitternd (al.)",
+      "definition_es": "tembloroso; es decir, tremolando ."
+    },
+    {
+      "term": "zögernd (al.)",
+      "definition_es": "dudoso, ralentizando; es decir, rallentando ."
+    },
+    {
+      "term": "Datos",
+      "definition_es": "Q3255006"
+    },
+    {
+      "term": "Multimedia",
+      "definition_es": "Music theory by topic / Q3255006"
+    },
+    {
+      "term": "Datos",
+      "definition_es": "Q3255006"
+    },
+    {
+      "term": "Multimedia",
+      "definition_es": "Music theory by topic / Q3255006"
+    }
+  ],
+  "meta": {
+    "title": "Terminología musical - Free Download",
+    "description": "Anexo con términos musicales y sus definiciones en español, incluidos términos italianos, franceses, alemanes e ingleses usados en partituras. Contains 512 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Terminología musical | ListBase",
+    "seo_description": "Download Terminología musical — 512 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 512 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3ATerminolog%C3%ADa_musical"
+    ]
+  }
+}

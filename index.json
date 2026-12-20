@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-19T02:18:18.595Z",
-  "total_datasets": 657,
-  "total_records": 441208,
+  "generated": "2026-12-20T02:19:07.938Z",
+  "total_datasets": 658,
+  "total_records": 441720,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -5267,6 +5267,29 @@
         "xlsx": {
           "name": "es-sencillos-numero-uno-espana-2023-2025_ES.xlsx",
           "size": 12842
+        }
+      }
+    },
+    {
+      "id": "es-terminologia-musical",
+      "name": "Terminología musical",
+      "category": "music",
+      "record_count": 512,
+      "columns": [
+        "term",
+        "definition_es"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3ATerminolog%C3%ADa_musical",
+      "updated": "2026-12",
+      "size": 75593,
+      "files": {
+        "csv": {
+          "name": "es-terminologia-musical_ES.csv",
+          "size": 48095
+        },
+        "xlsx": {
+          "name": "es-terminologia-musical_ES.xlsx",
+          "size": 30171
         }
       }
     },
