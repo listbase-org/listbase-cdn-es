@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-20T02:19:20.845Z",
-  "total_datasets": 659,
-  "total_records": 441805,
+  "generated": "2026-12-21T02:27:06.752Z",
+  "total_datasets": 660,
+  "total_records": 441849,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -5452,6 +5452,35 @@
         "xlsx": {
           "name": "es-partido-mas-votado-por-circunscripcion-1977-2023_ES.xlsx",
           "size": 15185
+        }
+      }
+    },
+    {
+      "id": "es-partidos-politicos-de-argentina",
+      "name": "Partidos políticos de orden nacional de Argentina",
+      "category": "politics",
+      "record_count": 44,
+      "columns": [
+        "number",
+        "party",
+        "acronym",
+        "ideology",
+        "deputies",
+        "senators",
+        "members",
+        "alliance"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Partidos_políticos_de_Argentina",
+      "updated": "2026-12",
+      "size": 13275,
+      "files": {
+        "csv": {
+          "name": "es-partidos-politicos-de-argentina_ES.csv",
+          "size": 4541
+        },
+        "xlsx": {
+          "name": "es-partidos-politicos-de-argentina_ES.xlsx",
+          "size": 9640
         }
       }
     },

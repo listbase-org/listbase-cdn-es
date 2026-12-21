@@ -1,0 +1,506 @@
+{
+  "id": "es-partidos-politicos-de-argentina",
+  "name": "Partidos políticos de orden nacional de Argentina",
+  "title": "Partidos políticos de orden nacional de Argentina",
+  "description": "Partidos políticos de orden nacional de Argentina: nombre, sigla, ideología, representantes en Diputados y Senadores, afiliados y alianza.",
+  "category": "politics",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Partidos_políticos_de_Argentina",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Partidos_políticos_de_Argentina",
+  "updated": "2026-12",
+  "record_count": 44,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    },
+    {
+      "key": "acronym",
+      "label": "Acronym",
+      "type": "string"
+    },
+    {
+      "key": "ideology",
+      "label": "Ideology",
+      "type": "string"
+    },
+    {
+      "key": "deputies",
+      "label": "Deputies",
+      "type": "string"
+    },
+    {
+      "key": "senators",
+      "label": "Senators",
+      "type": "string"
+    },
+    {
+      "key": "members",
+      "label": "Members",
+      "type": "number"
+    },
+    {
+      "key": "alliance",
+      "label": "Alliance",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": 1,
+      "party": "Movimiento de Integración y Desarrollo",
+      "acronym": "MID",
+      "ideology": "Desarrollismo Liberalismo económico",
+      "deputies": "3/257",
+      "senators": "0/72",
+      "members": 40136,
+      "alliance": "LLA"
+    },
+    {
+      "number": 2,
+      "party": "Partido Justicialista",
+      "acronym": "PJ",
+      "ideology": "Peronismo Kirchnerismo",
+      "deputies": "99/257",
+      "senators": "31/72",
+      "members": 3102341,
+      "alliance": "FP"
+    },
+    {
+      "number": 3,
+      "party": "Unión Cívica Radical",
+      "acronym": "UCR",
+      "ideology": "Radicalismo Socioliberalismo",
+      "deputies": "34/257",
+      "senators": "13/72",
+      "members": 1793705,
+      "alliance": ""
+    },
+    {
+      "number": 5,
+      "party": "Partido Demócrata Cristiano",
+      "acronym": "PDC",
+      "ideology": "Democracia cristiana Conservadurismo social",
+      "deputies": "1/257",
+      "senators": "0/72",
+      "members": 32238,
+      "alliance": ""
+    },
+    {
+      "number": 6,
+      "party": "Partido Intransigente",
+      "acronym": "PI",
+      "ideology": "Nacionalismo de izquierda Yrigoyenismo",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 31338,
+      "alliance": "FP"
+    },
+    {
+      "number": 8,
+      "party": "Partido Federal",
+      "acronym": "PF",
+      "ideology": "Liberalismo conservador Federalismo",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 26224,
+      "alliance": "FP"
+    },
+    {
+      "number": 9,
+      "party": "Partido Demócrata Progresista",
+      "acronym": "PDP",
+      "ideology": "Liberalismo conservador Conservadurismo liberal",
+      "deputies": "1/257",
+      "senators": "0/72",
+      "members": 30780,
+      "alliance": ""
+    },
+    {
+      "number": 13,
+      "party": "Movimiento al Socialismo",
+      "acronym": "MAS",
+      "ideology": "Trotskismo Socialismo revolucionario",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 19625,
+      "alliance": ""
+    },
+    {
+      "number": 20,
+      "party": "Unión del Centro Democrático",
+      "acronym": "UCEDE",
+      "ideology": "Liberalismo conservador Liberalismo económico",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 31530,
+      "alliance": "LLA"
+    },
+    {
+      "number": 23,
+      "party": "Unión Popular Federal",
+      "acronym": "UPF",
+      "ideology": "Peronismo federal Conservadurismo",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 30066,
+      "alliance": ""
+    },
+    {
+      "number": 36,
+      "party": "Partido Autonomista",
+      "acronym": "PA",
+      "ideology": "Conservadurismo Liberalismo económico",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 28005,
+      "alliance": ""
+    },
+    {
+      "number": 38,
+      "party": "Movimiento Socialista de los Trabajadores",
+      "acronym": "MST",
+      "ideology": "Trotskismo Morenismo",
+      "deputies": "1/257",
+      "senators": "0/72",
+      "members": 36545,
+      "alliance": "FIT-U"
+    },
+    {
+      "number": 40,
+      "party": "Movimiento Libres del Sur",
+      "acronym": "LDS",
+      "ideology": "Nacionalismo de izquierda Socialdemocracia",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 108763,
+      "alliance": ""
+    },
+    {
+      "number": 41,
+      "party": "Frente Grande",
+      "acronym": "FG",
+      "ideology": "Peronismo Socialdemocracia",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 122380,
+      "alliance": "FP"
+    },
+    {
+      "number": 47,
+      "party": "Coalición Cívica ARI",
+      "acronym": "CC-ARI",
+      "ideology": "Socioliberalismo Centrismo radical",
+      "deputies": "6/257",
+      "senators": "0/72",
+      "members": 45675,
+      "alliance": ""
+    },
+    {
+      "number": 50,
+      "party": "Partido Socialista",
+      "acronym": "PS",
+      "ideology": "Socialdemocracia Socialismo democrático",
+      "deputies": "2/257",
+      "senators": "0/72",
+      "members": 104268,
+      "alliance": ""
+    },
+    {
+      "number": 54,
+      "party": "Partido de la Victoria",
+      "acronym": "PV",
+      "ideology": "Kirchnerismo Progresismo",
+      "deputies": "0/257",
+      "senators": "1/72",
+      "members": 44361,
+      "alliance": "FP"
+    },
+    {
+      "number": 57,
+      "party": "Movimiento de Acción Vecinal",
+      "acronym": "MAV",
+      "ideology": "Vecinalismo Atrapalotodo",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 12037,
+      "alliance": ""
+    },
+    {
+      "number": 61,
+      "party": "Izquierda por una Opción Socialista",
+      "acronym": "IS",
+      "ideology": "Trotskismo Morenismo",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 26568,
+      "alliance": "FIT-U"
+    },
+    {
+      "number": 64,
+      "party": "Propuesta Republicana",
+      "acronym": "PRO",
+      "ideology": "Macrismo Liberalismo conservador",
+      "deputies": "37/257",
+      "senators": "6/72",
+      "members": 172505,
+      "alliance": ""
+    },
+    {
+      "number": 65,
+      "party": "Unión Celeste y Blanco",
+      "acronym": "UCyB",
+      "ideology": "Peronismo Federal Conservadurismo social",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 22749,
+      "alliance": "LLA"
+    },
+    {
+      "number": 66,
+      "party": "Partido Solidario",
+      "acronym": "PSOL",
+      "ideology": "Cooperativismo Socialismo",
+      "deputies": "1/257",
+      "senators": "0/72",
+      "members": 31323,
+      "alliance": "FP"
+    },
+    {
+      "number": 67,
+      "party": "Corriente de Liberación Nacional",
+      "acronym": "KOLINA",
+      "ideology": "Kirchnerismo Peronismo",
+      "deputies": "1/257",
+      "senators": "0/72",
+      "members": 44046,
+      "alliance": "FP"
+    },
+    {
+      "number": 68,
+      "party": "Nueva Izquierda",
+      "acronym": "MST",
+      "ideology": "Trotskismo Morenismo",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 33993,
+      "alliance": "FIT-U"
+    },
+    {
+      "number": 69,
+      "party": "Partido GEN",
+      "acronym": "GEN",
+      "ideology": "Progresismo Socioliberalismo",
+      "deputies": "1/257",
+      "senators": "0/72",
+      "members": 34974,
+      "alliance": ""
+    },
+    {
+      "number": 70,
+      "party": "Partido de Trabajadores por el Socialismo",
+      "acronym": "PTS",
+      "ideology": "Trotskismo Socialismo revolucionario",
+      "deputies": "3/257",
+      "senators": "0/72",
+      "members": 29153,
+      "alliance": "FIT-U"
+    },
+    {
+      "number": 71,
+      "party": "Partido del Obrero",
+      "acronym": "PO",
+      "ideology": "Trotskismo Socialismo revolucionario",
+      "deputies": "1/257",
+      "senators": "0/72",
+      "members": 31893,
+      "alliance": "FIT-U"
+    },
+    {
+      "number": 72,
+      "party": "Instrumento Electoral por la Unidad Popular",
+      "acronym": "UP",
+      "ideology": "Nacionalismo de izquierda Socialismo del siglo XXI",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 43275,
+      "alliance": "FP"
+    },
+    {
+      "number": 73,
+      "party": "Nuevo Encuentro por la Democracia y la Equidad",
+      "acronym": "NE",
+      "ideology": "Kirchnerismo Progresismo",
+      "deputies": "2/257",
+      "senators": "0/72",
+      "members": 27970,
+      "alliance": "FP"
+    },
+    {
+      "number": 74,
+      "party": "Partido del Trabajo y del Pueblo",
+      "acronym": "PTP-PCR",
+      "ideology": "Comunismo Maoismo",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 43284,
+      "alliance": "FP"
+    },
+    {
+      "number": 75,
+      "party": "Partido de la Concertación FORJA",
+      "acronym": "FORJA",
+      "ideology": "Radicalismo K Socialdemocracia",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 29188,
+      "alliance": "FP"
+    },
+    {
+      "number": 76,
+      "party": "Partido de la Cultura, la Educación y el Trabajo",
+      "acronym": "CET",
+      "ideology": "Sindicalismo Peronismo federal",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 14691,
+      "alliance": "FP"
+    },
+    {
+      "number": 77,
+      "party": "Partido Fe",
+      "acronym": "FE",
+      "ideology": "Peronismo federal Neoperonismo",
+      "deputies": "1/257",
+      "senators": "0/72",
+      "members": 44699,
+      "alliance": "LLA"
+    },
+    {
+      "number": 79,
+      "party": "Partido Renovador Federal",
+      "acronym": "PRF",
+      "ideology": "Peronismo Federal Menemismo",
+      "deputies": "2/257",
+      "senators": "2/72",
+      "members": 20337,
+      "alliance": "LLA"
+    },
+    {
+      "number": 82,
+      "party": "Compromiso Federal",
+      "acronym": "CF",
+      "ideology": "Saaismo Peronismo federal",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 29750,
+      "alliance": ""
+    },
+    {
+      "number": 84,
+      "party": "Partido del Trabajo y la Equidad",
+      "acronym": "ParTE",
+      "ideology": "Albertismo Peronismo federal",
+      "deputies": "0/257",
+      "senators": "1/72",
+      "members": 22642,
+      "alliance": "FP"
+    },
+    {
+      "number": 85,
+      "party": "Partido Demócrata",
+      "acronym": "PD",
+      "ideology": "Conservadurismo Nacionalismo",
+      "deputies": "6/257",
+      "senators": "1/72",
+      "members": 76881,
+      "alliance": "LLA"
+    },
+    {
+      "number": 86,
+      "party": "Frente Renovador",
+      "acronym": "FR",
+      "ideology": "Massismo Peronismo federal",
+      "deputies": "8/257",
+      "senators": "0/72",
+      "members": 37403,
+      "alliance": "FP"
+    },
+    {
+      "number": 88,
+      "party": "Encuentro Republicano Federal",
+      "acronym": "ERF",
+      "ideology": "Peronismo federal Peronismo ortodoxo",
+      "deputies": "1/257",
+      "senators": "1/72",
+      "members": 22538,
+      "alliance": ""
+    },
+    {
+      "number": 89,
+      "party": "Partido Obrero",
+      "acronym": "PO",
+      "ideology": "Trotskismo Socialismo revolucionario",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 17000,
+      "alliance": "FIT-U"
+    },
+    {
+      "number": 93,
+      "party": "Patria Grande",
+      "acronym": "FPG",
+      "ideology": "Peronismo de izquierda Socialismo del siglo XXI",
+      "deputies": "2/257",
+      "senators": "0/72",
+      "members": 25656,
+      "alliance": "FP"
+    },
+    {
+      "number": 95,
+      "party": "Frente Patriota Federal",
+      "acronym": "FPF",
+      "ideology": "Neofascismo Neonazismo",
+      "deputies": "0/257",
+      "senators": "0/72",
+      "members": 20879,
+      "alliance": ""
+    },
+    {
+      "number": 96,
+      "party": "La Libertad Avanza",
+      "acronym": "LLA",
+      "ideology": "Mileismo Libertarismo",
+      "deputies": "25/257",
+      "senators": "6/72",
+      "members": 65253,
+      "alliance": "LLA"
+    },
+    {
+      "number": 97,
+      "party": "Hacemos",
+      "acronym": "HACEMOS",
+      "ideology": "Peronismo Federal Federalismo",
+      "deputies": "3/257",
+      "senators": "1/72",
+      "members": "Falta información",
+      "alliance": ""
+    }
+  ],
+  "meta": {
+    "title": "Partidos políticos de orden nacional de Argentina - Free Download",
+    "description": "Partidos políticos de orden nacional de Argentina: nombre, sigla, ideología, representantes en Diputados y Senadores, afiliados y alianza. Contains 44 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Partidos políticos de orden nacional de Argentina | ListBase",
+    "seo_description": "Download Partidos políticos de orden nacional de Argentina — 44 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 44 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Partidos_políticos_de_Argentina"
+    ]
+  }
+}
