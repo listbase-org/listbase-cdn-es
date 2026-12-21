@@ -1,0 +1,371 @@
+{
+  "id": "es-federaciones-deportivas",
+  "name": "Federaciones deportivas españolas",
+  "title": "Federaciones deportivas españolas",
+  "description": "Federaciones deportivas españolas por deporte, con su sede.",
+  "category": "sports",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Federaciones_deportivas_de_España",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Federaciones_deportivas_de_España",
+  "updated": "2026-12",
+  "record_count": 66,
+  "columns": [
+    {
+      "key": "sport",
+      "label": "Sport",
+      "type": "string"
+    },
+    {
+      "key": "federation",
+      "label": "Federation",
+      "type": "string"
+    },
+    {
+      "key": "headquarters",
+      "label": "Headquarters",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sport": "ACTIVIDADES SUBACUÁTICAS",
+      "federation": "Federación Española de Actividades Subacuáticas",
+      "headquarters": "Barcelona"
+    },
+    {
+      "sport": "AERONÁUTICA",
+      "federation": "Real Federación Aeronáutica Española",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "AJEDREZ",
+      "federation": "Federación Española de Ajedrez",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "ATLETISMO",
+      "federation": "Real Federación Española de Atletismo",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "AUTOMOVILISMO",
+      "federation": "Real Federación Española de Automovilismo",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "BÁDMINTON",
+      "federation": "Federación Española de Bádminton",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "BAILE DEPORTIVO",
+      "federation": "Federación Española de Baile Deportivo",
+      "headquarters": "Barcelona"
+    },
+    {
+      "sport": "BALONCESTO",
+      "federation": "Federación Española de Baloncesto",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "BALONMANO",
+      "federation": "Real Federación Española de Balonmano",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "BÉISBOL Y SÓFBOL",
+      "federation": "Real Federación Española de Béisbol y Sófbol",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "BILLAR",
+      "federation": "Real Federación Española de Billar",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "BOLOS",
+      "federation": "Federación Española de Bolos",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "BOXEO",
+      "federation": "Federación Española de Boxeo",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "CAZA",
+      "federation": "Real Federación Española de Caza",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "CICLISMO",
+      "federation": "Real Federación Española de Ciclismo",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "COLOMBICULTURA",
+      "federation": "Real Federación Española de Colombicultura",
+      "headquarters": "Valencia"
+    },
+    {
+      "sport": "COLOMBOFILIA",
+      "federation": "Real Federación Colombófila Española",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "DEPORTES DISCAPACIDAD FÍSICA",
+      "federation": "Federación Española de Deportes de Personas con Discapacidad Física",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "DEPORTES DISCAPACIDAD INTELECTUAL",
+      "federation": "Federación Española de Deportes de Personas con Discapacidad Intelectual",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "DEPORTES PARA CIEGOS",
+      "federation": "Federación Española de Deportes para Ciegos",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "DEPORTES PARA SORDOS",
+      "federation": "Federación Española de Deportes para Sordos",
+      "headquarters": "Córdoba"
+    },
+    {
+      "sport": "DEPORTES PARÁLISIS CEREBRAL",
+      "federation": "Federación Española de Deportes de Personas con Parálisis Cerebral y Daño Cerebral Adquirido",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "DEPORTES DE HIELO",
+      "federation": "Real Federación Española de Deportes de Hielo",
+      "headquarters": "Barcelona"
+    },
+    {
+      "sport": "DEPORTES DE INVIERNO",
+      "federation": "Real Federación Española de Deportes de Invierno",
+      "headquarters": "San Sebastián de los Reyes"
+    },
+    {
+      "sport": "ESGRIMA",
+      "federation": "Real Federación Española de Esgrima",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "ESPELEOLOGÍA",
+      "federation": "Federación Española de Espeleología",
+      "headquarters": "Mondoñedo"
+    },
+    {
+      "sport": "ESQUÍ NÁUTICO",
+      "federation": "Federación Española de Esquí Náutico y Wakeboard",
+      "headquarters": "Barcelona"
+    },
+    {
+      "sport": "FÚTBOL",
+      "federation": "Real Federación Española de Fútbol",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "FÚTBOL AMERICANO",
+      "federation": "Federación Española de Fútbol Americano",
+      "headquarters": "Barcelona"
+    },
+    {
+      "sport": "GALGOS",
+      "federation": "Federación Española de Galgos",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "GIMNASIA",
+      "federation": "Real Federación Española de Gimnasia",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "GOLF",
+      "federation": "Real Federación Española de Golf",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "HALTEROFILIA",
+      "federation": "Real Federación Española de Halterofilia",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "HÍPICA",
+      "federation": "Real Federación Hípica Española",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "HOCKEY",
+      "federation": "Real Federación Española de Hockey",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "JUDO",
+      "federation": "Real Federación Española de Judo",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "KARATE",
+      "federation": "Real Federación Española de Kárate y Disciplinas Asociadas",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "KICKBOXING Y MUAYTHAI",
+      "federation": "Real Federación Española de Kickboxing y Muaythai",
+      "headquarters": "Alcorcón"
+    },
+    {
+      "sport": "LUCHAS OLÍMPICAS",
+      "federation": "Federación Española de Lucha y Disciplinas Asociadas",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "MONTAÑA Y ESCALADA",
+      "federation": "Federación Española de Deportes de Montaña y Escalada",
+      "headquarters": "Barcelona"
+    },
+    {
+      "sport": "MOTOCICLISMO",
+      "federation": "Real Federación Motociclista Española",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "MOTONÁUTICA",
+      "federation": "Real Federación Española de Motonáutica",
+      "headquarters": "Las Rozas de Madrid"
+    },
+    {
+      "sport": "NATACIÓN",
+      "federation": "Real Federación Española de Natación",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "ORIENTACIÓN",
+      "federation": "Federación Española de Orientación",
+      "headquarters": "San Vicente del Raspeig"
+    },
+    {
+      "sport": "PÁDEL",
+      "federation": "Federación Española de Pádel",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "PATINAJE",
+      "federation": "Real Federación Española de Patinaje",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "PELOTA",
+      "federation": "Federación Española de Pelota",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "PENTATLÓN MODERNO",
+      "federation": "Federación Española de Pentatlón Moderno",
+      "headquarters": "Villanueva de la Cañada"
+    },
+    {
+      "sport": "PESCA Y CASTING",
+      "federation": "Federación Española de Pesca y Casting",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "PETANCA",
+      "federation": "Federación Española de Petanca",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "PIRAGÜISMO",
+      "federation": "Real Federación Española de Piragüismo",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "POLO",
+      "federation": "Real Federación Española de Polo",
+      "headquarters": "Sevilla"
+    },
+    {
+      "sport": "REMO",
+      "federation": "Federación Española de Remo",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "RUGBY",
+      "federation": "Real Federación Española de Rugby",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "SALVAMENTO Y SOCORRISMO",
+      "federation": "Real Federación Española de Salvamento y Socorrismo",
+      "headquarters": "San Sebastián de los Reyes"
+    },
+    {
+      "sport": "SQUASH",
+      "federation": "Real Federación Española de Squash",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "SURF",
+      "federation": "Federación Española de Surf",
+      "headquarters": "Ferrol"
+    },
+    {
+      "sport": "TAEKWONDO",
+      "federation": "Real Federación Española de Taekwondo",
+      "headquarters": "Alicante"
+    },
+    {
+      "sport": "TENIS",
+      "federation": "Real Federación Española de Tenis",
+      "headquarters": "Barcelona"
+    },
+    {
+      "sport": "TENIS DE MESA",
+      "federation": "Real Federación Española de Tenis de Mesa",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "TIRO A VUELO",
+      "federation": "Real Federación Española de Tiro a Vuelo",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "TIRO CON ARCO",
+      "federation": "Federación Española de Tiro con Arco",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "TIRO OLÍMPICO",
+      "federation": "Real Federación Española de Tiro Olímpico",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "TRIATLÓN",
+      "federation": "Federación Española de Triatlón",
+      "headquarters": "Madrid"
+    },
+    {
+      "sport": "VELA",
+      "federation": "Real Federación Española de Vela",
+      "headquarters": "Santander"
+    },
+    {
+      "sport": "VOLEIBOL",
+      "federation": "Real Federación Española de Voleibol",
+      "headquarters": "Madrid"
+    }
+  ],
+  "meta": {
+    "title": "Federaciones deportivas españolas - Free Download",
+    "description": "Federaciones deportivas españolas por deporte, con su sede. Contains 66 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Federaciones deportivas españolas | ListBase",
+    "seo_description": "Download Federaciones deportivas españolas — 66 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 66 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Federaciones_deportivas_de_España"
+    ]
+  }
+}
