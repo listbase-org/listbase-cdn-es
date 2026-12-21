@@ -1,0 +1,2011 @@
+{
+  "id": "es-poblados-instituto-nacional-colonizacion",
+  "name": "Poblados del Instituto Nacional de Colonización en España",
+  "title": "Poblados del Instituto Nacional de Colonización en España",
+  "description": "Poblados de colonización creados en España por el Instituto Nacional de Colonización: poblado, municipio, provincia, año de fundación y coordenadas.",
+  "category": "society",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Poblados_del_Instituto_Nacional_de_Colonización",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Poblados_del_Instituto_Nacional_de_Colonización",
+  "updated": "2026-12",
+  "record_count": 280,
+  "columns": [
+    {
+      "key": "settlement",
+      "label": "Settlement",
+      "type": "string"
+    },
+    {
+      "key": "municipality",
+      "label": "Municipality",
+      "type": "string"
+    },
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "coordinates",
+      "label": "Coordinates",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "settlement": "El Torno",
+      "municipality": "Jerez de la Frontera",
+      "province": "Cádiz",
+      "year": 1943,
+      "coordinates": "36°37′06″N 5°58′06″O"
+    },
+    {
+      "settlement": "Láchar (ampliación)",
+      "municipality": "Láchar",
+      "province": "Granada",
+      "year": 1943,
+      "coordinates": "37°11′42″N 3°50′02″O"
+    },
+    {
+      "settlement": "Ontinar de Salz",
+      "municipality": "Zuera",
+      "province": "Zaragoza",
+      "year": 1944,
+      "coordinates": "41°56′08″N 0°45′24″O"
+    },
+    {
+      "settlement": "Gimenells",
+      "municipality": "Gimenells y Pla de la Font",
+      "province": "Lérida",
+      "year": 1945,
+      "coordinates": "41°39′13″N 0°23′27″E"
+    },
+    {
+      "settlement": "Suchs",
+      "municipality": "Lérida",
+      "province": "Lérida",
+      "year": 1945,
+      "coordinates": "41°42′06″N 0°24′41″E"
+    },
+    {
+      "settlement": "Torrecera",
+      "municipality": "Jerez de la Frontera",
+      "province": "Cádiz",
+      "year": 1945,
+      "coordinates": "36°36′32″N 5°56′34″O"
+    },
+    {
+      "settlement": "El Temple",
+      "municipality": "Gurrea de Gállego",
+      "province": "Huesca",
+      "year": 1946,
+      "coordinates": "41°58′29″N 0°45′03″O"
+    },
+    {
+      "settlement": "Sobradiel (ampliación)",
+      "municipality": "Sobradiel",
+      "province": "Zaragoza",
+      "year": 1946,
+      "coordinates": "41°44′20″N 1°02′13″O"
+    },
+    {
+      "settlement": "La Vid",
+      "municipality": "La Vid y Barrios",
+      "province": "Burgos",
+      "year": 1946,
+      "coordinates": "41°37′55″N 3°29′28″O"
+    },
+    {
+      "settlement": "Foncastín de Oliegos",
+      "municipality": "Rueda",
+      "province": "Valladolid",
+      "year": 1946,
+      "coordinates": "41°26′04″N 5°01′06″O"
+    },
+    {
+      "settlement": "Bernúy",
+      "municipality": "Malpica de Tajo",
+      "province": "Toledo",
+      "year": 1946,
+      "coordinates": "39°55′18″N 4°35′52″O"
+    },
+    {
+      "settlement": "El Cuervo",
+      "municipality": "El Cuervo",
+      "province": "Sevilla y Cádiz",
+      "year": 1946,
+      "coordinates": "36°51′04″N 6°02′30″O"
+    },
+    {
+      "settlement": "Cortijo de San Isidro",
+      "municipality": "Aranjuez",
+      "province": "Madrid",
+      "year": 1947,
+      "coordinates": "40°03′18″N 3°33′56″O"
+    },
+    {
+      "settlement": "Valdelacalzada",
+      "municipality": "Valdelacalzada",
+      "province": "Badajoz",
+      "year": 1947,
+      "coordinates": "38°53′23″N 6°42′05″O"
+    },
+    {
+      "settlement": "Guadalema de los Quintero",
+      "municipality": "Utrera",
+      "province": "Sevilla",
+      "year": 1947,
+      "coordinates": "37°03′20″N 5°49′55″O"
+    },
+    {
+      "settlement": "El Palmar de Troya",
+      "municipality": "El Palmar de Troya (originalmente, Utrera )",
+      "province": "Sevilla",
+      "year": 1947,
+      "coordinates": "37°03′48″N 5°48′23″O"
+    },
+    {
+      "settlement": "Tahivilla",
+      "municipality": "Tarifa",
+      "province": "Cádiz",
+      "year": 1947,
+      "coordinates": "36°11′06″N 5°45′23″O"
+    },
+    {
+      "settlement": "Guadiana (en origen, Guadiana del Caudillo)",
+      "municipality": "Guadiana",
+      "province": "Badajoz",
+      "year": 1948,
+      "coordinates": "38°55′49″N 6°41′27″O"
+    },
+    {
+      "settlement": "Encinarejo",
+      "municipality": "Córdoba",
+      "province": "Córdoba",
+      "year": 1948,
+      "coordinates": "37°49′56″N 4°55′39″O"
+    },
+    {
+      "settlement": "Los Villares",
+      "municipality": "Andújar",
+      "province": "Jaén",
+      "year": 1948,
+      "coordinates": "38°01′33″N 3°59′03″O"
+    },
+    {
+      "settlement": "Águeda (en origen, Águeda del Caudillo)",
+      "municipality": "Ciudad Rodrigo",
+      "province": "Salamanca",
+      "year": 1949,
+      "coordinates": "40°33′43″N 6°29′59″O"
+    },
+    {
+      "settlement": "Belvis del Jarama",
+      "municipality": "Paracuellos de Jarama",
+      "province": "Madrid",
+      "year": 1949,
+      "coordinates": "40°33′46″N 3°33′01″O"
+    },
+    {
+      "settlement": "San Antonio",
+      "municipality": "La Pueblanueva",
+      "province": "Toledo",
+      "year": 1949,
+      "coordinates": "39°56′43″N 4°39′55″O"
+    },
+    {
+      "settlement": "La Rinconada",
+      "municipality": "La Puebla de Montalbán",
+      "province": "Toledo",
+      "year": 1949,
+      "coordinates": "39°50′20″N 4°24′47″O"
+    },
+    {
+      "settlement": "San Antonio de Benagéber",
+      "municipality": "San Antonio de Benagéber",
+      "province": "Valencia",
+      "year": 1949,
+      "coordinates": "39°33′43″N 0°30′00″O"
+    },
+    {
+      "settlement": "Valdeíñigos",
+      "municipality": "Tejeda de Tiétar",
+      "province": "Cáceres",
+      "year": 1950,
+      "coordinates": "39°57′40″N 5°51′27″O"
+    },
+    {
+      "settlement": "San Isidro de Benagéber",
+      "municipality": "Moncada",
+      "province": "Valencia",
+      "year": 1950,
+      "coordinates": "39°34′03″N 0°23′51″O"
+    },
+    {
+      "settlement": "Poblenou del Delta (en origen, Villafranco del Delta)",
+      "municipality": "Amposta",
+      "province": "Tarragona",
+      "year": 1951,
+      "coordinates": "40°38′43″N 0°41′11″E"
+    },
+    {
+      "settlement": "Guma",
+      "municipality": "La Vid y Barrios",
+      "province": "Burgos",
+      "year": 1951,
+      "coordinates": "41°38′26″N 3°30′56″O"
+    },
+    {
+      "settlement": "Esquivel",
+      "municipality": "Alcalá del Río",
+      "province": "Sevilla",
+      "year": 1951,
+      "coordinates": "37°32′46″N 5°56′38″O"
+    },
+    {
+      "settlement": "San Julián",
+      "municipality": "Marmolejo",
+      "province": "Jaén",
+      "year": 1951,
+      "coordinates": "38°00′32″N 4°12′24″O"
+    },
+    {
+      "settlement": "Artasona del Llano",
+      "municipality": "Almudévar",
+      "province": "Huesca",
+      "year": 1952,
+      "coordinates": "42°00′14″N 0°34′39″O"
+    },
+    {
+      "settlement": "Valmuel (en origen, Valmuel del Caudillo)",
+      "municipality": "Alcañiz",
+      "province": "Teruel",
+      "year": 1952,
+      "coordinates": "41°07′37″N 0°12′54″O"
+    },
+    {
+      "settlement": "Paredes de Melo (ampliación)",
+      "municipality": "Paredes",
+      "province": "Cuenca",
+      "year": 1952,
+      "coordinates": "40°03′57″N 2°51′16″O"
+    },
+    {
+      "settlement": "Alberche del Caudillo",
+      "municipality": "Calera y Chozas",
+      "province": "Toledo",
+      "year": 1952,
+      "coordinates": "39°54′38″N 4°55′50″O"
+    },
+    {
+      "settlement": "Talavera la Nueva",
+      "municipality": "Talavera de la Reina",
+      "province": "Toledo",
+      "year": 1952,
+      "coordinates": "39°56′10″N 4°53′33″O"
+    },
+    {
+      "settlement": "Calera y Chozas",
+      "municipality": "Calera y Chozas",
+      "province": "Toledo",
+      "year": 1952,
+      "coordinates": "39°53′07″N 4°58′57″O"
+    },
+    {
+      "settlement": "Las Vegas",
+      "municipality": "La Pueblanueva",
+      "province": "Toledo",
+      "year": 1952,
+      "coordinates": "39°57′30″N 4°42′09″O"
+    },
+    {
+      "settlement": "Pueblonuevo del Guadiana",
+      "municipality": "Pueblonuevo del Guadiana",
+      "province": "Badajoz",
+      "year": 1952,
+      "coordinates": "38°55′24″N 6°45′20″O"
+    },
+    {
+      "settlement": "Torre de la Reina",
+      "municipality": "Guillena",
+      "province": "Sevilla",
+      "year": 1952,
+      "coordinates": "37°30′46″N 6°01′31″O"
+    },
+    {
+      "settlement": "El Viar (en origen, El Viar del Caudillo)",
+      "municipality": "Alcalá del Río",
+      "province": "Sevilla",
+      "year": 1952,
+      "coordinates": "37°34′26″N 5°54′58″O"
+    },
+    {
+      "settlement": "La Ina (viviendas diseminadas)",
+      "municipality": "Jerez de la Frontera",
+      "province": "Cádiz",
+      "year": 1952,
+      "coordinates": "36°38′10″N 6°01′48″O"
+    },
+    {
+      "settlement": "Coto de Bornos",
+      "municipality": "Bornos",
+      "province": "Cádiz",
+      "year": 1952,
+      "coordinates": "36°51′03″N 5°41′37″O"
+    },
+    {
+      "settlement": "Puigmoreno",
+      "municipality": "Alcañiz",
+      "province": "Teruel",
+      "year": 1953,
+      "coordinates": "41°06′28″N 0°15′00″O"
+    },
+    {
+      "settlement": "Bardenas (en origen Bardena del Caudillo)",
+      "municipality": "Ejea de los Caballeros",
+      "province": "Zaragoza",
+      "year": 1953,
+      "coordinates": "42°10′37″N 1°11′59″O"
+    },
+    {
+      "settlement": "El Sabinar",
+      "municipality": "Ejea de los Caballeros",
+      "province": "Zaragoza",
+      "year": 1953,
+      "coordinates": "42°05′00″N 1°13′55″O"
+    },
+    {
+      "settlement": "Santa Anastasia",
+      "municipality": "Ejea de los Caballeros",
+      "province": "Zaragoza",
+      "year": 1953,
+      "coordinates": "42°08′24″N 1°13′49″O"
+    },
+    {
+      "settlement": "Arrabal de San Sebastián",
+      "municipality": "Ciudad Rodrigo",
+      "province": "Salamanca",
+      "year": 1953,
+      "coordinates": "40°34′55″N 6°31′17″O"
+    },
+    {
+      "settlement": "El Bercial",
+      "municipality": "Alcolea de Tajo",
+      "province": "Toledo",
+      "year": 1953,
+      "coordinates": "39°47′25″N 5°06′32″O"
+    },
+    {
+      "settlement": "Barbaño",
+      "municipality": "Montijo",
+      "province": "Badajoz",
+      "year": 1953,
+      "coordinates": "38°52′26″N 6°35′12″O"
+    },
+    {
+      "settlement": "Llanos del Caudillo",
+      "municipality": "Llanos del Caudillo",
+      "province": "Ciudad Real",
+      "year": 1953,
+      "coordinates": "39°07′06″N 3°21′06″O"
+    },
+    {
+      "settlement": "Algallarín",
+      "municipality": "Adamuz",
+      "province": "Córdoba",
+      "year": 1953,
+      "coordinates": "38°00′00″N 4°27′19″O"
+    },
+    {
+      "settlement": "Nueva Jarilla",
+      "municipality": "Jerez de la Frontera",
+      "province": "Cádiz",
+      "year": 1953,
+      "coordinates": "36°45′32″N 6°01′47″O"
+    },
+    {
+      "settlement": "La Ropera",
+      "municipality": "Andújar",
+      "province": "Jaén",
+      "year": 1953,
+      "coordinates": "38°03′12″N 4°06′11″O"
+    },
+    {
+      "settlement": "La Quintería",
+      "municipality": "Villanueva de la Reina",
+      "province": "Jaén",
+      "year": 1953,
+      "coordinates": "38°00′58″N 3°57′05″O"
+    },
+    {
+      "settlement": "Campillo del Río",
+      "municipality": "Torreblascopedro",
+      "province": "Jaén",
+      "year": 1953,
+      "coordinates": "37°57′34″N 3°39′59″O"
+    },
+    {
+      "settlement": "Guadalén (en origen, Guadalén del Caudillo)",
+      "municipality": "Vilches",
+      "province": "Jaén",
+      "year": 1953,
+      "coordinates": "38°08′32″N 3°30′26″O"
+    },
+    {
+      "settlement": "San Isidro (en origen, San Isidro de Albatera)",
+      "municipality": "San Isidro",
+      "province": "Alicante",
+      "year": 1953,
+      "coordinates": "38°10′01″N 0°50′24″O"
+    },
+    {
+      "settlement": "Frula",
+      "municipality": "Almuniente",
+      "province": "Huesca",
+      "year": 1954,
+      "coordinates": "41°54′36″N 0°26′50″O"
+    },
+    {
+      "settlement": "Montesusín",
+      "municipality": "Grañén",
+      "province": "Huesca",
+      "year": 1954,
+      "coordinates": "41°53′07″N 0°23′34″O"
+    },
+    {
+      "settlement": "Puilatos",
+      "municipality": "Zuera",
+      "province": "Zaragoza",
+      "year": 1954,
+      "coordinates": "41°54′38″N 0°45′7″O"
+    },
+    {
+      "settlement": "San Jorge",
+      "municipality": "Almudévar",
+      "province": "Huesca",
+      "year": 1954,
+      "coordinates": "41°59′50″N 0°38′48″O"
+    },
+    {
+      "settlement": "Valsalada",
+      "municipality": "Almudévar",
+      "province": "Huesca",
+      "year": 1954,
+      "coordinates": "42°02′54″N 0°38′57″O"
+    },
+    {
+      "settlement": "El Bayo",
+      "municipality": "Ejea de los Caballeros",
+      "province": "Zaragoza",
+      "year": 1954,
+      "coordinates": "42°11′17″N 1°15′51″O"
+    },
+    {
+      "settlement": "Figarol",
+      "municipality": "Carcastillo",
+      "province": "Navarra",
+      "year": 1954,
+      "coordinates": "42°21′5″N 1°22′2″O"
+    },
+    {
+      "settlement": "Pinsoro",
+      "municipality": "Ejea de los Caballeros",
+      "province": "Zaragoza",
+      "year": 1954,
+      "coordinates": "42°11′43″N 1°20′10″O"
+    },
+    {
+      "settlement": "Rada",
+      "municipality": "Murillo el Cuende",
+      "province": "Navarra",
+      "year": 1954,
+      "coordinates": "42°19′11″N 1°34′27″O"
+    },
+    {
+      "settlement": "Sancho Abarca",
+      "municipality": "Tauste",
+      "province": "Zaragoza",
+      "year": 1954,
+      "coordinates": "41°59′07″N 1°16′14″O"
+    },
+    {
+      "settlement": "Valareña",
+      "municipality": "Ejea de los Caballeros",
+      "province": "Zaragoza",
+      "year": 1954,
+      "coordinates": "42°07′56″N 1°18′34″O"
+    },
+    {
+      "settlement": "La Joyosa (ampliación)",
+      "municipality": "La Joyosa",
+      "province": "Zaragoza",
+      "year": 1954,
+      "coordinates": "41°44′41″N 1°04′22″O"
+    },
+    {
+      "settlement": "San Rafael de la Santa Espina",
+      "municipality": "Castromonte",
+      "province": "Valladolid",
+      "year": 1954,
+      "coordinates": "41°43′56″N 5°05′53″O"
+    },
+    {
+      "settlement": "San Bernardo",
+      "municipality": "Valbuena de Duero",
+      "province": "Valladolid",
+      "year": 1954,
+      "coordinates": "41°37′53″N 4°15′43″O"
+    },
+    {
+      "settlement": "Ivanrey",
+      "municipality": "Ciudad Rodrigo",
+      "province": "Salamanca",
+      "year": 1954,
+      "coordinates": "40°36′26″N 6°33′36″O"
+    },
+    {
+      "settlement": "La Moheda",
+      "municipality": "Gata",
+      "province": "Cáceres",
+      "year": 1954,
+      "coordinates": "40°05′52″N 6°37′19″O"
+    },
+    {
+      "settlement": "Vegaviana",
+      "municipality": "Vegaviana",
+      "province": "Cáceres",
+      "year": 1954,
+      "coordinates": "40°02′26″N 6°43′04″O"
+    },
+    {
+      "settlement": "Valdesalor",
+      "municipality": "Cáceres",
+      "province": "Cáceres",
+      "year": 1954,
+      "coordinates": "39°22′41″N 6°20′52″O"
+    },
+    {
+      "settlement": "Rincón de Ballesteros",
+      "municipality": "Cáceres",
+      "province": "Cáceres",
+      "year": 1954,
+      "coordinates": "39°11′46″N 6°23′34″O"
+    },
+    {
+      "settlement": "Gévora (en origen, Gévora del Caudillo)",
+      "municipality": "Badajoz",
+      "province": "Badajoz",
+      "year": 1954,
+      "coordinates": "38°55′14″N 6°56′34″O"
+    },
+    {
+      "settlement": "Novelda del Guadiana",
+      "municipality": "Badajoz",
+      "province": "Badajoz",
+      "year": 1954,
+      "coordinates": "38°56′20″N 6°50′02″O"
+    },
+    {
+      "settlement": "Sagrajas",
+      "municipality": "Badajoz",
+      "province": "Badajoz",
+      "year": 1954,
+      "coordinates": "38°55′23″N 6°54′05″O"
+    },
+    {
+      "settlement": "La Bazana",
+      "municipality": "Jerez de los Caballeros",
+      "province": "Badajoz",
+      "year": 1954,
+      "coordinates": "38°16′34″N 6°44′43″O"
+    },
+    {
+      "settlement": "San Francisco de Olivenza",
+      "municipality": "Olivenza",
+      "province": "Badajoz",
+      "year": 1954,
+      "coordinates": "38°44′50″N 7°06′22″O"
+    },
+    {
+      "settlement": "San Rafael de Olivenza",
+      "municipality": "Olivenza",
+      "province": "Badajoz",
+      "year": 1954,
+      "coordinates": "38°43′12″N 7°03′12″O"
+    },
+    {
+      "settlement": "Pueblonuevo del Bullaque",
+      "municipality": "Retuerta del Bullaque",
+      "province": "Ciudad Real",
+      "year": 1954,
+      "coordinates": "39°18′16″N 4°15′27″O"
+    },
+    {
+      "settlement": "Santa Quiteria",
+      "municipality": "Alcoba de los Montes",
+      "province": "Ciudad Real",
+      "year": 1954,
+      "coordinates": "39°15′26″N 4°22′01″O"
+    },
+    {
+      "settlement": "El Calonge",
+      "municipality": "Palma del Río",
+      "province": "Córdoba",
+      "year": 1954,
+      "coordinates": "37°40′18″N 5°22′32″O"
+    },
+    {
+      "settlement": "San Antonio del Carpio",
+      "municipality": "El Carpio",
+      "province": "Córdoba",
+      "year": 1954,
+      "coordinates": "37°57′30″N 4°31′10″O"
+    },
+    {
+      "settlement": "San Ignacio del Viar",
+      "municipality": "Alcalá del Río",
+      "province": "Sevilla",
+      "year": 1954,
+      "coordinates": "37°32′46″N 5°59′46″O"
+    },
+    {
+      "settlement": "Estella del Marqués",
+      "municipality": "Jerez de la Frontera",
+      "province": "Cádiz",
+      "year": 1954,
+      "coordinates": "36°41′03″N 6°04′30″O"
+    },
+    {
+      "settlement": "Guadalcacín (en origen, Guadalcacín del Caudillo)",
+      "municipality": "Jerez de la Frontera",
+      "province": "Cádiz",
+      "year": 1954,
+      "coordinates": "36°42′47″N 6°05′25″O"
+    },
+    {
+      "settlement": "Guadalimar (en origen, Guadalimar del Caudillo)",
+      "municipality": "Lupión",
+      "province": "Jaén",
+      "year": 1954,
+      "coordinates": "38°01′14″N 3°36′45″O"
+    },
+    {
+      "settlement": "Donadío",
+      "municipality": "Úbeda",
+      "province": "Jaén",
+      "year": 1954,
+      "coordinates": "37°55′39″N 3°21′54″O"
+    },
+    {
+      "settlement": "Agrupación de Mogón",
+      "municipality": "Villacarrillo",
+      "province": "Jaén",
+      "year": 1954,
+      "coordinates": "38°03′15″N 3°04′14″O"
+    },
+    {
+      "settlement": "Agrupación de Santo Tomé",
+      "municipality": "Santo Tomé",
+      "province": "Jaén",
+      "year": 1954,
+      "coordinates": "38°01′33″N 3°07′46″O"
+    },
+    {
+      "settlement": "San Miguel",
+      "municipality": "Úbeda",
+      "province": "Jaén",
+      "year": 1954,
+      "coordinates": "37°56′49″N 3°14′25″O"
+    },
+    {
+      "settlement": "Solana de Torralba",
+      "municipality": "Úbeda",
+      "province": "Jaén",
+      "year": 1954,
+      "coordinates": "37°59′18″N 3°10′19″O"
+    },
+    {
+      "settlement": "Valdecazorla",
+      "municipality": "Cazorla",
+      "province": "Jaén",
+      "year": 1954,
+      "coordinates": "37°58′16″N 3°09′28″O"
+    },
+    {
+      "settlement": "Veracruz",
+      "municipality": "Úbeda",
+      "province": "Jaén",
+      "year": 1954,
+      "coordinates": "38°01′36″N 3°08′53″O"
+    },
+    {
+      "settlement": "El Parador de la Asunción",
+      "municipality": "Roquetas de Mar",
+      "province": "Almería",
+      "year": 1954,
+      "coordinates": "36°48′42″N 2°36′01″O"
+    },
+    {
+      "settlement": "Roquetas de Mar (ampliación)",
+      "municipality": "Roquetas de Mar",
+      "province": "Almería",
+      "year": 1954,
+      "coordinates": "36°45′49″N 2°36′55″O"
+    },
+    {
+      "settlement": "Sanjuanejo",
+      "municipality": "Ciudad Rodrigo",
+      "province": "Salamanca",
+      "year": 1955,
+      "coordinates": "40°34′13″N 6°29′29″O"
+    },
+    {
+      "settlement": "Balboa",
+      "municipality": "Badajoz",
+      "province": "Badajoz",
+      "year": 1955,
+      "coordinates": "38°54′19″N 6°49′05″O"
+    },
+    {
+      "settlement": "Guadajira",
+      "municipality": "Lobón",
+      "province": "Badajoz",
+      "year": 1955,
+      "coordinates": "38°51′07″N 6°40′49″O"
+    },
+    {
+      "settlement": "Villafranco del Guadiana",
+      "municipality": "Badajoz",
+      "province": "Badajoz",
+      "year": 1955,
+      "coordinates": "38°53′05″N 6°51′40″O"
+    },
+    {
+      "settlement": "Entrerríos",
+      "municipality": "Villanueva de la Serena",
+      "province": "Badajoz",
+      "year": 1955,
+      "coordinates": "38°59′42″N 5°43′18″O"
+    },
+    {
+      "settlement": "Bazán",
+      "municipality": "Viso del Marqués",
+      "province": "Ciudad Real",
+      "year": 1955,
+      "coordinates": "38°36′00″N 3°32′47″O"
+    },
+    {
+      "settlement": "Villalba de Calatrava",
+      "municipality": "Viso del Marqués",
+      "province": "Ciudad Real",
+      "year": 1955,
+      "coordinates": "38°38′03″N 3°37′34″O"
+    },
+    {
+      "settlement": "La Cartuja de Monegros",
+      "municipality": "Sariñena",
+      "province": "Huesca",
+      "year": 1956,
+      "coordinates": "41°45′22″N 0°17′22″O"
+    },
+    {
+      "settlement": "Corbaz",
+      "municipality": "Grañén",
+      "province": "Huesca",
+      "year": 1956,
+      "coordinates": "41°54′24″N 0°18′43″O"
+    },
+    {
+      "settlement": "San Juan del Flumen",
+      "municipality": "Sariñena",
+      "province": "Huesca",
+      "year": 1956,
+      "coordinates": "41°46′11″N 0°13′55″O"
+    },
+    {
+      "settlement": "San Lorenzo del Flumen",
+      "municipality": "Lalueza",
+      "province": "Huesca",
+      "year": 1956,
+      "coordinates": "41°52′18″N 0°12′02″O"
+    },
+    {
+      "settlement": "Sodeto",
+      "municipality": "Alberuela de Tubo",
+      "province": "Huesca",
+      "year": 1956,
+      "coordinates": "41°53′25″N 0°15′11″O"
+    },
+    {
+      "settlement": "Cantalobos",
+      "municipality": "Lanaja",
+      "province": "Huesca",
+      "year": 1956,
+      "coordinates": "41°49′48″N 0°21′34″O"
+    },
+    {
+      "settlement": "Pla de la Font",
+      "municipality": "Gimenells i el Pla de la Font",
+      "province": "Lérida",
+      "year": 1956,
+      "coordinates": "41°41′14″N 0°21′10″E"
+    },
+    {
+      "settlement": "Posada del Bierzo",
+      "municipality": "Carracedelo",
+      "province": "León",
+      "year": 1956,
+      "coordinates": "42°32′19″N 6°42′50″O"
+    },
+    {
+      "settlement": "Bárcena del Bierzo (en origen, Bárcena del Caudillo)",
+      "municipality": "Ponferrada",
+      "province": "León",
+      "year": 1956,
+      "coordinates": "42°36′16″N 6°35′45″O"
+    },
+    {
+      "settlement": "Fuentesnuevas (ampliación)",
+      "municipality": "Ponferrada",
+      "province": "León",
+      "year": 1956,
+      "coordinates": "42°34′13″N 6°38′16″O"
+    },
+    {
+      "settlement": "Conejera",
+      "municipality": "Ciudad Rodrigo",
+      "province": "Salamanca",
+      "year": 1956,
+      "coordinates": "40°35′37″N 6°34′17″O"
+    },
+    {
+      "settlement": "Santa Inés",
+      "municipality": "Galisancho",
+      "province": "Salamanca",
+      "year": 1956,
+      "coordinates": "40°42′34″N 5°31′28″O"
+    },
+    {
+      "settlement": "Rosalejo",
+      "municipality": "Rosalejo",
+      "province": "Cáceres",
+      "year": 1956,
+      "coordinates": "39°59′36″N 5°27′24″O"
+    },
+    {
+      "settlement": "Rincón del Obispo",
+      "municipality": "Coria",
+      "province": "Cáceres",
+      "year": 1956,
+      "coordinates": "39°58′00″N 6°29′00″O"
+    },
+    {
+      "settlement": "Alcazaba",
+      "municipality": "Badajoz",
+      "province": "Badajoz",
+      "year": 1956,
+      "coordinates": "38°57′12″N 6°44′27″O"
+    },
+    {
+      "settlement": "Gargáligas",
+      "municipality": "Don Benito",
+      "province": "Badajoz",
+      "year": 1956,
+      "coordinates": "39°03′11″N 5°39′08″O"
+    },
+    {
+      "settlement": "Ruecas",
+      "municipality": "Don Benito",
+      "province": "Badajoz",
+      "year": 1956,
+      "coordinates": "39°02′23″N 5°52′33″O"
+    },
+    {
+      "settlement": "Valdivia",
+      "municipality": "Villanueva de la Serena",
+      "province": "Badajoz",
+      "year": 1956,
+      "coordinates": "39°02′01″N 5°42′40″O"
+    },
+    {
+      "settlement": "Santa Cruz (ampliación)",
+      "municipality": "Córdoba",
+      "province": "Córdoba",
+      "year": 1956,
+      "coordinates": "37°44′01″N 4°38′03″O"
+    },
+    {
+      "settlement": "La Barca de la Florida",
+      "municipality": "Jerez de la Frontera",
+      "province": "Cádiz",
+      "year": 1956,
+      "coordinates": "36°38′57″N 5°56′02″O"
+    },
+    {
+      "settlement": "José Antonio",
+      "municipality": "Jerez de la Frontera",
+      "province": "Cádiz",
+      "year": 1956,
+      "coordinates": "36°40′16″N 5°54′26″O"
+    },
+    {
+      "settlement": "Fuensanta",
+      "municipality": "Pinos Puente",
+      "province": "Granada",
+      "year": 1956,
+      "coordinates": "37°10′48″N 3°54′10″O"
+    },
+    {
+      "settlement": "Loreto",
+      "municipality": "Moraleda de Zafayona",
+      "province": "Granada",
+      "year": 1956,
+      "coordinates": "37°11′11″N 3°57′25″O"
+    },
+    {
+      "settlement": "Peñuelas",
+      "municipality": "Láchar",
+      "province": "Granada",
+      "year": 1956,
+      "coordinates": "37°10′28″N 3°51′23″O"
+    },
+    {
+      "settlement": "Romilla la Nueva",
+      "municipality": "Chauchina",
+      "province": "Granada",
+      "year": 1956,
+      "coordinates": "37°09′51″N 3°48′15″O"
+    },
+    {
+      "settlement": "Puente del Obispo",
+      "municipality": "Baeza",
+      "province": "Jaén",
+      "year": 1956,
+      "coordinates": "37°57′04″N 3°32′24″O"
+    },
+    {
+      "settlement": "Sotogordo",
+      "municipality": "Mancha Real",
+      "province": "Jaén",
+      "year": 1956,
+      "coordinates": "37°57′08″N 3°35′52″O"
+    },
+    {
+      "settlement": "Vados de Torralba",
+      "municipality": "Villatorres",
+      "province": "Jaén",
+      "year": 1956,
+      "coordinates": "37°56′35″N 3°38′26″O"
+    },
+    {
+      "settlement": "Arroturas",
+      "municipality": "Villacarrillo",
+      "province": "Jaén",
+      "year": 1956,
+      "coordinates": "38°03′22″N 3°02′59″O"
+    },
+    {
+      "settlement": "Valfonda de Santa Ana",
+      "municipality": "Torres de Barbués",
+      "province": "Huesca",
+      "year": 1957,
+      "coordinates": "41°57′01″N 0°28′06″O"
+    },
+    {
+      "settlement": "Barquilla de Pinares",
+      "municipality": "Talayuela",
+      "province": "Cáceres",
+      "year": 1957,
+      "coordinates": "40°03′00″N 5°26′00″O"
+    },
+    {
+      "settlement": "Pueblonuevo de Miramontes",
+      "municipality": "Pueblonuevo de Miramontes",
+      "province": "Cáceres",
+      "year": 1957,
+      "coordinates": "40°03′38″N 5°22′44″O"
+    },
+    {
+      "settlement": "Santa María de las Lomas",
+      "municipality": "Talayuela",
+      "province": "Cáceres",
+      "year": 1957,
+      "coordinates": "40°00′38″N 5°34′10″O"
+    },
+    {
+      "settlement": "Tiétar (en origen, Tiétar del Caudillo)",
+      "municipality": "Tiétar",
+      "province": "Cáceres",
+      "year": 1957,
+      "coordinates": "40°01′46″N 5°28′58″O"
+    },
+    {
+      "settlement": "Alagón del Río (en origen, Alagón del Caudillo)",
+      "municipality": "Alagón del Río",
+      "province": "Cáceres",
+      "year": 1957,
+      "coordinates": "39°58′24″N 6°19′02″O"
+    },
+    {
+      "settlement": "El Batán",
+      "municipality": "Guijo de Galisteo",
+      "province": "Cáceres",
+      "year": 1957,
+      "coordinates": "39°58′17″N 6°22′42″O"
+    },
+    {
+      "settlement": "Puebla de Argeme",
+      "municipality": "Coria",
+      "province": "Cáceres",
+      "year": 1957,
+      "coordinates": "39°59′00″N 6°27′00″O"
+    },
+    {
+      "settlement": "Valdebótoa",
+      "municipality": "Badajoz",
+      "province": "Badajoz",
+      "year": 1957,
+      "coordinates": "38°58′03″N 6°55′27″O"
+    },
+    {
+      "settlement": "Los Guadalperales",
+      "municipality": "Acedera",
+      "province": "Badajoz",
+      "year": 1957,
+      "coordinates": "39°05′03″N 5°37′32″O"
+    },
+    {
+      "settlement": "El Torviscal",
+      "municipality": "Don Benito",
+      "province": "Badajoz",
+      "year": 1957,
+      "coordinates": "39°04′20″N 5°45′23″O"
+    },
+    {
+      "settlement": "Vegas Altas",
+      "municipality": "Navalvillar de Pela",
+      "province": "Badajoz",
+      "year": 1957,
+      "coordinates": "39°07′47″N 5°33′46″O"
+    },
+    {
+      "settlement": "Zurbarán",
+      "municipality": "Villanueva de la Serena",
+      "province": "Badajoz",
+      "year": 1957,
+      "coordinates": "39°03′58″N 5°43′22″O"
+    },
+    {
+      "settlement": "Cinco Casas",
+      "municipality": "Alcázar de San Juan",
+      "province": "Ciudad Real",
+      "year": 1957,
+      "coordinates": "39°10′28.03″N 3°14′09.0″O"
+    },
+    {
+      "settlement": "San Isidro del Guadalete",
+      "municipality": "Jerez de la Frontera",
+      "province": "Cádiz",
+      "year": 1957,
+      "coordinates": "36°38′37″N 5°59′20″O"
+    },
+    {
+      "settlement": "El Chaparral",
+      "municipality": "Albolote",
+      "province": "Granada",
+      "year": 1957,
+      "coordinates": "37°15′27″N 3°39′21″O"
+    },
+    {
+      "settlement": "Buenavista",
+      "municipality": "Alhama de Granada",
+      "province": "Granada",
+      "year": 1957,
+      "coordinates": "37°06′19″N 3°59′16″O"
+    },
+    {
+      "settlement": "Vegas de Triana",
+      "municipality": "Andújar",
+      "province": "Jaén",
+      "year": 1957,
+      "coordinates": "38°01′03″N 4°03′20″O"
+    },
+    {
+      "settlement": "Fresno Alhándiga",
+      "municipality": "Fresno Alhándiga",
+      "province": "Salamanca",
+      "year": 1958,
+      "coordinates": "40°42′46″N 5°36′58″O"
+    },
+    {
+      "settlement": "Espiñeira (viviendas diseminadas)",
+      "municipality": "Cospeito",
+      "province": "Lugo",
+      "year": 1958,
+      "coordinates": "43°15′43″N 7°33′20″O"
+    },
+    {
+      "settlement": "Arneiro (viviendas diseminadas)",
+      "municipality": "Cospeito",
+      "province": "Lugo",
+      "year": 1958,
+      "coordinates": "43°15′18″N 7°28′56″O"
+    },
+    {
+      "settlement": "Veiga do Pumar (viviendas diseminadas)",
+      "municipality": "Cospeito",
+      "province": "Lugo",
+      "year": 1958,
+      "coordinates": "43°12′42″N 7°28′16″O"
+    },
+    {
+      "settlement": "Matodoso (viviendas diseminadas)",
+      "municipality": "Castro de Rey",
+      "province": "Lugo",
+      "year": 1958,
+      "coordinates": "43°10′6″N 7°30′3″O"
+    },
+    {
+      "settlement": "Corralejo (viviendas diseminadas)",
+      "municipality": "Belvís de la Jara",
+      "province": "Toledo",
+      "year": 1958,
+      "coordinates": "39°50′29″N 4°57′9″O"
+    },
+    {
+      "settlement": "Canturias (viviendas diseminadas)",
+      "municipality": "Belvís de la Jara",
+      "province": "Toledo",
+      "year": 1958,
+      "coordinates": "39°49′12″N 4°58′42″O"
+    },
+    {
+      "settlement": "Brovales",
+      "municipality": "Jerez de los Caballeros",
+      "province": "Badajoz",
+      "year": 1958,
+      "coordinates": "38°20′58″N 6°41′03″O"
+    },
+    {
+      "settlement": "Los Mirones",
+      "municipality": "Calzada de Calatrava",
+      "province": "Ciudad Real",
+      "year": 1958,
+      "coordinates": "38°36′29″N 3°41′59″O"
+    },
+    {
+      "settlement": "Bembézar (en origen, Bembézar del Caudillo)",
+      "municipality": "Hornachuelos",
+      "province": "Córdoba",
+      "year": 1958,
+      "coordinates": "37°47′42″N 5°14′14″O"
+    },
+    {
+      "settlement": "Céspedes",
+      "municipality": "Hornachuelos",
+      "province": "Córdoba",
+      "year": 1958,
+      "coordinates": "37°45′21″N 5°15′20″O"
+    },
+    {
+      "settlement": "Mesas de Guadalora",
+      "municipality": "Hornachuelos",
+      "province": "Córdoba",
+      "year": 1958,
+      "coordinates": "37°46′26″N 5°14′25″O"
+    },
+    {
+      "settlement": "Camponuevo del Caudillo",
+      "municipality": "La Mojonera",
+      "province": "Almería",
+      "year": 1958,
+      "coordinates": "36°45′08″N 2°41′02″O"
+    },
+    {
+      "settlement": "Las Norias",
+      "municipality": "El Ejido",
+      "province": "Almería",
+      "year": 1958,
+      "coordinates": "36°45′24″N 2°44′36″O"
+    },
+    {
+      "settlement": "Campohermoso",
+      "municipality": "Níjar",
+      "province": "Almería",
+      "year": 1958,
+      "coordinates": "36°56′00″N 2°07′00″O"
+    },
+    {
+      "settlement": "El Boyeral",
+      "municipality": "Sangüesa",
+      "province": "Navarra",
+      "year": 1959,
+      "coordinates": "42°33′7″N 1°12′16″O"
+    },
+    {
+      "settlement": "Campo Real",
+      "municipality": "Sos del Rey Católico",
+      "province": "Zaragoza",
+      "year": 1959,
+      "coordinates": "42°32′40″N 1°15′45″O"
+    },
+    {
+      "settlement": "Gabarderal",
+      "municipality": "Sangüesa",
+      "province": "Navarra",
+      "year": 1959,
+      "coordinates": "42°32′32″N 1°17′53″O"
+    },
+    {
+      "settlement": "San Isidro del Pinar",
+      "municipality": "Cáseda",
+      "province": "Navarra",
+      "year": 1959,
+      "coordinates": "42°26′13″N 1°22′16″O"
+    },
+    {
+      "settlement": "Cascón de la Nava",
+      "municipality": "Villaumbrales",
+      "province": "Palencia",
+      "year": 1959,
+      "coordinates": "42°03′24″N 4°38′38″O"
+    },
+    {
+      "settlement": "Castillejo",
+      "municipality": "Pedrosillo de los Aires",
+      "province": "Salamanca",
+      "year": 1959,
+      "coordinates": "40°41′01″N 5°39′17″O"
+    },
+    {
+      "settlement": "Docenario",
+      "municipality": "Zalamea de la Serena",
+      "province": "Badajoz",
+      "year": 1959,
+      "coordinates": "38°40′43″N 5°41′34″O"
+    },
+    {
+      "settlement": "Puebla de Alcollarín",
+      "municipality": "Villar de Rena",
+      "province": "Badajoz",
+      "year": 1959,
+      "coordinates": "39°06′37″N 5°47′18″O"
+    },
+    {
+      "settlement": "Cortijo Nuevo (viviendas diseminadas)",
+      "municipality": "Santa Fe",
+      "province": "Granada",
+      "year": 1959,
+      "coordinates": "37°9′29″N 3°45′52″O"
+    },
+    {
+      "settlement": "Cotílfar",
+      "municipality": "Domingo Pérez de Granada",
+      "province": "Granada",
+      "year": 1959,
+      "coordinates": "37°30′54″N 3°28′27″O"
+    },
+    {
+      "settlement": "Calahonda (ampliación)",
+      "municipality": "Motril",
+      "province": "Granada",
+      "year": 1959,
+      "coordinates": "36°42′03″N 3°24′58″O"
+    },
+    {
+      "settlement": "Las Marinas",
+      "municipality": "Roquetas de Mar",
+      "province": "Almería",
+      "year": 1959,
+      "coordinates": "36°43′57″N 2°37′53″O"
+    },
+    {
+      "settlement": "Puebloblanco",
+      "municipality": "Níjar",
+      "province": "Almería",
+      "year": 1959,
+      "coordinates": "36°54′40″N 2°07′56″O"
+    },
+    {
+      "settlement": "El Realengo",
+      "municipality": "Crevillente",
+      "province": "Alicante",
+      "year": 1959,
+      "coordinates": "38°11′57″N 0°48′34″O"
+    },
+    {
+      "settlement": "Mingogil",
+      "municipality": "Hellín",
+      "province": "Albacete",
+      "year": 1959,
+      "coordinates": "38°27′39″N 1°44′27″O"
+    },
+    {
+      "settlement": "Nava Campaña",
+      "municipality": "Hellín",
+      "province": "Albacete",
+      "year": 1959,
+      "coordinates": "38°29′26″N 1°39′00″O"
+    },
+    {
+      "settlement": "Alera",
+      "municipality": "Sádaba",
+      "province": "Zaragoza",
+      "year": 1960,
+      "coordinates": "42°18′30″N 1°21′13″O"
+    },
+    {
+      "settlement": "Torrejón de Alba",
+      "municipality": "Alba de Tormes",
+      "province": "Salamanca",
+      "year": 1960,
+      "coordinates": "40°47′48″N 5°32′31″O"
+    },
+    {
+      "settlement": "Carrascalejo de Huebra",
+      "municipality": "La Sagrada",
+      "province": "Salamanca",
+      "year": 1960,
+      "coordinates": "40°43′14″N 6°03′16″O"
+    },
+    {
+      "settlement": "Obando",
+      "municipality": "Navalvillar de Pela",
+      "province": "Badajoz",
+      "year": 1960,
+      "coordinates": "39°07′00″N 5°29′43″O"
+    },
+    {
+      "settlement": "Consolación (en origen, Villanueva de Franco)",
+      "municipality": "Valdepeñas",
+      "province": "Ciudad Real",
+      "year": 1960,
+      "coordinates": "38°53′40″N 3°23′23″O"
+    },
+    {
+      "settlement": "La Greduela (viviendas diseminadas)",
+      "municipality": "Jerez de la Frontera",
+      "province": "Cádiz",
+      "year": 1960,
+      "coordinates": "36°38′51″N 6°3′11″O"
+    },
+    {
+      "settlement": "La Pedrosa",
+      "municipality": "Arcos de la Frontera",
+      "province": "Cádiz",
+      "year": 1960,
+      "coordinates": "36°42′8″N 5°50′16″O"
+    },
+    {
+      "settlement": "El Puntalón",
+      "municipality": "Motril",
+      "province": "Granada",
+      "year": 1960,
+      "coordinates": "36°43′45″N 3°28′50″O"
+    },
+    {
+      "settlement": "Atochares",
+      "municipality": "Níjar",
+      "province": "Almería",
+      "year": 1960,
+      "coordinates": "36°52′50″N 2°09′37″O"
+    },
+    {
+      "settlement": "Vencillón",
+      "municipality": "Vencillón",
+      "province": "Huesca",
+      "year": 1961,
+      "coordinates": "41°42′18″N 0°19′19″E"
+    },
+    {
+      "settlement": "Cilloruelo",
+      "municipality": "Encinas de Abajo",
+      "province": "Salamanca",
+      "year": 1961,
+      "coordinates": "40°54′24″N 5°28′02″O"
+    },
+    {
+      "settlement": "Lácara",
+      "municipality": "Montijo",
+      "province": "Badajoz",
+      "year": 1961,
+      "coordinates": "38°56′02″N 6°32′56″O"
+    },
+    {
+      "settlement": "Alvarado",
+      "municipality": "Badajoz",
+      "province": "Badajoz",
+      "year": 1961,
+      "coordinates": "38°48′36″N 6°47′27″O"
+    },
+    {
+      "settlement": "Palazuelo",
+      "municipality": "Villar de Rena",
+      "province": "Badajoz",
+      "year": 1961,
+      "coordinates": "39°06′38″N 5°44′24″O"
+    },
+    {
+      "settlement": "Pizarro",
+      "municipality": "Campo Lugar",
+      "province": "Cáceres",
+      "year": 1961,
+      "coordinates": "39°09′10″N 5°47′31″O"
+    },
+    {
+      "settlement": "Umbría de Fresnedas",
+      "municipality": "Viso del Marqués",
+      "province": "Ciudad Real",
+      "year": 1961,
+      "coordinates": "38°35′05″N 3°39′41″O"
+    },
+    {
+      "settlement": "Espeluy",
+      "municipality": "Espeluy",
+      "province": "Jaén",
+      "year": 1961,
+      "coordinates": "38°01′56″N 3°51′44″O"
+    },
+    {
+      "settlement": "Loriguilla",
+      "municipality": "Loriguilla",
+      "province": "Valencia",
+      "year": 1961,
+      "coordinates": "39°29′25″N 0°34′17″O"
+    },
+    {
+      "settlement": "Marines",
+      "municipality": "Marines",
+      "province": "Valencia",
+      "year": 1961,
+      "coordinates": "39°40′30″N 0°33′40″O"
+    },
+    {
+      "settlement": "Masía del Carril",
+      "municipality": "Domeño",
+      "province": "Valencia",
+      "year": 1961,
+      "coordinates": "39°39′35″N 0°40′22″O"
+    },
+    {
+      "settlement": "Amatos",
+      "municipality": "Calvarrasa de Abajo",
+      "province": "Salamanca",
+      "year": 1962,
+      "coordinates": "40°57′53″N 5°30′20″O"
+    },
+    {
+      "settlement": "Casar de Miajadas",
+      "municipality": "Miajadas",
+      "province": "Cáceres",
+      "year": 1962,
+      "coordinates": "39°07′19″N 5°50′16″O"
+    },
+    {
+      "settlement": "Hernán Cortés",
+      "municipality": "Don Benito",
+      "province": "Badajoz",
+      "year": 1962,
+      "coordinates": "39°01′36″N 5°55′59″O"
+    },
+    {
+      "settlement": "Valdehornillos",
+      "municipality": "Don Benito",
+      "province": "Badajoz",
+      "year": 1962,
+      "coordinates": "39°03′31″N 5°58′35″O"
+    },
+    {
+      "settlement": "Vivares",
+      "municipality": "Don Benito",
+      "province": "Badajoz",
+      "year": 1962,
+      "coordinates": "39°05′13″N 5°53′46″O"
+    },
+    {
+      "settlement": "Rivero de Posadas",
+      "municipality": "Posadas",
+      "province": "Córdoba",
+      "year": 1962,
+      "coordinates": "37°47′29″N 5°08′37″O"
+    },
+    {
+      "settlement": "El Trobal",
+      "municipality": "Los Palacios y Villafranca",
+      "province": "Sevilla",
+      "year": 1962,
+      "coordinates": "37°06′30″N 5°57′01″O"
+    },
+    {
+      "settlement": "Cerralba",
+      "municipality": "Pizarra",
+      "province": "Málaga",
+      "year": 1962,
+      "coordinates": "36°44′41″N 4°43′22″O"
+    },
+    {
+      "settlement": "Villafranco del Guadalhorce",
+      "municipality": "Alhaurín el Grande",
+      "province": "Málaga",
+      "year": 1962,
+      "coordinates": "36°42′05″N 4°41′53″O"
+    },
+    {
+      "settlement": "Zalea",
+      "municipality": "Pizarra",
+      "province": "Málaga",
+      "year": 1962,
+      "coordinates": "36°46′00″N 4°44′50″O"
+    },
+    {
+      "settlement": "Cañada de Agra",
+      "municipality": "Hellín",
+      "province": "Albacete",
+      "year": 1962,
+      "coordinates": "38°28′02″N 1°41′49″O"
+    },
+    {
+      "settlement": "Cortichelles",
+      "municipality": "Turís",
+      "province": "Valencia",
+      "year": 1962,
+      "coordinates": "39°23′58″N 0°37′01″O"
+    },
+    {
+      "settlement": "Francos",
+      "municipality": "Machacón",
+      "province": "Salamanca",
+      "year": 1963,
+      "coordinates": "40°55′12″N 5°29′42″O"
+    },
+    {
+      "settlement": "Naharros",
+      "municipality": "Pelabravo",
+      "province": "Salamanca",
+      "year": 1963,
+      "coordinates": "40°57′26″N 5°34′25″O"
+    },
+    {
+      "settlement": "Vegas de Almenara",
+      "municipality": "Peñaflor",
+      "province": "Sevilla",
+      "year": 1963,
+      "coordinates": "37°42′36″N 5°21′56″O"
+    },
+    {
+      "settlement": "Los Chapatales",
+      "municipality": "Los Palacios y Villafranca",
+      "province": "Sevilla",
+      "year": 1963,
+      "coordinates": "37°09′03″N 5°59′02″O"
+    },
+    {
+      "settlement": "Pinzón",
+      "municipality": "Utrera",
+      "province": "Sevilla",
+      "year": 1963,
+      "coordinates": "37°06′33″N 6°00′56″O"
+    },
+    {
+      "settlement": "Valdencín",
+      "municipality": "Torrejoncillo",
+      "province": "Cáceres",
+      "year": 1964,
+      "coordinates": "39°55′00″N 6°24′00″O"
+    },
+    {
+      "settlement": "Alonso de Ojeda",
+      "municipality": "Miajadas",
+      "province": "Cáceres",
+      "year": 1964,
+      "coordinates": "39°07′19″N 5°50′16″O"
+    },
+    {
+      "settlement": "Conquista",
+      "municipality": "Don Benito",
+      "province": "Badajoz",
+      "year": 1964,
+      "coordinates": "39°04′32″N 6°02′13″O"
+    },
+    {
+      "settlement": "Torrefresneda",
+      "municipality": "Guareña",
+      "province": "Badajoz",
+      "year": 1964,
+      "coordinates": "38°59′20″N 6°06′41″O"
+    },
+    {
+      "settlement": "Yelbes",
+      "municipality": "Medellín",
+      "province": "Badajoz",
+      "year": 1964,
+      "coordinates": "38°59′09″N 6°01′33″O"
+    },
+    {
+      "settlement": "Cordobilla",
+      "municipality": "Puente Genil",
+      "province": "Córdoba",
+      "year": 1964,
+      "coordinates": "37°21′31″N 4°43′43″O"
+    },
+    {
+      "settlement": "El Priorato",
+      "municipality": "Lora del Río",
+      "province": "Sevilla",
+      "year": 1964,
+      "coordinates": "37°41′24″N 5°26′23″O"
+    },
+    {
+      "settlement": "La Vereda",
+      "municipality": "Peñaflor",
+      "province": "Sevilla",
+      "year": 1964,
+      "coordinates": "37°42′26″N 5°20′49″O"
+    },
+    {
+      "settlement": "La Montiela",
+      "municipality": "Santaella",
+      "province": "Córdoba",
+      "year": 1964,
+      "coordinates": "37°31′25″N 4°55′07″O"
+    },
+    {
+      "settlement": "Maribáñez",
+      "municipality": "Los Palacios y Villafranca",
+      "province": "Sevilla",
+      "year": 1964,
+      "coordinates": "37°07′58″N 5°53′33″O"
+    },
+    {
+      "settlement": "Trajano",
+      "municipality": "Utrera",
+      "province": "Sevilla",
+      "year": 1964,
+      "coordinates": "37°04′09″N 5°54′31″O"
+    },
+    {
+      "settlement": "Vetaherrado",
+      "municipality": "Las Cabezas de San Juan",
+      "province": "Sevilla",
+      "year": 1964,
+      "coordinates": "37°02′51″N 5°56′59″O"
+    },
+    {
+      "settlement": "Castillo de Doña Blanca",
+      "municipality": "El Puerto de Santa María",
+      "province": "Cádiz",
+      "year": 1964,
+      "coordinates": "36°36′54″N 6°09′59″O"
+    },
+    {
+      "settlement": "Miraelrío",
+      "municipality": "Vilches",
+      "province": "Jaén",
+      "year": 1964,
+      "coordinates": "38°05′46″N 3°31′48″O"
+    },
+    {
+      "settlement": "Carchuna (ampliación)",
+      "municipality": "Motril",
+      "province": "Granada",
+      "year": 1964,
+      "coordinates": "36°42′07″N 3°26′31″O"
+    },
+    {
+      "settlement": "San Isidro de Níjar",
+      "municipality": "Níjar",
+      "province": "Almería",
+      "year": 1964,
+      "coordinates": "36°54′00″N 2°10′00″O"
+    },
+    {
+      "settlement": "San Francisco",
+      "municipality": "Huércal-Overa",
+      "province": "Almería",
+      "year": 1964,
+      "coordinates": "37°25′16″N 1°52′44″O"
+    },
+    {
+      "settlement": "Ons",
+      "municipality": "Bueu",
+      "province": "Pontevedra",
+      "year": 1965,
+      "coordinates": "42°22′35″N 8°55′56″O"
+    },
+    {
+      "settlement": "Pajares de la Rivera",
+      "municipality": "Riolobos",
+      "province": "Cáceres",
+      "year": 1965,
+      "coordinates": "39°54′58″N 6°20′55″O"
+    },
+    {
+      "settlement": "Pradochano",
+      "municipality": "Plasencia",
+      "province": "Cáceres",
+      "year": 1965,
+      "coordinates": "40°00′22″N 6°12′56″O"
+    },
+    {
+      "settlement": "San Gil",
+      "municipality": "Plasencia",
+      "province": "Cáceres",
+      "year": 1965,
+      "coordinates": "39°58′00″N 6°14′00″O"
+    },
+    {
+      "settlement": "Valrío",
+      "municipality": "Guijo de Galisteo",
+      "province": "Cáceres",
+      "year": 1965,
+      "coordinates": "40°00′35″N 6°22′10″O"
+    },
+    {
+      "settlement": "Setefilla",
+      "municipality": "Lora del Río",
+      "province": "Sevilla",
+      "year": 1965,
+      "coordinates": "37°42′14″N 5°29′53″O"
+    },
+    {
+      "settlement": "Adriano",
+      "municipality": "Dos Hermanas",
+      "province": "Sevilla",
+      "year": 1965,
+      "coordinates": "37°11′52″N 5°57′32″O"
+    },
+    {
+      "settlement": "Marismillas",
+      "municipality": "Las Cabezas de San Juan",
+      "province": "Sevilla",
+      "year": 1965,
+      "coordinates": "36°59′50″N 6°00′01″O"
+    },
+    {
+      "settlement": "Sacramento",
+      "municipality": "Las Cabezas de San Juan",
+      "province": "Sevilla",
+      "year": 1965,
+      "coordinates": "37°01′52″N 5°54′17″O"
+    },
+    {
+      "settlement": "San Leandro",
+      "municipality": "Las Cabezas de San Juan",
+      "province": "Sevilla",
+      "year": 1965,
+      "coordinates": "37°01′52″N 5°59′41″O"
+    },
+    {
+      "settlement": "Cañatabla",
+      "municipality": "Domingo Pérez de Granada",
+      "province": "Granada",
+      "year": 1965,
+      "coordinates": "37°29′19″N 3°29′34″O"
+    },
+    {
+      "settlement": "Cártama",
+      "municipality": "Cártama",
+      "province": "Málaga",
+      "year": 1965,
+      "coordinates": "36°42′41″N 4°37′50″O"
+    },
+    {
+      "settlement": "Santa Rosalía",
+      "municipality": "Málaga",
+      "province": "Málaga",
+      "year": 1965,
+      "coordinates": "36°43′51″N 4°34′08″O"
+    },
+    {
+      "settlement": "Puebla de Vícar",
+      "municipality": "Vícar",
+      "province": "Almería",
+      "year": 1966,
+      "coordinates": "36°48′00″N 2°38′46″O"
+    },
+    {
+      "settlement": "Llanos de Antequera",
+      "municipality": "Antequera",
+      "province": "Málaga",
+      "year": 1967,
+      "coordinates": "37°04′18″N 4°34′43″O"
+    },
+    {
+      "settlement": "Villoldo (ampliación)",
+      "municipality": "Villoldo",
+      "province": "Palencia",
+      "year": 1968,
+      "coordinates": "42°14′41″N 4°35′44″O"
+    },
+    {
+      "settlement": "Valderrosas",
+      "municipality": "Carcaboso",
+      "province": "Cáceres",
+      "year": 1968,
+      "coordinates": "40°03′29″N 6°13′57″O"
+    },
+    {
+      "settlement": "Aldea del Conde",
+      "municipality": "Talavera la Real",
+      "province": "Badajoz",
+      "year": 1968,
+      "coordinates": "38°52′16″N 6°45′56″O"
+    },
+    {
+      "settlement": "Castellar de la Frontera",
+      "municipality": "Castellar de la Frontera",
+      "province": "Cádiz",
+      "year": 1968,
+      "coordinates": "36°17′07″N 5°25′13″O"
+    },
+    {
+      "settlement": "San Agustín de Dalías",
+      "municipality": "El Ejido",
+      "province": "Almería",
+      "year": 1968,
+      "coordinates": "36°42′47″N 2°41′37″O"
+    },
+    {
+      "settlement": "El Solanillo",
+      "municipality": "Roquetas de Mar",
+      "province": "Almería",
+      "year": 1968,
+      "coordinates": "36°44′06″N 2°39′27″O"
+    },
+    {
+      "settlement": "Puebla de la Parrilla",
+      "municipality": "Hornachuelos",
+      "province": "Córdoba",
+      "year": 1969,
+      "coordinates": "37°44′49″N 5°11′13″O"
+    },
+    {
+      "settlement": "Grijota (ampliación)",
+      "municipality": "Grijota",
+      "province": "Palencia",
+      "year": 1970,
+      "coordinates": "42°03′09″N 4°34′56″O"
+    },
+    {
+      "settlement": "Frómista (ampliación)",
+      "municipality": "Frómista",
+      "province": "Palencia",
+      "year": 1971,
+      "coordinates": "42°16′02″N 4°24′24″O"
+    },
+    {
+      "settlement": "Aljaima",
+      "municipality": "Cártama",
+      "province": "Málaga",
+      "year": 1971,
+      "coordinates": "36°43′46″N 4°38′4″O"
+    },
+    {
+      "settlement": "Orillena",
+      "municipality": "Lanaja",
+      "province": "Huesca",
+      "year": "",
+      "coordinates": "41°48′02″N 0°17′20″O"
+    },
+    {
+      "settlement": "Santa Engracia",
+      "municipality": "Tauste",
+      "province": "Zaragoza",
+      "year": 1954,
+      "coordinates": "41°56′23″N 1°19′28″O"
+    },
+    {
+      "settlement": "Santa Teresa",
+      "municipality": "Galisancho",
+      "province": "Salamanca",
+      "year": "",
+      "coordinates": "40°43′02″N 5°34′46″O"
+    },
+    {
+      "settlement": "Torrejoncillo (viviendas diseminadas)",
+      "municipality": "Torrejoncillo",
+      "province": "Cáceres",
+      "year": "",
+      "coordinates": "39°53′48″N 6°27′59″O"
+    },
+    {
+      "settlement": "Montijo (viviendas diseminadas)",
+      "municipality": "Montijo",
+      "province": "Badajoz",
+      "year": "",
+      "coordinates": "38°54′36″N 6°37′03″O"
+    },
+    {
+      "settlement": "Lobón (viviendas diseminadas)",
+      "municipality": "Lobón",
+      "province": "Badajoz",
+      "year": "",
+      "coordinates": "38°51′00″N 6°37′27″O"
+    },
+    {
+      "settlement": "Valuengo",
+      "municipality": "Jerez de los Caballeros",
+      "province": "Badajoz",
+      "year": "",
+      "coordinates": "38°18′14″N 6°42′48″O"
+    },
+    {
+      "settlement": "Maruanas",
+      "municipality": "El Carpio",
+      "province": "Córdoba",
+      "year": "",
+      "coordinates": "37°56′07″N 4°28′08″O"
+    },
+    {
+      "settlement": "Burguillos (viviendas diseminadas)",
+      "municipality": "Burguillos",
+      "province": "Sevilla",
+      "year": "",
+      "coordinates": "37°35′09″N 5°58′02″O"
+    },
+    {
+      "settlement": "Torre Melgarejo (viviendas diseminadas)",
+      "municipality": "Jerez de la Frontera",
+      "province": "Cádiz",
+      "year": "",
+      "coordinates": "36°42′59″N 6°01′52″O"
+    },
+    {
+      "settlement": "Rota (ampliación)",
+      "municipality": "Rota",
+      "province": "Cádiz",
+      "year": "",
+      "coordinates": "36°37′22″N 6°21′36″O"
+    },
+    {
+      "settlement": "Llanos del Sotillo",
+      "municipality": "Andújar",
+      "province": "Jaén",
+      "year": "",
+      "coordinates": "38°02′01″N 4°05′13″O"
+    },
+    {
+      "settlement": "Navahermosa",
+      "municipality": "Sierra de Yeguas",
+      "province": "Málaga",
+      "year": "",
+      "coordinates": "37°09′19″N 4°50′31″O"
+    },
+    {
+      "settlement": "La Estacada",
+      "municipality": "Jumilla",
+      "province": "Murcia",
+      "year": "",
+      "coordinates": "38°27′48″N 1°20′8″O"
+    },
+    {
+      "settlement": "Aguas Nuevas",
+      "municipality": "Albacete",
+      "province": "Albacete",
+      "year": "",
+      "coordinates": "38°54′52″N 1°54′57″O"
+    },
+    {
+      "settlement": "Tous",
+      "municipality": "Tous",
+      "province": "Valencia",
+      "year": "",
+      "coordinates": "39°08′17″N 0°35′12″O"
+    }
+  ],
+  "meta": {
+    "title": "Poblados del Instituto Nacional de Colonización en España - Free Download",
+    "description": "Poblados de colonización creados en España por el Instituto Nacional de Colonización: poblado, municipio, provincia, año de fundación y coordenadas. Contains 280 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Poblados del Instituto Nacional de Colonización en España | ListBase",
+    "seo_description": "Download Poblados del Instituto Nacional de Colonización en España — 280 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 280 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Poblados_del_Instituto_Nacional_de_Colonización"
+    ]
+  }
+}

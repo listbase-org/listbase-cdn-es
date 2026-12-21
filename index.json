@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-21T02:27:16.250Z",
-  "total_datasets": 661,
-  "total_records": 441915,
+  "generated": "2026-12-21T02:27:24.780Z",
+  "total_datasets": 662,
+  "total_records": 442195,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -18599,6 +18599,32 @@
         "xlsx": {
           "name": "es-municipios-mas-poblados_ES.xlsx",
           "size": 52436
+        }
+      }
+    },
+    {
+      "id": "es-poblados-instituto-nacional-colonizacion",
+      "name": "Poblados del Instituto Nacional de Colonización en España",
+      "category": "society",
+      "record_count": 280,
+      "columns": [
+        "settlement",
+        "municipality",
+        "province",
+        "year",
+        "coordinates"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Poblados_del_Instituto_Nacional_de_Colonización",
+      "updated": "2026-12",
+      "size": 56489,
+      "files": {
+        "csv": {
+          "name": "es-poblados-instituto-nacional-colonizacion_ES.csv",
+          "size": 23747
+        },
+        "xlsx": {
+          "name": "es-poblados-instituto-nacional-colonizacion_ES.xlsx",
+          "size": 20054
         }
       }
     },
