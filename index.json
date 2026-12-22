@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-22T02:14:16.328Z",
-  "total_datasets": 663,
-  "total_records": 442235,
+  "generated": "2026-12-22T02:14:20.617Z",
+  "total_datasets": 664,
+  "total_records": 442249,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -19462,6 +19462,31 @@
         "xlsx": {
           "name": "es-dias-festivos-argentina_ES.xlsx",
           "size": 8110
+        }
+      }
+    },
+    {
+      "id": "es-dias-festivos-bolivia",
+      "name": "Días festivos en Bolivia",
+      "category": "time",
+      "record_count": 14,
+      "columns": [
+        "date",
+        "celebration",
+        "scope",
+        "notes"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3AD%C3%ADas_festivos_en_Bolivia",
+      "updated": "2026-12",
+      "size": 3564,
+      "files": {
+        "csv": {
+          "name": "es-dias-festivos-bolivia_ES.csv",
+          "size": 1008
+        },
+        "xlsx": {
+          "name": "es-dias-festivos-bolivia_ES.xlsx",
+          "size": 7382
         }
       }
     },

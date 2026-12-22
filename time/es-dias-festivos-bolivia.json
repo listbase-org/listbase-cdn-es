@@ -1,0 +1,130 @@
+{
+  "id": "es-dias-festivos-bolivia",
+  "name": "Días festivos en Bolivia",
+  "title": "Días festivos en Bolivia",
+  "description": "Días festivos nacionales y departamentales de Bolivia con su fecha y notas.",
+  "category": "time",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3AD%C3%ADas_festivos_en_Bolivia",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3AD%C3%ADas_festivos_en_Bolivia",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "celebration",
+      "label": "Celebration",
+      "type": "string"
+    },
+    {
+      "key": "scope",
+      "label": "Scope",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "date": "1 de enero",
+      "celebration": "Año Nuevo",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "22 de enero",
+      "celebration": "Día de la Fundación del Estado Plurinacional",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "Febrero o marzo",
+      "celebration": "Lunes de Carnaval",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "Febrero o marzo",
+      "celebration": "Martes de Carnaval",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "Marzo o abril",
+      "celebration": "Viernes Santo",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "Mayo o junio",
+      "celebration": "Corpus Christi",
+      "scope": "Nacional",
+      "notes": "Esta festividad, tanto religiosa como nacional, es una celebración de la Eucaristía y una de las festividades más concurridas del país. Se celebra 60 días después de Pascua."
+    },
+    {
+      "date": "1 de mayo",
+      "celebration": "Día del Trabajo",
+      "scope": "Nacional",
+      "notes": "Día festivo remunerado, se celebra el lunes si cae en domingo."
+    },
+    {
+      "date": "21 de junio",
+      "celebration": "Año Nuevo Andino",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "6 de agosto",
+      "celebration": "Día de la Independencia",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "2 de noviembre",
+      "celebration": "Día de los Fieles Difuntos",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "25 de diciembre",
+      "celebration": "Navidad",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "25 de mayo",
+      "celebration": "Día de Chuquisaca",
+      "scope": "Departamental",
+      "notes": ""
+    },
+    {
+      "date": "16 de julio",
+      "celebration": "Día de La Paz",
+      "scope": "Departamental",
+      "notes": ""
+    },
+    {
+      "date": "14 de septiembre",
+      "celebration": "Día de Cochabamba",
+      "scope": "Departamental",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Días festivos en Bolivia - Free Download",
+    "description": "Días festivos nacionales y departamentales de Bolivia con su fecha y notas. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Días festivos en Bolivia | ListBase",
+    "seo_description": "Download Días festivos en Bolivia — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3AD%C3%ADas_festivos_en_Bolivia"
+    ]
+  }
+}
