@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-21T02:27:24.780Z",
-  "total_datasets": 662,
-  "total_records": 442195,
+  "generated": "2026-12-22T02:14:16.328Z",
+  "total_datasets": 663,
+  "total_records": 442235,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -19514,6 +19514,31 @@
         "xlsx": {
           "name": "es-dias-festivos-ecuador_ES.xlsx",
           "size": 7284
+        }
+      }
+    },
+    {
+      "id": "es-dias-festivos-espana",
+      "name": "Días festivos en España",
+      "category": "time",
+      "record_count": 40,
+      "columns": [
+        "date",
+        "holiday",
+        "scope",
+        "notes"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3AD%C3%ADas_festivos_en_Espa%C3%B1a",
+      "updated": "2026-12",
+      "size": 8593,
+      "files": {
+        "csv": {
+          "name": "es-dias-festivos-espana_ES.csv",
+          "size": 4072
+        },
+        "xlsx": {
+          "name": "es-dias-festivos-espana_ES.xlsx",
+          "size": 8593
         }
       }
     },

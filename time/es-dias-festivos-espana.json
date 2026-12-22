@@ -1,0 +1,286 @@
+{
+  "id": "es-dias-festivos-espana",
+  "name": "Días festivos en España",
+  "title": "Días festivos en España",
+  "description": "Días festivos nacionales y autonómicos de España con su fecha, ámbito y notas.",
+  "category": "time",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3AD%C3%ADas_festivos_en_Espa%C3%B1a",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3AD%C3%ADas_festivos_en_Espa%C3%B1a",
+  "updated": "2026-12",
+  "record_count": 40,
+  "columns": [
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "holiday",
+      "label": "Holiday",
+      "type": "string"
+    },
+    {
+      "key": "scope",
+      "label": "Scope",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "date": "1 de enero",
+      "holiday": "Año Nuevo",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "Variable",
+      "holiday": "Viernes Santo",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "1 de mayo",
+      "holiday": "Fiesta del Trabajo",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "15 de agosto",
+      "holiday": "Asunción de la Virgen",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "12 de octubre",
+      "holiday": "Fiesta Nacional de España",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "1 de noviembre",
+      "holiday": "Todos los Santos",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "6 de diciembre",
+      "holiday": "Día de la Constitución Española",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "8 de diciembre",
+      "holiday": "Inmaculada Concepción",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "25 de diciembre",
+      "holiday": "Natividad del Señor",
+      "scope": "Nacional",
+      "notes": ""
+    },
+    {
+      "date": "6 de enero",
+      "holiday": "Epifanía del Señor",
+      "scope": "Autonómico / otros",
+      "notes": "Festivo nacional sustituible, habitual en todas las comunidades autónomas"
+    },
+    {
+      "date": "28 de febrero",
+      "holiday": "Día de Andalucía",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario del referéndum autonómico de 1980"
+    },
+    {
+      "date": "1 de marzo",
+      "holiday": "Día de las Islas Baleares",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario de la publicación del estatuto autonómico"
+    },
+    {
+      "date": "19 de marzo",
+      "holiday": "San José",
+      "scope": "Autonómico / otros",
+      "notes": "Festivo nacional sustituible, habitual en la Comunidad Valenciana y Murcia"
+    },
+    {
+      "date": "Variable",
+      "holiday": "Aíd al-Fitr",
+      "scope": "Autonómico / otros",
+      "notes": "Fiesta de ruptura del ayuno, festivo habitual en Ceuta y Melilla"
+    },
+    {
+      "date": "Variable",
+      "holiday": "Jueves Santo",
+      "scope": "Autonómico / otros",
+      "notes": "Festivo nacional sustituible. Habitual en todas las comunidades autónomas salvo Cataluña y Comunidad Valenciana"
+    },
+    {
+      "date": "Variable",
+      "holiday": "Lunes de Pascua",
+      "scope": "Autonómico / otros",
+      "notes": "Festivo habitual en Cataluña, Navarra, País Vasco, La Rioja y Comunidad Valenciana"
+    },
+    {
+      "date": "23 de abril",
+      "holiday": "Día de Aragón",
+      "scope": "Autonómico / otros",
+      "notes": "Festividad de San Jorge , patrón de Aragón"
+    },
+    {
+      "date": "23 de abril",
+      "holiday": "Día de Castilla y León",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario de la Batalla de Villalar"
+    },
+    {
+      "date": "2 de mayo",
+      "holiday": "Día de la Comunidad de Madrid",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario del Levantamiento del 2 de Mayo"
+    },
+    {
+      "date": "17 de mayo",
+      "holiday": "Día de las Letras Gallegas",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario de la publicación de Cantares gallegos"
+    },
+    {
+      "date": "30 de mayo",
+      "holiday": "Día de Canarias",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario de la constitución del Parlamento de Canarias"
+    },
+    {
+      "date": "31 de mayo",
+      "holiday": "Día de Castilla-La Mancha",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario de la constitución de las Cortes de Castilla-La Mancha"
+    },
+    {
+      "date": "Variable",
+      "holiday": "Corpus Christi",
+      "scope": "Autonómico / otros",
+      "notes": "Festivo habitual en Castilla-La Mancha"
+    },
+    {
+      "date": "9 de junio",
+      "holiday": "Día de la Región de Murcia",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario de la aprobación del estatuto autonómico"
+    },
+    {
+      "date": "9 de junio",
+      "holiday": "Día de La Rioja",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario de la aprobación del estatuto autonómico"
+    },
+    {
+      "date": "13 de junio",
+      "holiday": "San Antonio",
+      "scope": "Autonómico / otros",
+      "notes": "Patrón de Ceuta"
+    },
+    {
+      "date": "24 de junio",
+      "holiday": "San Juan",
+      "scope": "Autonómico / otros",
+      "notes": "Festivo habitual en Cataluña"
+    },
+    {
+      "date": "25 de julio",
+      "holiday": "Santiago Apóstol",
+      "scope": "Autonómico / otros",
+      "notes": "Festivo nacional sustituible, habitual en Cantabria, Comunidad de Madrid, Galicia, Navarra y País Vasco. Patrón de España y Galicia"
+    },
+    {
+      "date": "28 de julio",
+      "holiday": "Día de las Instituciones de Cantabria",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario de la constitución de la provincia de Cantabria de 1778"
+    },
+    {
+      "date": "5 de agosto",
+      "holiday": "Nuestra Señora de África",
+      "scope": "Autonómico / otros",
+      "notes": "Patrona de Ceuta"
+    },
+    {
+      "date": "Variable",
+      "holiday": "Aíd al-Adha",
+      "scope": "Autonómico / otros",
+      "notes": "Fiesta del sacrificio, festivo habitual en Ceuta y Melilla"
+    },
+    {
+      "date": "2 de septiembre",
+      "holiday": "Día de Ceuta",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario del primer gobernador de Ceuta"
+    },
+    {
+      "date": "8 de septiembre",
+      "holiday": "Día de Asturias",
+      "scope": "Autonómico / otros",
+      "notes": "Festividad de la Virgen de Covadonga , patrona de Asturias"
+    },
+    {
+      "date": "8 de septiembre",
+      "holiday": "Día de Extremadura",
+      "scope": "Autonómico / otros",
+      "notes": "Festividad de la Virgen de Guadalupe , patrona de Extremadura"
+    },
+    {
+      "date": "11 de septiembre",
+      "holiday": "Día de Cataluña",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario de la caída de Barcelona en 1714"
+    },
+    {
+      "date": "15 de septiembre",
+      "holiday": "La Bien Aparecida",
+      "scope": "Autonómico / otros",
+      "notes": "Patrona de Cantabria"
+    },
+    {
+      "date": "17 de septiembre",
+      "holiday": "Día de Melilla",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario del primer gobernador de Melilla"
+    },
+    {
+      "date": "9 de octubre",
+      "holiday": "Día de la Comunidad Valenciana",
+      "scope": "Autonómico / otros",
+      "notes": "Aniversario de la entrada de Jaime I en Valencia"
+    },
+    {
+      "date": "3 de diciembre",
+      "holiday": "San Francisco Javier",
+      "scope": "Autonómico / otros",
+      "notes": "Patrón de Navarra"
+    },
+    {
+      "date": "26 de diciembre",
+      "holiday": "San Esteban",
+      "scope": "Autonómico / otros",
+      "notes": "Festivo habitual en Cataluña, excepto en el Valle de Arán"
+    }
+  ],
+  "meta": {
+    "title": "Días festivos en España - Free Download",
+    "description": "Días festivos nacionales y autonómicos de España con su fecha, ámbito y notas. Contains 40 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Días festivos en España | ListBase",
+    "seo_description": "Download Días festivos en España — 40 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 40 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3AD%C3%ADas_festivos_en_Espa%C3%B1a"
+    ]
+  }
+}
