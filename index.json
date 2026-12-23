@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-23T02:29:50.394Z",
-  "total_datasets": 665,
-  "total_records": 442403,
+  "generated": "2026-12-23T02:30:00.020Z",
+  "total_datasets": 666,
+  "total_records": 442476,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -1118,6 +1118,33 @@
         "xlsx": {
           "name": "es-planetarios-de-espana_ES.xlsx",
           "size": 11552
+        }
+      }
+    },
+    {
+      "id": "es-ranking-universidades-espana",
+      "name": "Clasificación de las universidades de España",
+      "category": "education",
+      "record_count": 73,
+      "columns": [
+        "Universidad",
+        "U-Ranking BBVA (2017)",
+        "Webometrics España (2017)",
+        "Webometrics Mundo (2017)",
+        "El Mundo (2011/2012)",
+        "uniRank (2010)"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 20350,
+      "files": {
+        "csv": {
+          "name": "es-ranking-universidades-espana_ES.csv",
+          "size": 4464
+        },
+        "xlsx": {
+          "name": "es-ranking-universidades-espana_ES.xlsx",
+          "size": 10178
         }
       }
     },

@@ -1,0 +1,640 @@
+{
+  "id": "es-ranking-universidades-espana",
+  "name": "Clasificación de las universidades de España",
+  "title": "Clasificación de las universidades de España",
+  "description": "Universidades españolas y su posición en distintos rankings nacionales e internacionales (U-Ranking BBVA, Webometrics, El Mundo, uniRank, El País).",
+  "category": "education",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 73,
+  "columns": [
+    {
+      "key": "Universidad",
+      "label": "Universidad",
+      "type": "string"
+    },
+    {
+      "key": "U-Ranking BBVA (2017)",
+      "label": "U Ranking BBVA (2017)",
+      "type": "number"
+    },
+    {
+      "key": "Webometrics España (2017)",
+      "label": "Webometrics EspañA (2017)",
+      "type": "string"
+    },
+    {
+      "key": "Webometrics Mundo (2017)",
+      "label": "Webometrics Mundo (2017)",
+      "type": "string"
+    },
+    {
+      "key": "El Mundo (2011/2012)",
+      "label": "El Mundo (2011/2012)",
+      "type": "number"
+    },
+    {
+      "key": "uniRank (2010)",
+      "label": "UniRank (2010)",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "Universidad": "Universidad Pompeu Fabra",
+      "U-Ranking BBVA (2017)": "1",
+      "Webometrics España (2017)": "11 - 334",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "9",
+      "uniRank (2010)": "43"
+    },
+    {
+      "Universidad": "Universidad Politécnica de Cataluña",
+      "U-Ranking BBVA (2017)": "2",
+      "Webometrics España (2017)": "7 - 259",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "6",
+      "uniRank (2010)": "12"
+    },
+    {
+      "Universidad": "Universidad Carlos III de Madrid",
+      "U-Ranking BBVA (2017)": "3",
+      "Webometrics España (2017)": "18 - 377",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "8",
+      "uniRank (2010)": "15"
+    },
+    {
+      "Universidad": "Universidad Politécnica de Valencia",
+      "U-Ranking BBVA (2017)": "3",
+      "Webometrics España (2017)": "10 - 296",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "13",
+      "uniRank (2010)": "7"
+    },
+    {
+      "Universidad": "Universidad Rovira i Virgili",
+      "U-Ranking BBVA (2017)": "3",
+      "Webometrics España (2017)": "54 - 1798",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "35",
+      "uniRank (2010)": "53"
+    },
+    {
+      "Universidad": "Universidad Autónoma de Madrid",
+      "U-Ranking BBVA (2017)": "4",
+      "Webometrics España (2017)": "5 - 240",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "4",
+      "uniRank (2010)": "13"
+    },
+    {
+      "Universidad": "Universidad de Cantabria",
+      "U-Ranking BBVA (2017)": "4",
+      "Webometrics España (2017)": "36 - 757",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "35",
+      "uniRank (2010)": "50"
+    },
+    {
+      "Universidad": "Universidad Autónoma de Barcelona",
+      "U-Ranking BBVA (2017)": "4",
+      "Webometrics España (2017)": "6 - 247",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "2",
+      "uniRank (2010)": "20"
+    },
+    {
+      "Universidad": "Universidad de Deusto",
+      "U-Ranking BBVA (2017)": "5",
+      "Webometrics España (2017)": "41 - 969",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "24",
+      "uniRank (2010)": "32"
+    },
+    {
+      "Universidad": "Universidad de Navarra",
+      "U-Ranking BBVA (2017)": "5",
+      "Webometrics España (2017)": "23 - 444",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "7",
+      "uniRank (2010)": "41"
+    },
+    {
+      "Universidad": "Universidad Miguel Hernández de Elche",
+      "U-Ranking BBVA (2017)": "5",
+      "Webometrics España (2017)": "43 - 1055",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "72"
+    },
+    {
+      "Universidad": "Universidad de Santiago de Compostela",
+      "U-Ranking BBVA (2017)": "5",
+      "Webometrics España (2017)": "14 - 424",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "16",
+      "uniRank (2010)": "21"
+    },
+    {
+      "Universidad": "Universidad de Barcelona",
+      "U-Ranking BBVA (2017)": "5",
+      "Webometrics España (2017)": "1 - 141",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "3",
+      "uniRank (2010)": "2"
+    },
+    {
+      "Universidad": "Universidad de las Islas Baleares",
+      "U-Ranking BBVA (2017)": "5",
+      "Webometrics España (2017)": "15 - 347",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "27",
+      "uniRank (2010)": "25"
+    },
+    {
+      "Universidad": "Universidad de Valencia",
+      "U-Ranking BBVA (2017)": "5",
+      "Webometrics España (2017)": "3 - 209",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "17",
+      "uniRank (2010)": "5"
+    },
+    {
+      "Universidad": "Universidad de Mondragón",
+      "U-Ranking BBVA (2017)": "6",
+      "Webometrics España (2017)": "49 - 2476",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "62"
+    },
+    {
+      "Universidad": "Universidad de Alcalá de Henares",
+      "U-Ranking BBVA (2017)": "6",
+      "Webometrics España (2017)": "35 - 753",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "14",
+      "uniRank (2010)": "23"
+    },
+    {
+      "Universidad": "Universidad Francisco de Vitoria",
+      "U-Ranking BBVA (2017)": "6",
+      "Webometrics España (2017)": "-",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "61"
+    },
+    {
+      "Universidad": "Universidad de Alicante",
+      "U-Ranking BBVA (2017)": "6",
+      "Webometrics España (2017)": "39 - 887",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "24"
+    },
+    {
+      "Universidad": "Universidad de Almería",
+      "U-Ranking BBVA (2017)": "6",
+      "Webometrics España (2017)": "44 - 1076",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "28",
+      "uniRank (2010)": "46"
+    },
+    {
+      "Universidad": "Universidad de Córdoba",
+      "U-Ranking BBVA (2017)": "6",
+      "Webometrics España (2017)": "30 - 629",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "45"
+    },
+    {
+      "Universidad": "Universidad de Murcia",
+      "U-Ranking BBVA (2017)": "6",
+      "Webometrics España (2017)": "13 - 415",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "29",
+      "uniRank (2010)": "10"
+    },
+    {
+      "Universidad": "Universidad de Zaragoza",
+      "U-Ranking BBVA (2017)": "6",
+      "Webometrics España (2017)": "12 - 342",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "23",
+      "uniRank (2010)": "11"
+    },
+    {
+      "Universidad": "Universidad del País Vasco",
+      "U-Ranking BBVA (2017)": "6",
+      "Webometrics España (2017)": "15 - 431",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "21",
+      "uniRank (2010)": "10"
+    },
+    {
+      "Universidad": "Universidad Pablo de Olavide",
+      "U-Ranking BBVA (2017)": "6",
+      "Webometrics España (2017)": "",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "",
+      "uniRank (2010)": ""
+    },
+    {
+      "Universidad": "Universidad Antonio de Nebrija",
+      "U-Ranking BBVA (2017)": "",
+      "Webometrics España (2017)": "",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "35",
+      "uniRank (2010)": "64"
+    },
+    {
+      "Universidad": "Universidad Complutense de Madrid",
+      "U-Ranking BBVA (2017)": "26",
+      "Webometrics España (2017)": "2 - 205",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "1",
+      "uniRank (2010)": "9"
+    },
+    {
+      "Universidad": "Universidad de Granada",
+      "U-Ranking BBVA (2017)": "7",
+      "Webometrics España (2017)": "4 - 209",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "12",
+      "uniRank (2010)": "2"
+    },
+    {
+      "Universidad": "Universidad de Sevilla",
+      "U-Ranking BBVA (2017)": "24",
+      "Webometrics España (2017)": "9 - 287",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "20",
+      "uniRank (2010)": "4"
+    },
+    {
+      "Universidad": "Universidad Europea Miguel de Cervantes",
+      "U-Ranking BBVA (2017)": "62",
+      "Webometrics España (2017)": "-",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "30"
+    },
+    {
+      "Universidad": "Universidad de La Rioja",
+      "U-Ranking BBVA (2017)": "41",
+      "Webometrics España (2017)": "28 - 502",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "3"
+    },
+    {
+      "Universidad": "Universidad de Oviedo",
+      "U-Ranking BBVA (2017)": "4",
+      "Webometrics España (2017)": "24 - 452",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "35",
+      "uniRank (2010)": "19"
+    },
+    {
+      "Universidad": "Universidad Politécnica de Madrid",
+      "U-Ranking BBVA (2017)": "27",
+      "Webometrics España (2017)": "8 - 283",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "5",
+      "uniRank (2010)": "13"
+    },
+    {
+      "Universidad": "Universidad de Salamanca",
+      "U-Ranking BBVA (2017)": "6",
+      "Webometrics España (2017)": "19 - 421",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "11",
+      "uniRank (2010)": "18"
+    },
+    {
+      "Universidad": "Universidad Rey Juan Carlos",
+      "U-Ranking BBVA (2017)": "56",
+      "Webometrics España (2017)": "42 - 986",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "25",
+      "uniRank (2010)": "22"
+    },
+    {
+      "Universidad": "Universidad de Cádiz",
+      "U-Ranking BBVA (2017)": "35",
+      "Webometrics España (2017)": "10 - 276",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "15",
+      "uniRank (2010)": "9"
+    },
+    {
+      "Universidad": "Universidad de Valladolid",
+      "U-Ranking BBVA (2017)": "12",
+      "Webometrics España (2017)": "20 - 426",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "34",
+      "uniRank (2010)": "11"
+    },
+    {
+      "Universidad": "Universidad Ramon Llull",
+      "U-Ranking BBVA (2017)": "55",
+      "Webometrics España (2017)": "67 - 4008",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "10",
+      "uniRank (2010)": "47"
+    },
+    {
+      "Universidad": "Universidad de La Laguna",
+      "U-Ranking BBVA (2017)": "38",
+      "Webometrics España (2017)": "32 - 646",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "26",
+      "uniRank (2010)": "44"
+    },
+    {
+      "Universidad": "Universidad de Málaga",
+      "U-Ranking BBVA (2017)": "36",
+      "Webometrics España (2017)": "16 - 467",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "31",
+      "uniRank (2010)": "14"
+    },
+    {
+      "Universidad": "Universidad Nacional de Educación a Distancia",
+      "U-Ranking BBVA (2017)": "-",
+      "Webometrics España (2017)": "25 - 478",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "-"
+    },
+    {
+      "Universidad": "Universidad de Vigo",
+      "U-Ranking BBVA (2017)": "46",
+      "Webometrics España (2017)": "14 - 346",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "34",
+      "uniRank (2010)": "26"
+    },
+    {
+      "Universidad": "Universidad de Castilla-La Mancha",
+      "U-Ranking BBVA (2017)": "28",
+      "Webometrics España (2017)": "17 - 491",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "23",
+      "uniRank (2010)": "16"
+    },
+    {
+      "Universidad": "Universidad Pública de Navarra",
+      "U-Ranking BBVA (2017)": "17",
+      "Webometrics España (2017)": "48 - 1248",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "35",
+      "uniRank (2010)": "33"
+    },
+    {
+      "Universidad": "Universidad Pontificia Comillas",
+      "U-Ranking BBVA (2017)": "25",
+      "Webometrics España (2017)": "55 - 1805",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "18",
+      "uniRank (2010)": "57"
+    },
+    {
+      "Universidad": "Universidad de La Coruña",
+      "U-Ranking BBVA (2017)": "44",
+      "Webometrics España (2017)": "29 - 541",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "19",
+      "uniRank (2010)": "29"
+    },
+    {
+      "Universidad": "Universidad Pablo de Olavide",
+      "U-Ranking BBVA (2017)": "19",
+      "Webometrics España (2017)": "50 - 1460",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "35",
+      "uniRank (2010)": "51"
+    },
+    {
+      "Universidad": "Universidad Jaume I de Castellón",
+      "U-Ranking BBVA (2017)": "30",
+      "Webometrics España (2017)": "22 - 433",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "30",
+      "uniRank (2010)": "40"
+    },
+    {
+      "Universidad": "Universidad de Lérida",
+      "U-Ranking BBVA (2017)": "20",
+      "Webometrics España (2017)": "38 - 862",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "34",
+      "uniRank (2010)": "56"
+    },
+    {
+      "Universidad": "Universidad de Gerona",
+      "U-Ranking BBVA (2017)": "22",
+      "Webometrics España (2017)": "37 - 829",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "28",
+      "uniRank (2010)": "27"
+    },
+    {
+      "Universidad": "Universidad CEU San Pablo",
+      "U-Ranking BBVA (2017)": "57",
+      "Webometrics España (2017)": "52 - 1657",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "22",
+      "uniRank (2010)": "55"
+    },
+    {
+      "Universidad": "Universidad de Extremadura",
+      "U-Ranking BBVA (2017)": "49",
+      "Webometrics España (2017)": "33 - 665",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "23",
+      "uniRank (2010)": "30"
+    },
+    {
+      "Universidad": "Universidad de León",
+      "U-Ranking BBVA (2017)": "23",
+      "Webometrics España (2017)": "40 - 916",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "33",
+      "uniRank (2010)": "28"
+    },
+    {
+      "Universidad": "Universidad de Burgos",
+      "U-Ranking BBVA (2017)": "43",
+      "Webometrics España (2017)": "47 - 1238",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "-",
+      "uniRank (2010)": "23"
+    },
+    {
+      "Universidad": "Universidad Internacional de Cataluña",
+      "U-Ranking BBVA (2017)": "29",
+      "Webometrics España (2017)": "66 - 3749",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "60"
+    },
+    {
+      "Universidad": "Universidad de Las Palmas de Gran Canaria",
+      "U-Ranking BBVA (2017)": "48",
+      "Webometrics España (2017)": "34 - 674",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "42"
+    },
+    {
+      "Universidad": "Universidad Abierta de Cataluña",
+      "U-Ranking BBVA (2017)": "-",
+      "Webometrics España (2017)": "31 - 635",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "-"
+    },
+    {
+      "Universidad": "Universidad de Jaén",
+      "U-Ranking BBVA (2017)": "47",
+      "Webometrics España (2017)": "51 - 1652",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "31"
+    },
+    {
+      "Universidad": "Universidad Alfonso X el Sabio",
+      "U-Ranking BBVA (2017)": "-",
+      "Webometrics España (2017)": "68 - 4100",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "32",
+      "uniRank (2010)": "34"
+    },
+    {
+      "Universidad": "Universidad CEU Cardenal Herrera",
+      "U-Ranking BBVA (2017)": "59",
+      "Webometrics España (2017)": "60 - 2763",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "34",
+      "uniRank (2010)": "59"
+    },
+    {
+      "Universidad": "Universidad de Vich",
+      "U-Ranking BBVA (2017)": "61",
+      "Webometrics España (2017)": "63 - 2899",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "35"
+    },
+    {
+      "Universidad": "Universidad Europea de Madrid",
+      "U-Ranking BBVA (2017)": "60",
+      "Webometrics España (2017)": "57 - 2023",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "35",
+      "uniRank (2010)": "49"
+    },
+    {
+      "Universidad": "Universidad Católica San Antonio de Murcia",
+      "U-Ranking BBVA (2017)": "-",
+      "Webometrics España (2017)": "58 - 2347",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "-"
+    },
+    {
+      "Universidad": "Universidad Católica de Valencia San Vicente Mártir",
+      "U-Ranking BBVA (2017)": "-",
+      "Webometrics España (2017)": "72 - 4701",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "67"
+    },
+    {
+      "Universidad": "Universidad Camilo José Cela",
+      "U-Ranking BBVA (2017)": "-",
+      "Webometrics España (2017)": "76 - 5127",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "68"
+    },
+    {
+      "Universidad": "Universidad Internacional de Andalucía",
+      "U-Ranking BBVA (2017)": "-",
+      "Webometrics España (2017)": "61 - 2806",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "37"
+    },
+    {
+      "Universidad": "IE University",
+      "U-Ranking BBVA (2017)": "54",
+      "Webometrics España (2017)": "46 - 1343",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "39"
+    },
+    {
+      "Universidad": "Universidad Católica Santa Teresa de Jesús de Ávila",
+      "U-Ranking BBVA (2017)": "-",
+      "Webometrics España (2017)": "78 - 5275",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "-"
+    },
+    {
+      "Universidad": "Universidad de Huelva",
+      "U-Ranking BBVA (2017)": "50",
+      "Webometrics España (2017)": "45 - 1148",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "48"
+    },
+    {
+      "Universidad": "Universidad Politécnica de Cartagena",
+      "U-Ranking BBVA (2017)": "40",
+      "Webometrics España (2017)": "53 - 1713",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "52"
+    },
+    {
+      "Universidad": "Universidad Abad Oliva CEU",
+      "U-Ranking BBVA (2017)": "45",
+      "Webometrics España (2017)": "-",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "65"
+    },
+    {
+      "Universidad": "Universidad Pontificia de Salamanca",
+      "U-Ranking BBVA (2017)": "52",
+      "Webometrics España (2017)": "64 - 3311",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "63"
+    },
+    {
+      "Universidad": "Universidad San Jorge",
+      "U-Ranking BBVA (2017)": "58",
+      "Webometrics España (2017)": "-",
+      "Webometrics Mundo (2017)": "",
+      "El Mundo (2011/2012)": "36",
+      "uniRank (2010)": "-"
+    }
+  ],
+  "meta": {
+    "title": "Clasificación de las universidades de España - Free Download",
+    "description": "Universidades españolas y su posición en distintos rankings nacionales e internacionales (U-Ranking BBVA, Webometrics, El Mundo, uniRank, El País). Contains 73 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Clasificación de las universidades de España | ListBase",
+    "seo_description": "Download Clasificación de las universidades de España — 73 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 73 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
