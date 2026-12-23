@@ -1,0 +1,1129 @@
+{
+  "id": "es-parques-naturales-de-espana",
+  "name": "Parques naturales de España",
+  "title": "Parques naturales de España",
+  "description": "Parques naturales de España: nombre, extensión, fecha de declaración, provincia y comunidad autónoma.",
+  "category": "environment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 154,
+  "columns": [
+    {
+      "key": "Nombre",
+      "label": "Nombre",
+      "type": "string"
+    },
+    {
+      "key": "Extensión",
+      "label": "ExtensióN",
+      "type": "string"
+    },
+    {
+      "key": "Fecha de declaración",
+      "label": "Fecha De DeclaracióN",
+      "type": "string"
+    },
+    {
+      "key": "Provincia",
+      "label": "Provincia",
+      "type": "string"
+    },
+    {
+      "key": "Comunidad autónoma",
+      "label": "Comunidad AutóNoma",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "Nombre": "Bahía de Cádiz",
+      "Extensión": "10522 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Cádiz",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Cabo de Gata-Níjar",
+      "Extensión": "49512 ha",
+      "Fecha de declaración": "27 de enero de 1988",
+      "Provincia": "Almería",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Despeñaperros",
+      "Extensión": "7649 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Jaén",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Doñana",
+      "Extensión": "53835 ha",
+      "Fecha de declaración": "28 de octubre de 1969",
+      "Provincia": "Cádiz",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Doñana",
+      "Extensión": "53835 ha",
+      "Fecha de declaración": "28 de octubre de 1969",
+      "Provincia": "Huelva",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Doñana",
+      "Extensión": "53835 ha",
+      "Fecha de declaración": "28 de octubre de 1969",
+      "Provincia": "Sevilla",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "El Estrecho",
+      "Extensión": "19177 ha",
+      "Fecha de declaración": "21 de marzo de 2003",
+      "Provincia": "Cádiz",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "La Breña y Marismas del Barbate",
+      "Extensión": "5077 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Cádiz",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Los Alcornocales",
+      "Extensión": "167767 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Cádiz",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Los Alcornocales",
+      "Extensión": "167767 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Málaga",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Montes de Málaga",
+      "Extensión": "4996 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Málaga",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra de Andújar",
+      "Extensión": "74774 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Jaén",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra de Aracena y Picos de Aroche",
+      "Extensión": "186827 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Huelva",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra de Baza",
+      "Extensión": "53649 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Granada",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra de Cardeña y Montoro",
+      "Extensión": "38449 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Córdoba",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra de Castril",
+      "Extensión": "12696 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Granada",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra de Grazalema",
+      "Extensión": "53411 ha",
+      "Fecha de declaración": "13 de febrero de 1985",
+      "Provincia": "Cádiz",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra de Grazalema",
+      "Extensión": "53411 ha",
+      "Fecha de declaración": "13 de febrero de 1985",
+      "Provincia": "Málaga",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra de Hornachuelos",
+      "Extensión": "60031 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Córdoba",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra de Huétor",
+      "Extensión": "12128 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Granada",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra Mágina",
+      "Extensión": "19961 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Jaén",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra María-Los Vélez",
+      "Extensión": "22562 ha",
+      "Fecha de declaración": "17 de octubre de 1987",
+      "Provincia": "Almería",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra Nevada",
+      "Extensión": "86432 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Almería",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra Nevada",
+      "Extensión": "86432 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Granada",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierra Norte de Sevilla",
+      "Extensión": "177476 ha",
+      "Fecha de declaración": "28 de julio de 1989",
+      "Provincia": "Sevilla",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierras de Cazorla, Segura y Las Villas",
+      "Extensión": "210123 ha",
+      "Fecha de declaración": "16 de marzo de 1986",
+      "Provincia": "Jaén",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierras de Tejeda, Almijara y Alhama",
+      "Extensión": "40657 ha",
+      "Fecha de declaración": "12 de noviembre de 1999",
+      "Provincia": "Granada",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierras de Tejeda, Almijara y Alhama",
+      "Extensión": "40657 ha",
+      "Fecha de declaración": "12 de noviembre de 1999",
+      "Provincia": "Málaga",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Sierras Subbéticas",
+      "Extensión": "32056 ha",
+      "Fecha de declaración": "25 de junio de 1988",
+      "Provincia": "Córdoba",
+      "Comunidad autónoma": "Andalucía"
+    },
+    {
+      "Nombre": "Moncayo",
+      "Extensión": "11144 ha",
+      "Fecha de declaración": "27 de octubre de 1978",
+      "Provincia": "Zaragoza",
+      "Comunidad autónoma": "Aragón"
+    },
+    {
+      "Nombre": "Posets-Maladeta",
+      "Extensión": "33267 ha",
+      "Fecha de declaración": "23 de junio de 1994",
+      "Provincia": "Huesca",
+      "Comunidad autónoma": "Aragón"
+    },
+    {
+      "Nombre": "Sierra y Cañones de Guara",
+      "Extensión": "47450 ha",
+      "Fecha de declaración": "27 de diciembre de 1990",
+      "Provincia": "Huesca",
+      "Comunidad autónoma": "Aragón"
+    },
+    {
+      "Nombre": "Valles Occidentales",
+      "Extensión": "27073 ha",
+      "Fecha de declaración": "27 de diciembre de 2006",
+      "Provincia": "Huesca",
+      "Comunidad autónoma": "Aragón"
+    },
+    {
+      "Nombre": "Fuentes del Narcea, Degaña e Ibias",
+      "Extensión": "47589 ha",
+      "Fecha de declaración": "13 de diciembre de 2002",
+      "Provincia": "Principado de Asturias",
+      "Comunidad autónoma": "Principado de Asturias"
+    },
+    {
+      "Nombre": "Las Ubiñas-La Mesa",
+      "Extensión": "35793 ha",
+      "Fecha de declaración": "30 de mayo de 2006",
+      "Provincia": "Principado de Asturias",
+      "Comunidad autónoma": "Principado de Asturias"
+    },
+    {
+      "Nombre": "Ponga",
+      "Extensión": "20533 ha",
+      "Fecha de declaración": "24 de marzo de 2003",
+      "Provincia": "Principado de Asturias",
+      "Comunidad autónoma": "Principado de Asturias"
+    },
+    {
+      "Nombre": "Redes",
+      "Extensión": "37736 ha",
+      "Fecha de declaración": "27 de diciembre de 1996",
+      "Provincia": "Principado de Asturias",
+      "Comunidad autónoma": "Principado de Asturias"
+    },
+    {
+      "Nombre": "Somiedo",
+      "Extensión": "29164 ha",
+      "Fecha de declaración": "10 de junio de 1988",
+      "Provincia": "Principado de Asturias",
+      "Comunidad autónoma": "Principado de Asturias"
+    },
+    {
+      "Nombre": "Albufera de Mallorca",
+      "Extensión": "1646 ha",
+      "Fecha de declaración": "28 de enero de 1988",
+      "Provincia": "Islas Baleares",
+      "Comunidad autónoma": "Islas Baleares"
+    },
+    {
+      "Nombre": "Albufera des Grau",
+      "Extensión": "5066 ha",
+      "Fecha de declaración": "4 de mayo de 1995",
+      "Provincia": "Islas Baleares",
+      "Comunidad autónoma": "Islas Baleares"
+    },
+    {
+      "Nombre": "Cala d'Hort, Cap Llentrisca y Sa Talaia",
+      "Extensión": "2773,31 ha",
+      "Fecha de declaración": "15 de febrero de 2002",
+      "Provincia": "Islas Baleares",
+      "Comunidad autónoma": "Islas Baleares"
+    },
+    {
+      "Nombre": "Dragonera",
+      "Extensión": "274 ha",
+      "Fecha de declaración": "26 de enero de 1995",
+      "Provincia": "Islas Baleares",
+      "Comunidad autónoma": "Islas Baleares"
+    },
+    {
+      "Nombre": "El Trench-Salobrar de Campos",
+      "Extensión": "3768,26 ha",
+      "Fecha de declaración": "27 de junio de 2017",
+      "Provincia": "Islas Baleares",
+      "Comunidad autónoma": "Islas Baleares"
+    },
+    {
+      "Nombre": "Mondragón",
+      "Extensión": "750 ha",
+      "Fecha de declaración": "18 de noviembre de 1992",
+      "Provincia": "Islas Baleares",
+      "Comunidad autónoma": "Islas Baleares"
+    },
+    {
+      "Nombre": "Península de Levante",
+      "Extensión": "21507 ha",
+      "Fecha de declaración": "9 de noviembre de 2001",
+      "Provincia": "Islas Baleares",
+      "Comunidad autónoma": "Islas Baleares"
+    },
+    {
+      "Nombre": "Salinas de Ibiza y Formentera",
+      "Extensión": "15396 ha",
+      "Fecha de declaración": "19 de diciembre de 2001",
+      "Provincia": "Islas Baleares",
+      "Comunidad autónoma": "Islas Baleares"
+    },
+    {
+      "Nombre": "Archipiélago Chinijo",
+      "Extensión": "9112 ha",
+      "Fecha de declaración": "19 de diciembre de 1994",
+      "Provincia": "Las Palmas",
+      "Comunidad autónoma": "Canarias"
+    },
+    {
+      "Nombre": "Corona Forestal",
+      "Extensión": "46612 ha",
+      "Fecha de declaración": "19 de junio de la 1987",
+      "Provincia": "Santa Cruz de Tenerife",
+      "Comunidad autónoma": "Canarias"
+    },
+    {
+      "Nombre": "Corralejo",
+      "Extensión": "2668 ha",
+      "Fecha de declaración": "19 de diciembre de 1994",
+      "Provincia": "Las Palmas",
+      "Comunidad autónoma": "Canarias"
+    },
+    {
+      "Nombre": "Cumbre Vieja",
+      "Extensión": "7499 ha",
+      "Fecha de declaración": "19 de diciembre de 1994",
+      "Provincia": "Santa Cruz de Tenerife",
+      "Comunidad autónoma": "Canarias"
+    },
+    {
+      "Nombre": "Islote de Lobos",
+      "Extensión": "467 ha",
+      "Fecha de declaración": "19 de diciembre de 1994",
+      "Provincia": "Las Palmas",
+      "Comunidad autónoma": "Canarias"
+    },
+    {
+      "Nombre": "Jandía",
+      "Extensión": "14318 ha",
+      "Fecha de declaración": "19 de junio de la 1987",
+      "Provincia": "Las Palmas",
+      "Comunidad autónoma": "Canarias"
+    },
+    {
+      "Nombre": "Las Nieves",
+      "Extensión": "5094 ha",
+      "Fecha de declaración": "19 de diciembre de 1994",
+      "Provincia": "Santa Cruz de Tenerife",
+      "Comunidad autónoma": "Canarias"
+    },
+    {
+      "Nombre": "Los Volcanes",
+      "Extensión": "10158 ha",
+      "Fecha de declaración": "19 de diciembre de 1994",
+      "Provincia": "Las Palmas",
+      "Comunidad autónoma": "Canarias"
+    },
+    {
+      "Nombre": "Majona",
+      "Extensión": "1757 ha",
+      "Fecha de declaración": "19 de junio de la 1987",
+      "Provincia": "Santa Cruz de Tenerife",
+      "Comunidad autónoma": "Canarias"
+    },
+    {
+      "Nombre": "Pilancones",
+      "Extensión": "5794 ha",
+      "Fecha de declaración": "19 de diciembre de 1994",
+      "Provincia": "Las Palmas",
+      "Comunidad autónoma": "Canarias"
+    },
+    {
+      "Nombre": "Tamadaba",
+      "Extensión": "7538 ha",
+      "Fecha de declaración": "19 de junio de 1987",
+      "Provincia": "Las Palmas",
+      "Comunidad autónoma": "Canarias"
+    },
+    {
+      "Nombre": "Collados del Asón",
+      "Extensión": "4020 ha",
+      "Fecha de declaración": "18 de febrero de 1999",
+      "Provincia": "Cantabria",
+      "Comunidad autónoma": "Cantabria"
+    },
+    {
+      "Nombre": "Dunas de Liencres",
+      "Extensión": "256 ha",
+      "Fecha de declaración": "9 de diciembre de 1986",
+      "Provincia": "Cantabria",
+      "Comunidad autónoma": "Cantabria"
+    },
+    {
+      "Nombre": "Macizo Peña Cabarga",
+      "Extensión": "2588 ha",
+      "Fecha de declaración": "7 de noviembre de 1989",
+      "Provincia": "Cantabria",
+      "Comunidad autónoma": "Cantabria"
+    },
+    {
+      "Nombre": "Marismas de Santoña, Victoria y Joyel",
+      "Extensión": "6678 ha",
+      "Fecha de declaración": "19 de mayo de 2006",
+      "Provincia": "Cantabria",
+      "Comunidad autónoma": "Cantabria"
+    },
+    {
+      "Nombre": "Oyambre",
+      "Extensión": "5758 ha",
+      "Fecha de declaración": "21 de noviembre de 1988",
+      "Provincia": "Cantabria",
+      "Comunidad autónoma": "Cantabria"
+    },
+    {
+      "Nombre": "Saja-Besaya",
+      "Extensión": "24500 ha",
+      "Fecha de declaración": "25 de mayo de 1988",
+      "Provincia": "Cantabria",
+      "Comunidad autónoma": "Cantabria"
+    },
+    {
+      "Nombre": "Alto Tajo",
+      "Extensión": "105721 ha",
+      "Fecha de declaración": "6 de abril de 2000",
+      "Provincia": "Cuenca",
+      "Comunidad autónoma": "Castilla-La Mancha"
+    },
+    {
+      "Nombre": "Alto Tajo",
+      "Extensión": "105721 ha",
+      "Fecha de declaración": "6 de abril de 2000",
+      "Provincia": "Guadalajara",
+      "Comunidad autónoma": "Castilla-La Mancha"
+    },
+    {
+      "Nombre": "Barranco del río Dulce",
+      "Extensión": "8348 ha",
+      "Fecha de declaración": "27 de febrero de 2003",
+      "Provincia": "Guadalajara",
+      "Comunidad autónoma": "Castilla-La Mancha"
+    },
+    {
+      "Nombre": "Calares del río Mundo y de la Sima",
+      "Extensión": "19192 ha",
+      "Fecha de declaración": "5 de mayo de 2005",
+      "Provincia": "Albacete",
+      "Comunidad autónoma": "Castilla-La Mancha"
+    },
+    {
+      "Nombre": "Lagunas de Ruidera",
+      "Extensión": "3772 ha",
+      "Fecha de declaración": "13 de julio de 1978",
+      "Provincia": "Albacete",
+      "Comunidad autónoma": "Castilla-La Mancha"
+    },
+    {
+      "Nombre": "Lagunas de Ruidera",
+      "Extensión": "3772 ha",
+      "Fecha de declaración": "13 de julio de 1978",
+      "Provincia": "Ciudad Real",
+      "Comunidad autónoma": "Castilla-La Mancha"
+    },
+    {
+      "Nombre": "Serranía de Cuenca",
+      "Extensión": "73726 ha",
+      "Fecha de declaración": "8 de marzo de 2007",
+      "Provincia": "Cuenca",
+      "Comunidad autónoma": "Castilla-La Mancha"
+    },
+    {
+      "Nombre": "Sierra Norte de Guadalajara",
+      "Extensión": "117898 ha",
+      "Fecha de declaración": "10 de marzo de 2011",
+      "Provincia": "Guadalajara",
+      "Comunidad autónoma": "Castilla-La Mancha"
+    },
+    {
+      "Nombre": "Valle de Alcudia y Sierra Madrona",
+      "Extensión": "149463 ha",
+      "Fecha de declaración": "10 de marzo de 2011",
+      "Provincia": "Ciudad Real",
+      "Comunidad autónoma": "Castilla-La Mancha"
+    },
+    {
+      "Nombre": "Arribes del Duero",
+      "Extensión": "106105 ha",
+      "Fecha de declaración": "11 de abril de 2002",
+      "Provincia": "Salamanca",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Arribes del Duero",
+      "Extensión": "106105 ha",
+      "Fecha de declaración": "11 de abril de 2002",
+      "Provincia": "Zamora",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Babia y Luna",
+      "Extensión": "57757 ha",
+      "Fecha de declaración": "24 de marzo de 2015",
+      "Provincia": "León",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Cañón del río Lobos",
+      "Extensión": "10176 ha",
+      "Fecha de declaración": "10 de octubre de 1985",
+      "Provincia": "Burgos",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Cañón del río Lobos",
+      "Extensión": "10176 ha",
+      "Fecha de declaración": "10 de octubre de 1985",
+      "Provincia": "Soria",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Montaña Palentina",
+      "Extensión": "78360 ha",
+      "Fecha de declaración": "27 de junio de 2000",
+      "Provincia": "Palencia",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Hoces del Alto Ebro y Rudrón",
+      "Extensión": "45767 ha",
+      "Fecha de declaración": "18 de diciembre de 2008",
+      "Provincia": "Burgos",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Hoces del río Duratón",
+      "Extensión": "46591 ha",
+      "Fecha de declaración": "27 de junio de 1989",
+      "Provincia": "Segovia",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Hoces del río Riaza",
+      "Extensión": "6470 ha",
+      "Fecha de declaración": "21 de diciembre de 2004",
+      "Provincia": "Segovia",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Lago de Sanabria y sierras Segundera y de Porto",
+      "Extensión": "22365 ha",
+      "Fecha de declaración": "27 de octubre de 1978",
+      "Provincia": "Zamora",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Laguna Negra y Circos Glaciares de Urbión",
+      "Extensión": "4617 ha",
+      "Fecha de declaración": "2 de marzo de 2010",
+      "Provincia": "Soria",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Lagunas Glaciares de Neila",
+      "Extensión": "6860 ha",
+      "Fecha de declaración": "9 de diciembre de 2008",
+      "Provincia": "Burgos",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Las Batuecas-Sierra de Francia",
+      "Extensión": "32300 ha",
+      "Fecha de declaración": "11 de julio de 2000",
+      "Provincia": "Salamanca",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Montes Obarenes-San Zadornil",
+      "Extensión": "33 064 ha",
+      "Fecha de declaración": "14 de octubre de 2006",
+      "Provincia": "Burgos",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Sierra Norte de Guadarrama",
+      "Extensión": "83620 ha",
+      "Fecha de declaración": "20 de diciembre de 2010",
+      "Provincia": "Ávila",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Sierra Norte de Guadarrama",
+      "Extensión": "83620 ha",
+      "Fecha de declaración": "20 de diciembre de 2010",
+      "Provincia": "Segovia",
+      "Comunidad autónoma": "Castilla y León"
+    },
+    {
+      "Nombre": "Alto Pirineo",
+      "Extensión": "79317,21 ha",
+      "Fecha de declaración": "1 de agosto de 2003",
+      "Provincia": "Lérida",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Cabeceras del Ter y del Freser",
+      "Extensión": "14547,93 ha",
+      "Fecha de declaración": "22 de septiembre de 2015",
+      "Provincia": "Gerona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Cabo de Creus",
+      "Extensión": "13855 ha",
+      "Fecha de declaración": "12 de marzo de 1998",
+      "Provincia": "Gerona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Collserola",
+      "Extensión": "8259 ha",
+      "Fecha de declaración": "19 de octubre de 2010",
+      "Provincia": "Barcelona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Delta del Ebro",
+      "Extensión": "7736 ha",
+      "Fecha de declaración": "4 de agosto de 1983",
+      "Provincia": "Tarragona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "El Montgrí, Islas Medas y Bajo Ter",
+      "Extensión": "8192,19 ha",
+      "Fecha de declaración": "13 de mayo de 2010",
+      "Provincia": "Gerona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Los Puertos",
+      "Extensión": "35050 ha",
+      "Fecha de declaración": "12 de junio de 2001",
+      "Provincia": "Tarragona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Marismas del Ampurdán",
+      "Extensión": "4722,7 ha",
+      "Fecha de declaración": "1983",
+      "Provincia": "Gerona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Montserrat",
+      "Extensión": "3630 ha",
+      "Fecha de declaración": "29 de enero de 1987",
+      "Provincia": "Barcelona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Montseny",
+      "Extensión": "31063,90 ha",
+      "Fecha de declaración": "1977 (sector barcelonés), 1978 (sector gerundense)",
+      "Provincia": "Barcelona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Montseny",
+      "Extensión": "31063,90 ha",
+      "Fecha de declaración": "1977 (sector barcelonés), 1978 (sector gerundense)",
+      "Provincia": "Gerona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Sant Llorenç del Munt i l’Obac",
+      "Extensión": "13694 ha",
+      "Fecha de declaración": "20 de febrero de 1987",
+      "Provincia": "Barcelona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Sierra de Montsant",
+      "Extensión": "11755,82 ha",
+      "Fecha de declaración": "15 de mayo de 2002",
+      "Provincia": "Tarragona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Sierras del Cadí-Moixeró",
+      "Extensión": "41059,690 ha",
+      "Fecha de declaración": "15 de julio de 1983",
+      "Provincia": "Barcelona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Sierras del Cadí-Moixeró",
+      "Extensión": "41059,690 ha",
+      "Fecha de declaración": "15 de julio de 1983",
+      "Provincia": "Gerona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Sierras del Cadí-Moixeró",
+      "Extensión": "41059,690 ha",
+      "Fecha de declaración": "15 de julio de 1983",
+      "Provincia": "Lérida",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Zona Volcánica de la Garrocha",
+      "Extensión": "15309 ha",
+      "Fecha de declaración": "13 de junio de 1985",
+      "Provincia": "Gerona",
+      "Comunidad autónoma": "Cataluña"
+    },
+    {
+      "Nombre": "Cumbre, Circo y Lagunas de Peñalara",
+      "Extensión": "768 ha",
+      "Fecha de declaración": "15 de junio de 1990",
+      "Provincia": "Comunidad de Madrid",
+      "Comunidad autónoma": "Comunidad de Madrid"
+    },
+    {
+      "Nombre": "Carrascal de la Fuente Roja",
+      "Extensión": "2298 ha",
+      "Fecha de declaración": "13 de abril de 1987",
+      "Provincia": "Alicante",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Chera-Sot de Chera",
+      "Extensión": "6451,17 ha",
+      "Fecha de declaración": "16 de febrero de 2007",
+      "Provincia": "Valencia",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Desierto de las Palmas",
+      "Extensión": "3293 ha",
+      "Fecha de declaración": "1989",
+      "Provincia": "Castellón",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "El Hondo",
+      "Extensión": "2387 ha",
+      "Fecha de declaración": "12 de diciembre de 1988",
+      "Provincia": "Alicante",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "El Montgó",
+      "Extensión": "2117,68 ha",
+      "Fecha de declaración": "16 de marzo de 1987",
+      "Provincia": "Alicante",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Hoces del Cabriel",
+      "Extensión": "31446 ha",
+      "Fecha de declaración": "17 de junio de 2005",
+      "Provincia": "Valencia",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "La Albufera",
+      "Extensión": "21120 ha",
+      "Fecha de declaración": "8 de julio de 1986",
+      "Provincia": "Valencia",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Lagunas de la Mata y Torrevieja",
+      "Extensión": "3743 ha",
+      "Fecha de declaración": "10 de diciembre de 1996",
+      "Provincia": "Alicante",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Marjal de Pego-Oliva",
+      "Extensión": "1255 ha",
+      "Fecha de declaración": "27 de diciembre de 1994",
+      "Provincia": "Alicante",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Marjal de Pego-Oliva",
+      "Extensión": "1255 ha",
+      "Fecha de declaración": "27 de diciembre de 1994",
+      "Provincia": "Valencia",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Peñagolosa",
+      "Extensión": "1094,45 ha",
+      "Fecha de declaración": "7 de abril de 2006",
+      "Provincia": "Castellón",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Peñón de Ifach",
+      "Extensión": "53,3 ha",
+      "Fecha de declaración": "19 de enero de 1987",
+      "Provincia": "Alicante",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Prado de Cabanes-Torreblanca",
+      "Extensión": "865 ha",
+      "Fecha de declaración": "27 de diciembre de 1994",
+      "Provincia": "Castellón",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Puebla de San Miguel",
+      "Extensión": "6390 ha",
+      "Fecha de declaración": "25 de mayo de 2007",
+      "Provincia": "Valencia",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Salinas de Santa Pola",
+      "Extensión": "2470 ha",
+      "Fecha de declaración": "27 de diciembre de 1994",
+      "Provincia": "Alicante",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Sierra Calderona",
+      "Extensión": "18019 ha",
+      "Fecha de declaración": "15 de enero de 2002",
+      "Provincia": "Castellón",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Sierra Calderona",
+      "Extensión": "18019 ha",
+      "Fecha de declaración": "15 de enero de 2002",
+      "Provincia": "Valencia",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Sierra de Espadán",
+      "Extensión": "31180 ha",
+      "Fecha de declaración": "29 de septiembre de 1998",
+      "Provincia": "Castellón",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Sierra de Irta",
+      "Extensión": "7743 ha",
+      "Fecha de declaración": "16 de julio de 2002",
+      "Provincia": "Castellón",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Sierra de Mariola",
+      "Extensión": "17257 ha",
+      "Fecha de declaración": "8 de enero de 2002",
+      "Provincia": "Alicante",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Sierra de Mariola",
+      "Extensión": "17257 ha",
+      "Fecha de declaración": "8 de enero de 2002",
+      "Provincia": "Valencia",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Sierra Helada",
+      "Extensión": "5655 ha",
+      "Fecha de declaración": "29 de julio de 2005",
+      "Provincia": "Alicante",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Tenencia de Benifasar",
+      "Extensión": "4965 ha",
+      "Fecha de declaración": "19 de mayo de 2006",
+      "Provincia": "Castellón",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Turia",
+      "Extensión": "4480 ha",
+      "Fecha de declaración": "13 de abril de 2007",
+      "Provincia": "Valencia",
+      "Comunidad autónoma": "Comunidad Valenciana"
+    },
+    {
+      "Nombre": "Cornalvo",
+      "Extensión": "11601 ha",
+      "Fecha de declaración": "19 de noviembre de 2004",
+      "Provincia": "Badajoz",
+      "Comunidad autónoma": "Extremadura"
+    },
+    {
+      "Nombre": "Tajo Internacional",
+      "Extensión": "25088 ha",
+      "Fecha de declaración": "7 de julio de 2006",
+      "Provincia": "Badajoz",
+      "Comunidad autónoma": "Extremadura"
+    },
+    {
+      "Nombre": "Baja Limia y Sierra de O Xurés",
+      "Extensión": "29345 ha",
+      "Fecha de declaración": "22 de febrero de 1993",
+      "Provincia": "Orense",
+      "Comunidad autónoma": "Galicia"
+    },
+    {
+      "Nombre": "Dunas de Corrubedo y lagunas de Carregal y Vixán",
+      "Extensión": "996 ha",
+      "Fecha de declaración": "5 de junio de 1992",
+      "Provincia": "La Coruña",
+      "Comunidad autónoma": "Galicia"
+    },
+    {
+      "Nombre": "Invernadero",
+      "Extensión": "5722 ha",
+      "Fecha de declaración": "5 de junio de 1997",
+      "Provincia": "Orense",
+      "Comunidad autónoma": "Galicia"
+    },
+    {
+      "Nombre": "Fragas del Eume",
+      "Extensión": "9126 ha",
+      "Fecha de declaración": "11 de agosto de 1997",
+      "Provincia": "La Coruña",
+      "Comunidad autónoma": "Galicia"
+    },
+    {
+      "Nombre": "Monte Aloya",
+      "Extensión": "746 ha",
+      "Fecha de declaración": "18 de enero de 1979",
+      "Provincia": "Pontevedra",
+      "Comunidad autónoma": "Galicia"
+    },
+    {
+      "Nombre": "Sierra de la Encina de la Lastra",
+      "Extensión": "3152 ha",
+      "Fecha de declaración": "3 de mayo de 2002",
+      "Provincia": "Orense",
+      "Comunidad autónoma": "Galicia"
+    },
+    {
+      "Nombre": "Sierra Cebollera",
+      "Extensión": "23 640 ha",
+      "Fecha de declaración": "20 de marzo de 1995",
+      "Provincia": "La Rioja",
+      "Comunidad autónoma": "La Rioja"
+    },
+    {
+      "Nombre": "Bardenas Reales",
+      "Extensión": "39 274 ha",
+      "Fecha de declaración": "6 de abril de 1999",
+      "Provincia": "Comunidad Foral de Navarra",
+      "Comunidad autónoma": "Comunidad Foral de Navarra"
+    },
+    {
+      "Nombre": "Señorío de Bértiz",
+      "Extensión": "2040 ha",
+      "Fecha de declaración": "25 de marzo de 1984",
+      "Provincia": "Comunidad Foral de Navarra",
+      "Comunidad autónoma": "Comunidad Foral de Navarra"
+    },
+    {
+      "Nombre": "Urbasa-Andía",
+      "Extensión": "21 408 ha",
+      "Fecha de declaración": "27 de febrero de 1997",
+      "Provincia": "Comunidad Foral de Navarra",
+      "Comunidad autónoma": "Comunidad Foral de Navarra"
+    },
+    {
+      "Nombre": "Aizcorri-Araz",
+      "Extensión": "15919 ha",
+      "Fecha de declaración": "4 de abril de 2006",
+      "Provincia": "Álava",
+      "Comunidad autónoma": "País Vasco"
+    },
+    {
+      "Nombre": "Aizcorri-Araz",
+      "Extensión": "15919 ha",
+      "Fecha de declaración": "4 de abril de 2006",
+      "Provincia": "Guipúzcoa",
+      "Comunidad autónoma": "País Vasco"
+    },
+    {
+      "Nombre": "Aralar",
+      "Extensión": "10956 ha",
+      "Fecha de declaración": "26 de abril de 1994",
+      "Provincia": "Guipúzcoa",
+      "Comunidad autónoma": "País Vasco"
+    },
+    {
+      "Nombre": "Armañón",
+      "Extensión": "2971 ha",
+      "Fecha de declaración": "19 de septiembre de 2006",
+      "Provincia": "Vizcaya",
+      "Comunidad autónoma": "País Vasco"
+    },
+    {
+      "Nombre": "Gorbea",
+      "Extensión": "20016 ha",
+      "Fecha de declaración": "21 de junio de 1994",
+      "Provincia": "Álava",
+      "Comunidad autónoma": "País Vasco"
+    },
+    {
+      "Nombre": "Gorbea",
+      "Extensión": "20016 ha",
+      "Fecha de declaración": "21 de junio de 1994",
+      "Provincia": "Vizcaya",
+      "Comunidad autónoma": "País Vasco"
+    },
+    {
+      "Nombre": "Izki",
+      "Extensión": "9143 ha",
+      "Fecha de declaración": "31 de marzo de 1998",
+      "Provincia": "Álava",
+      "Comunidad autónoma": "País Vasco"
+    },
+    {
+      "Nombre": "Pagoeta",
+      "Extensión": "2910 ha",
+      "Fecha de declaración": "29 de septiembre de 1998",
+      "Provincia": "Guipúzcoa",
+      "Comunidad autónoma": "País Vasco"
+    },
+    {
+      "Nombre": "Peñas de Aya",
+      "Extensión": "6105 ha",
+      "Fecha de declaración": "11 de abril de 1995",
+      "Provincia": "Guipúzcoa",
+      "Comunidad autónoma": "País Vasco"
+    },
+    {
+      "Nombre": "Urkiola",
+      "Extensión": "5768 ha",
+      "Fecha de declaración": "29 de diciembre de 1989",
+      "Provincia": "Álava",
+      "Comunidad autónoma": "País Vasco"
+    },
+    {
+      "Nombre": "Urkiola",
+      "Extensión": "5768 ha",
+      "Fecha de declaración": "29 de diciembre de 1989",
+      "Provincia": "Vizcaya",
+      "Comunidad autónoma": "País Vasco"
+    },
+    {
+      "Nombre": "Valderejo",
+      "Extensión": "3496 ha",
+      "Fecha de declaración": "14 de enero de 1992",
+      "Provincia": "Álava",
+      "Comunidad autónoma": "País Vasco"
+    }
+  ],
+  "meta": {
+    "title": "Parques naturales de España - Free Download",
+    "description": "Parques naturales de España: nombre, extensión, fecha de declaración, provincia y comunidad autónoma. Contains 154 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Parques naturales de España | ListBase",
+    "seo_description": "Download Parques naturales de España — 154 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 154 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
