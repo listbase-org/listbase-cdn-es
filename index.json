@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-23T02:30:00.020Z",
-  "total_datasets": 666,
-  "total_records": 442476,
+  "generated": "2026-12-23T02:30:10.266Z",
+  "total_datasets": 667,
+  "total_records": 442651,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "environment",
@@ -1732,6 +1732,36 @@
         "xlsx": {
           "name": "es-telenovelas-televisa-1960s_ES.xlsx",
           "size": 16134
+        }
+      }
+    },
+    {
+      "id": "es-toros-indultados-en-espana",
+      "name": "Toros indultados en España",
+      "category": "entertainment",
+      "record_count": 175,
+      "columns": [
+        "Nombre",
+        "Número",
+        "Capa",
+        "Peso (kg)",
+        "Ganadería",
+        "Fecha",
+        "Plaza",
+        "Provincia",
+        "Torero"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 52751,
+      "files": {
+        "csv": {
+          "name": "es-toros-indultados-en-espana_ES.csv",
+          "size": 20922
+        },
+        "xlsx": {
+          "name": "es-toros-indultados-en-espana_ES.xlsx",
+          "size": 18788
         }
       }
     },
