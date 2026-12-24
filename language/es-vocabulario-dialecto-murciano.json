@@ -1,0 +1,3280 @@
+{
+  "id": "es-vocabulario-dialecto-murciano",
+  "name": "Vocabulario del dialecto murciano",
+  "title": "Vocabulario del dialecto murciano",
+  "description": "Vocabulario tradicional del dialecto murciano (y el panocho) con su significado en español estándar, según la Wikipedia en español.",
+  "category": "language",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Vocabulario_del_dialecto_murciano",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Vocabulario_del_dialecto_murciano",
+  "updated": "2026-12",
+  "record_count": 811,
+  "columns": [
+    {
+      "key": "termino_murciano",
+      "label": "Termino Murciano",
+      "type": "string"
+    },
+    {
+      "key": "significado",
+      "label": "Significado",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "termino_murciano": "Ababol",
+      "significado": "Amapola"
+    },
+    {
+      "termino_murciano": "Abonico",
+      "significado": "Hablar en voz baja"
+    },
+    {
+      "termino_murciano": "Abora",
+      "significado": "Ahora"
+    },
+    {
+      "termino_murciano": "Abruzaera",
+      "significado": "Mecedora"
+    },
+    {
+      "termino_murciano": "Abruzar",
+      "significado": "Mecer o columpiar"
+    },
+    {
+      "termino_murciano": "Abuja",
+      "significado": "Aguja"
+    },
+    {
+      "termino_murciano": "Abujero",
+      "significado": "Agujero"
+    },
+    {
+      "termino_murciano": "Acacharse",
+      "significado": "agacharse"
+    },
+    {
+      "termino_murciano": "Acamarse",
+      "significado": "Estropearse los frutos en la planta"
+    },
+    {
+      "termino_murciano": "Achantarse",
+      "significado": "Callarse, esconderse"
+    },
+    {
+      "termino_murciano": "Acho",
+      "significado": "Interjección, saludo (Apócope de muchacho)"
+    },
+    {
+      "termino_murciano": "Acieca",
+      "significado": "Acequia, canal de riego"
+    },
+    {
+      "termino_murciano": "Afoto",
+      "significado": "Fotografía"
+    },
+    {
+      "termino_murciano": "Agora",
+      "significado": "Ahora"
+    },
+    {
+      "termino_murciano": "Aguaeras",
+      "significado": "Sobre albarda de pleita con cuatro compartimentos paracolocar cántaros"
+    },
+    {
+      "termino_murciano": "Aguatocho",
+      "significado": "Cenagal o balsa pequeña"
+    },
+    {
+      "termino_murciano": "Agüelo",
+      "significado": "Abuelo"
+    },
+    {
+      "termino_murciano": "Agüeras",
+      "significado": "Aguaderas"
+    },
+    {
+      "termino_murciano": "Aguilando",
+      "significado": "Aguinaldo"
+    },
+    {
+      "termino_murciano": "Ajuera",
+      "significado": "Afuera"
+    },
+    {
+      "termino_murciano": "Ajuntaera",
+      "significado": "Unión, asociación"
+    },
+    {
+      "termino_murciano": "Alacrán",
+      "significado": "Escorpión"
+    },
+    {
+      "termino_murciano": "Aladroque",
+      "significado": "En Murcia, cartagenero. En realidad se le llama Aladroque a una variedad de pez, de mucha cabeza y poco cuerpo. Con poco para comer."
+    },
+    {
+      "termino_murciano": "Alante",
+      "significado": "Adelante o delante"
+    },
+    {
+      "termino_murciano": "Alarbe",
+      "significado": "Hombre inculto o brutal"
+    },
+    {
+      "termino_murciano": "Alarís",
+      "significado": "Alhelí"
+    },
+    {
+      "termino_murciano": "Alazor",
+      "significado": "Azor, ave rapaz diurna"
+    },
+    {
+      "termino_murciano": "Albarca",
+      "significado": "Abarca"
+    },
+    {
+      "termino_murciano": "Albellón",
+      "significado": "Albañal (conducto de aguas residuales)"
+    },
+    {
+      "termino_murciano": "Albercoque",
+      "significado": "Albaricoque"
+    },
+    {
+      "termino_murciano": "Albercoquero",
+      "significado": "Albaricoquero"
+    },
+    {
+      "termino_murciano": "Alboroque / Arboroque",
+      "significado": "Invitación, convite para celebrar algo"
+    },
+    {
+      "termino_murciano": "Alcabo",
+      "significado": "Al fin. A la postre"
+    },
+    {
+      "termino_murciano": "Alcacil/ Alcancil",
+      "significado": "Alcachofa"
+    },
+    {
+      "termino_murciano": "Alcancia",
+      "significado": "Hucha"
+    },
+    {
+      "termino_murciano": "Alcuza",
+      "significado": "Pequeño recipiente de cocina para el aceite"
+    },
+    {
+      "termino_murciano": "Aletría",
+      "significado": "Fideos"
+    },
+    {
+      "termino_murciano": "Alenjos",
+      "significado": "Lejos"
+    },
+    {
+      "termino_murciano": "Alfarda",
+      "significado": "Contribución por el aprovechamiento de las aguas"
+    },
+    {
+      "termino_murciano": "Alfarrazar",
+      "significado": "Ajustar alzadamente el valor de los frutos en el árbol, antes de la recogida"
+    },
+    {
+      "termino_murciano": "Alhábega",
+      "significado": "Albahaca"
+    },
+    {
+      "termino_murciano": "Aligenciar",
+      "significado": "Adquirir, obtener, agenciar"
+    },
+    {
+      "termino_murciano": "Aljibe",
+      "significado": "Cisterna casera para recoger agua"
+    },
+    {
+      "termino_murciano": "Álima",
+      "significado": "Álma"
+    },
+    {
+      "termino_murciano": "Almostrá",
+      "significado": "Capacidad de una mano, puñado"
+    },
+    {
+      "termino_murciano": "Alpargate/ Apargate",
+      "significado": "Alpargata"
+    },
+    {
+      "termino_murciano": "Alpicoz",
+      "significado": "Alficoz, variedad de pepino más alargado y fino que el normal"
+    },
+    {
+      "termino_murciano": "Aluego",
+      "significado": "Luego"
+    },
+    {
+      "termino_murciano": "Amanoso",
+      "significado": "Manejable o fácilmente transportable"
+    },
+    {
+      "termino_murciano": "Amoquinar",
+      "significado": "Pagar lo que se debe"
+    },
+    {
+      "termino_murciano": "Amoto",
+      "significado": "Motocicleta"
+    },
+    {
+      "termino_murciano": "Amorgonar",
+      "significado": "Amugronar"
+    },
+    {
+      "termino_murciano": "Anca",
+      "significado": "En casa de, a casa de. \"Vamos anca la agüela\""
+    },
+    {
+      "termino_murciano": "Ande",
+      "significado": "Donde, adonde"
+    },
+    {
+      "termino_murciano": "Angarillas",
+      "significado": "Sobre albarda de hierro curvo para colocar sacos o haces"
+    },
+    {
+      "termino_murciano": "Angor",
+      "significado": "Angustia, ansiedad"
+    },
+    {
+      "termino_murciano": "Anguno",
+      "significado": "Alguno"
+    },
+    {
+      "termino_murciano": "Escurecer",
+      "significado": "Oscurecer."
+    },
+    {
+      "termino_murciano": "Anque",
+      "significado": "Aunque"
+    },
+    {
+      "termino_murciano": "Ansa",
+      "significado": "Asa, asidero"
+    },
+    {
+      "termino_murciano": "Antiparras",
+      "significado": "Gafas"
+    },
+    {
+      "termino_murciano": "Antiyer",
+      "significado": "Anteayer"
+    },
+    {
+      "termino_murciano": "Antonces",
+      "significado": "Entonces"
+    },
+    {
+      "termino_murciano": "Añidir",
+      "significado": "Añadir"
+    },
+    {
+      "termino_murciano": "Apalancar",
+      "significado": "Apoyar, afirmar"
+    },
+    {
+      "termino_murciano": "Apañao",
+      "significado": "Mañoso. Guapo"
+    },
+    {
+      "termino_murciano": "Aparejo",
+      "significado": "Albarda de burro o mula"
+    },
+    {
+      "termino_murciano": "Apechusques",
+      "significado": "utensilios, herramientas. Por extensión cualquier conjunto de objetos manuales o transportables. Sobar a alguien"
+    },
+    {
+      "termino_murciano": "Aperreao",
+      "significado": "Fatigado por el trabajo"
+    },
+    {
+      "termino_murciano": "Apiojarse",
+      "significado": "Dicho de una planta; Llenarse de pulgón"
+    },
+    {
+      "termino_murciano": "Aponar",
+      "significado": "agachar, inclinar o bajar alguna parte del cuerpo"
+    },
+    {
+      "termino_murciano": "Aporrear",
+      "significado": "Golpear"
+    },
+    {
+      "termino_murciano": "Aposarse",
+      "significado": "Posarse"
+    },
+    {
+      "termino_murciano": "Aposo",
+      "significado": "Poso"
+    },
+    {
+      "termino_murciano": "Aprietar",
+      "significado": "Apretar"
+    },
+    {
+      "termino_murciano": "Aquese",
+      "significado": "Ese, pronombre demostrativo"
+    },
+    {
+      "termino_murciano": "Aqueste",
+      "significado": "Este, pronombre demostrativo"
+    },
+    {
+      "termino_murciano": "Aquesto",
+      "significado": "Esto, pronombre demostrativo"
+    },
+    {
+      "termino_murciano": "Arbullo",
+      "significado": "Orgullo"
+    },
+    {
+      "termino_murciano": "Ardil",
+      "significado": "Ánimo, presteza, astucia. Ardid"
+    },
+    {
+      "termino_murciano": "Arracás",
+      "significado": "Arracadas, pendientes, aretes"
+    },
+    {
+      "termino_murciano": "Arradio",
+      "significado": "Receptor de radio"
+    },
+    {
+      "termino_murciano": "Arramblar",
+      "significado": "Recoger todo, arrastrar"
+    },
+    {
+      "termino_murciano": "Arrejuntar",
+      "significado": "Acopiar"
+    },
+    {
+      "termino_murciano": "Arrempujar / Rempujar",
+      "significado": "Empujar"
+    },
+    {
+      "termino_murciano": "Arribota",
+      "significado": "Muy arriba, en la cumbre"
+    },
+    {
+      "termino_murciano": "Arricuperar",
+      "significado": "Recuperar"
+    },
+    {
+      "termino_murciano": "Arrodear",
+      "significado": "Rodear"
+    },
+    {
+      "termino_murciano": "Arrope",
+      "significado": "Líquido dulce hecho con mosto de uva"
+    },
+    {
+      "termino_murciano": "Arrufaldarse",
+      "significado": "Hacer demostración de disgusto, rezongando"
+    },
+    {
+      "termino_murciano": "Artígulo",
+      "significado": "Artículo"
+    },
+    {
+      "termino_murciano": "Asaúra",
+      "significado": "Asadura, pulmones de un animal"
+    },
+    {
+      "termino_murciano": "Ascrebíos",
+      "significado": "Escritos, textos"
+    },
+    {
+      "termino_murciano": "Ascribiores",
+      "significado": "Escritores"
+    },
+    {
+      "termino_murciano": "Asentar",
+      "significado": "Sentar"
+    },
+    {
+      "termino_murciano": "Asín",
+      "significado": "Así"
+    },
+    {
+      "termino_murciano": "Atascao",
+      "significado": "Pertinaz, obstinado, terco"
+    },
+    {
+      "termino_murciano": "Atiforrar",
+      "significado": "Atiborrar"
+    },
+    {
+      "termino_murciano": "Atoba",
+      "significado": "Adobe , ladrillo de barro"
+    },
+    {
+      "termino_murciano": "Atocha",
+      "significado": "Mata de esparto"
+    },
+    {
+      "termino_murciano": "Aturullar",
+      "significado": "Atolondrar"
+    },
+    {
+      "termino_murciano": "Aturullamiento",
+      "significado": "Atolondramiento"
+    },
+    {
+      "termino_murciano": "Ávaro",
+      "significado": "Avaro"
+    },
+    {
+      "termino_murciano": "Avellanas",
+      "significado": "Cacahuetes"
+    },
+    {
+      "termino_murciano": "Avellanas finas",
+      "significado": "Avellanas"
+    },
+    {
+      "termino_murciano": "Averío",
+      "significado": "Ganado de labor de una finca"
+    },
+    {
+      "termino_murciano": "Azadar",
+      "significado": "Azahar"
+    },
+    {
+      "termino_murciano": "Azogue",
+      "significado": "Mercurio. Particularidad de algunos niños que les impide permanecer quietos y tranquilos. \"Este zagal tié azogue y no para de moverse\""
+    },
+    {
+      "termino_murciano": "Babi",
+      "significado": "Guardapolvos que se les pone a los niños en la escuela. Por extensión todos los guardapolvos"
+    },
+    {
+      "termino_murciano": "Bajoca",
+      "significado": "Judía verde"
+    },
+    {
+      "termino_murciano": "Baladre",
+      "significado": "Adelfa"
+    },
+    {
+      "termino_murciano": "Baleo",
+      "significado": "Estera grande de pleita"
+    },
+    {
+      "termino_murciano": "Baldao",
+      "significado": "Extremadamente cansado. “Llevo todo el día trabajando, estoy baldao”."
+    },
+    {
+      "termino_murciano": "Baldosa",
+      "significado": "Acera"
+    },
+    {
+      "termino_murciano": "Balsón",
+      "significado": "Charco grande lleno de agua"
+    },
+    {
+      "termino_murciano": "Bambolla",
+      "significado": "Ampolla"
+    },
+    {
+      "termino_murciano": "Bambos",
+      "significado": "Zapatillas de deporte"
+    },
+    {
+      "termino_murciano": "Bancal",
+      "significado": "Huerto"
+    },
+    {
+      "termino_murciano": "Banco",
+      "significado": "Caballete de escalera doble"
+    },
+    {
+      "termino_murciano": "Bardiza",
+      "significado": "Valla, vallado"
+    },
+    {
+      "termino_murciano": "Bardomera",
+      "significado": "Broza de arrastre del agua"
+    },
+    {
+      "termino_murciano": "Barraca",
+      "significado": "Casa típica de la huerta"
+    },
+    {
+      "termino_murciano": "Barraco",
+      "significado": "Verraco"
+    },
+    {
+      "termino_murciano": "Barza",
+      "significado": "Especie de bolsa de pleita con tapa para llevar el recao"
+    },
+    {
+      "termino_murciano": "Barrigaverde",
+      "significado": "En Cartagena, murciano"
+    },
+    {
+      "termino_murciano": "Becicleta",
+      "significado": "Bicicleta"
+    },
+    {
+      "termino_murciano": "Berrinche",
+      "significado": "Enfado grande"
+    },
+    {
+      "termino_murciano": "Bilocha",
+      "significado": "Cometa, juguete infantil"
+    },
+    {
+      "termino_murciano": "Binza",
+      "significado": "Simiente del tomate o pimiento"
+    },
+    {
+      "termino_murciano": "Biñuelos",
+      "significado": "Buñuelos"
+    },
+    {
+      "termino_murciano": "Biznaga",
+      "significado": "Ramillete de jazmines en forma de bola"
+    },
+    {
+      "termino_murciano": "Blanca",
+      "significado": "Urraca"
+    },
+    {
+      "termino_murciano": "Blanco",
+      "significado": "Embutido de cerdo, huevo y especias semejante a la butifarra"
+    },
+    {
+      "termino_murciano": "Blincar",
+      "significado": "Brincar, Saltar"
+    },
+    {
+      "termino_murciano": "Blinco",
+      "significado": "Brinco, Salto"
+    },
+    {
+      "termino_murciano": "Bocha",
+      "significado": "Arruga que se hace en la ropa"
+    },
+    {
+      "termino_murciano": "Bofo",
+      "significado": "Esponjoso, blando, fofo"
+    },
+    {
+      "termino_murciano": "Boja",
+      "significado": "Boj, arbusto"
+    },
+    {
+      "termino_murciano": "Bolchaca",
+      "significado": "Bolsillo"
+    },
+    {
+      "termino_murciano": "Bolinche",
+      "significado": "Bola pequeña, hombre grueso de poca estatura"
+    },
+    {
+      "termino_murciano": "Bollero",
+      "significado": "Que tiene suerte"
+    },
+    {
+      "termino_murciano": "Bollicos",
+      "significado": "Dulce navideño a base de almendra, miel y chocolate"
+    },
+    {
+      "termino_murciano": "Boquete",
+      "significado": "Agujero"
+    },
+    {
+      "termino_murciano": "Boria",
+      "significado": "Boira, niebla"
+    },
+    {
+      "termino_murciano": "Borneo",
+      "significado": "Paseo. Ej: \"Vamos a darnos un borneo por la plaza\""
+    },
+    {
+      "termino_murciano": "Borrar",
+      "significado": "Removerse las plantas para brotar"
+    },
+    {
+      "termino_murciano": "Borrón",
+      "significado": "Brote de los árboles"
+    },
+    {
+      "termino_murciano": "Botijón",
+      "significado": "Botijo redondo, de dorso plano para colgar al carro"
+    },
+    {
+      "termino_murciano": "Botijoso",
+      "significado": "Tartamudo"
+    },
+    {
+      "termino_murciano": "Boyero",
+      "significado": "Conductor de carro de bueyes"
+    },
+    {
+      "termino_murciano": "Bozo",
+      "significado": "Bozal"
+    },
+    {
+      "termino_murciano": "Brazal",
+      "significado": "Canal de riego"
+    },
+    {
+      "termino_murciano": "Brazao",
+      "significado": "Haz que se puede abrazar"
+    },
+    {
+      "termino_murciano": "Brear",
+      "significado": "Pegar muchísimo. “Me metí en una pelea y me han breao”"
+    },
+    {
+      "termino_murciano": "Brevón",
+      "significado": "Fruto temprano de la higuera pajarera"
+    },
+    {
+      "termino_murciano": "Buba",
+      "significado": "Daño"
+    },
+    {
+      "termino_murciano": "Bubo",
+      "significado": "Búho"
+    },
+    {
+      "termino_murciano": "Buchara",
+      "significado": "Cuchara"
+    },
+    {
+      "termino_murciano": "Buchillo",
+      "significado": "Cuchillo"
+    },
+    {
+      "termino_murciano": "Bufao",
+      "significado": "Hinchado"
+    },
+    {
+      "termino_murciano": "Bufar",
+      "significado": "Soplar. Hinchar soplando"
+    },
+    {
+      "termino_murciano": "Bufeta",
+      "significado": "Ampolla"
+    },
+    {
+      "termino_murciano": "Buche",
+      "significado": "Tripa, barriga"
+    },
+    {
+      "termino_murciano": "Bujero",
+      "significado": "Agujero"
+    },
+    {
+      "termino_murciano": "Busano",
+      "significado": "Gusano"
+    },
+    {
+      "termino_murciano": "Ca",
+      "significado": "Donde, en casa de. Ej: \"Está ca su suegra\""
+    },
+    {
+      "termino_murciano": "Caballón",
+      "significado": "Promontorio de tierra para dividir bancales"
+    },
+    {
+      "termino_murciano": "Cabañuelas",
+      "significado": "Pronóstico del año por el estado del tiempo en el mes de agosto"
+    },
+    {
+      "termino_murciano": "Cabecerón",
+      "significado": "Almohada"
+    },
+    {
+      "termino_murciano": "Cabernera / Cavernera",
+      "significado": "Jilguero"
+    },
+    {
+      "termino_murciano": "Cachusca",
+      "significado": "Bota para lluvia"
+    },
+    {
+      "termino_murciano": "Cagalera",
+      "significado": "Diarrea"
+    },
+    {
+      "termino_murciano": "Cagao",
+      "significado": "Asustado"
+    },
+    {
+      "termino_murciano": "Cagueta",
+      "significado": "Diarrea. Pusilánime, cobarde"
+    },
+    {
+      "termino_murciano": "Calentor",
+      "significado": "Calor"
+    },
+    {
+      "termino_murciano": "Calichazo",
+      "significado": "Trago"
+    },
+    {
+      "termino_murciano": "Caliche",
+      "significado": "Juego típico de la huerta"
+    },
+    {
+      "termino_murciano": "Calistro",
+      "significado": "Eucalipto"
+    },
+    {
+      "termino_murciano": "Camisón",
+      "significado": "Camisa de hombre"
+    },
+    {
+      "termino_murciano": "Canalera",
+      "significado": "Chorro de agua de lluvia que cae por los canales de los tejados"
+    },
+    {
+      "termino_murciano": "Cancán",
+      "significado": "Molestia, fastidio"
+    },
+    {
+      "termino_murciano": "Cancanoso",
+      "significado": "Latoso, pesado"
+    },
+    {
+      "termino_murciano": "Cangrena",
+      "significado": "Gangrena"
+    },
+    {
+      "termino_murciano": "Canguelo",
+      "significado": "Miedo, temor"
+    },
+    {
+      "termino_murciano": "Cachumbo",
+      "significado": "Trasto, cacharro"
+    },
+    {
+      "termino_murciano": "Canear",
+      "significado": "Calentar al sol algo."
+    },
+    {
+      "termino_murciano": "Canijo",
+      "significado": "Débil o enfermizo"
+    },
+    {
+      "termino_murciano": "Cansera",
+      "significado": "Cansancio, fatiga"
+    },
+    {
+      "termino_murciano": "Cantearse",
+      "significado": "Moverse"
+    },
+    {
+      "termino_murciano": "Cantusear",
+      "significado": "Canturrear"
+    },
+    {
+      "termino_murciano": "Caparra",
+      "significado": "Garrapata"
+    },
+    {
+      "termino_murciano": "Caparrón",
+      "significado": "Alcaparrón"
+    },
+    {
+      "termino_murciano": "Capaza",
+      "significado": "Esportilla, capacho, ordinariamente tejido con palma"
+    },
+    {
+      "termino_murciano": "Capazo",
+      "significado": "Recipiente de pleita de uso agrícola"
+    },
+    {
+      "termino_murciano": "Capillo",
+      "significado": "Capullo del gusano de seda"
+    },
+    {
+      "termino_murciano": "Capuzar",
+      "significado": "Chapuzar, meter a alguien de cabeza en el agua"
+    },
+    {
+      "termino_murciano": "Capuzón",
+      "significado": "Chapuzón"
+    },
+    {
+      "termino_murciano": "Carrasca",
+      "significado": "Encina"
+    },
+    {
+      "termino_murciano": "Carricoche",
+      "significado": "Carrito para llevar niños"
+    },
+    {
+      "termino_murciano": "Carrizo",
+      "significado": "Cañas pequeñas de un cañar"
+    },
+    {
+      "termino_murciano": "Cascaruja",
+      "significado": "Cascajo (conjunto de frutas de cáscaras secas)"
+    },
+    {
+      "termino_murciano": "Catalana",
+      "significado": "Bocadillo o tostada con aceite, tomate y jamón"
+    },
+    {
+      "termino_murciano": "Cebollazo",
+      "significado": "Golpe contundente propinado con violencia"
+    },
+    {
+      "termino_murciano": "Cenaoria",
+      "significado": "Zanahoria"
+    },
+    {
+      "termino_murciano": "Cencia",
+      "significado": "Ciencia"
+    },
+    {
+      "termino_murciano": "Cerriche",
+      "significado": "Mala hierba"
+    },
+    {
+      "termino_murciano": "Cerrucho",
+      "significado": "Serrucho, sierra de hoja ancha y regularmente con un solo mango"
+    },
+    {
+      "termino_murciano": "Chache",
+      "significado": "Tío, hermano de los padres"
+    },
+    {
+      "termino_murciano": "Chacho",
+      "significado": "Aféresis de muchacho. Tío, hermano de padre o madre"
+    },
+    {
+      "termino_murciano": "Chato",
+      "significado": "Persona de baja estatura"
+    },
+    {
+      "termino_murciano": "Chambi",
+      "significado": "helado, especialmente los que vienen como sándwiches con dos galletas"
+    },
+    {
+      "termino_murciano": "Chaparrazo",
+      "significado": "Golpe de agua, chaparrón"
+    },
+    {
+      "termino_murciano": "Chapina",
+      "significado": "Concha de cualquier molusco"
+    },
+    {
+      "termino_murciano": "Charate",
+      "significado": "Saltamontes"
+    },
+    {
+      "termino_murciano": "Chepa",
+      "significado": "Corcova, joroba"
+    },
+    {
+      "termino_murciano": "Cherro",
+      "significado": "Becerro, ternero"
+    },
+    {
+      "termino_murciano": "Chicharra",
+      "significado": "Cigarra"
+    },
+    {
+      "termino_murciano": "Chiche",
+      "significado": "Carne comestible que se le ofrece a los niños"
+    },
+    {
+      "termino_murciano": "Chichipán",
+      "significado": "Herrerillo, pequeño pájaro insectívoro. “Se ha quedado muy delgado, parece un chichipán”"
+    },
+    {
+      "termino_murciano": "Chinchar",
+      "significado": "Molestar, causar desasosiego"
+    },
+    {
+      "termino_murciano": "Chino",
+      "significado": "Cerdo"
+    },
+    {
+      "termino_murciano": "Chirrete",
+      "significado": "pez muy pequeño parecido al boquerón"
+    },
+    {
+      "termino_murciano": "Chispa",
+      "significado": "Porción pequeña, poca cosa"
+    },
+    {
+      "termino_murciano": "Chispao",
+      "significado": "Borracho"
+    },
+    {
+      "termino_murciano": "Chispera",
+      "significado": "Borrachera"
+    },
+    {
+      "termino_murciano": "Chisquero",
+      "significado": "Mechero de chispa y mecha"
+    },
+    {
+      "termino_murciano": "Chulla",
+      "significado": "Loncha de carne"
+    },
+    {
+      "termino_murciano": "Chuminá",
+      "significado": "Tontería. Sin valor. Escaso"
+    },
+    {
+      "termino_murciano": "Chumino",
+      "significado": "Órgano sexual femenino"
+    },
+    {
+      "termino_murciano": "Chuscarrar",
+      "significado": "Chamuscar. Tostar con exceso un asado o frito"
+    },
+    {
+      "termino_murciano": "Chusco",
+      "significado": "Trozo de pan"
+    },
+    {
+      "termino_murciano": "Cieca",
+      "significado": "Acequia"
+    },
+    {
+      "termino_murciano": "Clisao",
+      "significado": "Eclipsado, adormilado"
+    },
+    {
+      "termino_murciano": "Clisos",
+      "significado": "Ojos"
+    },
+    {
+      "termino_murciano": "Cloca",
+      "significado": "Clueca, llueca"
+    },
+    {
+      "termino_murciano": "Closar",
+      "significado": "Encajar"
+    },
+    {
+      "termino_murciano": "Cobollo",
+      "significado": "Cogollo, brote que arrojan los árboles y otras plantas"
+    },
+    {
+      "termino_murciano": "Cocón",
+      "significado": "Hueco que produce la caída del agua"
+    },
+    {
+      "termino_murciano": "Cofín",
+      "significado": "Rodete de pleita para moler aceituna"
+    },
+    {
+      "termino_murciano": "Cojitranco",
+      "significado": "Cojo, tullido"
+    },
+    {
+      "termino_murciano": "Colaña",
+      "significado": "Madero para sostén de la techumbre"
+    },
+    {
+      "termino_murciano": "Comencipiar",
+      "significado": "Empezar, comenzar, principiar"
+    },
+    {
+      "termino_murciano": "Comencipio",
+      "significado": "Principio, inicio"
+    },
+    {
+      "termino_murciano": "Companaje",
+      "significado": "Fiambre"
+    },
+    {
+      "termino_murciano": "Conservancia",
+      "significado": "Conservación"
+    },
+    {
+      "termino_murciano": "Conticoneso",
+      "significado": "No obstante"
+    },
+    {
+      "termino_murciano": "Coqueta",
+      "significado": "Cómoda, mueble"
+    },
+    {
+      "termino_murciano": "Corba",
+      "significado": "Parte de detrás de la rodilla"
+    },
+    {
+      "termino_murciano": "Corca",
+      "significado": "Carcoma"
+    },
+    {
+      "termino_murciano": "Corcar",
+      "significado": "Carcomer"
+    },
+    {
+      "termino_murciano": "Cordial",
+      "significado": "dulce de almendra molida"
+    },
+    {
+      "termino_murciano": "Cornazo",
+      "significado": "Cornada"
+    },
+    {
+      "termino_murciano": "Corrental",
+      "significado": "Chato de vino"
+    },
+    {
+      "termino_murciano": "Correntía",
+      "significado": ": Riego de inundación"
+    },
+    {
+      "termino_murciano": "Cordeta",
+      "significado": "Cuerda fina de esparto verde"
+    },
+    {
+      "termino_murciano": "Cordonera",
+      "significado": "Cordón"
+    },
+    {
+      "termino_murciano": "Cornijal",
+      "significado": "Rincón"
+    },
+    {
+      "termino_murciano": "Cortao",
+      "significado": "Precipicio"
+    },
+    {
+      "termino_murciano": "Corvilla",
+      "significado": "Instrumento menor que la hoz, para segar alfalfa"
+    },
+    {
+      "termino_murciano": "Coscaletas",
+      "significado": "Caminar sobre la espalda de otro, y asido del cuello para no caerse"
+    },
+    {
+      "termino_murciano": "Costillejas",
+      "significado": "Costillas de cerdo"
+    },
+    {
+      "termino_murciano": "Costón",
+      "significado": "Malecón a orillas de un río"
+    },
+    {
+      "termino_murciano": "Coyeron",
+      "significado": "Arco de cuero relleno de paja, aparejo de animales"
+    },
+    {
+      "termino_murciano": "Cranco",
+      "significado": "Cangrejo"
+    },
+    {
+      "termino_murciano": "Crespillo",
+      "significado": "Torta fina crujiente de masa con aceite y sal"
+    },
+    {
+      "termino_murciano": "Crilla",
+      "significado": "Patata"
+    },
+    {
+      "termino_murciano": "Crío",
+      "significado": "Niño"
+    },
+    {
+      "termino_murciano": "Crujío",
+      "significado": "golpe para corregir una conducta. “¡Te voy a dar un crujío que te vas a enterar!”"
+    },
+    {
+      "termino_murciano": "Cualo",
+      "significado": "Cuál."
+    },
+    {
+      "termino_murciano": "Cuasi",
+      "significado": "Casi"
+    },
+    {
+      "termino_murciano": "Cuarsiquier",
+      "significado": "Cualquier"
+    },
+    {
+      "termino_murciano": "Cucarse",
+      "significado": "Agusanarse las legumbres u otros alimentos"
+    },
+    {
+      "termino_murciano": "Cuñao",
+      "significado": "Tratamiento habitual entre colegas"
+    },
+    {
+      "termino_murciano": "Danone",
+      "significado": "Yogur (por extensión)"
+    },
+    {
+      "termino_murciano": "Dende",
+      "significado": "Desde"
+    },
+    {
+      "termino_murciano": "Der",
+      "significado": "Del, De él. Ej: \"vengo der pueblo\""
+    },
+    {
+      "termino_murciano": "Desansiao",
+      "significado": "Decaído, falto de ánimo, entristecido"
+    },
+    {
+      "termino_murciano": "Desapartar",
+      "significado": "Apartar"
+    },
+    {
+      "termino_murciano": "Desbrebao",
+      "significado": "Sin gas. Ej: “Esta Fanta está desbrebá”"
+    },
+    {
+      "termino_murciano": "Descambiar",
+      "significado": "Cambiar un artículo en una tienda"
+    },
+    {
+      "termino_murciano": "Desenliar",
+      "significado": "Desliar"
+    },
+    {
+      "termino_murciano": "Desipela",
+      "significado": "Erisipela, Inflamación de la dermis, caracterizada por el color rojo"
+    },
+    {
+      "termino_murciano": "Deslechar",
+      "significado": "Quitar a los gusanos de seda los desperdicios"
+    },
+    {
+      "termino_murciano": "Desperfollar",
+      "significado": "Deshojar la mazorca del maíz y otras plantas u objetos"
+    },
+    {
+      "termino_murciano": "Desroñar",
+      "significado": "Quitar a los árboles las ramitas ruines, para que tomen más vigor las otras"
+    },
+    {
+      "termino_murciano": "Difensa",
+      "significado": "Defensa"
+    },
+    {
+      "termino_murciano": "Dimpués",
+      "significado": "Después"
+    },
+    {
+      "termino_murciano": "Dispierto",
+      "significado": "Despierto"
+    },
+    {
+      "termino_murciano": "Dista",
+      "significado": "Hasta"
+    },
+    {
+      "termino_murciano": "Doncel",
+      "significado": "Ajenjo. Planta medicinal que se emplea como tónico estomacal"
+    },
+    {
+      "termino_murciano": "Dondorondón",
+      "significado": "Personaje ridículo (insulto)"
+    },
+    {
+      "termino_murciano": "E",
+      "significado": "De, preposición"
+    },
+    {
+      "termino_murciano": "Educancia",
+      "significado": "Educación"
+    },
+    {
+      "termino_murciano": "Ejraciao / ejaciao",
+      "significado": "Desgraciado"
+    },
+    {
+      "termino_murciano": "Embarajar",
+      "significado": "Barajar"
+    },
+    {
+      "termino_murciano": "Embolicar",
+      "significado": "Enredar, complicar una cosa"
+    },
+    {
+      "termino_murciano": "Embozar",
+      "significado": "Obstruir un conducto"
+    },
+    {
+      "termino_murciano": "Empancinar",
+      "significado": "Comer demasiado"
+    },
+    {
+      "termino_murciano": "Emperifollá",
+      "significado": "Muy adornada, maquillado, arreglada"
+    },
+    {
+      "termino_murciano": "Emperrarse",
+      "significado": "Ser tozudo"
+    },
+    {
+      "termino_murciano": "Emputecío",
+      "significado": "Propenso a las prostitutas"
+    },
+    {
+      "termino_murciano": "Encanarse",
+      "significado": "Desgañitarse"
+    },
+    {
+      "termino_murciano": "Encandilar",
+      "significado": "Deslumbrar"
+    },
+    {
+      "termino_murciano": "Encangrenao",
+      "significado": "Encorajinado"
+    },
+    {
+      "termino_murciano": "Encarruchar",
+      "significado": "Dirigir, conducir, llevar por el camino deseado"
+    },
+    {
+      "termino_murciano": "Encasquetar",
+      "significado": "Cargarle a otro la carga, trabajo o cosa no apetecible"
+    },
+    {
+      "termino_murciano": "Encharcarse",
+      "significado": "Inundarse"
+    },
+    {
+      "termino_murciano": "Encomedio",
+      "significado": "en medio de"
+    },
+    {
+      "termino_murciano": "Endimás",
+      "significado": "Además"
+    },
+    {
+      "termino_murciano": "Endiñar",
+      "significado": "Golpear"
+    },
+    {
+      "termino_murciano": "Enflechado",
+      "significado": "Participio de enflechar, ir como una flecha"
+    },
+    {
+      "termino_murciano": "Enfollonáo",
+      "significado": "Borracho"
+    },
+    {
+      "termino_murciano": "Enfurruñao",
+      "significado": "Enfadado"
+    },
+    {
+      "termino_murciano": "Enjamás",
+      "significado": "Jamás"
+    },
+    {
+      "termino_murciano": "Enga",
+      "significado": "Venga"
+    },
+    {
+      "termino_murciano": "Enjugascarse",
+      "significado": "Enfrascarse los niños en el juego, sin poner atención en lo que se les enseña"
+    },
+    {
+      "termino_murciano": "Ennoviao",
+      "significado": "Enamorado"
+    },
+    {
+      "termino_murciano": "Enmayao",
+      "significado": "Que tiene mucha hambre/Muerto de hambre"
+    },
+    {
+      "termino_murciano": "Enrabietarse",
+      "significado": "Montar en cólera"
+    },
+    {
+      "termino_murciano": "Enritao",
+      "significado": "Irritado"
+    },
+    {
+      "termino_murciano": "Enritar",
+      "significado": "Excitar, causar ira. Irritar"
+    },
+    {
+      "termino_murciano": "Enrobinao",
+      "significado": "Cubierto de herrumbre, oxidado"
+    },
+    {
+      "termino_murciano": "Enruna",
+      "significado": "Cieno, tierras o malezas que se depositan en el fondo de las acequias"
+    },
+    {
+      "termino_murciano": "Ensalá",
+      "significado": "Ensalada, lio, follón"
+    },
+    {
+      "termino_murciano": "Ensoñiscao",
+      "significado": "Adormecido, medio durmiendo"
+    },
+    {
+      "termino_murciano": "Entandar",
+      "significado": "En una comunidad de regantes, distribuir las horas de riego"
+    },
+    {
+      "termino_murciano": "Entavía",
+      "significado": "Todavía"
+    },
+    {
+      "termino_murciano": "Entrapizarse",
+      "significado": "Cubrirse de polvo la ropa, de tal forma que no pueda limpiarse aunque se intente"
+    },
+    {
+      "termino_murciano": "Envacunar",
+      "significado": "Aplicar la vacuna"
+    },
+    {
+      "termino_murciano": "Enviciao",
+      "significado": "Viciado"
+    },
+    {
+      "termino_murciano": "Enza",
+      "significado": "Inclinación, afición. Señuelo"
+    },
+    {
+      "termino_murciano": "Equilicuá",
+      "significado": "Así es, exacto"
+    },
+    {
+      "termino_murciano": "Esaborio",
+      "significado": "Sin gracia, soso"
+    },
+    {
+      "termino_murciano": "Escacharrarse",
+      "significado": "Romperse"
+    },
+    {
+      "termino_murciano": "Escalabrar",
+      "significado": "Descalabrar"
+    },
+    {
+      "termino_murciano": "Escaldufar",
+      "significado": "Sacar caldo de la olla que tiene demasiado"
+    },
+    {
+      "termino_murciano": "Escarcuñar/ Escarcullar",
+      "significado": "Examinar, inquirir, averiguar"
+    },
+    {
+      "termino_murciano": "Escardar",
+      "significado": "Podar"
+    },
+    {
+      "termino_murciano": "Esclafar",
+      "significado": "Quebrantar, estrellar"
+    },
+    {
+      "termino_murciano": "Esclafarse",
+      "significado": "Sentarse"
+    },
+    {
+      "termino_murciano": "Escorreor",
+      "significado": "Compuerta para detener o soltar las aguas de un canal o acequia. Canal de avenamiento"
+    },
+    {
+      "termino_murciano": "Escrebiór",
+      "significado": "Escritor"
+    },
+    {
+      "termino_murciano": "Escupinajo",
+      "significado": "Escupitajo"
+    },
+    {
+      "termino_murciano": "Escurecer",
+      "significado": "Oscurecer, hacerse de noche"
+    },
+    {
+      "termino_murciano": "Escurrir",
+      "significado": "Exprimir. Ej: \"Escurir un limón\""
+    },
+    {
+      "termino_murciano": "Esfarón",
+      "significado": "Resbalón"
+    },
+    {
+      "termino_murciano": "Esfararse",
+      "significado": "Resbalarse"
+    },
+    {
+      "termino_murciano": "Esfaratar",
+      "significado": "Deshacer, descomponer"
+    },
+    {
+      "termino_murciano": "Esfarar",
+      "significado": "Resbalar"
+    },
+    {
+      "termino_murciano": "Esfisar",
+      "significado": "Ver, mirar"
+    },
+    {
+      "termino_murciano": "Esjarrón",
+      "significado": "Desgarrón"
+    },
+    {
+      "termino_murciano": "Eslomar",
+      "significado": "Agredir o pegar. Estoy eslomao: Estoy cansado"
+    },
+    {
+      "termino_murciano": "Esmallao",
+      "significado": "Hambriento, pobre"
+    },
+    {
+      "termino_murciano": "Esmuñir",
+      "significado": "Ordeñar las ramas de los árboles"
+    },
+    {
+      "termino_murciano": "Esnucar",
+      "significado": "Desnucar"
+    },
+    {
+      "termino_murciano": "Esnúo",
+      "significado": "Desnudo"
+    },
+    {
+      "termino_murciano": "Espantajo",
+      "significado": "Algo muy feo"
+    },
+    {
+      "termino_murciano": "Espeluzno",
+      "significado": "Escalofrio"
+    },
+    {
+      "termino_murciano": "Esperencia",
+      "significado": "Esperiencia"
+    },
+    {
+      "termino_murciano": "Espolsar",
+      "significado": "Limpiar el polvo"
+    },
+    {
+      "termino_murciano": "Espolsaor",
+      "significado": "Pequeño útil de limpieza para eliminar el polvo"
+    },
+    {
+      "termino_murciano": "Espantaburras",
+      "significado": "En Murcia, antes, Guardia Municipal"
+    },
+    {
+      "termino_murciano": "Esparteña",
+      "significado": "Calzado de esparto"
+    },
+    {
+      "termino_murciano": "Espatarragao",
+      "significado": "Muy abierto de piernas"
+    },
+    {
+      "termino_murciano": "Esplicaera",
+      "significado": "Explicación"
+    },
+    {
+      "termino_murciano": "Espolsar",
+      "significado": "Quitar el polvo"
+    },
+    {
+      "termino_murciano": "Estera",
+      "significado": "Alfombra de esparto"
+    },
+    {
+      "termino_murciano": "Esternudar",
+      "significado": "Estornudar"
+    },
+    {
+      "termino_murciano": "Esternudo",
+      "significado": "Estornudo"
+    },
+    {
+      "termino_murciano": "Estijeras",
+      "significado": "Tijeras"
+    },
+    {
+      "termino_murciano": "Estilla",
+      "significado": "Astilla"
+    },
+    {
+      "termino_murciano": "Estriar",
+      "significado": "Clasificar"
+    },
+    {
+      "termino_murciano": "Estrozar",
+      "significado": "Destrozar"
+    },
+    {
+      "termino_murciano": "Estufío",
+      "significado": "Demostración de disgusto, por medio de la cual se pretende alejar al importuno que molesta"
+    },
+    {
+      "termino_murciano": "Esturriar / Esturriear",
+      "significado": "Esturrear, esparcir, dispersar"
+    },
+    {
+      "termino_murciano": "Esturrie",
+      "significado": "Dispersión, esparcimiento"
+    },
+    {
+      "termino_murciano": "Falca",
+      "significado": "Cuña"
+    },
+    {
+      "termino_murciano": "Falcar",
+      "significado": "Asegurar con cuñas"
+    },
+    {
+      "termino_murciano": "Faltriquera",
+      "significado": "Pequeño monedero de tela con cintas para atar debajo del refajo"
+    },
+    {
+      "termino_murciano": "Falluto",
+      "significado": "Fallido"
+    },
+    {
+      "termino_murciano": "Farfulla",
+      "significado": "Trampa, artería."
+    },
+    {
+      "termino_murciano": "Farfullero",
+      "significado": "Que hace trampas en el juego"
+    },
+    {
+      "termino_murciano": "Farruco",
+      "significado": "Chulo, matón."
+    },
+    {
+      "termino_murciano": "Festear",
+      "significado": "Festejar"
+    },
+    {
+      "termino_murciano": "Fijo",
+      "significado": "De seguro, cierto"
+    },
+    {
+      "termino_murciano": "Fiso",
+      "significado": "Celo, cinta adhesiva de celulosa o plástico"
+    },
+    {
+      "termino_murciano": "Flamará",
+      "significado": "Llamarada"
+    },
+    {
+      "termino_murciano": "Flis",
+      "significado": "Insecticida"
+    },
+    {
+      "termino_murciano": "Flor",
+      "significado": "Órgano sexual femenino"
+    },
+    {
+      "termino_murciano": "Follá",
+      "significado": "Gracia, simpatía"
+    },
+    {
+      "termino_murciano": "Follao",
+      "significado": "Rápido"
+    },
+    {
+      "termino_murciano": "Follón",
+      "significado": "Lio. Pedo"
+    },
+    {
+      "termino_murciano": "Follonero",
+      "significado": "Persona que molesta, pesada"
+    },
+    {
+      "termino_murciano": "Fosca",
+      "significado": "Bochorno, calor sofocante"
+    },
+    {
+      "termino_murciano": "Fosco",
+      "significado": "Oscuro"
+    },
+    {
+      "termino_murciano": "Fregaza",
+      "significado": "Conjunto de platos, copas, pucheros, que han de fregarse"
+    },
+    {
+      "termino_murciano": "Fregao",
+      "significado": "Enredo"
+    },
+    {
+      "termino_murciano": "Friegar",
+      "significado": "Fregar"
+    },
+    {
+      "termino_murciano": "Fulero",
+      "significado": "Chapucero. Embustero"
+    },
+    {
+      "termino_murciano": "Fulibán",
+      "significado": "Fútbol"
+    },
+    {
+      "termino_murciano": "Fuste",
+      "significado": "Gracia/sentido"
+    },
+    {
+      "termino_murciano": "Furular / furrular",
+      "significado": "Funcionar, especialmente una máquina"
+    },
+    {
+      "termino_murciano": "Gachas",
+      "significado": "Comida. Harina cocida con agua y sal; o con agua, leche y miel"
+    },
+    {
+      "termino_murciano": "Gachamiga",
+      "significado": "Especie de migas hechas con harina en vez de pan desmenuzado"
+    },
+    {
+      "termino_murciano": "Galapatero",
+      "significado": "Un tipo de caracol"
+    },
+    {
+      "termino_murciano": "Galera",
+      "significado": "Tartana cubierta, coche con caballo"
+    },
+    {
+      "termino_murciano": "Galipote",
+      "significado": "Alquitrán"
+    },
+    {
+      "termino_murciano": "Galillo",
+      "significado": "Garganta"
+    },
+    {
+      "termino_murciano": "Gallá / Gallao",
+      "significado": "Cayado, bastón"
+    },
+    {
+      "termino_murciano": "Gallete",
+      "significado": "Beber a chorro de un botijo, bota o porrón, sin tocar el pico los labios"
+    },
+    {
+      "termino_murciano": "Gallineta",
+      "significado": "Juego de la gallina ciega"
+    },
+    {
+      "termino_murciano": "Galúa",
+      "significado": "Variedad de mújol."
+    },
+    {
+      "termino_murciano": "Gamburrino",
+      "significado": "Gambusino, animal imaginario"
+    },
+    {
+      "termino_murciano": "Garba",
+      "significado": "Gavilla de mieses"
+    },
+    {
+      "termino_murciano": "Garbera",
+      "significado": "Montón de garbas."
+    },
+    {
+      "termino_murciano": "Garbillo",
+      "significado": "Esparto largo y escogido"
+    },
+    {
+      "termino_murciano": "Garraspera",
+      "significado": "Carraspera, aspereza en la garganta"
+    },
+    {
+      "termino_murciano": "Garrofa",
+      "significado": "Algarroba"
+    },
+    {
+      "termino_murciano": "Garrofero",
+      "significado": "Algarrobo"
+    },
+    {
+      "termino_murciano": "Garrucha",
+      "significado": "Carrucha. Polea"
+    },
+    {
+      "termino_murciano": "Gaviola",
+      "significado": "Gaviota"
+    },
+    {
+      "termino_murciano": "Gavina",
+      "significado": "Gaviota"
+    },
+    {
+      "termino_murciano": "Gelepa",
+      "significado": "Una pizca de algo"
+    },
+    {
+      "termino_murciano": "Giñar",
+      "significado": "Defecar"
+    },
+    {
+      "termino_murciano": "Girar",
+      "significado": "Dirigirse a"
+    },
+    {
+      "termino_murciano": "Glea",
+      "significado": "Tierra"
+    },
+    {
+      "termino_murciano": "Golismear",
+      "significado": "Gulusmear, Golosinear"
+    },
+    {
+      "termino_murciano": "Gomitar",
+      "significado": "Vomitar"
+    },
+    {
+      "termino_murciano": "Gómito",
+      "significado": "Vómito"
+    },
+    {
+      "termino_murciano": "Gorlita",
+      "significado": "Nudo, torcedura que se hacen en las cuerdas e impiden que estas se estiren correctamente"
+    },
+    {
+      "termino_murciano": "Grabiel",
+      "significado": "Gabriel, nombre propio"
+    },
+    {
+      "termino_murciano": "Gramacia",
+      "significado": "Gramática"
+    },
+    {
+      "termino_murciano": "Grapá",
+      "significado": "Puñado, porción de cosas que se puede contener en la mano"
+    },
+    {
+      "termino_murciano": "Grillao",
+      "significado": "Loco"
+    },
+    {
+      "termino_murciano": "Gritaera",
+      "significado": "Trifulca, jaleo"
+    },
+    {
+      "termino_murciano": "Guajerro",
+      "significado": "Tráquea"
+    },
+    {
+      "termino_murciano": "Guantá",
+      "significado": "Guantazo, golpe que se da con la mano abierta"
+    },
+    {
+      "termino_murciano": "Guiscar",
+      "significado": "picar para hacer enfadar, molestar"
+    },
+    {
+      "termino_murciano": "Guita",
+      "significado": "Cuerda de esparto"
+    },
+    {
+      "termino_murciano": "Guizque",
+      "significado": "Aguijón de ciertos animales"
+    },
+    {
+      "termino_murciano": "Gurullo",
+      "significado": "Pasta de harina, agua y aceite, que se desmenuza formando unas bolitas o granos"
+    },
+    {
+      "termino_murciano": "Gusarapo",
+      "significado": "Renacuajo"
+    },
+    {
+      "termino_murciano": "Habemos",
+      "significado": "Somos. Ej: \"Habemos diez personas\""
+    },
+    {
+      "termino_murciano": "Habichuela",
+      "significado": "Alubia"
+    },
+    {
+      "termino_murciano": "Hartá",
+      "significado": "Hartazón"
+    },
+    {
+      "termino_murciano": "Helor",
+      "significado": "Frío"
+    },
+    {
+      "termino_murciano": "Hincha",
+      "significado": "Ojeriza"
+    },
+    {
+      "termino_murciano": "Hincia",
+      "significado": "Hacia"
+    },
+    {
+      "termino_murciano": "Hocete",
+      "significado": "Hocino, herramienta para cortar leña"
+    },
+    {
+      "termino_murciano": "Hormigón",
+      "significado": "Hormiga grande"
+    },
+    {
+      "termino_murciano": "Hule",
+      "significado": "Mantel de plástico"
+    },
+    {
+      "termino_murciano": "Humar",
+      "significado": "Ahumar"
+    },
+    {
+      "termino_murciano": "Icir",
+      "significado": "Decir"
+    },
+    {
+      "termino_murciano": "Inda",
+      "significado": "Hasta"
+    },
+    {
+      "termino_murciano": "Inde",
+      "significado": "Desde"
+    },
+    {
+      "termino_murciano": "Indición",
+      "significado": "Inyección"
+    },
+    {
+      "termino_murciano": "Inritar",
+      "significado": "Irritar"
+    },
+    {
+      "termino_murciano": "Intérvalo",
+      "significado": "Intervalo"
+    },
+    {
+      "termino_murciano": "Jalar",
+      "significado": "Comer"
+    },
+    {
+      "termino_murciano": "Jalufa",
+      "significado": "Hambre"
+    },
+    {
+      "termino_murciano": "Jaquetona",
+      "significado": "Persona grande, gorda"
+    },
+    {
+      "termino_murciano": "Jamanza",
+      "significado": "Paliza"
+    },
+    {
+      "termino_murciano": "Jarapa",
+      "significado": "Tejido grueso hecho con tiras de tela de distintos colores y procedencias, para fines diversos"
+    },
+    {
+      "termino_murciano": "Jelepa",
+      "significado": "Dosis pequeña, poco"
+    },
+    {
+      "termino_murciano": "Jeta",
+      "significado": "Cara"
+    },
+    {
+      "termino_murciano": "Jetazo",
+      "significado": "Tortazo"
+    },
+    {
+      "termino_murciano": "Jínjol",
+      "significado": "Azufaifa"
+    },
+    {
+      "termino_murciano": "Jiñera",
+      "significado": "Miedo"
+    },
+    {
+      "termino_murciano": "Jipar",
+      "significado": "Ver algo que nos interesa, observar"
+    },
+    {
+      "termino_murciano": "Jiscar",
+      "significado": "Molestar, picar"
+    },
+    {
+      "termino_murciano": "Jracia",
+      "significado": "Gracia"
+    },
+    {
+      "termino_murciano": "Jubete",
+      "significado": "Juguete"
+    },
+    {
+      "termino_murciano": "Judío",
+      "significado": "Cruel. Ej: “No te metas con él. Qué judío eres”"
+    },
+    {
+      "termino_murciano": "Juegar",
+      "significado": "Jugar"
+    },
+    {
+      "termino_murciano": "Juerte",
+      "significado": "Fuerte"
+    },
+    {
+      "termino_murciano": "Juerza",
+      "significado": "Fuerza"
+    },
+    {
+      "termino_murciano": "Juensanta",
+      "significado": "Fuensanta, nombre propio"
+    },
+    {
+      "termino_murciano": "Julay",
+      "significado": "Gay"
+    },
+    {
+      "termino_murciano": "Juma",
+      "significado": "Hoja del pino"
+    },
+    {
+      "termino_murciano": "Jumera",
+      "significado": "Borrachera"
+    },
+    {
+      "termino_murciano": "Juntamento",
+      "significado": "Ayuntamiento"
+    },
+    {
+      "termino_murciano": "Lambrija",
+      "significado": "Persona muy delgada"
+    },
+    {
+      "termino_murciano": "Lamparón",
+      "significado": "Mancha"
+    },
+    {
+      "termino_murciano": "Largaria",
+      "significado": "Longitud, lo que mide de largo una cosa"
+    },
+    {
+      "termino_murciano": "Largavistas",
+      "significado": "Prismáticos"
+    },
+    {
+      "termino_murciano": "Lenjos",
+      "significado": "Lejos"
+    },
+    {
+      "termino_murciano": "Legón",
+      "significado": "Especie de Azadón"
+    },
+    {
+      "termino_murciano": "Lebrilla",
+      "significado": "Lebrillo pequeño"
+    },
+    {
+      "termino_murciano": "Leja",
+      "significado": "Balda, estante"
+    },
+    {
+      "termino_murciano": "Licera",
+      "significado": "Caña larga y gruesa, empleada en techos, cañizos y escobas"
+    },
+    {
+      "termino_murciano": "Ligero",
+      "significado": "Rápido. Ej: \"Lleva cuidao y no vayas mu ligero\""
+    },
+    {
+      "termino_murciano": "Llampear",
+      "significado": "Relampaguear"
+    },
+    {
+      "termino_murciano": "Llampo",
+      "significado": "Relámpago"
+    },
+    {
+      "termino_murciano": "Llanda",
+      "significado": "Bandeja de hojalata para hacer comidas al horno"
+    },
+    {
+      "termino_murciano": "Llantera",
+      "significado": "Llanto inconsolable"
+    },
+    {
+      "termino_murciano": "Llengua",
+      "significado": "Lengua"
+    },
+    {
+      "termino_murciano": "Lletra",
+      "significado": "Letra"
+    },
+    {
+      "termino_murciano": "Llibro",
+      "significado": "Libro"
+    },
+    {
+      "termino_murciano": "Lloriscar",
+      "significado": "Llorisquear"
+    },
+    {
+      "termino_murciano": "Lomera",
+      "significado": "Fila de tejas que separa las dos vertientes del tejado"
+    },
+    {
+      "termino_murciano": "Lomismico",
+      "significado": "Igual"
+    },
+    {
+      "termino_murciano": "Lúbrica",
+      "significado": "Rúbrica"
+    },
+    {
+      "termino_murciano": "Madroñero",
+      "significado": "Madroño"
+    },
+    {
+      "termino_murciano": "Maere",
+      "significado": "Madre"
+    },
+    {
+      "termino_murciano": "Malencia",
+      "significado": "Enfermedad"
+    },
+    {
+      "termino_murciano": "Mamellas",
+      "significado": "Tetas"
+    },
+    {
+      "termino_murciano": "Mampirlán",
+      "significado": "Mamperlán, listón de madera con que se guarnece el borde de los peldaños en las escaleras"
+    },
+    {
+      "termino_murciano": "Mandao",
+      "significado": "Envío, encargo, recado"
+    },
+    {
+      "termino_murciano": "Manifacero",
+      "significado": "Revoltoso, entremetido"
+    },
+    {
+      "termino_murciano": "Manís",
+      "significado": "azulejo"
+    },
+    {
+      "termino_murciano": "Marimacho",
+      "significado": "Mujer que tiene un carácter o una forma de ser más propia del sexo masculino"
+    },
+    {
+      "termino_murciano": "Marinera",
+      "significado": "Ensaladilla rusa servida sobre una rosquilla coronada con una anchoa"
+    },
+    {
+      "termino_murciano": "Marrano",
+      "significado": "Cerdo. Persona sucia y desaseada"
+    },
+    {
+      "termino_murciano": "Marranear",
+      "significado": "Ensuciar"
+    },
+    {
+      "termino_murciano": "Marranera",
+      "significado": "Pocilga"
+    },
+    {
+      "termino_murciano": "Marujo",
+      "significado": "Hombre al que le gustan los líos, chismes, etc."
+    },
+    {
+      "termino_murciano": "Matachín",
+      "significado": "Matarife"
+    },
+    {
+      "termino_murciano": "Matujo",
+      "significado": "Planta baja y rastrera sin utilidad"
+    },
+    {
+      "termino_murciano": "Melón de agua",
+      "significado": "Sandía"
+    },
+    {
+      "termino_murciano": "Melón de año",
+      "significado": "Melón"
+    },
+    {
+      "termino_murciano": "Melopea",
+      "significado": "Borrachera"
+    },
+    {
+      "termino_murciano": "Menchero",
+      "significado": "Encendedor, mechero"
+    },
+    {
+      "termino_murciano": "Mengajo",
+      "significado": "Jirón o pedazo de la ropa que va arrastrando o colgando. Niño"
+    },
+    {
+      "termino_murciano": "Melecina / Medecina",
+      "significado": "Medicina"
+    },
+    {
+      "termino_murciano": "Melguizo",
+      "significado": "Mellizo, gemelo"
+    },
+    {
+      "termino_murciano": "Melogotón",
+      "significado": "Melocotón"
+    },
+    {
+      "termino_murciano": "Meque",
+      "significado": "Puñetazo"
+    },
+    {
+      "termino_murciano": "Merancho",
+      "significado": "Cuace mayor de avenamiento"
+    },
+    {
+      "termino_murciano": "Merla",
+      "significado": "Mirlo común"
+    },
+    {
+      "termino_murciano": "Mermurar",
+      "significado": "Murmurar"
+    },
+    {
+      "termino_murciano": "Mesmicamente",
+      "significado": "Mismamente"
+    },
+    {
+      "termino_murciano": "Mesmo",
+      "significado": "Mismo"
+    },
+    {
+      "termino_murciano": "Mester",
+      "significado": "Menester"
+    },
+    {
+      "termino_murciano": "Miaja",
+      "significado": "Poco, escaso. Migaja"
+    },
+    {
+      "termino_murciano": "Michirones",
+      "significado": "Guiso a base de habas secas"
+    },
+    {
+      "termino_murciano": "Minchar",
+      "significado": "Comer"
+    },
+    {
+      "termino_murciano": "Mindango",
+      "significado": "Despreocupado, camandulero, socarrón, gandul"
+    },
+    {
+      "termino_murciano": "Mindanguear",
+      "significado": "Gandulear"
+    },
+    {
+      "termino_murciano": "Minina",
+      "significado": "Pene de los niños. De pequeño tamaño"
+    },
+    {
+      "termino_murciano": "Minso",
+      "significado": "Apacible, suave, manso"
+    },
+    {
+      "termino_murciano": "Misino",
+      "significado": "Gato"
+    },
+    {
+      "termino_murciano": "Misto",
+      "significado": "Cerilla"
+    },
+    {
+      "termino_murciano": "Mistol",
+      "significado": "Lavavajillas (por extensión)"
+    },
+    {
+      "termino_murciano": "Mojar",
+      "significado": "Sopar"
+    },
+    {
+      "termino_murciano": "Mojete",
+      "significado": "Salsa de cualquier guisado"
+    },
+    {
+      "termino_murciano": "Moleja",
+      "significado": "Molleja"
+    },
+    {
+      "termino_murciano": "Molla",
+      "significado": "Miga, parte interior del pan"
+    },
+    {
+      "termino_murciano": "Molondra",
+      "significado": "Cabeza grande"
+    },
+    {
+      "termino_murciano": "Moquero",
+      "significado": "Pañuelo de bolsillo para sonarse"
+    },
+    {
+      "termino_murciano": "Mona",
+      "significado": "Bollo dulce para desayunar"
+    },
+    {
+      "termino_murciano": "Moniato",
+      "significado": "Boniato"
+    },
+    {
+      "termino_murciano": "Moñiga",
+      "significado": "Boñiga"
+    },
+    {
+      "termino_murciano": "Moro",
+      "significado": "Sin bautizar"
+    },
+    {
+      "termino_murciano": "Morciguillo",
+      "significado": "Murciélago."
+    },
+    {
+      "termino_murciano": "Mote",
+      "significado": "Apodo, nombre"
+    },
+    {
+      "termino_murciano": "Mu",
+      "significado": "Muy"
+    },
+    {
+      "termino_murciano": "Mujereta",
+      "significado": "Hombre afeminado"
+    },
+    {
+      "termino_murciano": "Muncho",
+      "significado": "Mucho"
+    },
+    {
+      "termino_murciano": "Murciégalo",
+      "significado": "Murciélago"
+    },
+    {
+      "termino_murciano": "Murrio",
+      "significado": "Triste, mustio"
+    },
+    {
+      "termino_murciano": "Múrsica",
+      "significado": "Música"
+    },
+    {
+      "termino_murciano": "Nispolero",
+      "significado": "Níspero"
+    },
+    {
+      "termino_murciano": "Nando",
+      "significado": "Fernando, nombre propio"
+    },
+    {
+      "termino_murciano": "Nano",
+      "significado": "Enano"
+    },
+    {
+      "termino_murciano": "Nene / Nenico",
+      "significado": "Niño"
+    },
+    {
+      "termino_murciano": "Nengún",
+      "significado": "Ningún"
+    },
+    {
+      "termino_murciano": "Nenguno",
+      "significado": "Ninguno"
+    },
+    {
+      "termino_murciano": "Noviaje",
+      "significado": "Noviazgo"
+    },
+    {
+      "termino_murciano": "Nublos",
+      "significado": "Nubes"
+    },
+    {
+      "termino_murciano": "Nuevecico",
+      "significado": "Nuevo, para estrenar"
+    },
+    {
+      "termino_murciano": "Nulo",
+      "significado": "Nublado"
+    },
+    {
+      "termino_murciano": "Núo",
+      "significado": "Nudo"
+    },
+    {
+      "termino_murciano": "Nus",
+      "significado": "Nos"
+    },
+    {
+      "termino_murciano": "Nusotros",
+      "significado": "Nosotros"
+    },
+    {
+      "termino_murciano": "Ñora",
+      "significado": "Pimiento de bola. Noria, máquina para elevar agua"
+    },
+    {
+      "termino_murciano": "Obispa",
+      "significado": "Avispa"
+    },
+    {
+      "termino_murciano": "Ojosol",
+      "significado": "Insolación"
+    },
+    {
+      "termino_murciano": "Oliva",
+      "significado": "Aceituna"
+    },
+    {
+      "termino_murciano": "Olivera",
+      "significado": "Olivo"
+    },
+    {
+      "termino_murciano": "Oliscón",
+      "significado": "Fisgón"
+    },
+    {
+      "termino_murciano": "Olisquear",
+      "significado": "Fisgonear"
+    },
+    {
+      "termino_murciano": "Oraje",
+      "significado": "Tiempo, clima, temperatura"
+    },
+    {
+      "termino_murciano": "Ostión",
+      "significado": "Golpe, trompazo, piñazo..."
+    },
+    {
+      "termino_murciano": "Ovedado",
+      "significado": "Laringe"
+    },
+    {
+      "termino_murciano": "Pacencia",
+      "significado": "Paciencia"
+    },
+    {
+      "termino_murciano": "Paece / Paice",
+      "significado": "Parece"
+    },
+    {
+      "termino_murciano": "Paecer",
+      "significado": "Parecer/padecer"
+    },
+    {
+      "termino_murciano": "Paere",
+      "significado": "Padre"
+    },
+    {
+      "termino_murciano": "Paine",
+      "significado": "Peine"
+    },
+    {
+      "termino_murciano": "Pajuato",
+      "significado": "Pazguato"
+    },
+    {
+      "termino_murciano": "Pajuz",
+      "significado": "Paja medio podrir y desechada de los pesebres, paja muy menuda destinada para el estiércol"
+    },
+    {
+      "termino_murciano": "Palante",
+      "significado": "Hacia delante"
+    },
+    {
+      "termino_murciano": "Palera",
+      "significado": "Nopal, chumbera"
+    },
+    {
+      "termino_murciano": "Palluelas",
+      "significado": "Varicela"
+    },
+    {
+      "termino_murciano": "Palometa",
+      "significado": "Mariposa"
+    },
+    {
+      "termino_murciano": "Pamplina",
+      "significado": "Manifestación poco sincera que pretende halagar a alguien o congraciarse con él"
+    },
+    {
+      "termino_murciano": "Pandorga",
+      "significado": "Zambomba (instrumento musical)"
+    },
+    {
+      "termino_murciano": "Panizo",
+      "significado": "Maíz"
+    },
+    {
+      "termino_murciano": "Panocha",
+      "significado": "Mazorca de maíz"
+    },
+    {
+      "termino_murciano": "Panocho",
+      "significado": "Perteneciente o relativo a la huerta de Murcia"
+    },
+    {
+      "termino_murciano": "Pansío",
+      "significado": "Pasado, mustio"
+    },
+    {
+      "termino_murciano": "Panzá",
+      "significado": "Panzada, hartazón de comer o de trabajar"
+    },
+    {
+      "termino_murciano": "Paparajote",
+      "significado": "Postre de masa frita sobre hoja de limonero. Patatús, infarto"
+    },
+    {
+      "termino_murciano": "Parabla",
+      "significado": "Palabra"
+    },
+    {
+      "termino_murciano": "Parablero",
+      "significado": "Diccionario"
+    },
+    {
+      "termino_murciano": "Paralís",
+      "significado": "Parálisis"
+    },
+    {
+      "termino_murciano": "Parar",
+      "significado": "Poner algo o a alguien de pie o en posición vertical"
+    },
+    {
+      "termino_murciano": "Parella",
+      "significado": "Rodilla / Paño para limpiar"
+    },
+    {
+      "termino_murciano": "Pareta",
+      "significado": "Muro que resguarda"
+    },
+    {
+      "termino_murciano": "Parmera",
+      "significado": "Palmera"
+    },
+    {
+      "termino_murciano": "Partior",
+      "significado": "Partidor de una acequia, lugar donde el acequiero reparte el agua"
+    },
+    {
+      "termino_murciano": "Parvá",
+      "significado": "Gran cantidad o muchedumbre"
+    },
+    {
+      "termino_murciano": "Patafermo",
+      "significado": "Se usa a veces para referirse a un objeto aparatoso, o de grandes dimensiones y escasa utilidad"
+    },
+    {
+      "termino_murciano": "Pava",
+      "significado": "Coliflor"
+    },
+    {
+      "termino_murciano": "Pavor",
+      "significado": "Calor húmedo que despide cualquier cosa"
+    },
+    {
+      "termino_murciano": "Payo",
+      "significado": "Pícaro, taimado, astuto"
+    },
+    {
+      "termino_murciano": "Pegaloso",
+      "significado": "Pegajoso"
+    },
+    {
+      "termino_murciano": "Pegamín",
+      "significado": "Pegamento"
+    },
+    {
+      "termino_murciano": "Pelotas",
+      "significado": "Albóndigas"
+    },
+    {
+      "termino_murciano": "Pelufa",
+      "significado": "Pelusa de la ropa"
+    },
+    {
+      "termino_murciano": "Pepino",
+      "significado": "Chichón"
+    },
+    {
+      "termino_murciano": "Pera",
+      "significado": "Bombilla"
+    },
+    {
+      "termino_murciano": "Perdices",
+      "significado": "Cogollos de lechuga aliñados"
+    },
+    {
+      "termino_murciano": "Perero",
+      "significado": "Peral"
+    },
+    {
+      "termino_murciano": "Pereta",
+      "significado": "Clase de pera pequeña y temprana."
+    },
+    {
+      "termino_murciano": "Peretero",
+      "significado": "Árbol que produce peretas."
+    },
+    {
+      "termino_murciano": "Perfa",
+      "significado": "Pedo"
+    },
+    {
+      "termino_murciano": "Perfolla",
+      "significado": "Hoja que cubre el fruto del maíz, especialmente cuando está seca."
+    },
+    {
+      "termino_murciano": "Perifollo",
+      "significado": "Adorno"
+    },
+    {
+      "termino_murciano": "Perigallo",
+      "significado": "Escalera de pie"
+    },
+    {
+      "termino_murciano": "Peripuesto",
+      "significado": "bien arreglado, vestido"
+    },
+    {
+      "termino_murciano": "Périto",
+      "significado": "Perito"
+    },
+    {
+      "termino_murciano": "Pero",
+      "significado": "Manzana"
+    },
+    {
+      "termino_murciano": "Perol",
+      "significado": "Cabeza"
+    },
+    {
+      "termino_murciano": "Perola",
+      "significado": "Olla para cocinar"
+    },
+    {
+      "termino_murciano": "Perputa",
+      "significado": "Abubilla"
+    },
+    {
+      "termino_murciano": "Perranía",
+      "significado": "Pedanía"
+    },
+    {
+      "termino_murciano": "Perras",
+      "significado": "Dinero"
+    },
+    {
+      "termino_murciano": "Pesambre",
+      "significado": "Pesadumbre, disgusto"
+    },
+    {
+      "termino_murciano": "Pescatero",
+      "significado": "Pescadero"
+    },
+    {
+      "termino_murciano": "Pésol",
+      "significado": "Guisante"
+    },
+    {
+      "termino_murciano": "Pezuco",
+      "significado": "Corto de entendederas"
+    },
+    {
+      "termino_murciano": "Piazo",
+      "significado": "Trozo, parte"
+    },
+    {
+      "termino_murciano": "Picaza",
+      "significado": "Azada o legón pequeño que sirve para cavar la tierra"
+    },
+    {
+      "termino_murciano": "Picoesquina",
+      "significado": "Esquina de una vivienda o edificio."
+    },
+    {
+      "termino_murciano": "Picoleta",
+      "significado": "Piqueta de albañil."
+    },
+    {
+      "termino_murciano": "Picoso",
+      "significado": "Picante, que pica"
+    },
+    {
+      "termino_murciano": "Pijá",
+      "significado": "Mucho, extenso, largo"
+    },
+    {
+      "termino_murciano": "Pijo",
+      "significado": "Muletilla sin sentido obsceno"
+    },
+    {
+      "termino_murciano": "Pimentonar",
+      "significado": "Pimental"
+    },
+    {
+      "termino_murciano": "Piojera",
+      "significado": "Escasez, plaga"
+    },
+    {
+      "termino_murciano": "Pitera",
+      "significado": "Pita, planta amarilidácea"
+    },
+    {
+      "termino_murciano": "Pitorro",
+      "significado": "Pene"
+    },
+    {
+      "termino_murciano": "Platera",
+      "significado": "Escurreplatos"
+    },
+    {
+      "termino_murciano": "Platicar",
+      "significado": "Conversar, hablar"
+    },
+    {
+      "termino_murciano": "Poblema",
+      "significado": "Problema"
+    },
+    {
+      "termino_murciano": "Pofesional",
+      "significado": "Profesional"
+    },
+    {
+      "termino_murciano": "Pograma",
+      "significado": "Programa"
+    },
+    {
+      "termino_murciano": "Poique",
+      "significado": "Porque"
+    },
+    {
+      "termino_murciano": "Polsaguera",
+      "significado": "Polvareda"
+    },
+    {
+      "termino_murciano": "Pollizo",
+      "significado": "Vástago o tallo nuevo de las plantas"
+    },
+    {
+      "termino_murciano": "Porcel",
+      "significado": "Chichón, porcino"
+    },
+    {
+      "termino_murciano": "Porchá",
+      "significado": "Porche, porchada"
+    },
+    {
+      "termino_murciano": "Porculero",
+      "significado": "Follonero"
+    },
+    {
+      "termino_murciano": "Pos",
+      "significado": "Pues"
+    },
+    {
+      "termino_murciano": "Postizas",
+      "significado": "Catañuelas"
+    },
+    {
+      "termino_murciano": "Potra",
+      "significado": "Suerte, buena suerte"
+    },
+    {
+      "termino_murciano": "Pozal",
+      "significado": "Cubo"
+    },
+    {
+      "termino_murciano": "Predonar",
+      "significado": "Perdonar"
+    },
+    {
+      "termino_murciano": "Prejudicar",
+      "significado": "Perjudicar"
+    },
+    {
+      "termino_murciano": "Presidiór",
+      "significado": "Presidente"
+    },
+    {
+      "termino_murciano": "Probe",
+      "significado": "Pobre"
+    },
+    {
+      "termino_murciano": "Púa",
+      "significado": "Deuda"
+    },
+    {
+      "termino_murciano": "Puncha",
+      "significado": "Pincha, espina"
+    },
+    {
+      "termino_murciano": "Punchoso",
+      "significado": "Espinoso, punzante"
+    },
+    {
+      "termino_murciano": "Quebrao",
+      "significado": "Herniado. Ej: \"El pobretico esta quebrao\""
+    },
+    {
+      "termino_murciano": "Quemao",
+      "significado": "Quemadura"
+    },
+    {
+      "termino_murciano": "Quitao",
+      "significado": "Excepto. Ej: \"Quitao eso lo demás os lo podeis llevar\""
+    },
+    {
+      "termino_murciano": "Raiguero",
+      "significado": "Ladera del monte"
+    },
+    {
+      "termino_murciano": "Raijo",
+      "significado": "Brote"
+    },
+    {
+      "termino_murciano": "Rabiculao",
+      "significado": "Hacer algo con prontitud y ligereza"
+    },
+    {
+      "termino_murciano": "Rebunche",
+      "significado": "Rechazo"
+    },
+    {
+      "termino_murciano": "Recalcar",
+      "significado": "Machacar una cosa una y otra vez. También cuando se golpea una articulación y se queda dolorida"
+    },
+    {
+      "termino_murciano": "Recincho",
+      "significado": "Ceñidor de esparto"
+    },
+    {
+      "termino_murciano": "Recochineo",
+      "significado": "Regodeo"
+    },
+    {
+      "termino_murciano": "Recogerse",
+      "significado": "Volver a casa después de haber salido de paseo"
+    },
+    {
+      "termino_murciano": "Recio",
+      "significado": "Grande"
+    },
+    {
+      "termino_murciano": "Refajo",
+      "significado": "Falda larga de paño, bordada o no"
+    },
+    {
+      "termino_murciano": "Refunfuñao",
+      "significado": "Enfadado"
+    },
+    {
+      "termino_murciano": "Regalicia",
+      "significado": "Regaliz"
+    },
+    {
+      "termino_murciano": "Regle",
+      "significado": "Listón que usan los albañiles para levantar paredes a plomo"
+    },
+    {
+      "termino_murciano": "Regoldar",
+      "significado": "Eruptar"
+    },
+    {
+      "termino_murciano": "Regomello / Regomeyo",
+      "significado": "Disgusto que no se revela al exterior. Malestar físico que no llega a ser dolor"
+    },
+    {
+      "termino_murciano": "Regüeldo",
+      "significado": "Eructo"
+    },
+    {
+      "termino_murciano": "Reguera",
+      "significado": "Canal de tierra en un bancal para riego a manta"
+    },
+    {
+      "termino_murciano": "Reluzángano",
+      "significado": "Luciérnaga"
+    },
+    {
+      "termino_murciano": "Rempujar / Arrempujar",
+      "significado": "Empujar"
+    },
+    {
+      "termino_murciano": "Renegrío",
+      "significado": "De piel morena"
+    },
+    {
+      "termino_murciano": "Repelar",
+      "significado": "Rebañar"
+    },
+    {
+      "termino_murciano": "Repitajo",
+      "significado": "Trozo insignificante de una cosa"
+    },
+    {
+      "termino_murciano": "Repizcar",
+      "significado": "Pellizcar"
+    },
+    {
+      "termino_murciano": "Repizco",
+      "significado": "Pellizco"
+    },
+    {
+      "termino_murciano": "Replaceta",
+      "significado": "Plazuela"
+    },
+    {
+      "termino_murciano": "Retratar",
+      "significado": "Fotografiar"
+    },
+    {
+      "termino_murciano": "Retratista",
+      "significado": "Fotógrafo"
+    },
+    {
+      "termino_murciano": "Retrato",
+      "significado": "Fotografía"
+    },
+    {
+      "termino_murciano": "Retruque",
+      "significado": "Rebote"
+    },
+    {
+      "termino_murciano": "Revenío",
+      "significado": "Rancio, alimento estropeado"
+    },
+    {
+      "termino_murciano": "Rigión",
+      "significado": "Región"
+    },
+    {
+      "termino_murciano": "Rilera",
+      "significado": "Fila"
+    },
+    {
+      "termino_murciano": "Rinrán",
+      "significado": "Especie de pisto compuesto de pimientos, tomates, patatas y bacalao o atún"
+    },
+    {
+      "termino_murciano": "Roal",
+      "significado": "Rincón, porción de terreno. Trozo. mancha redonda"
+    },
+    {
+      "termino_murciano": "Robín",
+      "significado": "Orín, óxido"
+    },
+    {
+      "termino_murciano": "Rodá",
+      "significado": "Rodera, huella de una rueda"
+    },
+    {
+      "termino_murciano": "Rodrejo",
+      "significado": "Dicho de la fruta: Que no llega a madurar"
+    },
+    {
+      "termino_murciano": "Rujiar",
+      "significado": "Rociar, regar"
+    },
+    {
+      "termino_murciano": "Rular",
+      "significado": "Rodar"
+    },
+    {
+      "termino_murciano": "Rumbar",
+      "significado": "Gruñir, dicho especialmente de un perro"
+    },
+    {
+      "termino_murciano": "Rumbo",
+      "significado": "Gruñido de perro"
+    },
+    {
+      "termino_murciano": "Rustir",
+      "significado": "Roznar, comer con ruido"
+    },
+    {
+      "termino_murciano": "Sais",
+      "significado": "Seis"
+    },
+    {
+      "termino_murciano": "Saque",
+      "significado": "Capacidad de una persona para ingerir grandes cantidades de alimento"
+    },
+    {
+      "termino_murciano": "Salsear",
+      "significado": "Entrometerse en los asuntos de otros"
+    },
+    {
+      "termino_murciano": "Salsero",
+      "significado": "Entrometido"
+    },
+    {
+      "termino_murciano": "Sanagustín/Salagustín",
+      "significado": "Saltamontes"
+    },
+    {
+      "termino_murciano": "Sape",
+      "significado": "Voz para espantar a los gatos"
+    },
+    {
+      "termino_murciano": "Sarpichío",
+      "significado": "Erupción leve y pasajera en la piel"
+    },
+    {
+      "termino_murciano": "Sarria",
+      "significado": "Espuerta Grande"
+    },
+    {
+      "termino_murciano": "Sentir",
+      "significado": "Oír. Ej: \"No le sentí tocar el timbre\""
+    },
+    {
+      "termino_murciano": "Sera",
+      "significado": "Recipiente grande de pleita"
+    },
+    {
+      "termino_murciano": "Serón",
+      "significado": "Sobre albarda de pleita para cargar tierra o piedra"
+    },
+    {
+      "termino_murciano": "Ses",
+      "significado": "Extremo final del intestino."
+    },
+    {
+      "termino_murciano": "Seta",
+      "significado": "Además de hongo, órgano sexual femenino."
+    },
+    {
+      "termino_murciano": "Setón",
+      "significado": "Tranquilo, calmoso."
+    },
+    {
+      "termino_murciano": "Sigún",
+      "significado": "Según."
+    },
+    {
+      "termino_murciano": "Sirre",
+      "significado": "Estiércol de cabra y oveja"
+    },
+    {
+      "termino_murciano": "Sisca",
+      "significado": "Carrizo, planta gramínea"
+    },
+    {
+      "termino_murciano": "Solaje",
+      "significado": "Poso de un líquido"
+    },
+    {
+      "termino_murciano": "Solanera",
+      "significado": "Sol radiante, día de sol fuerte"
+    },
+    {
+      "termino_murciano": "Somanta",
+      "significado": "Gran cantidad. ejemplo: “somanta de palos”"
+    },
+    {
+      "termino_murciano": "Sopar",
+      "significado": "Curiosear"
+    },
+    {
+      "termino_murciano": "Sopero",
+      "significado": "Curioso, chismoso"
+    },
+    {
+      "termino_murciano": "Sumidor",
+      "significado": "Sumidero"
+    },
+    {
+      "termino_murciano": "Sus",
+      "significado": "Os. Ej: \"¿sus quereis callar?\""
+    },
+    {
+      "termino_murciano": "Tabla",
+      "significado": "División de los bancales"
+    },
+    {
+      "termino_murciano": "Tablacho",
+      "significado": "Tabla de madera con agarradera para dividir aguas en las acequias"
+    },
+    {
+      "termino_murciano": "Tahúlla",
+      "significado": "Medida agraria usada para las tierras de regadío, equivalente a 1118 m²"
+    },
+    {
+      "termino_murciano": "Tajá",
+      "significado": "Corte"
+    },
+    {
+      "termino_murciano": "Tápena",
+      "significado": "Alcaparra"
+    },
+    {
+      "termino_murciano": "Tapenera",
+      "significado": "Mata de la alcaparra"
+    },
+    {
+      "termino_murciano": "Tartaja",
+      "significado": "Tartamudo"
+    },
+    {
+      "termino_murciano": "Tati",
+      "significado": "Estate. Ej: \"Tati quieto nenico\""
+    },
+    {
+      "termino_murciano": "Telo",
+      "significado": "Capa de grasa que forman la leche, el caldo, etc."
+    },
+    {
+      "termino_murciano": "Tempranear",
+      "significado": "Dicho de un fruto; Madurar pronto"
+    },
+    {
+      "termino_murciano": "Tericia",
+      "significado": "Sensación desagradable que da cuando por ejemplo una tiza hace ruido en la pizarra. Dentera"
+    },
+    {
+      "termino_murciano": "Terraje",
+      "significado": "Tierra"
+    },
+    {
+      "termino_murciano": "Terratremo",
+      "significado": "Terremoto"
+    },
+    {
+      "termino_murciano": "Tina",
+      "significado": "Bañera o bareño grande"
+    },
+    {
+      "termino_murciano": "Tinajero",
+      "significado": "Sitio donde se tienen las tinajas, cántaros, jarras y demás vasijas para el servicio del agua potable"
+    },
+    {
+      "termino_murciano": "Tío",
+      "significado": "Tratamiento de respeto a los mayores, en ámbito rural"
+    },
+    {
+      "termino_murciano": "Tirar",
+      "significado": "Ir hacia, Dirirgirse. Ej: \"Tira p'anca tu tía\""
+    },
+    {
+      "termino_murciano": "Tirria",
+      "significado": "Manía, odio u ojeriza hacia algo o alguien"
+    },
+    {
+      "termino_murciano": "Toico",
+      "significado": "Todito, diminutivo de todo"
+    },
+    {
+      "termino_murciano": "Toballa",
+      "significado": "Toalla"
+    },
+    {
+      "termino_murciano": "Torrar",
+      "significado": "Tostar, asar"
+    },
+    {
+      "termino_murciano": "Tortada",
+      "significado": "Tarta de cumpleaños"
+    },
+    {
+      "termino_murciano": "Tosera",
+      "significado": "Tos violenta"
+    },
+    {
+      "termino_murciano": "Tostón",
+      "significado": "Cancán, pesadez, aburrimiento"
+    },
+    {
+      "termino_murciano": "Tostones",
+      "significado": "Palomitas de maíz"
+    },
+    {
+      "termino_murciano": "Trebajar",
+      "significado": "Trabajar"
+    },
+    {
+      "termino_murciano": "Trajilla",
+      "significado": "Apero para arrastrar tierra"
+    },
+    {
+      "termino_murciano": "Trajín",
+      "significado": "Jaleo, lío, follón"
+    },
+    {
+      "termino_murciano": "Trajinar",
+      "significado": "Obrar, trabajar, atarearse"
+    },
+    {
+      "termino_murciano": "Tramuso",
+      "significado": "Altramuz"
+    },
+    {
+      "termino_murciano": "Traviscorneao",
+      "significado": "Se dice de cuando dos o más piezas no están bien encajadas. Ej: \"Se me ha traviscorneao el hombro\""
+    },
+    {
+      "termino_murciano": "Trebajo",
+      "significado": "Trabajo"
+    },
+    {
+      "termino_murciano": "Trempano",
+      "significado": "Temprano"
+    },
+    {
+      "termino_murciano": "Tresmalle",
+      "significado": "arte de pesca"
+    },
+    {
+      "termino_murciano": "Trola",
+      "significado": "Mentira"
+    },
+    {
+      "termino_murciano": "Trolero",
+      "significado": "Mentiroso"
+    },
+    {
+      "termino_murciano": "Tronaera",
+      "significado": "Muchos truenos, tormenta"
+    },
+    {
+      "termino_murciano": "Truje",
+      "significado": "Traje, porté"
+    },
+    {
+      "termino_murciano": "Tusturrío",
+      "significado": "Muy pasado de frito"
+    },
+    {
+      "termino_murciano": "Tutuvía",
+      "significado": "Totovía, cogujada"
+    },
+    {
+      "termino_murciano": "Ubio",
+      "significado": "Yugo para arar"
+    },
+    {
+      "termino_murciano": "Uro",
+      "significado": "Euro"
+    },
+    {
+      "termino_murciano": "Uséase",
+      "significado": "O sea"
+    },
+    {
+      "termino_murciano": "Vale",
+      "significado": "Breve descanso. Ej. \"vamos a echar un vale y después seguimos\""
+    },
+    {
+      "termino_murciano": "Varraco",
+      "significado": "Verraco, cerdo semental"
+    },
+    {
+      "termino_murciano": "Ventano",
+      "significado": "Contraventana"
+    },
+    {
+      "termino_murciano": "Vidriola",
+      "significado": "Hucha"
+    },
+    {
+      "termino_murciano": "Vira",
+      "significado": "Franja con que las mujeres adornan los vestidos"
+    },
+    {
+      "termino_murciano": "Visco",
+      "significado": "Liga, pegamento para cazar pájaros"
+    },
+    {
+      "termino_murciano": "Viso",
+      "significado": "Combinación, prenda interior femenina"
+    },
+    {
+      "termino_murciano": "Vusotros",
+      "significado": "Vosotros"
+    },
+    {
+      "termino_murciano": "Yesaire",
+      "significado": "Yesero, persona que hace guarnecidos de yeso"
+    },
+    {
+      "termino_murciano": "Zafa",
+      "significado": "Jofaina, palangana"
+    },
+    {
+      "termino_murciano": "Zagal",
+      "significado": "Muchacho, joven"
+    },
+    {
+      "termino_murciano": "Zamarrazo",
+      "significado": "Golpe fuerte"
+    },
+    {
+      "termino_murciano": "Zamarro",
+      "significado": "Golfo"
+    },
+    {
+      "termino_murciano": "Zanguango",
+      "significado": "Persona joven bobalicona"
+    },
+    {
+      "termino_murciano": "Zarangollo",
+      "significado": "Fritada de calabacín, cebolla y huevo, a los que puede añadirse otros ingredientes"
+    },
+    {
+      "termino_murciano": "Zarzo",
+      "significado": "Estante o balda de buen tamaño, hecho de cañas atadas"
+    },
+    {
+      "termino_murciano": "Zenia",
+      "significado": "Aceña, molino harinero de agua situado en el cauce de un río"
+    },
+    {
+      "termino_murciano": "Zikitrake",
+      "significado": "Juguete relleno de pólvora que al caer suelo producía una pequeña explosión"
+    },
+    {
+      "termino_murciano": "Zumbir",
+      "significado": "Azuzar, incitar a algún animal para que ataque"
+    },
+    {
+      "termino_murciano": "Zuro",
+      "significado": "Corcho de árbol"
+    },
+    {
+      "termino_murciano": "Zurraera",
+      "significado": "Paliza. \"Cómo te pille robando otra vez, te voy a dar una buena zurraera\""
+    },
+    {
+      "termino_murciano": "Zurrío",
+      "significado": "Sonido, ruido"
+    },
+    {
+      "termino_murciano": "Zurrir",
+      "significado": "Sonar"
+    },
+    {
+      "termino_murciano": "Zurrusco",
+      "significado": "Viento frío muy penetrante"
+    }
+  ],
+  "meta": {
+    "title": "Vocabulario del dialecto murciano - Free Download",
+    "description": "Vocabulario tradicional del dialecto murciano (y el panocho) con su significado en español estándar, según la Wikipedia en español. Contains 811 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Vocabulario del dialecto murciano | ListBase",
+    "seo_description": "Download Vocabulario del dialecto murciano — 811 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 811 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Vocabulario_del_dialecto_murciano"
+    ]
+  }
+}
