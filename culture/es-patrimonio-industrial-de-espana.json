@@ -1,0 +1,936 @@
+{
+  "id": "es-patrimonio-industrial-de-espana",
+  "name": "Patrimonio industrial de España",
+  "title": "Patrimonio industrial de España",
+  "description": "Elementos del patrimonio industrial de España con su municipio y año de fundación, según la Wikipedia en español.",
+  "category": "culture",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Patrimonio_industrial_de_España",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Patrimonio_industrial_de_España",
+  "updated": "2026-12",
+  "record_count": 179,
+  "columns": [
+    {
+      "key": "nombre",
+      "label": "Nombre",
+      "type": "string"
+    },
+    {
+      "key": "municipio",
+      "label": "Municipio",
+      "type": "string"
+    },
+    {
+      "key": "fundacion",
+      "label": "Fundacion",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "nombre": "Aeronave Convair CV-990 Coronado EC-BZO",
+      "municipio": "Palma de Mallorca",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Aldea Moret",
+      "municipio": "Cáceres",
+      "fundacion": "1876"
+    },
+    {
+      "nombre": "Almazara Villafranca de los Barros",
+      "municipio": "Villafranca de los Barros",
+      "fundacion": "1748"
+    },
+    {
+      "nombre": "Alto Horno número 2 de Altos Hornos del Mediterráneo",
+      "municipio": "Sagunto",
+      "fundacion": "1963 1926"
+    },
+    {
+      "nombre": "Altos Hornos de Vizcaya",
+      "municipio": "Sestao",
+      "fundacion": "1902-04-29"
+    },
+    {
+      "nombre": "Altos hornos de Marbella",
+      "municipio": "Marbella",
+      "fundacion": "1828"
+    },
+    {
+      "nombre": "Apisonadoras de vapor 1992-010-0001 y 0002",
+      "municipio": "Madrid",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Arsenal de Cartagena",
+      "municipio": "Cartagena",
+      "fundacion": "1731"
+    },
+    {
+      "nombre": "Arsenal de Ferrol",
+      "municipio": "Ferrol",
+      "fundacion": "1740"
+    },
+    {
+      "nombre": "Astillero Mendieta",
+      "municipio": "Lequeitio",
+      "fundacion": "1917"
+    },
+    {
+      "nombre": "Astillero de Puerto Real",
+      "municipio": "Puerto Real",
+      "fundacion": "1731"
+    },
+    {
+      "nombre": "Astilleros Nereo",
+      "municipio": "Málaga",
+      "fundacion": "1961"
+    },
+    {
+      "nombre": "Automóvil Renault 4 CV M-106.801",
+      "municipio": "Valladolid",
+      "fundacion": "1953"
+    },
+    {
+      "nombre": "Azucarera de San Isidro",
+      "municipio": "Granada",
+      "fundacion": "1901"
+    },
+    {
+      "nombre": "Azucarera de San Juan",
+      "municipio": "Telde",
+      "fundacion": "1883"
+    },
+    {
+      "nombre": "Bodega Cooperativa de Felanich",
+      "municipio": "Felanich",
+      "fundacion": "1919"
+    },
+    {
+      "nombre": "Bodega Cooperativa de Pinell de Bray",
+      "municipio": "Pinell de Bray",
+      "fundacion": "1919"
+    },
+    {
+      "nombre": "Bodegas Almendralejo",
+      "municipio": "Almendralejo",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Bodegas González Byass",
+      "municipio": "Jerez de la Frontera",
+      "fundacion": "1835"
+    },
+    {
+      "nombre": "Bodegas R. López de Heredia",
+      "municipio": "Haro",
+      "fundacion": "1877"
+    },
+    {
+      "nombre": "Canal de Castilla",
+      "municipio": "Castilla y León",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Cargadero de mineral El Alquife",
+      "municipio": "Almería",
+      "fundacion": "1902"
+    },
+    {
+      "nombre": "Cargadero de mineral de Melilla",
+      "municipio": "Melilla",
+      "fundacion": "1925"
+    },
+    {
+      "nombre": "Cargadero de mineral de Mioño",
+      "municipio": "Mioño",
+      "fundacion": "1938"
+    },
+    {
+      "nombre": "Casa de las Ciencias",
+      "municipio": "Logroño",
+      "fundacion": "1901 1999-04-22"
+    },
+    {
+      "nombre": "Central Hidroeléctrica El Run",
+      "municipio": "Seira",
+      "fundacion": "1914"
+    },
+    {
+      "nombre": "Central Hidroeléctrica del Tambre",
+      "municipio": "Noya",
+      "fundacion": "1924"
+    },
+    {
+      "nombre": "Central térmica de la Minero Siderúrgica de Ponferrada",
+      "municipio": "Ponferrada",
+      "fundacion": "1920"
+    },
+    {
+      "nombre": "Central y Contrapresa IP de Canfranc",
+      "municipio": "Canfranc",
+      "fundacion": "1945"
+    },
+    {
+      "nombre": "Centrales Eléctricas de Iratí",
+      "municipio": "Navarra",
+      "fundacion": "1901"
+    },
+    {
+      "nombre": "Cerco Industrial de Peñarroya",
+      "municipio": "Peñarroya-Pueblonuevo",
+      "fundacion": "1881"
+    },
+    {
+      "nombre": "Chimenea de la Resinera El Carmen",
+      "municipio": "Teruel",
+      "fundacion": "1902"
+    },
+    {
+      "nombre": "Colonia Sedó",
+      "municipio": "Esparraguera",
+      "fundacion": "1846"
+    },
+    {
+      "nombre": "Colonias Industriales de las cuencas altas del Llobregat y Ter",
+      "municipio": "Cataluña",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Compañía Auxiliar de Ferrocarriles S. A. CAF.",
+      "municipio": "Beasáin",
+      "fundacion": "1860"
+    },
+    {
+      "nombre": "Complejo Minero de Belorado",
+      "municipio": "Belorado",
+      "fundacion": "1799"
+    },
+    {
+      "nombre": "Complejo minero de San Antón de Orihuela",
+      "municipio": "Orihuela",
+      "fundacion": "1780"
+    },
+    {
+      "nombre": "Conjunto Hidroeléctrico de Capdella-Sallente",
+      "municipio": "Pallars Jussá",
+      "fundacion": "1914"
+    },
+    {
+      "nombre": "Conjunto Histórico de Nuevo Baztán",
+      "municipio": "Nuevo Baztán",
+      "fundacion": "1709"
+    },
+    {
+      "nombre": "Conjunto de Industrias Textiles de Béjar",
+      "municipio": "Béjar",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Conjunto de la Cuenca Minera de sabero-Cistierna",
+      "municipio": "Sabero",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Conjunto hidráulico del Canal de Isabel II",
+      "municipio": "Comunidad de Madrid",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Conjunto histórico industrial de Arnao",
+      "municipio": "Arnao",
+      "fundacion": "1854"
+    },
+    {
+      "nombre": "Conjunto industrial de Ensidesa",
+      "municipio": "Avilés",
+      "fundacion": "1957"
+    },
+    {
+      "nombre": "Conjunto industrial del Pozo de Ibarra",
+      "municipio": "Ciñera",
+      "fundacion": "1927"
+    },
+    {
+      "nombre": "Coto Minero de Aizpea",
+      "municipio": "Ceráin",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Coto minero de Irugurutzeta",
+      "municipio": "Irún",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Draga Jaizkibel",
+      "municipio": "Pasajes",
+      "fundacion": ""
+    },
+    {
+      "nombre": "El Molinar de Alcoy",
+      "municipio": "Alcoy",
+      "fundacion": "1780"
+    },
+    {
+      "nombre": "Electro Metalúrgica del Ebro",
+      "municipio": "Sástago",
+      "fundacion": "1907"
+    },
+    {
+      "nombre": "Electro-Harinera Zarceña",
+      "municipio": "Zarza de Granadilla",
+      "fundacion": "1900"
+    },
+    {
+      "nombre": "Embalse y Central Eléctrica del Jándula",
+      "municipio": "Andújar",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Embarcadero del Hornillo",
+      "municipio": "Águilas",
+      "fundacion": "1903"
+    },
+    {
+      "nombre": "Escombreras Terri e instalaciones de la SMMP",
+      "municipio": "Puertollano",
+      "fundacion": "1912"
+    },
+    {
+      "nombre": "Espacio Cultural El Tanque",
+      "municipio": "Santa Cruz de Tenerife",
+      "fundacion": "1949"
+    },
+    {
+      "nombre": "Estación Internacional de Canfranc",
+      "municipio": "Canfranc",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Estación de Almorchón",
+      "municipio": "Cabeza del Buey",
+      "fundacion": "1868"
+    },
+    {
+      "nombre": "Estación de Chamberí y Nave de Motores, Metro de Madrid",
+      "municipio": "Madrid",
+      "fundacion": "1919"
+    },
+    {
+      "nombre": "Estación de Delicias-Caminreal",
+      "municipio": "Zaragoza",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Estación de Renfe del Grao",
+      "municipio": "Valencia",
+      "fundacion": "1865 1854"
+    },
+    {
+      "nombre": "Estación de ferrocarril de Caminreal",
+      "municipio": "Caminreal",
+      "fundacion": "1933"
+    },
+    {
+      "nombre": "Estación del Norte",
+      "municipio": "Valencia",
+      "fundacion": "1917"
+    },
+    {
+      "nombre": "Estación del Norte",
+      "municipio": "Gijón",
+      "fundacion": "1874"
+    },
+    {
+      "nombre": "Ferrería de San Blas",
+      "municipio": "Sabero",
+      "fundacion": "1847"
+    },
+    {
+      "nombre": "Fundición Averly",
+      "municipio": "Zaragoza",
+      "fundacion": "1880"
+    },
+    {
+      "nombre": "Fábrica Azucarera Nuestra Señora del Pilar",
+      "municipio": "Motril",
+      "fundacion": "1882"
+    },
+    {
+      "nombre": "Fábrica Giner",
+      "municipio": "Morella",
+      "fundacion": "1870"
+    },
+    {
+      "nombre": "Fábrica Matesa",
+      "municipio": "Pamplona",
+      "fundacion": "1945"
+    },
+    {
+      "nombre": "Fábrica Refinería la Británica-Campsa",
+      "municipio": "Alicante",
+      "fundacion": "1875"
+    },
+    {
+      "nombre": "Fábrica Trepat",
+      "municipio": "Tárrega",
+      "fundacion": "1913"
+    },
+    {
+      "nombre": "Fábrica de Armas de La Vega",
+      "municipio": "Oviedo",
+      "fundacion": "1856"
+    },
+    {
+      "nombre": "Fábrica de Azúcar Labradora",
+      "municipio": "Calatayud",
+      "fundacion": "1899"
+    },
+    {
+      "nombre": "Fábrica de Cementos Portland",
+      "municipio": "Morata de Jalón",
+      "fundacion": "1932"
+    },
+    {
+      "nombre": "Fábrica de Cervezas La Zaragozana",
+      "municipio": "Zaragoza",
+      "fundacion": "1936"
+    },
+    {
+      "nombre": "Fábrica de Conservas y Factoría ballenera Massó",
+      "municipio": "Cangas de Morrazo",
+      "fundacion": "1935"
+    },
+    {
+      "nombre": "Fábrica de Harinas La Estrella",
+      "municipio": "Dueñas",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Fábrica de Harinas Polo",
+      "municipio": "Villanueva de Gállego",
+      "fundacion": "1920"
+    },
+    {
+      "nombre": "Fábrica de Jabones La Jabonera",
+      "municipio": "Villanueva de la Serena",
+      "fundacion": "1910"
+    },
+    {
+      "nombre": "Fábrica de La Igualadina Cotonera",
+      "municipio": "Igualada",
+      "fundacion": "1841"
+    },
+    {
+      "nombre": "Fábrica de Material Eléctrico Giesa",
+      "municipio": "Zaragoza",
+      "fundacion": "1914"
+    },
+    {
+      "nombre": "Fábrica de Seda Lombart",
+      "municipio": "Almoines",
+      "fundacion": "1848"
+    },
+    {
+      "nombre": "Fábrica de Sidra El Gaitero",
+      "municipio": "Villaviciosa",
+      "fundacion": "1896"
+    },
+    {
+      "nombre": "Fábrica de armas de Trubia",
+      "municipio": "Oviedo",
+      "fundacion": "1794"
+    },
+    {
+      "nombre": "Fábrica de cemento de Clot del Moro.",
+      "municipio": "El Clot del Moro",
+      "fundacion": "1901"
+    },
+    {
+      "nombre": "Fábrica de cemento de Olazagutia",
+      "municipio": "Olazagutía",
+      "fundacion": "1905"
+    },
+    {
+      "nombre": "Fábrica de cervezas El Águila",
+      "municipio": "Córdoba",
+      "fundacion": "1961"
+    },
+    {
+      "nombre": "Fábrica de cervezas El Águila",
+      "municipio": "Madrid",
+      "fundacion": "1912"
+    },
+    {
+      "nombre": "Fábrica de gas de Oviedo",
+      "municipio": "Oviedo",
+      "fundacion": "1857"
+    },
+    {
+      "nombre": "Fábrica de harinas La Esperanza",
+      "municipio": "Alcalá de Henares",
+      "fundacion": "1916"
+    },
+    {
+      "nombre": "Fábrica de harinas La Montañesa",
+      "municipio": "Pesquera",
+      "fundacion": "1920"
+    },
+    {
+      "nombre": "Fábrica de harinas San Antonio",
+      "municipio": "Medina de Rioseco",
+      "fundacion": "1852"
+    },
+    {
+      "nombre": "Fábrica de harinas de Castuera",
+      "municipio": "Castuera",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Fábrica de paños Cal Miralda",
+      "municipio": "Manresa",
+      "fundacion": "1818"
+    },
+    {
+      "nombre": "Fábrica de productos químicos Abelló",
+      "municipio": "León",
+      "fundacion": "1894"
+    },
+    {
+      "nombre": "Fábrica de tabacos de Valencia",
+      "municipio": "Valencia",
+      "fundacion": "1909"
+    },
+    {
+      "nombre": "Fábrica de vidrio La Trinidad",
+      "municipio": "Sevilla",
+      "fundacion": "1902"
+    },
+    {
+      "nombre": "Harinera La Dolores",
+      "municipio": "Caldearenas",
+      "fundacion": "1894"
+    },
+    {
+      "nombre": "Harinera de Monegros",
+      "municipio": "Sariñena",
+      "fundacion": "1940"
+    },
+    {
+      "nombre": "Harinera de Plasencia",
+      "municipio": "Plasencia",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Herrería de Compludo",
+      "municipio": "Ponferrada",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Horno Hoffman en el Rajolar de Bauset",
+      "municipio": "Paiporta",
+      "fundacion": "1924"
+    },
+    {
+      "nombre": "Industrias Textiles del Guadalhorce",
+      "municipio": "Málaga",
+      "fundacion": "1959"
+    },
+    {
+      "nombre": "La Colonia de Santa Eulalia",
+      "municipio": "Sax Villena",
+      "fundacion": ""
+    },
+    {
+      "nombre": "La Encartada",
+      "municipio": "Valmaseda",
+      "fundacion": "1892"
+    },
+    {
+      "nombre": "La Farga Palau",
+      "municipio": "Ripoll",
+      "fundacion": "1626"
+    },
+    {
+      "nombre": "La Lechera Montañesa",
+      "municipio": "Torrelavega",
+      "fundacion": "1899"
+    },
+    {
+      "nombre": "Lagar y bodegas del Real Cortijo de San Isidro",
+      "municipio": "Aranjuez",
+      "fundacion": "1782"
+    },
+    {
+      "nombre": "Las Fuentes de Argales",
+      "municipio": "Valladolid",
+      "fundacion": "1586"
+    },
+    {
+      "nombre": "Locomotora Electric English 7766 Modelo 277-066-7B",
+      "municipio": "Ponferrada",
+      "fundacion": "1958"
+    },
+    {
+      "nombre": "Locomotora Mikado 141-F-2346",
+      "municipio": "Ponferrada",
+      "fundacion": "1957"
+    },
+    {
+      "nombre": "Línea La Fuente de San Esteban-Barca de Alba",
+      "municipio": "provincia de Salamanca Guarda",
+      "fundacion": "1883"
+    },
+    {
+      "nombre": "Martinete de Navafría",
+      "municipio": "Navafría",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Martinete de los Pozuelos de Calatrava",
+      "municipio": "Los Pozuelos de Calatrava",
+      "fundacion": "180s"
+    },
+    {
+      "nombre": "Mercado Central de Valencia",
+      "municipio": "Valencia",
+      "fundacion": "1914"
+    },
+    {
+      "nombre": "Mina Constanaza",
+      "municipio": "Logrosán",
+      "fundacion": "1907"
+    },
+    {
+      "nombre": "Mina La Jayona",
+      "municipio": "Fuente del Arco",
+      "fundacion": "1900"
+    },
+    {
+      "nombre": "Mina de Reocín",
+      "municipio": "Reocín",
+      "fundacion": "1856"
+    },
+    {
+      "nombre": "Minas de Almadén",
+      "municipio": "Almadén",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Molino de los Señores",
+      "municipio": "Segovia",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Molino de papel de la Vila de la Costa",
+      "municipio": "Capellades",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Molinos de la Real Fábrica de Pólvora de Villafeliche",
+      "municipio": "Villafeliche",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Montaña de sal de Cardona",
+      "municipio": "Cardona",
+      "fundacion": "1992 1902"
+    },
+    {
+      "nombre": "Máquina de vapor de Industrias Burés",
+      "municipio": "Anglés",
+      "fundacion": "1903"
+    },
+    {
+      "nombre": "Noria de Jinámar",
+      "municipio": "Telde",
+      "fundacion": "180s"
+    },
+    {
+      "nombre": "Obras para el transporte de maderas con destino a la Real Fábrica de Cañones de La Cavada",
+      "municipio": "Soba",
+      "fundacion": "1791"
+    },
+    {
+      "nombre": "Paisaje Minero de Sierra Menera",
+      "municipio": "Setiles",
+      "fundacion": "1906"
+    },
+    {
+      "nombre": "Paisaje de las minas de plomo de Bellmunt del Priorat",
+      "municipio": "Bellmunt del Priorato",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Paisaje minero de Cabarga",
+      "municipio": "Cantabria",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Paisaje minero de Linares y La Carolina",
+      "municipio": "Linares La Carolina",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Paisaje minero de Val de Ariño",
+      "municipio": "Ariño",
+      "fundacion": "1916"
+    },
+    {
+      "nombre": "Paisaje minero de las Salinas de Imón y La Olmeda",
+      "municipio": "provincia de Guadalajara",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Paisaje minero del Valle del Turón",
+      "municipio": "Mieres",
+      "fundacion": "1867"
+    },
+    {
+      "nombre": "Palazuelo-Empalme",
+      "municipio": "Malpartida de Plasencia",
+      "fundacion": "1876"
+    },
+    {
+      "nombre": "Patricio Echeverría S. A.",
+      "municipio": "Legazpia",
+      "fundacion": "1908"
+    },
+    {
+      "nombre": "Piher Nacesa",
+      "municipio": "Tudela",
+      "fundacion": "1964"
+    },
+    {
+      "nombre": "Poblado Minero La Arboleda",
+      "municipio": "Valle de Trápaga",
+      "fundacion": "1877"
+    },
+    {
+      "nombre": "Poblado Minero de Fontao",
+      "municipio": "Villa de Cruces",
+      "fundacion": "1958"
+    },
+    {
+      "nombre": "Pozo San Luis",
+      "municipio": "Langreo",
+      "fundacion": "1925"
+    },
+    {
+      "nombre": "Pozo Sotón",
+      "municipio": "Linares",
+      "fundacion": "1917"
+    },
+    {
+      "nombre": "Presa del Cíjara",
+      "municipio": "Alía",
+      "fundacion": "1932"
+    },
+    {
+      "nombre": "Puente Colgante de Jánovas",
+      "municipio": "Fiscal",
+      "fundacion": "1881"
+    },
+    {
+      "nombre": "Puente de Requejo",
+      "municipio": "Pino del Oro Villadepera",
+      "fundacion": "1914"
+    },
+    {
+      "nombre": "Puente del Hacho",
+      "municipio": "Guadahortuna",
+      "fundacion": "1898"
+    },
+    {
+      "nombre": "Real Aserrío Mecánico de los Montes de Valsaín",
+      "municipio": "Real Sitio de San Ildefonso",
+      "fundacion": "1884"
+    },
+    {
+      "nombre": "Real Casa de la Moneda",
+      "municipio": "Segovia",
+      "fundacion": "1583"
+    },
+    {
+      "nombre": "Real Fábrica de Armas de Orbaiceta",
+      "municipio": "Orbaizeta",
+      "fundacion": "1784"
+    },
+    {
+      "nombre": "Real Fábrica de Armas de Toledo",
+      "municipio": "Toledo",
+      "fundacion": "1783"
+    },
+    {
+      "nombre": "Real Fábrica de Artillería de La Cavada",
+      "municipio": "Riotuerto",
+      "fundacion": "1622"
+    },
+    {
+      "nombre": "Real Fábrica de Artillería de Sevilla",
+      "municipio": "Sevilla",
+      "fundacion": "1565"
+    },
+    {
+      "nombre": "Real Fábrica de Cristales de La Granja",
+      "municipio": "Real Sitio de San Ildefonso",
+      "fundacion": "1770"
+    },
+    {
+      "nombre": "Real Fábrica de Hojalata de Júzcar",
+      "municipio": "Júzcar",
+      "fundacion": "1731"
+    },
+    {
+      "nombre": "Real Fábrica de Loza de Sargadelos",
+      "municipio": "Sargadelos",
+      "fundacion": "1792"
+    },
+    {
+      "nombre": "Real Fábrica de Paños de Brihuega",
+      "municipio": "Brihuega",
+      "fundacion": "1750"
+    },
+    {
+      "nombre": "Real Fábrica de Paños de Ezcaray",
+      "municipio": "Ezcaray",
+      "fundacion": "1751"
+    },
+    {
+      "nombre": "Real Fábrica de Tabacos de Madrid",
+      "municipio": "Madrid",
+      "fundacion": "1781"
+    },
+    {
+      "nombre": "Real Fábrica de Tapices",
+      "municipio": "Madrid",
+      "fundacion": "1720"
+    },
+    {
+      "nombre": "Reales Fábricas de Bronce y Latón de Riópar",
+      "municipio": "Riópar",
+      "fundacion": "1773"
+    },
+    {
+      "nombre": "Ruta de los Molinos Papeleros de Bañeres de Mariola en el Río Vinalopó",
+      "municipio": "Banyeres de Mariola",
+      "fundacion": "1758"
+    },
+    {
+      "nombre": "Sa Fábrica Nova",
+      "municipio": "Sóller",
+      "fundacion": "1922"
+    },
+    {
+      "nombre": "Salinas de Añana",
+      "municipio": "Añana",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Salinas de Poza de la Sal",
+      "municipio": "Poza de la Sal",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Salinas de la Ramona",
+      "municipio": "Calasparra",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Salto y central hidroeléctrica de Grandas de Salime",
+      "municipio": "Grandas de Salime",
+      "fundacion": "1953"
+    },
+    {
+      "nombre": "Sociedad General de Aguas de Barcelona",
+      "municipio": "Cornellá de Llobregat",
+      "fundacion": "1903"
+    },
+    {
+      "nombre": "Tabakalera",
+      "municipio": "San Sebastián",
+      "fundacion": "2015 1913"
+    },
+    {
+      "nombre": "Trujal antiguo del paraje de Belver",
+      "municipio": "Cabanillas",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Térmica de Alcudia",
+      "municipio": "Alcudia",
+      "fundacion": "1955"
+    },
+    {
+      "nombre": "Vapor Aymerich, Amat i Jover",
+      "municipio": "Tarrasa",
+      "fundacion": "1907"
+    },
+    {
+      "nombre": "Viaducto de Madrid",
+      "municipio": "Redondela",
+      "fundacion": ""
+    },
+    {
+      "nombre": "Viaducto de Pontevedra",
+      "municipio": "Redondela",
+      "fundacion": "1884"
+    },
+    {
+      "nombre": "Viaducto de Santa Ana",
+      "municipio": "Benisa",
+      "fundacion": "1911"
+    },
+    {
+      "nombre": "Zona Minera de Riotinto-Nerva",
+      "municipio": "Minas de Riotinto Nerva El Campillo",
+      "fundacion": "1873"
+    },
+    {
+      "nombre": "Zona Minera de San Cristóbal- Los Perules",
+      "municipio": "Mazarrón",
+      "fundacion": ""
+    },
+    {
+      "nombre": "estación de Bilbao-Concordia",
+      "municipio": "Bilbao",
+      "fundacion": "1898"
+    },
+    {
+      "nombre": "estación de Segovia",
+      "municipio": "Segovia",
+      "fundacion": "1884"
+    },
+    {
+      "nombre": "estación de Valladolid-Campo Grande",
+      "municipio": "Valladolid",
+      "fundacion": "1891"
+    },
+    {
+      "nombre": "matadero de Ávila",
+      "municipio": "Ávila",
+      "fundacion": "1890"
+    },
+    {
+      "nombre": "puente Vizcaya",
+      "municipio": "Portugalete",
+      "fundacion": ""
+    },
+    {
+      "nombre": "sierra minera de Cartagena-La Unión",
+      "municipio": "Cartagena",
+      "fundacion": ""
+    }
+  ],
+  "meta": {
+    "title": "Patrimonio industrial de España - Free Download",
+    "description": "Elementos del patrimonio industrial de España con su municipio y año de fundación, según la Wikipedia en español. Contains 179 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Patrimonio industrial de España | ListBase",
+    "seo_description": "Download Patrimonio industrial de España — 179 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 179 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Patrimonio_industrial_de_España"
+    ]
+  }
+}
