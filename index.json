@@ -1,12 +1,12 @@
 {
   "lang": "es",
-  "generated": "2026-12-23T02:30:10.266Z",
-  "total_datasets": 667,
-  "total_records": 442651,
+  "generated": "2026-12-24T02:34:27.999Z",
+  "total_datasets": 668,
+  "total_records": 442682,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -252,6 +252,29 @@
         "xlsx": {
           "name": "es-aves-de-corral-autoctonas-de-espana_ES.xlsx",
           "size": 8908
+        }
+      }
+    },
+    {
+      "id": "es-denominaciones-de-origen-castilla-la-mancha",
+      "name": "Denominaciones de origen de Castilla-La Mancha",
+      "category": "agriculture",
+      "record_count": 31,
+      "columns": [
+        "producto",
+        "tipo"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo:Denominaciones_de_origen_de_Castilla-La_Mancha",
+      "updated": "2026-12",
+      "size": 4175,
+      "files": {
+        "csv": {
+          "name": "es-denominaciones-de-origen-castilla-la-mancha_ES.csv",
+          "size": 1117
+        },
+        "xlsx": {
+          "name": "es-denominaciones-de-origen-castilla-la-mancha_ES.xlsx",
+          "size": 7402
         }
       }
     },

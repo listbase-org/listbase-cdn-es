@@ -1,0 +1,160 @@
+{
+  "id": "es-denominaciones-de-origen-castilla-la-mancha",
+  "name": "Denominaciones de origen de Castilla-La Mancha",
+  "title": "Denominaciones de origen de Castilla-La Mancha",
+  "description": "Productos agroalimentarios de Castilla-La Mancha con denominación de origen o protección de calidad, agrupados por tipo de producto, según la Wikipedia en español.",
+  "category": "agriculture",
+  "source": "https://es.wikipedia.org/wiki/Anexo:Denominaciones_de_origen_de_Castilla-La_Mancha",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo:Denominaciones_de_origen_de_Castilla-La_Mancha",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "producto",
+      "label": "Producto",
+      "type": "string"
+    },
+    {
+      "key": "tipo",
+      "label": "Tipo",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "producto": "Queso Manchego",
+      "tipo": "Queso"
+    },
+    {
+      "producto": "Miel de la Alcarria",
+      "tipo": "Miel"
+    },
+    {
+      "producto": "Vino de Almansa",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de Jumilla",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de la Mancha",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de Manchuela",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de Méntrida",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de Mondéjar",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de Uclés",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de Valdepeñas",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vinos Ribera del Júcar",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de pago La Jaraba",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de pago Guijoso",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de pago Finca Élez",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de pago Dehesa del Carrizal",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de Pago Florentino",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de pago Campo de la Guardia",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de pago Dominio de Valdepusa",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Vino de pago Casa del Blanco",
+      "tipo": "vino"
+    },
+    {
+      "producto": "Aceite de La Alcarria",
+      "tipo": "aceite de oliva"
+    },
+    {
+      "producto": "Aceite de los Montes de Toledo",
+      "tipo": "aceite de oliva"
+    },
+    {
+      "producto": "Aceite Campo de Calatrava",
+      "tipo": "aceite de oliva"
+    },
+    {
+      "producto": "Aceite Campo de Montiel",
+      "tipo": "aceite de oliva"
+    },
+    {
+      "producto": "Berenjenas de Almagro",
+      "tipo": "otros productos"
+    },
+    {
+      "producto": "Melón de La Mancha",
+      "tipo": "otros productos"
+    },
+    {
+      "producto": "Cordero manchego",
+      "tipo": "otros productos"
+    },
+    {
+      "producto": "Azafrán de La Mancha",
+      "tipo": "otros productos"
+    },
+    {
+      "producto": "Ajo morado de Las Pedroñeras",
+      "tipo": "otros productos"
+    },
+    {
+      "producto": "Pan de Cruz",
+      "tipo": "otros productos"
+    },
+    {
+      "producto": "Arroz de Calasparra",
+      "tipo": "otros productos"
+    },
+    {
+      "producto": "Mazapán de Toledo",
+      "tipo": "otros productos"
+    }
+  ],
+  "meta": {
+    "title": "Denominaciones de origen de Castilla-La Mancha - Free Download",
+    "description": "Productos agroalimentarios de Castilla-La Mancha con denominación de origen o protección de calidad, agrupados por tipo de producto, según la Wikipedia en español. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Denominaciones de origen de Castilla-La Mancha | ListBase",
+    "seo_description": "Download Denominaciones de origen de Castilla-La Mancha — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo:Denominaciones_de_origen_de_Castilla-La_Mancha"
+    ]
+  }
+}
