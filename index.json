@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-24T02:34:46.264Z",
-  "total_datasets": 670,
-  "total_records": 443672,
+  "generated": "2026-12-25T02:31:16.284Z",
+  "total_datasets": 671,
+  "total_records": 443694,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "health",
@@ -3227,6 +3227,36 @@
         "xlsx": {
           "name": "es-estaciones-de-ferrocarril_ES.xlsx",
           "size": 412833
+        }
+      }
+    },
+    {
+      "id": "es-islas-de-espana",
+      "name": "Islas habitadas de España",
+      "category": "geography",
+      "record_count": 22,
+      "columns": [
+        "rank_country",
+        "rank_sea",
+        "name",
+        "archipelago",
+        "province",
+        "main_city_or_municipality",
+        "area_km2",
+        "population_2023",
+        "density"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3AIslas_de_Espa%C3%B1a",
+      "updated": "2026-12",
+      "size": 8824,
+      "files": {
+        "csv": {
+          "name": "es-islas-de-espana_ES.csv",
+          "size": 2305
+        },
+        "xlsx": {
+          "name": "es-islas-de-espana_ES.xlsx",
+          "size": 8642
         }
       }
     },
