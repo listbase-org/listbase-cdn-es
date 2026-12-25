@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-25T02:31:25.458Z",
-  "total_datasets": 672,
-  "total_records": 443733,
+  "generated": "2026-12-25T02:31:34.350Z",
+  "total_datasets": 673,
+  "total_records": 443784,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "time",
@@ -19242,6 +19242,38 @@
         "xlsx": {
           "name": "es-vuelta-a-espana-ganadores-clasificaciones_ES.xlsx",
           "size": 11696
+        }
+      }
+    },
+    {
+      "id": "es-centrales-termicas",
+      "name": "Centrales térmicas en España",
+      "category": "tech",
+      "record_count": 51,
+      "columns": [
+        "autonomous_community",
+        "name",
+        "municipality",
+        "province",
+        "type",
+        "fuel",
+        "units",
+        "power",
+        "owner",
+        "coordinates",
+        "year"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3ACentrales_t%C3%A9rmicas_en_Espa%C3%B1a",
+      "updated": "2026-12",
+      "size": 21677,
+      "files": {
+        "csv": {
+          "name": "es-centrales-termicas_ES.csv",
+          "size": 8532
+        },
+        "xlsx": {
+          "name": "es-centrales-termicas_ES.xlsx",
+          "size": 11318
         }
       }
     },
