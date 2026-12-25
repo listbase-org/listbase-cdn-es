@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-25T02:31:16.284Z",
-  "total_datasets": 671,
-  "total_records": 443694,
+  "generated": "2026-12-25T02:31:25.458Z",
+  "total_datasets": 672,
+  "total_records": 443733,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -18225,6 +18225,32 @@
         "xlsx": {
           "name": "es-zaragoza-unlocode_ES.xlsx",
           "size": 20758
+        }
+      }
+    },
+    {
+      "id": "es-anfibios-de-espana",
+      "name": "Anfibios de España",
+      "category": "science",
+      "record_count": 39,
+      "columns": [
+        "species",
+        "common_name",
+        "distribution",
+        "description",
+        "conservation_status"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3AAnfibios_de_Espa%C3%B1a",
+      "updated": "2026-12",
+      "size": 17453,
+      "files": {
+        "csv": {
+          "name": "es-anfibios-de-espana_ES.csv",
+          "size": 10922
+        },
+        "xlsx": {
+          "name": "es-anfibios-de-espana_ES.xlsx",
+          "size": 11901
         }
       }
     },

@@ -1,0 +1,324 @@
+{
+  "id": "es-anfibios-de-espana",
+  "name": "Anfibios de España",
+  "title": "Anfibios de España",
+  "description": "Lista de anfibios de España con la especie, el nombre común, la distribución, la descripción y el estado de conservación.",
+  "category": "science",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3AAnfibios_de_Espa%C3%B1a",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3AAnfibios_de_Espa%C3%B1a",
+  "updated": "2026-12",
+  "record_count": 39,
+  "columns": [
+    {
+      "key": "species",
+      "label": "Species",
+      "type": "string"
+    },
+    {
+      "key": "common_name",
+      "label": "Common Name",
+      "type": "string"
+    },
+    {
+      "key": "distribution",
+      "label": "Distribution",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    },
+    {
+      "key": "conservation_status",
+      "label": "Conservation Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "species": "Calotriton arnoldi",
+      "common_name": "Tritón del Montseny",
+      "distribution": "",
+      "description": "Parecido a C. asper , pero de menor longitud. Presenta menos tubérculos espinosos en el dorso y más pequeños, nunca en la parte inferior del cuerpo. Tampoco presenta la banda dorsal amarilla del tritón pirenaico.",
+      "conservation_status": "CR"
+    },
+    {
+      "species": "Calotriton asper",
+      "common_name": "Tritón pirenaico",
+      "distribution": "",
+      "description": "Es endémica de los Pirineos. Lc = 12 cm. Piel grisácea cubierta de tubérculos ( asper = rugoso), con una franja amarilla en la espalda. Las hembras tienen el vientre naranja.",
+      "conservation_status": "NT"
+    },
+    {
+      "species": "Chioglossa lusitanica",
+      "common_name": "Salamandra rabilarga",
+      "distribution": "",
+      "description": "Se distingue de todas las demás especies de urodelos ibéricos por el tamaño de su cola, que sobrepasa el del resto del cuerpo. Es un endemismo de la península ibérica.",
+      "conservation_status": "VU"
+    },
+    {
+      "species": "Lissotriton boscai",
+      "common_name": "Tritón ibérico",
+      "distribution": "",
+      "description": "Tritón de pequeño tamaño, hasta 9,7 cm. Puede confundirse con el tritón palmeado, aunque tiene el vientre naranja, mientras que el tritón palmeado lo tiene amarillo.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Lissotriton helveticus",
+      "common_name": "Tritón palmeado",
+      "distribution": "",
+      "description": "El menor de los tritones ibéricos, no sobrepasa los 9 cm. Dorso parduzco con manchas, garganta blanca y vientre amarillo. Su nombre común se debe a las membranas interdigitales de las patas posteriores.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Ichthyosaura alpestris",
+      "common_name": "Tritón alpino",
+      "distribution": "",
+      "description": "No supera los 11 cm, es uno de los urodelos más pequeños de Europa. El macho presenta en época de celo un colorido único.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Pleurodeles waltl",
+      "common_name": "Gallipato",
+      "distribution": "",
+      "description": "Gran tamaño, alcanza más de 20 cm, es el mayor urodelo de Europa. Como defensa contra depredadores, las costillas tienen puntas afiladas que salen perforando la piel.",
+      "conservation_status": "NT"
+    },
+    {
+      "species": "Salamandra salamandra",
+      "common_name": "Salamandra común",
+      "distribution": "",
+      "description": "Se caracteriza por la presencia de manchas amarillas por todo el cuerpo. Especie bastante común. Suele encontrarse en noches húmedas cruzando carreteras, durante su migración.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Salamandra longirostris",
+      "common_name": "Salamandra penibética",
+      "distribution": "",
+      "description": "Especie robusta, con el hocico puntiagudo y manchas de forma cuadrangular en el cuerpo.",
+      "conservation_status": "VU"
+    },
+    {
+      "species": "Salamandra algira",
+      "common_name": "Salamandra norteafricana",
+      "distribution": "",
+      "description": "Presente en Ceuta. Cuerpo delgado y cola relativamente larga y lateralmente aplanada, color de fondo negro o castaño oscuro, con manchas amarillas que no siguen ningún patrón.",
+      "conservation_status": "VU"
+    },
+    {
+      "species": "Triturus marmoratus",
+      "common_name": "Tritón jaspeado",
+      "distribution": "",
+      "description": "Su coloración verde le distingue de otros tritones europeos. Durante la estación de cría, el verde se torna más vivo y el macho adquiere una gran cresta dorsal decorada con listas verticales blancas, negras y naranjas.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Triturus pygmaeus",
+      "common_name": "Tritón pigmeo",
+      "distribution": "",
+      "description": "Es un endemismo de la península ibérica , se distribuye al sur del río Tajo . En Portugal, aparece a lo largo de la costa desde Aveiro . Su área de distribución abarca desde el nivel del mar hasta los 1.450 m s. n. m.",
+      "conservation_status": "NT"
+    },
+    {
+      "species": "Alytes cisternasii",
+      "common_name": "Sapo partero ibérico",
+      "distribution": "",
+      "description": "Los machos transportan los huevos en su dorso, como las demás especies de sapos parteros. Se distingue del sapo partero común por su voz. Esta especie es un endemismo de la mitad sur de la península ibérica.",
+      "conservation_status": "NT"
+    },
+    {
+      "species": "Alytes dickhilleni",
+      "common_name": "Sapo partero bético",
+      "distribution": "",
+      "description": "Endemismo de Andalucía oriental. Es un sapillo de pequeñas dimensiones, L: 32,8 - 56,5 mm. Su dorso está finamente granulado y es de color blanquecino o grisáceo con manchas oscuras diseminadas. Presenta tubérculos glandulares en su dorso de color blanco.",
+      "conservation_status": "VU"
+    },
+    {
+      "species": "Alytes obstetricans",
+      "common_name": "Sapo partero común",
+      "distribution": "",
+      "description": "Al igual que el sapo partero ibérico, son los machos los que cuidan los huevos, transportándolos encima. Esta especie está distribuida por toda Europa occidental.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Alytes muletensis",
+      "common_name": "Sapillo balear",
+      "distribution": "",
+      "description": "Una longitud máxima de unos cuatro centímetros la convierte en la rana más pequeña de Europa. Su piel presenta variedad de coloraciones que van desde el castaño hasta el verde y salpicada de manchas oscuras irregulares en cuanto a número, tamaño y color. Destacan unos ojos grandes que evidencian sus costumbres nocturnas y unas largas extremidades que le facilitan trepar por las frecuentes piedras en su hábitat montañoso.",
+      "conservation_status": "VU"
+    },
+    {
+      "species": "Discoglossus galganoi",
+      "common_name": "Sapillo pintojo ibérico",
+      "distribution": "",
+      "description": "Se diferencia de los sapos parteros, incluidos en la misma familia, porque su piel es bastante más lisa. También es de pequeño tamaño, L: 45 - 75 mm, y su coloración es muy variable con motas y generalmente presenta tres franjas longitudinales.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Discoglossus jeanneae",
+      "common_name": "Sapillo pintojo meridional",
+      "distribution": "",
+      "description": "Se diferencia de D. galganoi por la longitud de la cabeza y de las patas. Tan sólo los machos adultos poseen las patas posteriores palmeadas. Su área de distribución ocupa gran parte del sur, centro y este de la península ibérica",
+      "conservation_status": "NT"
+    },
+    {
+      "species": "Discoglossus pictus",
+      "common_name": "Sapillo pintojo mediterráneo",
+      "distribution": "",
+      "description": "El sapillo pintojo mediterráneo es una especie norteafricana introducida en Francia a finales del siglo XIX desde donde se extendió al norte de Cataluña. Su longitud media oscila entre los 50-70 mm.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Discoglossus scovazzi",
+      "common_name": "Sapillo pintojo marroquí",
+      "distribution": "",
+      "description": "El sapillo pintojo marroquí es una especie norteafricana presente en Ceuta y Melilla. Su longitud media oscila entre los 30-60 mm.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Pelobates cultripes",
+      "common_name": "Sapo de espuelas",
+      "distribution": "",
+      "description": "Vive enterrado durante el día en galerías que cava con dos \"espuelas\", callosidades endurecidas del metatarso en las patas posteriores, de ahí su nombre su nombre común.",
+      "conservation_status": "NT"
+    },
+    {
+      "species": "Pelodytes ibericus",
+      "common_name": "Sapillo moteado ibérico",
+      "distribution": "",
+      "description": "L: 29-43 mm. Cabeza tan larga como ancha y hocico redondeado. Hembras sensiblemente mayores que los machos. Piel de color variable, oliváceo más o menos oscuro hasta pardo. Pequeñas prominencias dorsales ovoides o redondeadas de color verdoso. Vientre de color claro, desde el amarillo pálido a tonos grisáceos. Recientemente descrita, en el año 2000, como especie independiente de Pelodytes puntactus .",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Pelodytes punctatus",
+      "common_name": "Sapillo moteado común",
+      "distribution": "",
+      "description": "Animales muy pequeños, alcanzando en adultos apenas 4,5 cm. Presentan verrugas alargadas en el dorso, muchas veces en filas a lo largo del cuerpo.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Amietophrynus mauritanicus",
+      "common_name": "Sapo moruno",
+      "distribution": "",
+      "description": "Especie propia del norte de África, presente en Ceuta y Melilla. Cuerpo de tamaño considerable recubierto de protuberancias a modo de verrugas. El color de su piel varía de color de fondo beige a verde oliváceo, con manchas definidas de color naranja a rojo; vientre de color blanco, moteado de manchas grises. Existen ejemplares totalmente rojos o totalmente grises.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Bufo bufo",
+      "common_name": "Sapo común",
+      "distribution": "",
+      "description": "Cuerpo de tamaño considerable recubierto de protuberancias a modo de verrugas. El color de su piel varía entre una amplia gama de tonos pardos, grisáceos y verdosos. Sus ojos son anaranjados. Presenta un marcado dimorfismo sexual , las hembras son mucho mayores que los machos.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Bufo spinosus",
+      "common_name": "Sapo común ibérico",
+      "distribution": "",
+      "description": "En ocasiones considerado como la subespecie ibérica del sapo común europeo , se diferencia de este en su mayor talla, unas glándulas parotídeas mayores y protuberancias a modo de verrugas más abundantes.",
+      "conservation_status": ""
+    },
+    {
+      "species": "Bufotes balearicus",
+      "common_name": "Sapo balear",
+      "distribution": "",
+      "description": "Sapo robusto, con la cabeza más larga que ancha, de 67 a 83 mm los machos y 64 mm las hembras. Dorso cubierto de verrugas de color de fondo blanco o blanco amarillento con manchas verdes, poco definidas y extensas en los machos, bien delimitadas y pequeñas en las hembras. Las hembras tienen un color de fondo más cremoso sobre el que destacan las manchas verdes y las verrugas rojizas, que en los machos destacan menos. Vientre granulado en ambos sexos.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Bufotes boulengeri",
+      "common_name": "Sapo norteafricano",
+      "distribution": "",
+      "description": "Presentes en Ceuta y Melilla . Sus manchas varían de verde a castaño obscuro y en ocasiones también rojo. El vientre es, por lo general, de colores claros; pueden variar su color en respuesta al calor y la luz en mayor grado que otros sapos. Pueden alcanzar, a lo sumo, tallas de 15 cm.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Epidalea calamita",
+      "common_name": "Sapo corredor",
+      "distribution": "",
+      "description": "Más pequeño que el sapo común. Sus patas posteriores son grandes, por lo que tienen una forma extraña de andar. Se distingue del sapo común por una raya amarilla a lo largo de la columna .",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Hyla molleri",
+      "common_name": "Ranita de San Antonio",
+      "distribution": "",
+      "description": "Considerada en ocasiones como la subespecie ibérica de Hyla arborea , es una pequeña rana trepadora (L: 3,5 - 5 cm) de piel lisa generalmente verde, a menudo es vista subida a los carrizales y otro tipo de vegetación riparia. Como comienzan a croar cuando se aproxima lluvia, era usada antiguamente como barómetro .",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Hyla meridionalis",
+      "common_name": "Ranita meridional",
+      "distribution": "",
+      "description": "Ligeramente menor que la ranita de San Antonio. La franja lateral oscura sólo llega hasta la altura de las patas anteriores, mientras que en H. molleri llega hasta las posteriores.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Pelophylax perezi",
+      "common_name": "Rana común",
+      "distribution": "",
+      "description": "L: hasta 8 (11) cm de longitud. Piel de color verde y marrón muy variable, con manchas negras y una línea dorsal verde más clara y sin la característica mancha temporal de las ranas pardas. El vientre es de color grisáceo.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Pelophylax saharicus",
+      "common_name": "Rana verde norteafricana",
+      "distribution": "",
+      "description": "L: hasta 8 (11) cm de longitud. Piel de color verde y marrón muy variable, con manchas negras y una línea dorsal verde más clara y sin la característica mancha temporal de las ranas pardas. El vientre es de color grisáceo.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Pelophylax kl. grafi",
+      "common_name": "Rana híbrida de Graf",
+      "distribution": "",
+      "description": "L: 7-8 (11) cm de longitud. Rana de origen hibridogenético muy similar a la rana común, aunque de mayor tamaño. Dientes vomerianos alargados transversalmente.",
+      "conservation_status": "NT"
+    },
+    {
+      "species": "Rana dalmatina",
+      "common_name": "Rana ágil",
+      "distribution": "",
+      "description": "Común en casi toda Europa. Tiene unas patas excepcionalmente largas, es de color marrón pálido con manchas marrón oscuro en el dorso. Las hembras pueden alcanzar los 8 cm, son algo mayores que los machos, que no suelen sobrepasar los 6,5 cm.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Rana iberica",
+      "common_name": "Rana patilarga",
+      "distribution": "",
+      "description": "Pequeña rana pardo rojiza (L: 3 - 6 cm) que habita el norte de la península y en el Sistema Central en los sectores occidental y central.",
+      "conservation_status": "NT"
+    },
+    {
+      "species": "Rana pyrenaica",
+      "common_name": "Rana pirenaica",
+      "distribution": "",
+      "description": "Especie de rana parda de mediano tamaño, con el cuerpo esbelto y un tamaño entre 33 y 46 mm los machos y 36 a 51 mm las hembras. La cabeza es más ancha que larga, con hocico corto, extremidades relativamente largas, presentando 4 y 5 dedos.",
+      "conservation_status": "EN"
+    },
+    {
+      "species": "Rana temporaria",
+      "common_name": "Rana bermeja",
+      "distribution": "",
+      "description": "Es común en Europa y el NO de Asia. L : 6 - 9 cm. A pesar de llamarse rana bermeja su coloración puede variar entre los tonos pardo rojizos, ocres y verdosos. Vive en tierra y vuelve al agua para refugiarse y reproducirse.",
+      "conservation_status": "LC"
+    },
+    {
+      "species": "Lithobates catesbeianus",
+      "common_name": "Rana toro",
+      "distribution": "",
+      "description": "Originaria del este de Norteamérica, introducida en la península donde se comporta como especie invasora. Rana de gran tamaño, L: 100-175 (460) mm; P: hasta 0.5 kg. El color varía de café a diferentes tonos de verde, frecuentemente presentan manchas o parches de color más oscuro en el dorso.",
+      "conservation_status": "LC"
+    }
+  ],
+  "meta": {
+    "title": "Anfibios de España - Free Download",
+    "description": "Lista de anfibios de España con la especie, el nombre común, la distribución, la descripción y el estado de conservación. Contains 39 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Anfibios de España | ListBase",
+    "seo_description": "Download Anfibios de España — 39 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 39 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3AAnfibios_de_Espa%C3%B1a"
+    ]
+  }
+}
