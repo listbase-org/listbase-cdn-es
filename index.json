@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-26T02:18:06.011Z",
-  "total_datasets": 674,
-  "total_records": 443799,
+  "generated": "2026-12-26T02:18:15.820Z",
+  "total_datasets": 675,
+  "total_records": 443866,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -5417,6 +5417,30 @@
         "xlsx": {
           "name": "es-numeros-uno-los40_ES.xlsx",
           "size": 101580
+        }
+      }
+    },
+    {
+      "id": "es-premio-nacional-de-musica-galardonados",
+      "name": "Galardonados con el Premio Nacional de Música de España",
+      "category": "music",
+      "record_count": 67,
+      "columns": [
+        "anio",
+        "composicion",
+        "interpretacion"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Premio_Nacional_de_M%C3%BAsica_%28Espa%C3%B1a%29",
+      "updated": "2026-12",
+      "size": 9871,
+      "files": {
+        "csv": {
+          "name": "es-premio-nacional-de-musica-galardonados_ES.csv",
+          "size": 3237
+        },
+        "xlsx": {
+          "name": "es-premio-nacional-de-musica-galardonados_ES.xlsx",
+          "size": 9383
         }
       }
     },

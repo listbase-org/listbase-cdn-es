@@ -1,0 +1,376 @@
+{
+  "id": "es-premio-nacional-de-musica-galardonados",
+  "name": "Galardonados con el Premio Nacional de Música de España",
+  "title": "Galardonados con el Premio Nacional de Música de España",
+  "description": "Lista de galardonados con el Premio Nacional de Música de España por año, en las modalidades de composición e interpretación.",
+  "category": "music",
+  "source": "https://es.wikipedia.org/wiki/Premio_Nacional_de_M%C3%BAsica_%28Espa%C3%B1a%29",
+  "source_url": "https://es.wikipedia.org/wiki/Premio_Nacional_de_M%C3%BAsica_%28Espa%C3%B1a%29",
+  "updated": "2026-12",
+  "record_count": 67,
+  "columns": [
+    {
+      "key": "anio",
+      "label": "Anio",
+      "type": "number"
+    },
+    {
+      "key": "composicion",
+      "label": "Composicion",
+      "type": "string"
+    },
+    {
+      "key": "interpretacion",
+      "label": "Interpretacion",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "anio": "2026",
+      "composicion": "Laura Vega",
+      "interpretacion": "Cecilia Bercovich"
+    },
+    {
+      "anio": "2025",
+      "composicion": "Francisco Coll",
+      "interpretacion": "Pablo Heras-Casado"
+    },
+    {
+      "anio": "2024",
+      "composicion": "Marisa Manchado",
+      "interpretacion": "Yolanda Auyanet"
+    },
+    {
+      "anio": "2023",
+      "composicion": "Eduardo Soutullo",
+      "interpretacion": "Juan Manuel Cañizares"
+    },
+    {
+      "anio": "2022",
+      "composicion": "Alicia Díaz de la Fuente",
+      "interpretacion": "Jaime Martín"
+    },
+    {
+      "anio": "2021",
+      "composicion": "Gabriel Erkoreka",
+      "interpretacion": "Montserrat Torrent i Serra"
+    },
+    {
+      "anio": "2020",
+      "composicion": "Raquel García-Tomás",
+      "interpretacion": "Spanish Brass"
+    },
+    {
+      "anio": "2019",
+      "composicion": "Félix Ibarrondo",
+      "interpretacion": "Asier Polo"
+    },
+    {
+      "anio": "2018",
+      "composicion": "Javier Darias",
+      "interpretacion": "Cuarteto Quiroga"
+    },
+    {
+      "anio": "2017",
+      "composicion": "Teresa Catalán",
+      "interpretacion": "Rosa Torres-Pardo"
+    },
+    {
+      "anio": "2016",
+      "composicion": "Antoni Parera Fons",
+      "interpretacion": "Juanjo Mena"
+    },
+    {
+      "anio": "2015",
+      "composicion": "Alfredo Aracil",
+      "interpretacion": "María José Montiel"
+    },
+    {
+      "anio": "2014",
+      "composicion": "María de Alvear",
+      "interpretacion": "Jordi Savall"
+    },
+    {
+      "anio": "2013",
+      "composicion": "Benet Casablancas",
+      "interpretacion": "Trío Arbós"
+    },
+    {
+      "anio": "2012",
+      "composicion": "Jesús Torres",
+      "interpretacion": "Javier Perianes"
+    },
+    {
+      "anio": "2011",
+      "composicion": "Alberto Posadas",
+      "interpretacion": "Orquesta Barroca de Sevilla"
+    },
+    {
+      "anio": "2010",
+      "composicion": "Elena Mendoza",
+      "interpretacion": "Diego Fernández Magdaleno"
+    },
+    {
+      "anio": "2009",
+      "composicion": "Josep Soler i Sardà",
+      "interpretacion": "María Bayo"
+    },
+    {
+      "anio": "2008",
+      "composicion": "Carles Santos",
+      "interpretacion": "José Luis Temes"
+    },
+    {
+      "anio": "2007",
+      "composicion": "Jorge Fernández Guerra",
+      "interpretacion": "Miguel Poveda"
+    },
+    {
+      "anio": "2006",
+      "composicion": "César Camarero",
+      "interpretacion": "Cuarteto Casals"
+    },
+    {
+      "anio": "2005",
+      "composicion": "David del Puerto",
+      "interpretacion": "Grup Instrumental de València"
+    },
+    {
+      "anio": "2004",
+      "composicion": "Jesús Rueda",
+      "interpretacion": "Al Ayre Español"
+    },
+    {
+      "anio": "2003",
+      "composicion": "José María Sánchez-Verdú",
+      "interpretacion": "Carlos Álvarez"
+    },
+    {
+      "anio": "2002",
+      "composicion": "Tomás Marco Aragón",
+      "interpretacion": "Arturo Tamayo Ballesteros"
+    },
+    {
+      "anio": "2001",
+      "composicion": "Mauricio Sotelo",
+      "interpretacion": "Carmen Linares"
+    },
+    {
+      "anio": "2000",
+      "composicion": "José Manuel López López",
+      "interpretacion": "Manuel Muñoz Alcón , «Manolo Sanlúcar»"
+    },
+    {
+      "anio": "1999",
+      "composicion": "Ángel Martín Pompey",
+      "interpretacion": "Josep Pons"
+    },
+    {
+      "anio": "1998",
+      "composicion": "Agustín González de Acilu",
+      "interpretacion": "Josep Maria Colom del Rincón"
+    },
+    {
+      "anio": "1997",
+      "composicion": "José Ramón García Román",
+      "interpretacion": "Sax Ensemble"
+    },
+    {
+      "anio": "1996",
+      "composicion": "José Luis Turina de Santos",
+      "interpretacion": "Teresa Berganza Vargas"
+    },
+    {
+      "anio": "1995",
+      "composicion": "José Luis de Delás Franco",
+      "interpretacion": "Víctor Pablo Pérez Pérez"
+    },
+    {
+      "anio": "1994",
+      "composicion": "Jesús Villa Rojo",
+      "interpretacion": "Enrique Morente Corelo"
+    },
+    {
+      "anio": "1993",
+      "composicion": "Antón García Abril",
+      "interpretacion": "Luis Galve Raso"
+    },
+    {
+      "anio": "1992",
+      "composicion": "Carmelo Alonso Bernaola",
+      "interpretacion": "Joaquín Achúcarro Arisqueta"
+    },
+    {
+      "anio": "1991",
+      "composicion": "Luis De Pablo Costales",
+      "interpretacion": "Guillermo González Hernández"
+    },
+    {
+      "anio": "1990",
+      "composicion": "Manuel Castillo Navarro-Aguilera Joan Guinjoan Gispert",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1989",
+      "composicion": "Cristóbal Halffter Jiménez-Encina",
+      "interpretacion": "Antoni Ros Marbá (dirección)"
+    },
+    {
+      "anio": "1988",
+      "composicion": "José Ramón Encinar",
+      "interpretacion": "Montserrat Caballé Folch"
+    },
+    {
+      "anio": "1987",
+      "composicion": "Gonzalo De Olavide",
+      "interpretacion": "Narciso Yepes"
+    },
+    {
+      "anio": "1986",
+      "composicion": "Rodolfo Halffter Escriche",
+      "interpretacion": "Miguel Querol Gavalda (musicólogo e investigador)"
+    },
+    {
+      "anio": "1985",
+      "composicion": "Xavier Montsalvatge Bassols",
+      "interpretacion": "Alicia de Larrocha de Lacalle"
+    },
+    {
+      "anio": "1984",
+      "composicion": "Ernesto Halffter Escriche",
+      "interpretacion": "Eduardo del Pueyo"
+    },
+    {
+      "anio": "1983",
+      "composicion": "Joaquín Rodrigo Vídre",
+      "interpretacion": "Nicanor Zabaleta Zala"
+    },
+    {
+      "anio": "1982",
+      "composicion": "Fernando Remacha",
+      "interpretacion": "Andrés Segovia Torres"
+    },
+    {
+      "anio": "1981",
+      "composicion": "Federico Mompou Dencausse",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1980",
+      "composicion": "Victoria de los Ángeles López García",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1971",
+      "composicion": "Agustín González de Acilu",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1969",
+      "composicion": "Tomás Marco Aragón",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1962",
+      "composicion": "Carmelo Alonso Bernaola",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1961",
+      "composicion": "Rafael Rodríguez Albert",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1960",
+      "composicion": "Francisco Escudero",
+      "interpretacion": "Miguel Sierra"
+    },
+    {
+      "anio": "1959",
+      "composicion": "Manuel Castillo Navarro-Aguilera",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1958",
+      "composicion": "Manuel Moreno-Buendía",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1957",
+      "composicion": "Francisco Escudero",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1953",
+      "composicion": "Cristóbal Halffter Jiménez-Encinas",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1952",
+      "composicion": "Rafael Rodríguez Albert",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1949",
+      "composicion": "Jesús Guridi Bidaola",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1945",
+      "composicion": "Manuel Palau Boix",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1942",
+      "composicion": "Joaquín Rodrigo",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1938",
+      "composicion": "Fernando Remacha",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1934",
+      "composicion": "José Sánchez-Gavito",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1933",
+      "composicion": "Agapito Marazuela",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1932",
+      "composicion": "Antonio José Martínez Palacios",
+      "interpretacion": "Fernando Remacha"
+    },
+    {
+      "anio": "1927",
+      "composicion": "Manuel Palau Boix",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1926",
+      "composicion": "Julián Bautista",
+      "interpretacion": ""
+    },
+    {
+      "anio": "1923",
+      "composicion": "Julián Bautista",
+      "interpretacion": ""
+    }
+  ],
+  "meta": {
+    "title": "Galardonados con el Premio Nacional de Música de España - Free Download",
+    "description": "Lista de galardonados con el Premio Nacional de Música de España por año, en las modalidades de composición e interpretación. Contains 67 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Galardonados con el Premio Nacional de Música de España | ListBase",
+    "seo_description": "Download Galardonados con el Premio Nacional de Música de España — 67 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 67 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Premio_Nacional_de_M%C3%BAsica_%28Espa%C3%B1a%29"
+    ]
+  }
+}
