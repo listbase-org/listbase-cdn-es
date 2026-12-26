@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-25T02:31:34.350Z",
-  "total_datasets": 673,
-  "total_records": 443784,
+  "generated": "2026-12-26T02:18:06.011Z",
+  "total_datasets": 674,
+  "total_records": 443799,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -2727,6 +2727,32 @@
         "xlsx": {
           "name": "es-zaragoza-bancos_ES.xlsx",
           "size": 7085
+        }
+      }
+    },
+    {
+      "id": "es-alimentos-protegidos-provincia-de-leon",
+      "name": "Alimentos protegidos de la provincia de León",
+      "category": "food",
+      "record_count": 15,
+      "columns": [
+        "tipo_producto",
+        "producto",
+        "proteccion",
+        "anio_obtencion",
+        "sede_consejo_regulador"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3AAlimentos_protegidos_de_la_provincia_de_Le%C3%B3n",
+      "updated": "2026-12",
+      "size": 5564,
+      "files": {
+        "csv": {
+          "name": "es-alimentos-protegidos-provincia-de-leon_ES.csv",
+          "size": 1578
+        },
+        "xlsx": {
+          "name": "es-alimentos-protegidos-provincia-de-leon_ES.xlsx",
+          "size": 7571
         }
       }
     },

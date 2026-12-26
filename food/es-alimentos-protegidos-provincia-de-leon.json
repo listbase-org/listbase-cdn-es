@@ -1,0 +1,156 @@
+{
+  "id": "es-alimentos-protegidos-provincia-de-leon",
+  "name": "Alimentos protegidos de la provincia de León",
+  "title": "Alimentos protegidos de la provincia de León",
+  "description": "Productos alimentarios de la provincia de León (España) con denominación de origen, indicación geográfica o marca de garantía, con su tipo de protección, año de obtención y sede del consejo regulador.",
+  "category": "food",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3AAlimentos_protegidos_de_la_provincia_de_Le%C3%B3n",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3AAlimentos_protegidos_de_la_provincia_de_Le%C3%B3n",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "tipo_producto",
+      "label": "Tipo Producto",
+      "type": "string"
+    },
+    {
+      "key": "producto",
+      "label": "Producto",
+      "type": "string"
+    },
+    {
+      "key": "proteccion",
+      "label": "Proteccion",
+      "type": "string"
+    },
+    {
+      "key": "anio_obtencion",
+      "label": "Anio Obtencion",
+      "type": "number"
+    },
+    {
+      "key": "sede_consejo_regulador",
+      "label": "Sede Consejo Regulador",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "tipo_producto": "Carnes frescas",
+      "producto": "Carne de vacuno Montañas del Teleno",
+      "proteccion": "Marca de garantía",
+      "anio_obtencion": "2000",
+      "sede_consejo_regulador": "Val de San Lorenzo (León)"
+    },
+    {
+      "tipo_producto": "Carnes frescas",
+      "producto": "Lechazo Montañas del Teleno",
+      "proteccion": "Marca de Garantía",
+      "anio_obtencion": "1999",
+      "sede_consejo_regulador": "Val de San Lorenzo (León)"
+    },
+    {
+      "tipo_producto": "Embutidos y carnes curadas",
+      "producto": "Botillo del Bierzo",
+      "proteccion": "Indicación Geográfica",
+      "anio_obtencion": "2000",
+      "sede_consejo_regulador": "Ponferrada (León)"
+    },
+    {
+      "tipo_producto": "Embutidos y carnes curadas",
+      "producto": "Cecina de chivo de Vegacervera",
+      "proteccion": "Marca de Garantía",
+      "anio_obtencion": "2005",
+      "sede_consejo_regulador": "Vegacervera (León)"
+    },
+    {
+      "tipo_producto": "Embutidos y carnes curadas",
+      "producto": "Cecina de León",
+      "proteccion": "Indicación Geográfica",
+      "anio_obtencion": "1994",
+      "sede_consejo_regulador": "Astorga (León)"
+    },
+    {
+      "tipo_producto": "Embutidos y carnes curadas",
+      "producto": "Chorizo de León",
+      "proteccion": "Marca de Garantía",
+      "anio_obtencion": "2012",
+      "sede_consejo_regulador": "León"
+    },
+    {
+      "tipo_producto": "Quesos y lácteos",
+      "producto": "Queso de Valdeón",
+      "proteccion": "Indicación Geográfica",
+      "anio_obtencion": "1996",
+      "sede_consejo_regulador": "Posada de Valdeón (León)"
+    },
+    {
+      "tipo_producto": "Legumbres",
+      "producto": "Alubia de La Bañeza",
+      "proteccion": "Indicación Geográfica",
+      "anio_obtencion": "2005",
+      "sede_consejo_regulador": "La Bañeza (León)"
+    },
+    {
+      "tipo_producto": "Frutas y verduras",
+      "producto": "Manzana reineta del Bierzo",
+      "proteccion": "Denominación de Origen",
+      "anio_obtencion": "1999",
+      "sede_consejo_regulador": "Carracedelo (León)"
+    },
+    {
+      "tipo_producto": "Frutas y verduras",
+      "producto": "Pera conferencia del Bierzo",
+      "proteccion": "Denominación de origen protegida",
+      "anio_obtencion": "2026",
+      "sede_consejo_regulador": "Carracedelo (León)"
+    },
+    {
+      "tipo_producto": "Frutas y verduras",
+      "producto": "Pimiento asado del Bierzo",
+      "proteccion": "Indicación Geográfica",
+      "anio_obtencion": "2004",
+      "sede_consejo_regulador": "Ponferrada (León)"
+    },
+    {
+      "tipo_producto": "Frutas y verduras",
+      "producto": "Pimiento de Fresno y Benavente",
+      "proteccion": "Indicación Geográfica",
+      "anio_obtencion": "2008",
+      "sede_consejo_regulador": "Fresno de la Vega (León)"
+    },
+    {
+      "tipo_producto": "Panadería y repostería",
+      "producto": "Mantecadas de Astorga",
+      "proteccion": "Indicación Geográfica",
+      "anio_obtencion": "2004",
+      "sede_consejo_regulador": "Astorga (León)"
+    },
+    {
+      "tipo_producto": "Vinos",
+      "producto": "Bierzo",
+      "proteccion": "Denominación de Origen",
+      "anio_obtencion": "1989",
+      "sede_consejo_regulador": "Cacabelos (León)"
+    },
+    {
+      "tipo_producto": "Vinos",
+      "producto": "León",
+      "proteccion": "Denominación de Origen",
+      "anio_obtencion": "2007",
+      "sede_consejo_regulador": "Valencia de Don Juan (León)"
+    }
+  ],
+  "meta": {
+    "title": "Alimentos protegidos de la provincia de León - Free Download",
+    "description": "Productos alimentarios de la provincia de León (España) con denominación de origen, indicación geográfica o marca de garantía, con su tipo de protección, año de obtención y sede del consejo regulador. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Alimentos protegidos de la provincia de León | ListBase",
+    "seo_description": "Download Alimentos protegidos de la provincia de León — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3AAlimentos_protegidos_de_la_provincia_de_Le%C3%B3n"
+    ]
+  }
+}
