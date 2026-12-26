@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-26T02:18:15.820Z",
-  "total_datasets": 675,
-  "total_records": 443866,
+  "generated": "2026-12-26T02:18:25.379Z",
+  "total_datasets": 676,
+  "total_records": 443883,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -5201,6 +5201,32 @@
         "xlsx": {
           "name": "es-textos-constitucionales_ES.xlsx",
           "size": 8251
+        }
+      }
+    },
+    {
+      "id": "es-tribunales-superiores-de-justicia",
+      "name": "Tribunales Superiores de Justicia de España",
+      "category": "law",
+      "record_count": 17,
+      "columns": [
+        "nombre",
+        "comunidad_autonoma",
+        "sede",
+        "ciudad",
+        "presidente"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Tribunal_Superior_de_Justicia_%28Espa%C3%B1a%29",
+      "updated": "2026-12",
+      "size": 6088,
+      "files": {
+        "csv": {
+          "name": "es-tribunales-superiores-de-justicia_ES.csv",
+          "size": 2489
+        },
+        "xlsx": {
+          "name": "es-tribunales-superiores-de-justicia_ES.xlsx",
+          "size": 7913
         }
       }
     },

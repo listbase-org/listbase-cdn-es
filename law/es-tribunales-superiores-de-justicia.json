@@ -1,0 +1,170 @@
+{
+  "id": "es-tribunales-superiores-de-justicia",
+  "name": "Tribunales Superiores de Justicia de España",
+  "title": "Tribunales Superiores de Justicia de España",
+  "description": "Tribunales Superiores de Justicia de las comunidades autónomas de España, con su sede, ciudad y presidente.",
+  "category": "law",
+  "source": "https://es.wikipedia.org/wiki/Tribunal_Superior_de_Justicia_%28Espa%C3%B1a%29",
+  "source_url": "https://es.wikipedia.org/wiki/Tribunal_Superior_de_Justicia_%28Espa%C3%B1a%29",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "nombre",
+      "label": "Nombre",
+      "type": "string"
+    },
+    {
+      "key": "comunidad_autonoma",
+      "label": "Comunidad Autonoma",
+      "type": "string"
+    },
+    {
+      "key": "sede",
+      "label": "Sede",
+      "type": "string"
+    },
+    {
+      "key": "ciudad",
+      "label": "Ciudad",
+      "type": "string"
+    },
+    {
+      "key": "presidente",
+      "label": "Presidente",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nombre": "Tribunal Superior de Justicia de Andalucía, Ceuta y Melilla",
+      "comunidad_autonoma": "Andalucía Ceuta Melilla",
+      "sede": "Real Chancillería de Granada",
+      "ciudad": "Granada",
+      "presidente": "Lorenzo del Río"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de Aragón",
+      "comunidad_autonoma": "Aragón",
+      "sede": "Palacio de los Condes de Morata",
+      "ciudad": "Zaragoza",
+      "presidente": "Fernando Zubiri de Salinas"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia del Principado de Asturias",
+      "comunidad_autonoma": "Principado de Asturias",
+      "sede": "Palacio de Camposagrado",
+      "ciudad": "Oviedo",
+      "presidente": "Jesús María Chamorro González"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de las Islas Baleares",
+      "comunidad_autonoma": "Islas Baleares",
+      "sede": "Palacio de Justicia de Palma de Mallorca",
+      "ciudad": "Palma de Mallorca",
+      "presidente": "Antonio José Terrasa García"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de Canarias",
+      "comunidad_autonoma": "Canarias",
+      "sede": "Palacio de Justicia de Las Palmas",
+      "ciudad": "Las Palmas de Gran Canaria",
+      "presidente": "Antonio Doreste Armas"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de Cantabria",
+      "comunidad_autonoma": "Cantabria",
+      "sede": "Complejo Judicial de Las Salesas",
+      "ciudad": "Santander",
+      "presidente": "José Luis López del Moral Echeverría"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de Castilla y León",
+      "comunidad_autonoma": "Castilla y León",
+      "sede": "Palacio de Justicia de Burgos",
+      "ciudad": "Burgos",
+      "presidente": "José Luis Concepción"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de Castilla-La Mancha",
+      "comunidad_autonoma": "Castilla-La Mancha",
+      "sede": "Palacio de Justicia de Albacete",
+      "ciudad": "Albacete",
+      "presidente": "María Pilar Astray Chacón"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de Cataluña",
+      "comunidad_autonoma": "Cataluña",
+      "sede": "Palacio de Justicia de Barcelona",
+      "ciudad": "Barcelona",
+      "presidente": "Jesús María Barrientos Pacho"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de la Comunidad Valenciana",
+      "comunidad_autonoma": "Comunidad Valenciana",
+      "sede": "Casa Aduana Real",
+      "ciudad": "Valencia",
+      "presidente": "Manuel José Baeza Díaz-Portales"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de Extremadura",
+      "comunidad_autonoma": "Extremadura",
+      "sede": "Real Audiencia de Extremadura",
+      "ciudad": "Cáceres",
+      "presidente": "María Félix Tena Aragón"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de Galicia",
+      "comunidad_autonoma": "Galicia",
+      "sede": "Palacio de Justicia de La Coruña",
+      "ciudad": "La Coruña",
+      "presidente": "José María Gómez y Díaz-Castroverde"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de La Rioja",
+      "comunidad_autonoma": "La Rioja",
+      "sede": "Palacio de Justicia de La Rioja",
+      "ciudad": "Logroño",
+      "presidente": "Ignacio Espinosa Casares"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de Navarra",
+      "comunidad_autonoma": "Navarra",
+      "sede": "Palacio de Justicia de Pamplona",
+      "ciudad": "Pamplona",
+      "presidente": "Juan Manuel Fernández"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia del País Vasco",
+      "comunidad_autonoma": "País Vasco",
+      "sede": "Palacio de Justicia de Bilbao",
+      "ciudad": "Bilbao",
+      "presidente": "Ignacio José Subijana Zunzunegui"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de Madrid",
+      "comunidad_autonoma": "Comunidad de Madrid",
+      "sede": "Palacio del Tribunal Superior de Justicia de Madrid",
+      "ciudad": "Madrid",
+      "presidente": "Francisco Javier Vieira Morante"
+    },
+    {
+      "nombre": "Tribunal Superior de Justicia de la Región de Murcia",
+      "comunidad_autonoma": "Región de Murcia",
+      "sede": "Palacio de Justicia de Murcia",
+      "ciudad": "Murcia",
+      "presidente": "Manuel Luna Carbonell"
+    }
+  ],
+  "meta": {
+    "title": "Tribunales Superiores de Justicia de España - Free Download",
+    "description": "Tribunales Superiores de Justicia de las comunidades autónomas de España, con su sede, ciudad y presidente. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tribunales Superiores de Justicia de España | ListBase",
+    "seo_description": "Download Tribunales Superiores de Justicia de España — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Tribunal_Superior_de_Justicia_%28Espa%C3%B1a%29"
+    ]
+  }
+}
