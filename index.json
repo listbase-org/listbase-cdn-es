@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-28T02:27:06.483Z",
-  "total_datasets": 677,
-  "total_records": 443996,
+  "generated": "2026-12-28T02:27:16.371Z",
+  "total_datasets": 678,
+  "total_records": 444036,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -825,6 +825,35 @@
         "xlsx": {
           "name": "es-empresas-mas-grandes-mexico_ES.xlsx",
           "size": 10342
+        }
+      }
+    },
+    {
+      "id": "es-empresas-publicas-estatales",
+      "name": "Empresas públicas estatales de España",
+      "category": "economy",
+      "record_count": 40,
+      "columns": [
+        "name",
+        "sector",
+        "created",
+        "creation_regime",
+        "nationalized",
+        "privatized",
+        "monopoly",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 13917,
+      "files": {
+        "csv": {
+          "name": "es-empresas-publicas-estatales_ES.csv",
+          "size": 5410
+        },
+        "xlsx": {
+          "name": "es-empresas-publicas-estatales_ES.xlsx",
+          "size": 10133
         }
       }
     },

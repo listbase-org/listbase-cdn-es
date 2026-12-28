@@ -1,0 +1,466 @@
+{
+  "id": "es-empresas-publicas-estatales",
+  "name": "Empresas públicas estatales de España",
+  "title": "Empresas públicas estatales de España",
+  "description": "Lista de empresas públicas estatales de España con su sector de actividad, fecha y régimen de creación, fechas de nacionalización y privatización y régimen de monopolio.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 40,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "sector",
+      "label": "Sector",
+      "type": "string"
+    },
+    {
+      "key": "created",
+      "label": "Created",
+      "type": "number"
+    },
+    {
+      "key": "creation_regime",
+      "label": "Creation Regime",
+      "type": "string"
+    },
+    {
+      "key": "nationalized",
+      "label": "Nationalized",
+      "type": "number"
+    },
+    {
+      "key": "privatized",
+      "label": "Privatized",
+      "type": "number"
+    },
+    {
+      "key": "monopoly",
+      "label": "Monopoly",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Adif",
+      "sector": "Infraestructuras ferroviarias",
+      "created": "2005",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "SÍ",
+      "notes": "Adif nació como una escisión de RENFE, con el objeto de acometer una progresiva liberalización del transporte ferroviario, reservándose el estado la titularidad de las infraestructuras"
+    },
+    {
+      "name": "Agencia EFE",
+      "sector": "Comunicación",
+      "created": "1939",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "AENA",
+      "sector": "Infraestructuras aeroportuarias",
+      "created": "1991",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "SÍ",
+      "notes": "Privatizada parcialmente. El Estado conserva el 51% de las acciones."
+    },
+    {
+      "name": "Aldeasa",
+      "sector": "Comercio minorista aeroportuario",
+      "created": "1974",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1996",
+      "monopoly": "SÍ",
+      "notes": ""
+    },
+    {
+      "name": "Aviaco",
+      "sector": "Transporte aéreo",
+      "created": "1948",
+      "creation_regime": "Privada",
+      "nationalized": "1954",
+      "privatized": "1999",
+      "monopoly": "NO",
+      "notes": "En 1959 se convirtió en filial de Iberia"
+    },
+    {
+      "name": "Banco Hipotecario de España ( Argentaria )",
+      "sector": "Banca",
+      "created": "1872",
+      "creation_regime": "Privada",
+      "nationalized": "1962",
+      "privatized": "1996",
+      "monopoly": "NO",
+      "notes": "En 1991 se integró en Argentaria, que posteriormente sería adquridio por BBV dando lugar a BBVA"
+    },
+    {
+      "name": "Caja Postal de Ahorros ( Argentaria )",
+      "sector": "Banca",
+      "created": "1909",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1996",
+      "monopoly": "NO",
+      "notes": "En 1991 se integró en Argentaria, que posteriormente sería adquridio por BBV dando lugar a BBVA"
+    },
+    {
+      "name": "Campsa / Repsol",
+      "sector": "Hidrocarburos",
+      "created": "1927",
+      "creation_regime": "Privada",
+      "nationalized": "1977",
+      "privatized": "1995",
+      "monopoly": "SÍ",
+      "notes": "En 1987 Campsa se integró en el recién creado grupo REPSOL"
+    },
+    {
+      "name": "CASA",
+      "sector": "Aeronáutico",
+      "created": "1923",
+      "creation_regime": "Privada",
+      "nationalized": "1943",
+      "privatized": "1999",
+      "monopoly": "NO",
+      "notes": "En 2000 se integra en el grupo europeo Airbus , de cuyo accionariado el Estado español conserva el 4,5%."
+    },
+    {
+      "name": "Bazán / IZAR / Navantia",
+      "sector": "Construcción naval",
+      "created": "1947",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Correos y Telégrafos",
+      "sector": "Mensajería",
+      "created": "1716",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "NO",
+      "notes": "En régimen de monopolio hasta 1997"
+    },
+    {
+      "name": "Enagás",
+      "sector": "Energía",
+      "created": "1972",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1994",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Empresa Nacional de Autopistas",
+      "sector": "Infraestructuras terrestres",
+      "created": "1984",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "2003",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Enasa ( Pegaso )",
+      "sector": "Automoción",
+      "created": "1946",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1991",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Enatcar",
+      "sector": "Transporte interurbano",
+      "created": "1988",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1999",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Endesa",
+      "sector": "Energía",
+      "created": "1944",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1997",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Ensidesa / Aceralia",
+      "sector": "Siderurgia",
+      "created": "1950",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1997",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Entursa",
+      "sector": "Hostelería",
+      "created": "1963",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1986",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Expasa",
+      "sector": "Ganadería",
+      "created": "1949",
+      "creation_regime": "Privada",
+      "nationalized": "1983",
+      "privatized": "",
+      "monopoly": "NO",
+      "notes": "Gestiona la Yeguada del Hierro del Bocado , adquirida por el Estado a raíz de la expropiación de Rumasa"
+    },
+    {
+      "name": "Fábrica Nacional de Moneda y Timbre",
+      "sector": "Acuñación de moneda",
+      "created": "1893",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "SÍ",
+      "notes": "La acuñación de moneda es un monopolio estatal desde principios del siglo XVIII"
+    },
+    {
+      "name": "Hipódromo de la Zarzuela",
+      "sector": "Ocio",
+      "created": "1941",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Hunosa",
+      "sector": "Minería del carbón",
+      "created": "1967",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "NO",
+      "notes": "Nacida como consecuencia de la crisis del sector del carbón en el Principado de Asturias y el progresivo cese de actividad de las empresas privadas ante la falta de rentabilidad."
+    },
+    {
+      "name": "Iberia",
+      "sector": "Transporte aéreo",
+      "created": "1927",
+      "creation_regime": "Privada",
+      "nationalized": "1944",
+      "privatized": "1999",
+      "monopoly": "SI",
+      "notes": "En régimen de monopolio hasta 1993."
+    },
+    {
+      "name": "Indra",
+      "sector": "Informática",
+      "created": "1992",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1999",
+      "monopoly": "NO",
+      "notes": "Parcialmente privatizada; el Estado sigue siendo mayor accionista de la compañía con un 28% de las participaciones."
+    },
+    {
+      "name": "Loterías y Apuestas del Estado",
+      "sector": "Juego",
+      "created": "1763",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "NO",
+      "notes": "Creada en 1984 al unificarse diferentes servicios públicos dedicados a los juegos de azar. En régimen de duopolio con los Sorteos de la ONCE"
+    },
+    {
+      "name": "Metro de Madrid",
+      "sector": "Transporte urbano",
+      "created": "1919",
+      "creation_regime": "Privada",
+      "nationalized": "1978",
+      "privatized": "",
+      "monopoly": "SI",
+      "notes": "Si bien la Compañía Metropolitana se mantuvo en manos privadas hasta 1978, las infraestructuras viarias ya habían sido previamente nacionalizadas mediante la Ley de Régimen Compartido de Financiación de la Compañía Metropolitano de Madrid (1955). Estuvo en manos del Estado hasta 1986 en que fue transferido a la Comunidad de Madrid y el Ayuntamiento de Madrid"
+    },
+    {
+      "name": "Paradores",
+      "sector": "Hostelería",
+      "created": "1928",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Puertos del Estado",
+      "sector": "Infraestructuras Portuarias",
+      "created": "1992",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "SI",
+      "notes": "Tradicionalmente las infraestructuras portuarias han estado en manos del sector público. Así ya un Real Decreto de 8 de febrero de 1781 establecía que el diseño y la dirección de los puertos civiles correspondía a las Juntas de los Departamentos Marítimos (de la Armada)"
+    },
+    {
+      "name": "Radio Nacional de España",
+      "sector": "Comunicación",
+      "created": "1937",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Red Eléctrica de España",
+      "sector": "Energía",
+      "created": "1985",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1999",
+      "monopoly": "SÍ",
+      "notes": "Parcialmente privatizada. El Estado conserva a través de SEPI el 20% de las acciones y es el principal accionista."
+    },
+    {
+      "name": "RENFE",
+      "sector": "Transporte ferroviario",
+      "created": "1941",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "NO",
+      "notes": "Hasta la década de 1940 el transporte ferroviario en España estaba en manos privadas. RENFE se mantuvo en régimen de monopolio hasta 2020"
+    },
+    {
+      "name": "Santa Bárbara",
+      "sector": "Defensa",
+      "created": "1960",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "2001",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "SEAT",
+      "sector": "Automoción",
+      "created": "1950",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1986",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Tabacalera",
+      "sector": "Tabacos",
+      "created": "1945",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1999",
+      "monopoly": "SI",
+      "notes": "Las labores de tabaco fueron monopolio estatal desde 1636 hasta 1998"
+    },
+    {
+      "name": "Teatro María Guerrero",
+      "sector": "Ocio",
+      "created": "1885",
+      "creation_regime": "Privada",
+      "nationalized": "1928",
+      "privatized": "",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Telefónica",
+      "sector": "Telefonía",
+      "created": "1924",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "1997",
+      "monopoly": "NO",
+      "notes": "Monopolio hasta 1999, privada, aunque el Estado mediante el SEPI es el accionista mayoritario con un 10% de las acciones"
+    },
+    {
+      "name": "Televisión Española",
+      "sector": "Comunicación",
+      "created": "1956",
+      "creation_regime": "Pública",
+      "nationalized": "",
+      "privatized": "",
+      "monopoly": "NO",
+      "notes": "En régimen de monopolio hasta 1990"
+    },
+    {
+      "name": "Trasatlántica",
+      "sector": "Transporte marítimo",
+      "created": "1849",
+      "creation_regime": "Privada",
+      "nationalized": "1978",
+      "privatized": "1994",
+      "monopoly": "NO",
+      "notes": "Disuelta en 2012"
+    },
+    {
+      "name": "Trasmediterránea",
+      "sector": "Transporte marítimo",
+      "created": "1917",
+      "creation_regime": "Privada",
+      "nationalized": "1978",
+      "privatized": "2002",
+      "monopoly": "NO",
+      "notes": ""
+    },
+    {
+      "name": "Viajes Marsans",
+      "sector": "Turismo",
+      "created": "1910",
+      "creation_regime": "Privada",
+      "nationalized": "1964",
+      "privatized": "1985",
+      "monopoly": "NO",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Empresas públicas estatales de España - Free Download",
+    "description": "Lista de empresas públicas estatales de España con su sector de actividad, fecha y régimen de creación, fechas de nacionalización y privatización y régimen de monopolio. Contains 40 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Empresas públicas estatales de España | ListBase",
+    "seo_description": "Download Empresas públicas estatales de España — 40 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 40 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
