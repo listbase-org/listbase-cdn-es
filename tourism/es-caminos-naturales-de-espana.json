@@ -1,0 +1,724 @@
+{
+  "id": "es-caminos-naturales-de-espana",
+  "name": "Caminos Naturales de España",
+  "title": "Caminos Naturales de España",
+  "description": "Lista de los Caminos Naturales de España por sectores, con su ubicación (provincias) y longitud.",
+  "category": "tourism",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 113,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "length",
+      "label": "Length",
+      "type": "string"
+    },
+    {
+      "key": "sector",
+      "label": "Sector",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Camino Natural de Cacabelos - Quilós",
+      "location": "León",
+      "length": "4,3 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural de Carballeda de Avia",
+      "location": "Orense",
+      "length": "18,3 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Dos Arrieiros",
+      "location": "Orense",
+      "length": "14,2 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural del Ebro",
+      "location": "Cantabria, Palencia, Burgos, Álava, La Rioja, Navarra, Zaragoza, Lérida y Tarragona",
+      "length": "1280 km",
+      "sector": "Sector I - Noroeste / Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Esla",
+      "location": "León",
+      "length": "11,5 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Vía Verde de Laciana. Tramo de Villablino a Villaseca",
+      "location": "León",
+      "length": "7,7 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural de la Mirada Circular: Ancares Leoneses de Guímara a Balboa",
+      "location": "León",
+      "length": "70,9 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural de Muñigo a Covadonga",
+      "location": "Asturias",
+      "length": "1,6 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Pas",
+      "location": "Cantabria",
+      "length": "10,7 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural del Paisaje Agrario Sayagués",
+      "location": "Zamora",
+      "length": "14,5 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Puertos de Pineda",
+      "location": "Palencia",
+      "length": "38,23 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural de la Ribeira Sacra",
+      "location": "Orense",
+      "length": "24,4 + 8 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural del río Barbantiño",
+      "location": "Orense",
+      "length": "10,2 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural del río Nalón, de Fuso a Tuñón",
+      "location": "Asturias",
+      "length": "15,6 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural del Románico Palentino",
+      "location": "Palencia",
+      "length": "13,7 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Ruta de la Conquista",
+      "location": "León",
+      "length": "21,9 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Ruta del Cantábrico",
+      "location": "Lugo y La Coruña",
+      "length": "153,24 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural de las rutas ecológicas del río Catoira",
+      "location": "Pontevedra",
+      "length": "3,1 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural del Interior. San Rosendo",
+      "location": "Orense y Lugo",
+      "length": "30,4 + 37,8 + 32,28 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Santander-Mediterráneo",
+      "location": "Burgos, Soria, Zaragoza, Teruel, Castellón y Valencia",
+      "length": "6,9 + 107 + 66,5 + 43,54 + 13,28 + 39,3 + 182,2 km",
+      "sector": "Sector I - Noroeste / Sector II - Noreste / Sector III - Este / Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Senda del Duero",
+      "location": "Soria, Burgos, Valladolid, Zamora y Salamanca",
+      "length": "759 km",
+      "sector": "Sector I - Noroeste / Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Senda del Oso",
+      "location": "Asturias",
+      "length": "25,7 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Senda del Pastoreo",
+      "location": "Álava, Guipúzcoa, Vizcaya, Burgos y Navarra",
+      "length": "485 km",
+      "sector": "Sector I - Noroeste / Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Sendas en Abalo",
+      "location": "Pontevedra",
+      "length": "10,4 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Vía Verde de la sierra de La Demanda",
+      "location": "Burgos",
+      "length": "52,6 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Tren Secundario de Castilla",
+      "location": "Palencia",
+      "length": "29,8 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Vía Verde Valle del Eresma",
+      "location": "Segovia y Valladolid",
+      "length": "71,6 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Valle de Toranzo",
+      "location": "Cantabria",
+      "length": "7,2 + 8,4 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Vía de la Plata",
+      "location": "Cáceres, Salamanca y Zamora",
+      "length": "64,6 + 20,2 + 24,8 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural Via Nova",
+      "location": "Orense",
+      "length": "60,8 + 47,2 km",
+      "sector": "Sector I - Noroeste"
+    },
+    {
+      "name": "Camino Natural del Agua Soriano. Camino Antonino",
+      "location": "Soria, Zaragoza y Navarra",
+      "length": "116 km",
+      "sector": "Sector II - Noreste / Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural del Anell Verd",
+      "location": "Barcelona",
+      "length": "17,5 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Camí de l'Aigua",
+      "location": "Lérida",
+      "length": "27,4 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Carrilet",
+      "location": "Gerona",
+      "length": "106,7 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Carrilet de la Cava",
+      "location": "Tortosa",
+      "length": "6,87 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural de Castejón de Monegros",
+      "location": "Huesca",
+      "length": "10,9 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Cidacos",
+      "location": "La Rioja",
+      "length": "33,7 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural del embalse de Lanuza",
+      "location": "Huesca",
+      "length": "3 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Ferro i el Carbó",
+      "location": "Gerona",
+      "length": "14,9 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Vía Verde del ferrocarril Vasco-Navarro",
+      "location": "Álava y Navarra",
+      "length": "49,9 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural del Guadalaviar",
+      "location": "Teruel",
+      "length": "4,7 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural de la Hoya de Huesca",
+      "location": "Huesca",
+      "length": "131,1 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural de La Muga",
+      "location": "Gerona",
+      "length": "40,5 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural de La Séquia",
+      "location": "Barcelona",
+      "length": "25,4 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural de Les Mines de la ribera de Urgellet",
+      "location": "Lérida",
+      "length": "17,5 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural de Loreto y el Canfranero",
+      "location": "Huesca",
+      "length": "9,8 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural del Matarraña - Algars",
+      "location": "Teruel, Zaragoza y Tarragona",
+      "length": "158,6 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Vía Verde Montes de Hierro: Atxurriaga - Gallarta",
+      "location": "Vizcaya",
+      "length": "13,8 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Vía Verde Montes de Hierro: Galdames - Sopuerta",
+      "location": "Vizcaya",
+      "length": "6,78 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural de Montfalcó al Congost de Mont-rebei",
+      "location": "Huesca/Lérida",
+      "length": "4,1 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Muntanyes de Prades",
+      "location": "Tarragona",
+      "length": "36,1 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Vía Verde del río Oja",
+      "location": "La Rioja",
+      "length": "26,6 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Pedro Saputo",
+      "location": "Huesca",
+      "length": "26 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Plazaola",
+      "location": "Guipúzcoa y Navarra",
+      "length": "70,9 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural del Puerto de Vielha",
+      "location": "Lleida",
+      "length": "13 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural río segre y embalse de Utxesa",
+      "location": "Lérida",
+      "length": "14,8 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural del Riu",
+      "location": "Lérida",
+      "length": "14,9 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Ruta del Glorieta",
+      "location": "Tarragona",
+      "length": "9,4 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural de la sierra de San Quílez",
+      "location": "Huesca",
+      "length": "7,9 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural del Sifón de Albelda",
+      "location": "Huesca",
+      "length": "10,3 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural del Somontano de Barbastro",
+      "location": "Huesca",
+      "length": "55 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural de Sort i la Vall d'Àssua",
+      "location": "Lérida",
+      "length": "51,3 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural del Tajo",
+      "location": "Teruel, Guadalajara, Madrid, Toledo y Cáceres",
+      "length": "1019,3 km",
+      "sector": "Sector II - Noreste / Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Tarazonica",
+      "location": "Zaragoza y Navarra",
+      "length": "21,8 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural Vía Verde Val de Zafán",
+      "location": "Teruel y Tarragona",
+      "length": "83,8 km",
+      "sector": "Sector II - Noreste"
+    },
+    {
+      "name": "Camino Natural de l'Antic Trenet",
+      "location": "Valencia",
+      "length": "14,35 km",
+      "sector": "Sector III - Este"
+    },
+    {
+      "name": "Camino Natural Vía Verde de Dénia",
+      "location": "Alicante",
+      "length": "5,7 km",
+      "sector": "Sector III - Este"
+    },
+    {
+      "name": "Camino Natural Vía Verde de La Safor",
+      "location": "Valencia",
+      "length": "6,5 km",
+      "sector": "Sector III - Este"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Maigmó",
+      "location": "Alicante",
+      "length": "21,2 km",
+      "sector": "Sector III - Este"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Noroeste",
+      "location": "Murcia",
+      "length": "78,67 km",
+      "sector": "Sector III - Este"
+    },
+    {
+      "name": "Camino Natural Ruta dels Molins d'Aigua",
+      "location": "Castellón",
+      "length": "11,1 km",
+      "sector": "Sector III - Este"
+    },
+    {
+      "name": "Camino Natural Turia - Cabriel",
+      "location": "Valencia",
+      "length": "121,64 km",
+      "sector": "Sector III - Este"
+    },
+    {
+      "name": "Camino Natural Camí de Cavalls",
+      "location": "Islas Baleares, Menorca",
+      "length": "186 km",
+      "sector": "Sector IV - Balear"
+    },
+    {
+      "name": "Camino Natural de Son Juny",
+      "location": "Islas Baleares, Mallorca",
+      "length": "0,5 km",
+      "sector": "Sector IV - Balear"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Aceite",
+      "location": "Jaén y Córdoba",
+      "length": "120 km",
+      "sector": "Sector V - Sur"
+    },
+    {
+      "name": "Camino Natural Vía Verde Entre Ríos",
+      "location": "Cádiz",
+      "length": "16,3 km",
+      "sector": "Sector V - Sur"
+    },
+    {
+      "name": "Camino Natural del Guadiana",
+      "location": "Albacete, Ciudad Real y Badajoz",
+      "length": "1034 km",
+      "sector": "Sector V - Sur / Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Guadiana",
+      "location": "Huelva",
+      "length": "16,7 km",
+      "sector": "Sector V - Sur"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Guadiato",
+      "location": "Badajoz, Córdoba y Ciudad Real",
+      "length": "6,93 km",
+      "sector": "Sector V - Sur"
+    },
+    {
+      "name": "Camino Natural Vía Verde Guadix-Almendricos. Valle del Almanzora",
+      "location": "Almería",
+      "length": "35,74 km",
+      "sector": "Sector V - Sur"
+    },
+    {
+      "name": "Camino Natural Vía Verde La Campiña",
+      "location": "Córdoba y Sevilla",
+      "length": "54,3 km",
+      "sector": "Sector V - Sur"
+    },
+    {
+      "name": "Camino Natural Vía Verde de La Sierra",
+      "location": "Cádiz",
+      "length": "36,1 km",
+      "sector": "Sector V - Sur"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Litoral",
+      "location": "Huelva",
+      "length": "48,7 km",
+      "sector": "Sector V - Sur"
+    },
+    {
+      "name": "Camino Natural Vía Verde de los Molinos del Agua",
+      "location": "Huelva",
+      "length": "33,6 km",
+      "sector": "Sector V - Sur"
+    },
+    {
+      "name": "Camino Natural de Lucainena de las Torres a Agua Amarga",
+      "location": "Almería",
+      "length": "15,52 km",
+      "sector": "Sector V - Sur"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Renacimiento",
+      "location": "Jaén",
+      "length": "118,1 km",
+      "sector": "Sector V - Sur"
+    },
+    {
+      "name": "Camino Natural Campo Azálvaro",
+      "location": "Ávila",
+      "length": "13,9 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural del Canal de María Cristina y sus ramales",
+      "location": "Albacete",
+      "length": "46,9 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural de la Cañada Real Soriana Occidental",
+      "location": "Segovia",
+      "length": "148,7 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural de la Cañada Real Soriana Oriental",
+      "location": "Madrid",
+      "length": "30,14 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Corredor Cáceres-Badajoz",
+      "location": "Cáceres y Badajoz",
+      "length": "179,2 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural del Eresma",
+      "location": "Segovia",
+      "length": "13,6 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural de los hayedos y robledales de Riaza",
+      "location": "Segovia",
+      "length": "25,8 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural de los Humedales de la Mancha",
+      "location": "Toledo, Ciudad Real y Cuenca",
+      "length": "107,12 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural del Júcar",
+      "location": "Cuenca",
+      "length": "220,0 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Vía Verde de La Jara",
+      "location": "Toledo",
+      "length": "52 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Vía Verde de La Jayona",
+      "location": "Badajoz",
+      "length": "19,7 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural de Las Villuercas",
+      "location": "Cáceres y Toledo",
+      "length": "60,2 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Vía Verde de Monfragüe",
+      "location": "Cáceres",
+      "length": "17,6 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Renacimiento",
+      "location": "Albacete",
+      "length": "118,1 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural del río Rivera de Acebo",
+      "location": "Cáceres",
+      "length": "2 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural del Valle del Lozoya",
+      "location": "Madrid",
+      "length": "53,2 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural de las Vegas del Guadiana",
+      "location": "Badajoz y Cáceres",
+      "length": "57,2 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Vía Verde Ruta de la Plata",
+      "location": "Cáceres, Salamanca y Zamora",
+      "length": "64,6 + 20,2 + 24,8 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Valle del Eresma",
+      "location": "Segovia y Valladolid",
+      "length": "71,6 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Vía Verde del Trenillo. Villacañas-Quintanar de la Orden",
+      "location": "Toledo",
+      "length": "28,1 km",
+      "sector": "Sector VI - Centro"
+    },
+    {
+      "name": "Camino Natural Anaga-Chasna",
+      "location": "Santa Cruz de Tenerife",
+      "length": "93,2 km",
+      "sector": "Sector VII - Canario"
+    },
+    {
+      "name": "Camino Natural Costas de La Gomera",
+      "location": "Santa Cruz de Tenerife, La Gomera",
+      "length": "139,8 km",
+      "sector": "Sector VII - Canario"
+    },
+    {
+      "name": "Camino Natural Cumbres de La Gomera",
+      "location": "Santa Cruz de Tenerife, La Gomera",
+      "length": "44,47 km",
+      "sector": "Sector VII - Canario"
+    },
+    {
+      "name": "Camino Natural de Fuerteventura",
+      "location": "Las Palmas, Fuerteventura",
+      "length": "253 km",
+      "sector": "Sector VII - Canario"
+    },
+    {
+      "name": "Camino Natural de La Palma",
+      "location": "Santa Cruz de Tenerife, La Palma",
+      "length": "159 + 86,9 km",
+      "sector": "Sector VII - Canario"
+    },
+    {
+      "name": "Camino Natural de Lanzarote",
+      "location": "Las Palmas, Lanzarote",
+      "length": "71,2 km",
+      "sector": "Sector VII - Canario"
+    },
+    {
+      "name": "Camino Natural por los Senderos Tradicionales de El Hierro",
+      "location": "Santa Cruz de Tenerife, El Hierro",
+      "length": "104 + 41,4 km",
+      "sector": "Sector VII - Canario"
+    }
+  ],
+  "meta": {
+    "title": "Caminos Naturales de España - Free Download",
+    "description": "Lista de los Caminos Naturales de España por sectores, con su ubicación (provincias) y longitud. Contains 113 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Caminos Naturales de España | ListBase",
+    "seo_description": "Download Caminos Naturales de España — 113 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 113 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
