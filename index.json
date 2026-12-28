@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-28T02:27:16.371Z",
-  "total_datasets": 678,
-  "total_records": 444036,
+  "generated": "2026-12-28T02:27:25.422Z",
+  "total_datasets": 679,
+  "total_records": 444054,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -19078,6 +19078,32 @@
         "xlsx": {
           "name": "es-campeones-liga-espana-entrenadores_ES.xlsx",
           "size": 10136
+        }
+      }
+    },
+    {
+      "id": "es-campeones-mundiales-de-boxeo",
+      "name": "Campeones mundiales de boxeo de España",
+      "category": "sports",
+      "record_count": 18,
+      "columns": [
+        "number",
+        "name",
+        "date",
+        "titles",
+        "defenses"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4364,
+      "files": {
+        "csv": {
+          "name": "es-campeones-mundiales-de-boxeo_ES.csv",
+          "size": 1197
+        },
+        "xlsx": {
+          "name": "es-campeones-mundiales-de-boxeo_ES.xlsx",
+          "size": 7648
         }
       }
     },
