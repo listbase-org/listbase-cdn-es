@@ -1,0 +1,256 @@
+{
+  "id": "es-referendos-nacionales-y-autonomicos",
+  "name": "Referendos nacionales y autonómicos en España",
+  "title": "Referendos nacionales y autonómicos en España",
+  "description": "Referendos nacionales y autonómicos celebrados en España, con la pregunta planteada, la participación, los resultados y la decisión final.",
+  "category": "politics",
+  "source": "https://es.wikipedia.org/wiki/Referendos_en_Espa%C3%B1a",
+  "source_url": "https://es.wikipedia.org/wiki/Referendos_en_Espa%C3%B1a",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "scope",
+      "label": "Scope",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "referendum",
+      "label": "Referendum",
+      "type": "string"
+    },
+    {
+      "key": "question",
+      "label": "Question",
+      "type": "string"
+    },
+    {
+      "key": "turnout_percent",
+      "label": "Turnout Percent",
+      "type": "string"
+    },
+    {
+      "key": "yes_percent",
+      "label": "Yes Percent",
+      "type": "number"
+    },
+    {
+      "key": "no_percent",
+      "label": "No Percent",
+      "type": "string"
+    },
+    {
+      "key": "blank_percent",
+      "label": "Blank Percent",
+      "type": "string"
+    },
+    {
+      "key": "null_percent",
+      "label": "Null Percent",
+      "type": "number"
+    },
+    {
+      "key": "result",
+      "label": "Result",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "scope": "Nacional",
+      "date": "6 de julio de 1947",
+      "referendum": "Referéndum sobre la Ley de Sucesión en la Jefatura del Estado",
+      "question": "¿Aprueba el Proyecto de Ley de Sucesión en la Jefatura del Estado?",
+      "turnout_percent": "88,6",
+      "yes_percent": "93",
+      "no_percent": "4,7",
+      "blank_percent": "2,3",
+      "null_percent": "0",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Nacional",
+      "date": "14 de diciembre de 1966",
+      "referendum": "Referéndum sobre la Ley Orgánica del Estado",
+      "question": "¿Aprueba el Proyecto de Ley Orgánica del Estado?",
+      "turnout_percent": "88,8",
+      "yes_percent": "95,06",
+      "no_percent": "2,47",
+      "blank_percent": "2,47",
+      "null_percent": "0",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Nacional",
+      "date": "15 de diciembre de 1976",
+      "referendum": "Referéndum sobre el Proyecto de Ley para la Reforma Política",
+      "question": "¿Aprueba el Proyecto de Ley para la Reforma Política?",
+      "turnout_percent": "77,8",
+      "yes_percent": "94,45",
+      "no_percent": "2,57",
+      "blank_percent": "2,98",
+      "null_percent": "0,3",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Nacional",
+      "date": "6 de diciembre de 1978",
+      "referendum": "Referéndum para la ratificación de la Constitución española",
+      "question": "¿Aprueba el Proyecto de Constitución?",
+      "turnout_percent": "67,11",
+      "yes_percent": "88,54",
+      "no_percent": "7,88",
+      "blank_percent": "3,58",
+      "null_percent": "0,75",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Nacional",
+      "date": "12 de marzo de 1986",
+      "referendum": "Referéndum sobre la permanencia de España en la OTAN",
+      "question": "¿Considera conveniente para España permanecer en la Alianza Atlántica en los términos acordados por el Gobierno de la Nación?",
+      "turnout_percent": "59,4",
+      "yes_percent": "52,5",
+      "no_percent": "39,8",
+      "blank_percent": "6,5",
+      "null_percent": "1,7",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Nacional",
+      "date": "20 de febrero de 2005",
+      "referendum": "Referéndum sobre la Constitución Europea en España",
+      "question": "¿Aprueba usted el Tratado por el que se establece una Constitución para Europa?",
+      "turnout_percent": "42,3",
+      "yes_percent": "76,1",
+      "no_percent": "17,1",
+      "blank_percent": "6,0",
+      "null_percent": "0,9",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Autonómico",
+      "date": "15 de diciembre de 1963",
+      "referendum": "Referéndum de autonomía de Guinea Ecuatorial",
+      "question": "¿Aprueba el proyecto de Ley de Autonomía para Guinea Ecuatorial?",
+      "turnout_percent": "100",
+      "yes_percent": "62,52",
+      "no_percent": "37,48",
+      "blank_percent": "0,00",
+      "null_percent": "0,00",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Autonómico",
+      "date": "11 de agosto de 1968",
+      "referendum": "Referéndum de independencia de Guinea Ecuatorial",
+      "question": "¿Aprueba el proyecto de Constitución para Guinea Ecuatorial?",
+      "turnout_percent": "100",
+      "yes_percent": "64,32",
+      "no_percent": "35,68",
+      "blank_percent": "0,00",
+      "null_percent": "0,00",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Autonómico",
+      "date": "25 de octubre de 1979",
+      "referendum": "Referéndum sobre el Estatuto de Autonomía del País Vasco",
+      "question": "¿Aprueba el proyecto de Estatuto de Autonomía para el País Vasco?",
+      "turnout_percent": "59,77",
+      "yes_percent": "90,29",
+      "no_percent": "4,71",
+      "blank_percent": "3,41",
+      "null_percent": "1,16",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Autonómico",
+      "date": "25 de octubre de 1979",
+      "referendum": "Referéndum sobre el Estatuto de Autonomía de Cataluña",
+      "question": "¿Aprueba el proyecto de Estatuto de Autonomía para Cataluña?",
+      "turnout_percent": "59,70",
+      "yes_percent": "88,15",
+      "no_percent": "7,76",
+      "blank_percent": "3,55",
+      "null_percent": "0,48",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Autonómico",
+      "date": "28 de febrero de 1980",
+      "referendum": "Referéndum sobre la iniciativa del proceso autonómico de Andalucía",
+      "question": "¿Da usted su acuerdo a la ratificación de la iniciativa, prevista en el artículo 151 de la Constitución, a efectos de su tramitación por el procedimiento previsto en dicho artículo?",
+      "turnout_percent": "64,19",
+      "yes_percent": "86,94",
+      "no_percent": "5,36",
+      "blank_percent": "7,04",
+      "null_percent": "0,44",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Autonómico",
+      "date": "21 de diciembre de 1980",
+      "referendum": "Referéndum sobre el Estatuto de Autonomía de Galicia",
+      "question": "¿Aprueba el proyecto de Estatuto de Autonomía para Galicia?",
+      "turnout_percent": "28,27",
+      "yes_percent": "73,35",
+      "no_percent": "19,77",
+      "blank_percent": "4,62",
+      "null_percent": "2,25",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Autonómico",
+      "date": "20 de octubre de 1981",
+      "referendum": "Referéndum sobre el Estatuto de Autonomía de Andalucía",
+      "question": "¿Aprueba el proyecto de Estatuto de Autonomía para Andalucía?",
+      "turnout_percent": "53,49",
+      "yes_percent": "89,38",
+      "no_percent": "7,00",
+      "blank_percent": "2,87",
+      "null_percent": "0,74",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Autonómico",
+      "date": "18 de junio de 2006",
+      "referendum": "Referéndum sobre la reforma del Estatuto de Autonomía de Cataluña",
+      "question": "¿Aprueba el proyecto de Estatuto de Autonomía para Cataluña?",
+      "turnout_percent": "48,85",
+      "yes_percent": "73,24",
+      "no_percent": "20,57",
+      "blank_percent": "5,29",
+      "null_percent": "0,90",
+      "result": "Aprobación"
+    },
+    {
+      "scope": "Autonómico",
+      "date": "18 de febrero de 2007",
+      "referendum": "Referéndum sobre la reforma del Estatuto de Autonomía de Andalucía",
+      "question": "¿Aprueba el proyecto de Estatuto de Autonomía para Andalucía?",
+      "turnout_percent": "36,28",
+      "yes_percent": "87,45",
+      "no_percent": "9,48",
+      "blank_percent": "3,07",
+      "null_percent": "0,96",
+      "result": "Aprobación"
+    }
+  ],
+  "meta": {
+    "title": "Referendos nacionales y autonómicos en España - Free Download",
+    "description": "Referendos nacionales y autonómicos celebrados en España, con la pregunta planteada, la participación, los resultados y la decisión final. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Referendos nacionales y autonómicos en España | ListBase",
+    "seo_description": "Download Referendos nacionales y autonómicos en España — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Referendos_en_Espa%C3%B1a"
+    ]
+  }
+}
