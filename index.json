@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-29T02:28:42.916Z",
-  "total_datasets": 681,
-  "total_records": 444170,
+  "generated": "2026-12-29T02:28:52.601Z",
+  "total_datasets": 682,
+  "total_records": 444270,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -4782,6 +4782,32 @@
         "xlsx": {
           "name": "es-nahuatlismos_ES.xlsx",
           "size": 11489
+        }
+      }
+    },
+    {
+      "id": "es-pe-lenguas-indigenas",
+      "name": "Lenguas indígenas del Perú",
+      "category": "language",
+      "record_count": 100,
+      "columns": [
+        "family",
+        "group",
+        "subgroup",
+        "language",
+        "territory"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Lenguas_del_Per%C3%BA",
+      "updated": "2026-12",
+      "size": 18422,
+      "files": {
+        "csv": {
+          "name": "es-pe-lenguas-indigenas_ES.csv",
+          "size": 6604
+        },
+        "xlsx": {
+          "name": "es-pe-lenguas-indigenas_ES.xlsx",
+          "size": 10118
         }
       }
     },

@@ -1,0 +1,751 @@
+{
+  "id": "es-pe-lenguas-indigenas",
+  "name": "Lenguas indígenas del Perú",
+  "title": "Lenguas indígenas del Perú",
+  "description": "Clasificación de las lenguas indígenas del Perú por familia lingüística, grupo y territorio.",
+  "category": "language",
+  "source": "https://es.wikipedia.org/wiki/Lenguas_del_Per%C3%BA",
+  "source_url": "https://es.wikipedia.org/wiki/Lenguas_del_Per%C3%BA",
+  "updated": "2026-12",
+  "record_count": 100,
+  "columns": [
+    {
+      "key": "family",
+      "label": "Family",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "subgroup",
+      "label": "Subgroup",
+      "type": "string"
+    },
+    {
+      "key": "language",
+      "label": "Language",
+      "type": "string"
+    },
+    {
+      "key": "territory",
+      "label": "Territory",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "family": "Lenguas aru",
+      "group": "Aru septentrional",
+      "subgroup": "",
+      "language": "Jaqaru",
+      "territory": "Yauyos"
+    },
+    {
+      "family": "Lenguas aru",
+      "group": "Aru septentrional",
+      "subgroup": "",
+      "language": "Kawki",
+      "territory": "Yauyos"
+    },
+    {
+      "family": "Lenguas aru",
+      "group": "Aru meridional",
+      "subgroup": "",
+      "language": "Aimara",
+      "territory": "Puno"
+    },
+    {
+      "family": "Lenguas arauanas",
+      "group": "Dení-kulina",
+      "subgroup": "",
+      "language": "Kulina",
+      "territory": "Ucayali"
+    },
+    {
+      "family": "Lenguas arawak",
+      "group": "Septentrional",
+      "subgroup": "Noramazónico",
+      "language": "Resígaro",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas arawak",
+      "group": "Meridional",
+      "subgroup": "Suroeste",
+      "language": "Iñapari",
+      "territory": "Madre de Dios"
+    },
+    {
+      "family": "Lenguas arawak",
+      "group": "Meridional",
+      "subgroup": "Suroeste",
+      "language": "Yine",
+      "territory": "Madre de Dios, Ucayali, Loreto"
+    },
+    {
+      "family": "Lenguas arawak",
+      "group": "Meridional",
+      "subgroup": "Campa",
+      "language": "Asháninca",
+      "territory": "Cuzco"
+    },
+    {
+      "family": "Lenguas arawak",
+      "group": "Meridional",
+      "subgroup": "Campa",
+      "language": "Asheninca",
+      "territory": "Cuzco"
+    },
+    {
+      "family": "Lenguas arawak",
+      "group": "Meridional",
+      "subgroup": "Campa",
+      "language": "Axininca",
+      "territory": "Cuzco"
+    },
+    {
+      "family": "Lenguas arawak",
+      "group": "Meridional",
+      "subgroup": "Campa",
+      "language": "Campa de Pajonal",
+      "territory": "Cuzco"
+    },
+    {
+      "family": "Lenguas arawak",
+      "group": "Meridional",
+      "subgroup": "Campa",
+      "language": "Caquinte",
+      "territory": "Cuzco"
+    },
+    {
+      "family": "Lenguas arawak",
+      "group": "Meridional",
+      "subgroup": "Campa",
+      "language": "Machiguenga",
+      "territory": "Cuzco"
+    },
+    {
+      "family": "Lenguas arawak",
+      "group": "Meridional",
+      "subgroup": "Campa",
+      "language": "Nomatsiguenga",
+      "territory": "Cuzco"
+    },
+    {
+      "family": "Lenguas arawak",
+      "group": "Meridional",
+      "subgroup": "Amuesha-Chamicuro",
+      "language": "Amuesha",
+      "territory": "Cuzco"
+    },
+    {
+      "family": "Lenguas arawak",
+      "group": "Meridional",
+      "subgroup": "Amuesha-Chamicuro",
+      "language": "Chamicuro (†)",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas bora-witoto",
+      "group": "Bora",
+      "subgroup": "",
+      "language": "Bora",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas bora-witoto",
+      "group": "Bora",
+      "subgroup": "",
+      "language": "Muinane",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas bora-witoto",
+      "group": "Witoto",
+      "subgroup": "",
+      "language": "Coixama",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas bora-witoto",
+      "group": "Witoto",
+      "subgroup": "",
+      "language": "Meneca",
+      "territory": "Amazonas"
+    },
+    {
+      "family": "Lenguas bora-witoto",
+      "group": "Witoto",
+      "subgroup": "",
+      "language": "Murui",
+      "territory": ""
+    },
+    {
+      "family": "Lenguas bora-witoto",
+      "group": "Witoto",
+      "subgroup": "",
+      "language": "Nonuya",
+      "territory": ""
+    },
+    {
+      "family": "Lenguas bora-witoto",
+      "group": "Witoto",
+      "subgroup": "",
+      "language": "Nüpode witoto",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas bora-witoto",
+      "group": "Witoto",
+      "subgroup": "",
+      "language": "Ocaina",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas cahuapanas",
+      "group": "",
+      "subgroup": "",
+      "language": "Cayahuita-Cahuapana (†)",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas cahuapanas",
+      "group": "",
+      "subgroup": "",
+      "language": "Jébero",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas candoshi-chirino",
+      "group": "",
+      "subgroup": "",
+      "language": "Candoshi",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas candoshi-chirino",
+      "group": "",
+      "subgroup": "",
+      "language": "Chirino (†)",
+      "territory": "Amazonas, Cajamarca"
+    },
+    {
+      "family": "Lenguas harákmbet",
+      "group": "",
+      "subgroup": "",
+      "language": "Amarakaeri",
+      "territory": "Madre de Dios"
+    },
+    {
+      "family": "Lenguas harákmbet",
+      "group": "",
+      "subgroup": "",
+      "language": "Huachipaeri",
+      "territory": "Madre de Dios"
+    },
+    {
+      "family": "Lenguas hibito-cholón",
+      "group": "",
+      "subgroup": "",
+      "language": "Cholón",
+      "territory": "San Martín, Huánuco"
+    },
+    {
+      "family": "Lenguas hibito-cholón",
+      "group": "",
+      "subgroup": "",
+      "language": "Hibito (†)",
+      "territory": "San Martín"
+    },
+    {
+      "family": "Lenguas jívaras",
+      "group": "Awajún",
+      "subgroup": "",
+      "language": "Awajún",
+      "territory": "Amazonas, Cajamarca, San Martín"
+    },
+    {
+      "family": "Lenguas jívaras",
+      "group": "Shuar-Huambisa",
+      "subgroup": "",
+      "language": "Achuar",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas jívaras",
+      "group": "Shuar-Huambisa",
+      "subgroup": "",
+      "language": "Huambisa",
+      "territory": "Amazonas, Loreto"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Yaminawa",
+      "language": "Amahuaca",
+      "territory": "Madre de Dios, Ucayali"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Yaminawa",
+      "language": "Cashinahua",
+      "territory": "Ucayali"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Yaminawa",
+      "language": "Sharanahua",
+      "territory": "Ucayali"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Yaminawa",
+      "language": "Yaminawa",
+      "territory": "Ucayali"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Chacobo",
+      "language": "Arazaire (†)",
+      "territory": "Cuzco"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Chacobo",
+      "language": "Atsahuaca (†)",
+      "territory": "Madre de Dios"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Chacobo",
+      "language": "Yamiaca (†)",
+      "territory": "Madre de Dios"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Capanawa",
+      "language": "Capanahua",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Capanawa",
+      "language": "Isconahua",
+      "territory": "Ucayali"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Capanawa",
+      "language": "Marubo",
+      "territory": "Ucayali"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Capanawa",
+      "language": "Pánobo (†)",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Capanawa",
+      "language": "Remo (†)",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Capanawa",
+      "language": "Shipibo",
+      "territory": "Ucayali"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Otras",
+      "language": "Cashibo",
+      "territory": "Ucayali, Huánuco"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Otras",
+      "language": "Mayo-Pisabo",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Otras",
+      "language": "Mayoruna",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Otras",
+      "language": "Nahua",
+      "territory": "Cuzco, Madre de Dios, Ucayali"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Otras",
+      "language": "Nocamán (†)",
+      "territory": "Ucayali"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Pano",
+      "subgroup": "Otras",
+      "language": "Sensi (†)",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas pano-tacanas",
+      "group": "Tacano",
+      "subgroup": "",
+      "language": "Ese'ejja",
+      "territory": "Madre de Dios"
+    },
+    {
+      "family": "Lenguas peba-yagua",
+      "group": "",
+      "subgroup": "",
+      "language": "Peba (†)",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas peba-yagua",
+      "group": "",
+      "subgroup": "",
+      "language": "Yagua",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas peba-yagua",
+      "group": "",
+      "subgroup": "",
+      "language": "Yameo (†)",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas quechuas",
+      "group": "Quechua I",
+      "subgroup": "Quechua I central",
+      "language": "Quechua ancashino",
+      "territory": "Áncash"
+    },
+    {
+      "family": "Lenguas quechuas",
+      "group": "Quechua I",
+      "subgroup": "Quechua I central",
+      "language": "Quechua huanca",
+      "territory": "Junín"
+    },
+    {
+      "family": "Lenguas quechuas",
+      "group": "Quechua I",
+      "subgroup": "Quechua I central",
+      "language": "Quechua yaru",
+      "territory": "Junín, Pasco"
+    },
+    {
+      "family": "Lenguas quechuas",
+      "group": "Quechua I",
+      "subgroup": "Quechua I periférico",
+      "language": "Quechua de Pacaraos",
+      "territory": "Distrito de Pacaraos (Huaral)"
+    },
+    {
+      "family": "Lenguas quechuas",
+      "group": "Quechua II",
+      "subgroup": "Quechua II-A",
+      "language": "Quechua cajamarquino",
+      "territory": "Provincia de Cajamarca"
+    },
+    {
+      "family": "Lenguas quechuas",
+      "group": "Quechua II",
+      "subgroup": "Quechua II-A",
+      "language": "Quechua Incawasi-Cañaris",
+      "territory": "Distritos de Incahuasi y Cañaris"
+    },
+    {
+      "family": "Lenguas quechuas",
+      "group": "Quechua II",
+      "subgroup": "Quechua II-A",
+      "language": "Quechua yauyino",
+      "territory": "Provincia de Yauyos"
+    },
+    {
+      "family": "Lenguas quechuas",
+      "group": "Quechua II",
+      "subgroup": "Quechua II-B",
+      "language": "Quechua chachapoyano",
+      "territory": "Provincias de Chachapoyas y Luya"
+    },
+    {
+      "family": "Lenguas quechuas",
+      "group": "Quechua II",
+      "subgroup": "Quechua II-B",
+      "language": "Quechua lamista",
+      "territory": "Provincia de Lamas, Valle del Huallaga"
+    },
+    {
+      "family": "Lenguas quechuas",
+      "group": "Quechua II",
+      "subgroup": "Quechua II-B",
+      "language": "Quichua norteño",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas quechuas",
+      "group": "Quechua II",
+      "subgroup": "Quechua II-C",
+      "language": "Quechua ayacuchano",
+      "territory": "Ayacucho, Huancavelica"
+    },
+    {
+      "family": "Lenguas quechuas",
+      "group": "Quechua II",
+      "subgroup": "Quechua II-C",
+      "language": "Quechua cuzqueño",
+      "territory": "Cuzco"
+    },
+    {
+      "family": "Lenguas tallán-sechura",
+      "group": "Atallano o Catacoano",
+      "subgroup": "",
+      "language": "Catacaos",
+      "territory": "Distrito de Catacaos"
+    },
+    {
+      "family": "Lenguas tallán-sechura",
+      "group": "Atallano o Catacoano",
+      "subgroup": "",
+      "language": "Colán",
+      "territory": "Distrito de Colán"
+    },
+    {
+      "family": "Lenguas tallán-sechura",
+      "group": "Sechura",
+      "subgroup": "",
+      "language": "Olmos",
+      "territory": "Distrito de Olmos"
+    },
+    {
+      "family": "Lenguas tallán-sechura",
+      "group": "Sechura",
+      "subgroup": "",
+      "language": "Sechura",
+      "territory": "Provincia de Sechura"
+    },
+    {
+      "family": "Lenguas tucanas",
+      "group": "Occidental",
+      "subgroup": "Suroccidental",
+      "language": "Orejón",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas tupí",
+      "group": "tupí-guaraní",
+      "subgroup": "subgrupo III",
+      "language": "Cocama-cocamilla",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas tupí",
+      "group": "tupí-guaraní",
+      "subgroup": "subgrupo III",
+      "language": "Omagua",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas záparas",
+      "group": "Grupo I",
+      "subgroup": "",
+      "language": "Cahuarano (†)?",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas záparas",
+      "group": "Grupo I",
+      "subgroup": "",
+      "language": "Iquito",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas záparas",
+      "group": "Grupo II",
+      "subgroup": "",
+      "language": "Arabela",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas záparas",
+      "group": "Grupo II",
+      "subgroup": "",
+      "language": "Andoa-shimigae (†)?",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas záparas",
+      "group": "Grupo II",
+      "subgroup": "",
+      "language": "Conambo (†)",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas záparas",
+      "group": "Grupo II",
+      "subgroup": "",
+      "language": "Záparo (†)?",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas aisladas",
+      "group": "",
+      "subgroup": "",
+      "language": "Culli (†)",
+      "territory": "La libertad, Cajabamba"
+    },
+    {
+      "family": "Lenguas aisladas",
+      "group": "",
+      "subgroup": "",
+      "language": "Mochica (†)",
+      "territory": "Lambayeque, Jequetepeque y Chicama."
+    },
+    {
+      "family": "Lenguas aisladas",
+      "group": "",
+      "subgroup": "",
+      "language": "Munichi (†)",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas aisladas",
+      "group": "",
+      "subgroup": "",
+      "language": "Puquina (†)",
+      "territory": "Alrededor del lago Titicaca"
+    },
+    {
+      "family": "Lenguas aisladas",
+      "group": "",
+      "subgroup": "",
+      "language": "Quingnam (†)",
+      "territory": "Lima, Áncash, La Libertad"
+    },
+    {
+      "family": "Lenguas aisladas",
+      "group": "",
+      "subgroup": "",
+      "language": "Taushiro",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas aisladas",
+      "group": "",
+      "subgroup": "",
+      "language": "Tikuna",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas aisladas",
+      "group": "",
+      "subgroup": "",
+      "language": "Urarina",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas no clasificadas",
+      "group": "",
+      "subgroup": "",
+      "language": "Aguano (†)",
+      "territory": "Loreto"
+    },
+    {
+      "family": "Lenguas no clasificadas",
+      "group": "",
+      "subgroup": "",
+      "language": "Bagua (†)",
+      "territory": "Amazonas, Cajamarca"
+    },
+    {
+      "family": "Lenguas no clasificadas",
+      "group": "",
+      "subgroup": "",
+      "language": "Chacha (†)",
+      "territory": "La Libertad, San Martín"
+    },
+    {
+      "family": "Lenguas no clasificadas",
+      "group": "",
+      "subgroup": "",
+      "language": "Copallén (†)",
+      "territory": "Amazonas"
+    },
+    {
+      "family": "Lenguas no clasificadas",
+      "group": "",
+      "subgroup": "",
+      "language": "Omurano (†) (zápara?)",
+      "territory": "Maynas"
+    },
+    {
+      "family": "Lenguas no clasificadas",
+      "group": "",
+      "subgroup": "",
+      "language": "Patagón (†) (Caribe?)",
+      "territory": "Amazonas, Cajamarca"
+    },
+    {
+      "family": "Lenguas no clasificadas",
+      "group": "",
+      "subgroup": "",
+      "language": "Sacata (†)",
+      "territory": "Cajamarca"
+    },
+    {
+      "family": "Lenguas no clasificadas",
+      "group": "",
+      "subgroup": "",
+      "language": "Tabancale (†)",
+      "territory": "Cajamarca"
+    },
+    {
+      "family": "Lenguas no clasificadas",
+      "group": "",
+      "subgroup": "",
+      "language": "Terikaka (†) (zápara?)",
+      "territory": "Loreto"
+    }
+  ],
+  "meta": {
+    "title": "Lenguas indígenas del Perú - Free Download",
+    "description": "Clasificación de las lenguas indígenas del Perú por familia lingüística, grupo y territorio. Contains 100 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Lenguas indígenas del Perú | ListBase",
+    "seo_description": "Download Lenguas indígenas del Perú — 100 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 100 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Lenguas_del_Per%C3%BA"
+    ]
+  }
+}
