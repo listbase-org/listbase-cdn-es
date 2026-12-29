@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-29T02:28:33.192Z",
-  "total_datasets": 680,
-  "total_records": 444069,
+  "generated": "2026-12-29T02:28:42.916Z",
+  "total_datasets": 681,
+  "total_records": 444170,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "sports",
@@ -18856,6 +18856,29 @@
         "xlsx": {
           "name": "es-indicadores-demograficos-por-provincia-2025_ES.xlsx",
           "size": 9147
+        }
+      }
+    },
+    {
+      "id": "es-inmigracion-por-pais-de-origen-2026",
+      "name": "Inmigración en España por país de procedencia (2026)",
+      "category": "society",
+      "record_count": 101,
+      "columns": [
+        "country",
+        "resident_population"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3ADatos_de_inmigraci%C3%B3n_en_Espa%C3%B1a",
+      "updated": "2026-12",
+      "size": 9784,
+      "files": {
+        "csv": {
+          "name": "es-inmigracion-por-pais-de-origen-2026_ES.csv",
+          "size": 2195
+        },
+        "xlsx": {
+          "name": "es-inmigracion-por-pais-de-origen-2026_ES.xlsx",
+          "size": 9071
         }
       }
     },

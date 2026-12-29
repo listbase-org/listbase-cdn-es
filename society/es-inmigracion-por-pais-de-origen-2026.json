@@ -1,0 +1,440 @@
+{
+  "id": "es-inmigracion-por-pais-de-origen-2026",
+  "name": "Inmigración en España por país de procedencia (2026)",
+  "title": "Inmigración en España por país de procedencia (2026)",
+  "description": "Población inmigrante residente en España a 1 de enero de 2026, según el país de procedencia.",
+  "category": "society",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3ADatos_de_inmigraci%C3%B3n_en_Espa%C3%B1a",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3ADatos_de_inmigraci%C3%B3n_en_Espa%C3%B1a",
+  "updated": "2026-12",
+  "record_count": 101,
+  "columns": [
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string"
+    },
+    {
+      "key": "resident_population",
+      "label": "Resident Population",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "country": "Marruecos",
+      "resident_population": "1.220.316"
+    },
+    {
+      "country": "Colombia",
+      "resident_population": "1.081.273"
+    },
+    {
+      "country": "Venezuela",
+      "resident_population": "777.757"
+    },
+    {
+      "country": "Rumania",
+      "resident_population": "518.219"
+    },
+    {
+      "country": "Ecuador",
+      "resident_population": "482.606"
+    },
+    {
+      "country": "Perú",
+      "resident_population": "478.087"
+    },
+    {
+      "country": "Argentina",
+      "resident_population": "471.593"
+    },
+    {
+      "country": "Reino Unido",
+      "resident_population": "282.890"
+    },
+    {
+      "country": "Cuba",
+      "resident_population": "282.881"
+    },
+    {
+      "country": "Honduras",
+      "resident_population": "237.210"
+    },
+    {
+      "country": "Francia",
+      "resident_population": "224.719"
+    },
+    {
+      "country": "Ucrania",
+      "resident_population": "222.878"
+    },
+    {
+      "country": "China",
+      "resident_population": "219.910"
+    },
+    {
+      "country": "República Dominicana",
+      "resident_population": "210.495"
+    },
+    {
+      "country": "Brasil",
+      "resident_population": "203.030"
+    },
+    {
+      "country": "Bolivia",
+      "resident_population": "196.866"
+    },
+    {
+      "country": "Alemania",
+      "resident_population": "184.559"
+    },
+    {
+      "country": "Paraguay",
+      "resident_population": "176.325"
+    },
+    {
+      "country": "Italia",
+      "resident_population": "170.067"
+    },
+    {
+      "country": "Pakistán",
+      "resident_population": "150.259"
+    },
+    {
+      "country": "Rusia",
+      "resident_population": "145.799"
+    },
+    {
+      "country": "Senegal",
+      "resident_population": "122.954"
+    },
+    {
+      "country": "Argelia",
+      "resident_population": "122.800"
+    },
+    {
+      "country": "Nicaragua",
+      "resident_population": "103.024"
+    },
+    {
+      "country": "Bulgaria",
+      "resident_population": "99.322"
+    },
+    {
+      "country": "Portugal",
+      "resident_population": "97.864"
+    },
+    {
+      "country": "México",
+      "resident_population": "95.078"
+    },
+    {
+      "country": "Uruguay",
+      "resident_population": "92.787"
+    },
+    {
+      "country": "India",
+      "resident_population": "87.748"
+    },
+    {
+      "country": "Chile",
+      "resident_population": "85.581"
+    },
+    {
+      "country": "Estados Unidos",
+      "resident_population": "83.729"
+    },
+    {
+      "country": "Países Bajos",
+      "resident_population": "68.024"
+    },
+    {
+      "country": "Filipinas",
+      "resident_population": "65.000"
+    },
+    {
+      "country": "Suiza",
+      "resident_population": "60.843"
+    },
+    {
+      "country": "Bélgica",
+      "resident_population": "59.264"
+    },
+    {
+      "country": "Polonia",
+      "resident_population": "58.471"
+    },
+    {
+      "country": "Mali",
+      "resident_population": "50.436"
+    },
+    {
+      "country": "El Salvador",
+      "resident_population": "43.194"
+    },
+    {
+      "country": "Nigeria",
+      "resident_population": "35.828"
+    },
+    {
+      "country": "Gambia",
+      "resident_population": "34.389"
+    },
+    {
+      "country": "Bangladés",
+      "resident_population": "33.157"
+    },
+    {
+      "country": "Guinea Ecuatorial",
+      "resident_population": "28.106"
+    },
+    {
+      "country": "Moldavia",
+      "resident_population": "25.259"
+    },
+    {
+      "country": "Ghana",
+      "resident_population": "25.078"
+    },
+    {
+      "country": "Georgia",
+      "resident_population": "24.158"
+    },
+    {
+      "country": "Suecia",
+      "resident_population": "23.724"
+    },
+    {
+      "country": "Guatemala",
+      "resident_population": "23.011"
+    },
+    {
+      "country": "Irlanda",
+      "resident_population": "22.250"
+    },
+    {
+      "country": "Guinea",
+      "resident_population": "17.418"
+    },
+    {
+      "country": "Irán",
+      "resident_population": "17.203"
+    },
+    {
+      "country": "Lituania",
+      "resident_population": "16.017"
+    },
+    {
+      "country": "Mauritania",
+      "resident_population": "16.037"
+    },
+    {
+      "country": "Armenia",
+      "resident_population": "15.874"
+    },
+    {
+      "country": "Hungría",
+      "resident_population": "15.116"
+    },
+    {
+      "country": "Nepal",
+      "resident_population": "14.787"
+    },
+    {
+      "country": "Siria",
+      "resident_population": "13.730"
+    },
+    {
+      "country": "Turquía",
+      "resident_population": "12.140"
+    },
+    {
+      "country": "Finlandia",
+      "resident_population": "11.706"
+    },
+    {
+      "country": "Bielorrusia",
+      "resident_population": "11.205"
+    },
+    {
+      "country": "Canadá",
+      "resident_population": "11.196"
+    },
+    {
+      "country": "Noruega",
+      "resident_population": "11.020"
+    },
+    {
+      "country": "Egipto",
+      "resident_population": "10.668"
+    },
+    {
+      "country": "Panamá",
+      "resident_population": "9.503"
+    },
+    {
+      "country": "República Checa",
+      "resident_population": "9.447"
+    },
+    {
+      "country": "Dinamarca",
+      "resident_population": "9.282"
+    },
+    {
+      "country": "Costa Rica",
+      "resident_population": "9.059"
+    },
+    {
+      "country": "Túnez",
+      "resident_population": "8.915"
+    },
+    {
+      "country": "Australia",
+      "resident_population": "8.556"
+    },
+    {
+      "country": "Austria",
+      "resident_population": "8.327"
+    },
+    {
+      "country": "Albania",
+      "resident_population": "7.843"
+    },
+    {
+      "country": "Camerún",
+      "resident_population": "7.830"
+    },
+    {
+      "country": "Japón",
+      "resident_population": "7.660"
+    },
+    {
+      "country": "Guinea-Bisáu",
+      "resident_population": "7.422"
+    },
+    {
+      "country": "Letonia",
+      "resident_population": "7.348"
+    },
+    {
+      "country": "Serbia",
+      "resident_population": "7.230"
+    },
+    {
+      "country": "Costa de Marfil",
+      "resident_population": "7.205"
+    },
+    {
+      "country": "Israel",
+      "resident_population": "7.192"
+    },
+    {
+      "country": "Vietnam",
+      "resident_population": "7.113"
+    },
+    {
+      "country": "Líbano",
+      "resident_population": "6.950"
+    },
+    {
+      "country": "Andorra",
+      "resident_population": "6.875"
+    },
+    {
+      "country": "Eslovaquia",
+      "resident_population": "6.766"
+    },
+    {
+      "country": "Grecia",
+      "resident_population": "6.273"
+    },
+    {
+      "country": "Kazajistán",
+      "resident_population": "5.883"
+    },
+    {
+      "country": "Sudáfrica",
+      "resident_population": "5.244"
+    },
+    {
+      "country": "Corea del Sur",
+      "resident_population": "5.166"
+    },
+    {
+      "country": "Cabo Verde",
+      "resident_population": "5.090"
+    },
+    {
+      "country": "Etiopía",
+      "resident_population": "4.531"
+    },
+    {
+      "country": "Estonia",
+      "resident_population": "3.993"
+    },
+    {
+      "country": "Angola",
+      "resident_population": "3.929"
+    },
+    {
+      "country": "Tailandia",
+      "resident_population": "3.876"
+    },
+    {
+      "country": "Indonesia",
+      "resident_population": "3.630"
+    },
+    {
+      "country": "Irak",
+      "resident_population": "3.459"
+    },
+    {
+      "country": "Jordania",
+      "resident_population": "3.433"
+    },
+    {
+      "country": "Croacia",
+      "resident_population": "2.867"
+    },
+    {
+      "country": "Otros países de la Unión Europea",
+      "resident_population": "5.659"
+    },
+    {
+      "country": "Otros países del resto de Europa",
+      "resident_population": "6.184"
+    },
+    {
+      "country": "Otros países de Centroamérica y Caribe",
+      "resident_population": "5.097"
+    },
+    {
+      "country": "Otros países de Sudamérica",
+      "resident_population": "391"
+    },
+    {
+      "country": "Otros países de África",
+      "resident_population": "29.985"
+    },
+    {
+      "country": "Otros países de Asia",
+      "resident_population": "23.684"
+    },
+    {
+      "country": "Otros países de Oceanía",
+      "resident_population": "2.445"
+    }
+  ],
+  "meta": {
+    "title": "Inmigración en España por país de procedencia (2026) - Free Download",
+    "description": "Población inmigrante residente en España a 1 de enero de 2026, según el país de procedencia. Contains 101 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Inmigración en España por país de procedencia (2026) | ListBase",
+    "seo_description": "Download Inmigración en España por país de procedencia (2026) — 101 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 101 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3ADatos_de_inmigraci%C3%B3n_en_Espa%C3%B1a"
+    ]
+  }
+}
