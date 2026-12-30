@@ -1,0 +1,304 @@
+{
+  "id": "es-mamiferos-de-canarias",
+  "name": "Mamíferos de Canarias",
+  "title": "Mamíferos de Canarias",
+  "description": "Especies de mamíferos presentes en las islas Canarias, con su nombre común, distribución, origen y estado de conservación.",
+  "category": "science",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3AMam%C3%ADferos_de_Canarias",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3AMam%C3%ADferos_de_Canarias",
+  "updated": "2026-12",
+  "record_count": 43,
+  "columns": [
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "common_name",
+      "label": "Common Name",
+      "type": "string"
+    },
+    {
+      "key": "origin_and_status",
+      "label": "Origin And Status",
+      "type": "string"
+    },
+    {
+      "key": "conservation_status",
+      "label": "Conservation Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "scientific_name": "Crocidura canariensis",
+      "common_name": "Musaraña canaria",
+      "origin_and_status": "Autóctona (endémica); Presente en Fuerteventura, Lanzarote, Lobos y Montaña Clara",
+      "conservation_status": "EN"
+    },
+    {
+      "scientific_name": "Crocidura russula",
+      "common_name": "Musaraña gris",
+      "origin_and_status": "Alóctona; Presente en Gran Canaria",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Suncus etruscus",
+      "common_name": "Musgaño enano",
+      "origin_and_status": "Alóctona; Presente en Tenerife",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Atelerix algirus",
+      "common_name": "Erizo moruno",
+      "origin_and_status": "Alóctona; Presente en Fuerteventura, Lanzarote, Gran Canaria y Tenerife",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Barbastella barbastellus",
+      "common_name": "Murciélago de bosque",
+      "origin_and_status": "Autóctona; Presente en Tenerife y La Gomera",
+      "conservation_status": "NT"
+    },
+    {
+      "scientific_name": "Hypsugo savii",
+      "common_name": "Murciélago montañero",
+      "origin_and_status": "Autóctona; Presente en La Palma, El Hierro, Gran Canaria, Tenerife y La Gomera",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Nyctalus leisleri",
+      "common_name": "Nóctulo pequeño",
+      "origin_and_status": "Autóctona; Presente en La Palma, Tenerife y Lanzarote",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Pipistrellus kuhlii",
+      "common_name": "Murciélago de borde claro",
+      "origin_and_status": "Autóctona; Presente en Lanzarote, Fuerteventura y Gran Canaria",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Pipistrellus maderensis",
+      "common_name": "Murciélago de Madeira",
+      "origin_and_status": "Autóctona; Presente en La Palma, El Hierro, Tenerife y La Gomera",
+      "conservation_status": "EN"
+    },
+    {
+      "scientific_name": "Plecotus teneriffae",
+      "common_name": "Murciélago orejudo canario",
+      "origin_and_status": "Autóctona (endémica); Presente en La Palma, El Hierro y Tenerife",
+      "conservation_status": "EN"
+    },
+    {
+      "scientific_name": "Tadarida teniotis",
+      "common_name": "Murciélago rabudo",
+      "origin_and_status": "Autóctona; Presente en La Palma, El Hierro, Gran Canaria, Tenerife y La Gomera",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Mus musculus",
+      "common_name": "Ratón casero",
+      "origin_and_status": "Alóctona; Presente en todo el archipiélago",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Rattus rattus",
+      "common_name": "Rata negra",
+      "origin_and_status": "Alóctona; Presente en todo el archipiélago",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Atlantoxerus getulus",
+      "common_name": "Ardilla moruna",
+      "origin_and_status": "Alóctona; Presente en Fuerteventura",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Oryctolagus cuniculus",
+      "common_name": "Conejo",
+      "origin_and_status": "Alóctona; Presente en todo el archipiélago",
+      "conservation_status": "NT"
+    },
+    {
+      "scientific_name": "Delphinus delphis",
+      "common_name": "Delfín común",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Globicephala macrorhynchus",
+      "common_name": "Calderón tropical, calderón negro, calderón de aleta corta",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "DD"
+    },
+    {
+      "scientific_name": "Globicephala melas",
+      "common_name": "Calderón común, ballena piloto, calderón de aleta larga",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "DD"
+    },
+    {
+      "scientific_name": "Grampus griseus",
+      "common_name": "Calderón gris, delfín de Risso",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Lagenodelphis hosei",
+      "common_name": "Delfín de Fraser",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Orcinus orca",
+      "common_name": "Orca",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "DD"
+    },
+    {
+      "scientific_name": "Pseudorca crassidens",
+      "common_name": "Falsa orca",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "DD"
+    },
+    {
+      "scientific_name": "Stenella coeruleoalba",
+      "common_name": "Delfín listado",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Stenella frontalis",
+      "common_name": "Delfín manchado del Atlántico, delfín pintado",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "DD"
+    },
+    {
+      "scientific_name": "Steno bredanensis",
+      "common_name": "Delfín de pico largo",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Tursiops truncatus",
+      "common_name": "Delfín mular",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Kogia breviceps",
+      "common_name": "Cachalote pigmeo",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "DD"
+    },
+    {
+      "scientific_name": "Kogia sima",
+      "common_name": "Cachalote enano",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "DD"
+    },
+    {
+      "scientific_name": "Physeter macrocephalus",
+      "common_name": "Cachalote",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "VU"
+    },
+    {
+      "scientific_name": "Hyperoodon ampullatus",
+      "common_name": "Ballena de hocico de botella del norte",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Mesoplodon densirostris",
+      "common_name": "Zifio de Blainville, ballena de pico de Blainville",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "DD"
+    },
+    {
+      "scientific_name": "Mesoplodon europaeus",
+      "common_name": "Zifio de Gervais, ballena de pico de Gervais",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "DD"
+    },
+    {
+      "scientific_name": "Mesoplodon mirus",
+      "common_name": "Zifio de True, ballena de pico de True",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "DD"
+    },
+    {
+      "scientific_name": "Ziphius cavirostris",
+      "common_name": "Zifio de Cuvier, ballena de Cuvier",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Eubalaena glacialis",
+      "common_name": "Ballena franca del norte",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "EN"
+    },
+    {
+      "scientific_name": "Balaenoptera acutorostrata",
+      "common_name": "Rorcual menor",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Balaenoptera borealis",
+      "common_name": "Rorcual boreal, rorcual norteño, rorcual de Rudolphi",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "EN"
+    },
+    {
+      "scientific_name": "Balaenoptera musculus",
+      "common_name": "Ballena azul, rorcual azul",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "EN"
+    },
+    {
+      "scientific_name": "Balaenoptera physalus",
+      "common_name": "Rorcual común, ballena aleta",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "VU"
+    },
+    {
+      "scientific_name": "Megaptera novaeangliae",
+      "common_name": "Yubarta, ballena jorobada",
+      "origin_and_status": "Autóctona",
+      "conservation_status": "LC"
+    },
+    {
+      "scientific_name": "Monachus monachus",
+      "common_name": "Foca monje del Mediterráneo",
+      "origin_and_status": "Autóctona (desaparecida)",
+      "conservation_status": "EX"
+    },
+    {
+      "scientific_name": "Ammotragus lervia",
+      "common_name": "Arruí",
+      "origin_and_status": "Alóctona; Presente en La Palma",
+      "conservation_status": "VU"
+    },
+    {
+      "scientific_name": "Ovis musimon",
+      "common_name": "Muflón",
+      "origin_and_status": "Alóctona; Presente en Tenerife",
+      "conservation_status": "VU"
+    }
+  ],
+  "meta": {
+    "title": "Mamíferos de Canarias - Free Download",
+    "description": "Especies de mamíferos presentes en las islas Canarias, con su nombre común, distribución, origen y estado de conservación. Contains 43 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mamíferos de Canarias | ListBase",
+    "seo_description": "Download Mamíferos de Canarias — 43 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 43 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3AMam%C3%ADferos_de_Canarias"
+    ]
+  }
+}
