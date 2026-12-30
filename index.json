@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-29T02:28:52.601Z",
-  "total_datasets": 682,
-  "total_records": 444270,
+  "generated": "2026-12-30T02:18:31.050Z",
+  "total_datasets": 683,
+  "total_records": 444353,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "health",
@@ -3282,6 +3282,31 @@
         "xlsx": {
           "name": "es-estaciones-de-ferrocarril_ES.xlsx",
           "size": 412833
+        }
+      }
+    },
+    {
+      "id": "es-glaciares-de-chile",
+      "name": "Glaciares de Chile",
+      "category": "geography",
+      "record_count": 83,
+      "columns": [
+        "name",
+        "area_km2",
+        "length_km",
+        "region"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3AGlaciares_de_Chile",
+      "updated": "2026-12",
+      "size": 10768,
+      "files": {
+        "csv": {
+          "name": "es-glaciares-de-chile_ES.csv",
+          "size": 2507
+        },
+        "xlsx": {
+          "name": "es-glaciares-de-chile_ES.xlsx",
+          "size": 8902
         }
       }
     },

@@ -1,0 +1,544 @@
+{
+  "id": "es-glaciares-de-chile",
+  "name": "Glaciares de Chile",
+  "title": "Glaciares de Chile",
+  "description": "Relación de glaciares de Chile con su superficie, longitud, región y coordenadas.",
+  "category": "geography",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3AGlaciares_de_Chile",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3AGlaciares_de_Chile",
+  "updated": "2026-12",
+  "record_count": 83,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "area_km2",
+      "label": "Area Km2",
+      "type": "string"
+    },
+    {
+      "key": "length_km",
+      "label": "Length Km",
+      "type": "number"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Amarillo",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Atacama"
+    },
+    {
+      "name": "El Potro",
+      "area_km2": "4,72",
+      "length_km": "",
+      "region": "Atacama"
+    },
+    {
+      "name": "Potro Norte A",
+      "area_km2": "",
+      "length_km": "",
+      "region": ""
+    },
+    {
+      "name": "Potro Norte B",
+      "area_km2": "",
+      "length_km": "",
+      "region": ""
+    },
+    {
+      "name": "Potro Norte C",
+      "area_km2": "",
+      "length_km": "",
+      "region": ""
+    },
+    {
+      "name": "Esperanza",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Atacama"
+    },
+    {
+      "name": "Estrecho",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Atacama"
+    },
+    {
+      "name": "Guanaco",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Atacama"
+    },
+    {
+      "name": "Los Helados",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Atacama"
+    },
+    {
+      "name": "Toro 1",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Atacama"
+    },
+    {
+      "name": "Toro 2",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Atacama"
+    },
+    {
+      "name": "Tronquitos",
+      "area_km2": "4",
+      "length_km": "",
+      "region": "Atacama"
+    },
+    {
+      "name": "Tapado",
+      "area_km2": "3,6",
+      "length_km": "",
+      "region": "Coquimbo"
+    },
+    {
+      "name": "Juncal Norte",
+      "area_km2": "8,8",
+      "length_km": "",
+      "region": "Valparaíso"
+    },
+    {
+      "name": "Esmeralda",
+      "area_km2": "4,8",
+      "length_km": "",
+      "region": "Metropolitana"
+    },
+    {
+      "name": "G30",
+      "area_km2": "0,9",
+      "length_km": "",
+      "region": "Metropolitana"
+    },
+    {
+      "name": "G32",
+      "area_km2": "0,7",
+      "length_km": "",
+      "region": "Metropolitana"
+    },
+    {
+      "name": "Juncal Sur",
+      "area_km2": "22,8",
+      "length_km": "",
+      "region": "Metropolitana"
+    },
+    {
+      "name": "La Paloma",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Metropolitana"
+    },
+    {
+      "name": "Olivares Beta",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Metropolitana"
+    },
+    {
+      "name": "Olivares Gamma",
+      "area_km2": "13,5",
+      "length_km": "",
+      "region": "Metropolitana"
+    },
+    {
+      "name": "Risopatrón",
+      "area_km2": "4,9",
+      "length_km": "",
+      "region": "Metropolitana"
+    },
+    {
+      "name": "San Francisco",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Metropolitana"
+    },
+    {
+      "name": "Cipreses",
+      "area_km2": "40",
+      "length_km": "",
+      "region": "O'Higgins"
+    },
+    {
+      "name": "Cortaderal",
+      "area_km2": "",
+      "length_km": "",
+      "region": "O'Higgins"
+    },
+    {
+      "name": "Universidad",
+      "area_km2": "29,2",
+      "length_km": "",
+      "region": "O'Higgins"
+    },
+    {
+      "name": "Blanco Chico",
+      "area_km2": "6,6",
+      "length_km": "",
+      "region": "Los Lagos"
+    },
+    {
+      "name": "Casa Pangue",
+      "area_km2": "6,4",
+      "length_km": "",
+      "region": "Los Lagos"
+    },
+    {
+      "name": "Benito",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Bernardo",
+      "area_km2": "536",
+      "length_km": "51",
+      "region": "Aysén"
+    },
+    {
+      "name": "Bravo",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Chico",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Colonia",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Erasmo",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Gabriel Quiroz",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Grosse",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Hualas",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Huemules",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Jorge Montt",
+      "area_km2": "464",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Leones",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Mosco",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Nef",
+      "area_km2": "164",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "O'Higgins",
+      "area_km2": "820",
+      "length_km": "45",
+      "region": "Aysén"
+    },
+    {
+      "name": "Queulat",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "San Lorenzo",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "San Quintín",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "San Rafael",
+      "area_km2": "760",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "San Valentín",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Soler",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Steffen",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Yelcho",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Aysén"
+    },
+    {
+      "name": "Alemania",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Amalia",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Balmaceda",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Brookes",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Brujo",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Calvo",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Darwin",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Dickson",
+      "area_km2": "71",
+      "length_km": "10",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Fernando",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Francés",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Francia",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Garibaldi",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Greve",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Grey",
+      "area_km2": "270",
+      "length_km": "28",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Holanda",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Italia",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Los Perros",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Marinelli",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Pía",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Piloto",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Pingo",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Pío XI o Brüggen",
+      "area_km2": "1265",
+      "length_km": "64",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Romanche",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Roncagli",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Santa Inés",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Serrano",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Spegazzini",
+      "area_km2": "66",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Stoppani",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Témpanos",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Trinidad",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Tyndall",
+      "area_km2": "331",
+      "length_km": "32",
+      "region": "Magallanes"
+    },
+    {
+      "name": "Zapata",
+      "area_km2": "",
+      "length_km": "",
+      "region": "Magallanes"
+    }
+  ],
+  "meta": {
+    "title": "Glaciares de Chile - Free Download",
+    "description": "Relación de glaciares de Chile con su superficie, longitud, región y coordenadas. Contains 83 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Glaciares de Chile | ListBase",
+    "seo_description": "Download Glaciares de Chile — 83 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 83 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3AGlaciares_de_Chile"
+    ]
+  }
+}
