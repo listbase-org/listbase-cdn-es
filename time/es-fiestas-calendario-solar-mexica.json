@@ -1,0 +1,160 @@
+{
+  "id": "es-fiestas-calendario-solar-mexica",
+  "name": "Festividades del calendario solar mexica",
+  "title": "Festividades del calendario solar mexica",
+  "description": "Las festividades del año solar mexica, con las fechas registradas por Durán y Sahagún y el significado de sus nombres.",
+  "category": "time",
+  "source": "https://es.wikipedia.org/wiki/Calendario_mexica",
+  "source_url": "https://es.wikipedia.org/wiki/Calendario_mexica",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "duran_dates",
+      "label": "Duran Dates",
+      "type": "string"
+    },
+    {
+      "key": "sahagun_dates",
+      "label": "Sahagun Dates",
+      "type": "string"
+    },
+    {
+      "key": "festival",
+      "label": "Festival",
+      "type": "string"
+    },
+    {
+      "key": "meaning",
+      "label": "Meaning",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "duran_dates": "1 de marzo - 20 de marzo",
+      "sahagun_dates": "2 de febrero - 21 de febrero",
+      "festival": "Atl cahualo, Cuahuitl ehua",
+      "meaning": "Son dejadas las aguas, Se levanta el árbol"
+    },
+    {
+      "duran_dates": "21 de marzo - 9 de abril",
+      "sahagun_dates": "22 de febrero - 13 de marzo",
+      "festival": "Tlacaxipehualiztli",
+      "meaning": "Desollamiento de hombres"
+    },
+    {
+      "duran_dates": "10 de abril - 29 de abril",
+      "sahagun_dates": "14 de marzo - 2 de abril",
+      "festival": "Tozoztontli",
+      "meaning": "Pequeña vigilia"
+    },
+    {
+      "duran_dates": "30 de abril - 19 de mayo",
+      "sahagun_dates": "3 de abril - 22 de abril",
+      "festival": "Huei Tozoztli",
+      "meaning": "Gran vigilia"
+    },
+    {
+      "duran_dates": "20 de mayo - 8 de junio",
+      "sahagun_dates": "23 de abril - 12 de mayo",
+      "festival": "Toxcatl",
+      "meaning": "Sequedad"
+    },
+    {
+      "duran_dates": "9 de junio - 28 de junio",
+      "sahagun_dates": "13 de mayo - 1 de junio",
+      "festival": "Etzalcualiztli",
+      "meaning": "Comida maíz y frijol hervido"
+    },
+    {
+      "duran_dates": "29 de junio 29 - 18 de julio",
+      "sahagun_dates": "2 de junio - 21 de junio",
+      "festival": "Tecuilhuitontli",
+      "meaning": "Pequeña fiesta de los señores"
+    },
+    {
+      "duran_dates": "19 de julio - 7 de agosto",
+      "sahagun_dates": "22 de junio - 11 de julio",
+      "festival": "Huei Tecuilhuitl",
+      "meaning": "Gran fiesta de los señores"
+    },
+    {
+      "duran_dates": "8 de agosto - 27 de agosto",
+      "sahagun_dates": "12 de julio - 31 de julio",
+      "festival": "Miccailhuitontli, Tlaxochimaco",
+      "meaning": "Pequeña fiesta de los Muertos, Son dadas las flores"
+    },
+    {
+      "duran_dates": "28 de agosto - 16 de septiembre",
+      "sahagun_dates": "1 de agosto - 20 de agosto",
+      "festival": "Huei Miccailhuitl, Xocotl Huetzi",
+      "meaning": "Gran Fiesta de los Muertos, Cae Xocotl (el tronco), cae el fruto"
+    },
+    {
+      "duran_dates": "17 de septiembre - 6 de octubre",
+      "sahagun_dates": "21 de agosto - 9 de septiembre",
+      "festival": "Ochpaniztli",
+      "meaning": "Barrimiento"
+    },
+    {
+      "duran_dates": "7 de octubre - 26 de octubre",
+      "sahagun_dates": "10 de septiembre - 29 de septiembre",
+      "festival": "Teotl ehco",
+      "meaning": "Llegan los dioses"
+    },
+    {
+      "duran_dates": "27 de octubre - 15 de noviembre",
+      "sahagun_dates": "30 de septiembre - 19 de octubre",
+      "festival": "Tepeilhuitl",
+      "meaning": "Fiesta de las montañas"
+    },
+    {
+      "duran_dates": "16 de noviembre - 5 de diciembre",
+      "sahagun_dates": "20 de octubre - 8 de noviembre",
+      "festival": "Quecholli",
+      "meaning": "Flamingo, Cuello de hule"
+    },
+    {
+      "duran_dates": "6 de diciembre - 25 de diciembre",
+      "sahagun_dates": "9 de noviembre - 28 de noviembre",
+      "festival": "Panquetzaliztli",
+      "meaning": "Levantamiento de banderas"
+    },
+    {
+      "duran_dates": "26 de diciembre - 14 de enero",
+      "sahagun_dates": "29 de noviembre - 18 de diciembre",
+      "festival": "Atemoztli",
+      "meaning": "Descenso del agua"
+    },
+    {
+      "duran_dates": "15 de enero - 3 de febrero",
+      "sahagun_dates": "19 de diciembre - 7 de enero",
+      "festival": "Tititl",
+      "meaning": "Encogimiento"
+    },
+    {
+      "duran_dates": "4 de febrero - 23 de febrero",
+      "sahagun_dates": "8 de enero - 27 de enero",
+      "festival": "Izcalli",
+      "meaning": "Crecimiento"
+    },
+    {
+      "duran_dates": "24 de febrero - 28 de febrero",
+      "sahagun_dates": "28 de enero - 1 de febrero",
+      "festival": "Nemontemi; (período de 5 días)",
+      "meaning": "Los que llenan en vano"
+    }
+  ],
+  "meta": {
+    "title": "Festividades del calendario solar mexica - Free Download",
+    "description": "Las festividades del año solar mexica, con las fechas registradas por Durán y Sahagún y el significado de sus nombres. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Festividades del calendario solar mexica | ListBase",
+    "seo_description": "Download Festividades del calendario solar mexica — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Calendario_mexica"
+    ]
+  }
+}

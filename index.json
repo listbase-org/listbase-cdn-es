@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-30T02:18:42.953Z",
-  "total_datasets": 684,
-  "total_records": 444396,
+  "generated": "2026-12-30T02:18:55.493Z",
+  "total_datasets": 685,
+  "total_records": 444415,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tourism",
@@ -20117,6 +20117,31 @@
         "xlsx": {
           "name": "es-dias-trimestres-eras_ES.xlsx",
           "size": 7556
+        }
+      }
+    },
+    {
+      "id": "es-fiestas-calendario-solar-mexica",
+      "name": "Festividades del calendario solar mexica",
+      "category": "time",
+      "record_count": 19,
+      "columns": [
+        "duran_dates",
+        "sahagun_dates",
+        "festival",
+        "meaning"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Calendario_mexica",
+      "updated": "2026-12",
+      "size": 5437,
+      "files": {
+        "csv": {
+          "name": "es-fiestas-calendario-solar-mexica_ES.csv",
+          "size": 2081
+        },
+        "xlsx": {
+          "name": "es-fiestas-calendario-solar-mexica_ES.xlsx",
+          "size": 7883
         }
       }
     },
