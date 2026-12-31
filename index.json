@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-30T02:18:55.493Z",
-  "total_datasets": 685,
-  "total_records": 444415,
+  "generated": "2026-12-31T02:27:03.219Z",
+  "total_datasets": 686,
+  "total_records": 444428,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "time",
@@ -19857,6 +19857,32 @@
         "xlsx": {
           "name": "es-nombres-de-emoji_ES.xlsx",
           "size": 92630
+        }
+      }
+    },
+    {
+      "id": "es-satelites-hispasat",
+      "name": "Satélites de Hispasat",
+      "category": "tech",
+      "record_count": 13,
+      "columns": [
+        "name",
+        "launch_date",
+        "use_manufacturer_launcher",
+        "orbit_transponders_coverage",
+        "end_of_life"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Hispasat",
+      "updated": "2026-12",
+      "size": 6679,
+      "files": {
+        "csv": {
+          "name": "es-satelites-hispasat_ES.csv",
+          "size": 3273
+        },
+        "xlsx": {
+          "name": "es-satelites-hispasat_ES.xlsx",
+          "size": 7943
         }
       }
     },
