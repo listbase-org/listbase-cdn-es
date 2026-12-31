@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-31T02:27:17.894Z",
-  "total_datasets": 687,
-  "total_records": 444481,
+  "generated": "2026-12-31T02:27:29.895Z",
+  "total_datasets": 688,
+  "total_records": 444508,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -5469,6 +5469,31 @@
         "xlsx": {
           "name": "es-grammy-latino-album-del-ano_ES.xlsx",
           "size": 7842
+        }
+      }
+    },
+    {
+      "id": "es-grammy-latino-cancion-del-ano",
+      "name": "Ganadores del Grammy Latino a la canción del año",
+      "category": "music",
+      "record_count": 27,
+      "columns": [
+        "year",
+        "winner",
+        "performers",
+        "nominees"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3APremio_Grammy_Latino_por_canci%C3%B3n_del_a%C3%B1o",
+      "updated": "2026-12",
+      "size": 24835,
+      "files": {
+        "csv": {
+          "name": "es-grammy-latino-cancion-del-ano_ES.csv",
+          "size": 20871
+        },
+        "xlsx": {
+          "name": "es-grammy-latino-cancion-del-ano_ES.xlsx",
+          "size": 14307
         }
       }
     },
