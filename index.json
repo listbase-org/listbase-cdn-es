@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-31T02:27:03.219Z",
-  "total_datasets": 686,
-  "total_records": 444428,
+  "generated": "2026-12-31T02:27:17.894Z",
+  "total_datasets": 687,
+  "total_records": 444481,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -3075,6 +3075,30 @@
         "xlsx": {
           "name": "es-restaurantes-michelin_ES.xlsx",
           "size": 517592
+        }
+      }
+    },
+    {
+      "id": "es-sandwiches-paises-hispanohablantes",
+      "name": "Sándwiches de España y Latinoamérica",
+      "category": "food",
+      "record_count": 53,
+      "columns": [
+        "name",
+        "origin",
+        "description"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3AS%C3%A1ndwiches",
+      "updated": "2026-12",
+      "size": 11952,
+      "files": {
+        "csv": {
+          "name": "es-sandwiches-paises-hispanohablantes_ES.csv",
+          "size": 7026
+        },
+        "xlsx": {
+          "name": "es-sandwiches-paises-hispanohablantes_ES.xlsx",
+          "size": 10403
         }
       }
     },

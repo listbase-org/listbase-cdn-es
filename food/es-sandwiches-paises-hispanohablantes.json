@@ -1,0 +1,306 @@
+{
+  "id": "es-sandwiches-paises-hispanohablantes",
+  "name": "Sándwiches de España y Latinoamérica",
+  "title": "Sándwiches de España y Latinoamérica",
+  "description": "Sándwiches originarios de países hispanohablantes, con su país de origen y una descripción.",
+  "category": "food",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3AS%C3%A1ndwiches",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3AS%C3%A1ndwiches",
+  "updated": "2026-12",
+  "record_count": 53,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "origin",
+      "label": "Origin",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Aliado",
+      "origin": "Chile",
+      "description": "Emparedado frío de jamón y queso. Puede o no llevar mantequilla, mayonesa, palta o margarina."
+    },
+    {
+      "name": "As",
+      "origin": "Chile",
+      "description": "Una variante del completo que utiliza carne picada de res en lugar de salchicha."
+    },
+    {
+      "name": "Ave",
+      "origin": "Chile",
+      "description": "Es un emparedado de pollo, puede ir en pan de miga, marraqueta, pan amasado o hallulla; dependiendo su acompañamiento varia su nombre: ave pimiento, ave mayo, ave palta, ave completa, ave italiana, ave luco, etc."
+    },
+    {
+      "name": "Bachelet",
+      "origin": "Chile",
+      "description": "Sándwich de pan de campo, roast beef, cebolla caramelizada, champiñones, pimentones, lactonesa al ajo negro y hojas verdes. Creado por la presidenta Michelle Bachelet siguiendo la tradición iniciada por el presidente Barros Luco de bautizar un sándwich con el nombre de un personaje célebre."
+    },
+    {
+      "name": "Bala fría",
+      "origin": "Venezuela",
+      "description": "Variante local del bocadillo español elaborado con pan tipo canilla (baguette) o pan francés (baguettina), relleno generalmente con jamón, queso y/o mortadela. Puede o no tener dentro rodajas de tomate, hojas de lechuga; así como aderezarse con mayonesa, ketchup y/o mostaza."
+    },
+    {
+      "name": "Barros Jarpa",
+      "origin": "Chile",
+      "description": "Jamón y queso mantecoso (o chanco). Se sirve caliente a diferencia del aliado."
+    },
+    {
+      "name": "Barros Luco",
+      "origin": "Chile",
+      "description": "Carne de vacuno cortada muy fina y queso"
+    },
+    {
+      "name": "Bocadillo",
+      "origin": "España",
+      "description": "Amplia variedad de rellenos: Embutidos varios por ejemplo como el jamón, tortilla, calamares, queso, filete de ternera. Suele ir untado con tomate o llevar lonchas de tomate y un chorrito de aceite de oliva."
+    },
+    {
+      "name": "Butifarra",
+      "origin": "Perú",
+      "description": "Sándwich callejero preparado con jamón del país, salsa criolla y lechuga dentro de un pan francés"
+    },
+    {
+      "name": "Cemita",
+      "origin": "México",
+      "description": "Aguacate en lonchas con carne, queso blanco, cebollas y salsa roja. Originaria de Puebla."
+    },
+    {
+      "name": "Chacarero",
+      "origin": "Chile",
+      "description": "Churrasco o lomito de cerdo cortado fino, con tomate, ají verde picado y porotos verdes cocidos, servidos en un pan redondo."
+    },
+    {
+      "name": "Chivito",
+      "origin": "Uruguay",
+      "description": "Filet mignon con mayonesa, aceitunas, mozzarella, tomates, bacón, huevo frito o cocido y jamón"
+    },
+    {
+      "name": "Choripán",
+      "origin": "Argentina",
+      "description": "Chorizo a la parrilla con condimentos como Salsa criolla o chimichurri"
+    },
+    {
+      "name": "Churrasco",
+      "origin": "Chile",
+      "description": "Trozo de carne de vacuno asado en filetes muy delgados, servido en pan tostado con varios agregados. Según los mismos puede ser italiano, chemilico, a lo pobre, completo, etc."
+    },
+    {
+      "name": "Churrasco marino",
+      "origin": "Chile",
+      "description": "Trozo de pescado frito, servido en marraqueta con ensalada chilena."
+    },
+    {
+      "name": "Completo",
+      "origin": "Chile",
+      "description": "Variación local del hot dog."
+    },
+    {
+      "name": "Cubano",
+      "origin": "Cuba",
+      "description": "Jamón, cerdo asado o frito, pickles, mostaza en pan cubano tostado."
+    },
+    {
+      "name": "Diplomático",
+      "origin": "Chile",
+      "description": "Lomo de cerdo con queso derretido"
+    },
+    {
+      "name": "Fricandela",
+      "origin": "Chile",
+      "description": "Similar a la hamburguesa y al churrasco, pero con una tortita de carne más gruesa."
+    },
+    {
+      "name": "Guajolota",
+      "origin": "México",
+      "description": "Tamal inserto en un bolillo."
+    },
+    {
+      "name": "Huevos a la rabona",
+      "origin": "Perú",
+      "description": "Huevos fritos y salsa criolla dentro de un pan también frito."
+    },
+    {
+      "name": "Italiano",
+      "origin": "Chile",
+      "description": "Se refiere a una serie de rellenos que puede ponerse en un sándwich, formando la bandera italiana: rojo (tomate), blanco (mayonesa) y verde (palta)."
+    },
+    {
+      "name": "Jibarito",
+      "origin": "Puerto Rico",
+      "description": "Carne, queso, lechuga y tomate entre plátanos fritos y aplanados (en lugar de pan) y mayonesa de ajo."
+    },
+    {
+      "name": "Jurel con cebolla",
+      "origin": "Chile",
+      "description": "Jurel chileno desmenenuzado, mezclado con cebolla, cilandro o perejil, aderezado con aceite y jugo de limón"
+    },
+    {
+      "name": "Lápiz",
+      "origin": "Costa Rica",
+      "description": "Jamón y/o carne de cualquier tipo especialmente de pollo, queso, tomate, lechuga, frijoles molidos, aguacate, salsa de tomate, aceitunas, mayonesa, mostaza, salsa Lizano, sal, pimienta y aceite de oliva; en pan francés."
+    },
+    {
+      "name": "Mallorca de jamón y queso",
+      "origin": "Puerto Rico",
+      "description": "Semejante a Ensaïmada cubierto con azúcar en polvo con jamón y queso."
+    },
+    {
+      "name": "Medianoche",
+      "origin": "Cuba",
+      "description": "Cerdo asado, jamón, mostaza, queso suizo y pepinillos encurtidos"
+    },
+    {
+      "name": "Merluza frita con chilena",
+      "origin": "Chile",
+      "description": "Merluza chilena frita, ensalada a la chilena (tomate con cebolla), cilantro, ají verde, opcionalmente lechuga, se sirven en Marraqueta"
+    },
+    {
+      "name": "Montadito",
+      "origin": "España",
+      "description": "Ingredientes montados sobre una rodaja de pan."
+    },
+    {
+      "name": "Pambazo",
+      "origin": "México",
+      "description": "Pan bañado en salsa de chile y relleno de papas y/o chorizo y lechuga."
+    },
+    {
+      "name": "Pan con asado",
+      "origin": "Perú",
+      "description": "Hecho con lonchas de redondo de ternera asado en su jugo"
+    },
+    {
+      "name": "Pan con chicharrón",
+      "origin": "Perú",
+      "description": "Hecho con chicharrón de cerdo y salsa criolla"
+    },
+    {
+      "name": "Pan con chimbombo",
+      "origin": "Perú",
+      "description": "Pan relleno de escabeche de pescado"
+    },
+    {
+      "name": "Pan con lomo al jugo",
+      "origin": "Perú",
+      "description": "Pan relleno de lomo saltado"
+    },
+    {
+      "name": "Pan con pejerrey",
+      "origin": "Perú",
+      "description": "Bocadillo típico del Callao hecho en con pejerrey arrebozado y salsa criolla en pan francés"
+    },
+    {
+      "name": "Pan con salchicha de Huacho",
+      "origin": "Perú",
+      "description": "Pan relleno de salchicha huachana"
+    },
+    {
+      "name": "Pan con tomate",
+      "origin": "España",
+      "description": "Típico de Cataluña, pan tostado o no, untado con tomate y un chorrito de aceite, puede rellenarse o acompañar con todo tipo de embutidos típicos de la comarca, por ejemplo: Botifarra catalana fresca, blanca o negra, jamón, longaniza, fuet entre otros."
+    },
+    {
+      "name": "Pan con relleno",
+      "origin": "Perú",
+      "description": "Sánguche hecho con relleno, una especie de morcilla peruana"
+    },
+    {
+      "name": "Papapleto",
+      "origin": "Chile",
+      "description": "Variante del completo orientada a los vegetarianos rellena con papas fritas en lugar de la salchicha vienesa."
+    },
+    {
+      "name": "Pebete",
+      "origin": "Argentina",
+      "description": "Jamón o salame y queso aderezado con mayonesa en un pan redondo."
+    },
+    {
+      "name": "Piñera",
+      "origin": "Chile",
+      "description": "Salmón ahumado, rúcula y queso filadelfia. Creado en Confitería Torres para seguir la tradición iniciada por el presidente Barros Luco de bautizar un sándwich con el nombre de un personaje célebre."
+    },
+    {
+      "name": "Quesopleto",
+      "origin": "Chile",
+      "description": "Sándwich elaborado con pan de completo y queso en lugar de la salchicha vienesa"
+    },
+    {
+      "name": "Sándwich de chola",
+      "origin": "Bolivia",
+      "description": "Pan tortilla relleno de queso de cerdo, zanahoria y verduras en escabeche."
+    },
+    {
+      "name": "Sánduche de chancho",
+      "origin": "Ecuador",
+      "description": "Sánduche de chancho es un emparedado cuyas tapas o paredes están compuestas de pan blanco tipo bolillo relleno de láminas muy finas de carne de las piernas de cerdo horneadas en leña."
+    },
+    {
+      "name": "Sándwich de miga",
+      "origin": "Argentina",
+      "description": "Pan de molde cortado finamente y untado con manteca, puede tener hasta dos o tres capas de diferentes rellenos."
+    },
+    {
+      "name": "Sándwich de potito",
+      "origin": "Chile",
+      "description": "Coloquialmente llamado sánguche'e potito. Sándwich cuyo relleno se elabora con el recto de vacuno o cerdo (aunque, en ocasiones, se emplean otras vísceras tales como guatitas o chunchules) cocido y picado en tiras, siendo acompañado —a gusto del comensal— con longaniza, pebre y otros condimentos."
+    },
+    {
+      "name": "Sándwich triple",
+      "origin": "Perú",
+      "description": "Sándwich de tres o cuatro rebanadas de pan de molde rellenas de tomate, palta y huevo duro, con mayonesa."
+    },
+    {
+      "name": "Sincronizada",
+      "origin": "México",
+      "description": "Tortilla de harina de trigo rellenas de jamón y queso."
+    },
+    {
+      "name": "Torta",
+      "origin": "México",
+      "description": "Pan de sal relleno con carne, salsas y otros ingredientes"
+    },
+    {
+      "name": "Torta ahogada",
+      "origin": "México",
+      "description": "Pan birote relleno con carnitas estilo Jalisco sumergido en chile de árbol, típico de la ciudad de Guadalajara"
+    },
+    {
+      "name": "Tortuga",
+      "origin": "Chile",
+      "description": "Sándwich relleno de vienesas cortadas a lo largo como base y tomate, palta y mayonesa en medio (no confundir con completo)"
+    },
+    {
+      "name": "Trancapecho",
+      "origin": "Bolivia",
+      "description": "Pan tortilla relleno con ingredientes comunes del Silpancho."
+    },
+    {
+      "name": "York",
+      "origin": "Chile",
+      "description": "Sándwich de jamón con huevo frito."
+    }
+  ],
+  "meta": {
+    "title": "Sándwiches de España y Latinoamérica - Free Download",
+    "description": "Sándwiches originarios de países hispanohablantes, con su país de origen y una descripción. Contains 53 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sándwiches de España y Latinoamérica | ListBase",
+    "seo_description": "Download Sándwiches de España y Latinoamérica — 53 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 53 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3AS%C3%A1ndwiches"
+    ]
+  }
+}
