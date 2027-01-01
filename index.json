@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2026-12-31T02:27:29.895Z",
-  "total_datasets": 688,
-  "total_records": 444508,
+  "generated": "2027-01-01T02:24:50.842Z",
+  "total_datasets": 689,
+  "total_records": 444844,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "economy",
@@ -508,6 +508,32 @@
         "xlsx": {
           "name": "es-museos_ES.xlsx",
           "size": 65762
+        }
+      }
+    },
+    {
+      "id": "es-museos-de-chile",
+      "name": "Museos de Chile por región",
+      "category": "culture",
+      "record_count": 336,
+      "columns": [
+        "name",
+        "location",
+        "museum_type",
+        "ownership",
+        "region"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3AMuseos_de_Chile",
+      "updated": "2027-01",
+      "size": 84677,
+      "files": {
+        "csv": {
+          "name": "es-museos-de-chile_ES.csv",
+          "size": 47880
+        },
+        "xlsx": {
+          "name": "es-museos-de-chile_ES.xlsx",
+          "size": 20455
         }
       }
     },

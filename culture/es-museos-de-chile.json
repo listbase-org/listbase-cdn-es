@@ -1,0 +1,2403 @@
+{
+  "id": "es-museos-de-chile",
+  "name": "Museos de Chile por región",
+  "title": "Museos de Chile por región",
+  "description": "Listado de museos de Chile por región, con su ubicación, tipo de colección y tipo de propiedad.",
+  "category": "culture",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3AMuseos_de_Chile",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3AMuseos_de_Chile",
+  "updated": "2027-01",
+  "record_count": 336,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "museum_type",
+      "label": "Museum Type",
+      "type": "string"
+    },
+    {
+      "key": "ownership",
+      "label": "Ownership",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Museo Universidad de Tarapacá San Miguel de Azapa",
+      "location": "Arica",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Arica y Parinacota"
+    },
+    {
+      "name": "Museo de Sitio Universidad de Tarapacá Colón 10",
+      "location": "Arica",
+      "museum_type": "Museo de sitio (Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Arica y Parinacota"
+    },
+    {
+      "name": "Museo del Mar de Arica",
+      "location": "Arica",
+      "museum_type": "Sala de exposición museográfica (Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de Arica y Parinacota"
+    },
+    {
+      "name": "La Casa Redonda (museo)",
+      "location": "Arica",
+      "museum_type": "Casa museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de Arica y Parinacota"
+    },
+    {
+      "name": "Museo Histórico y de Armas de Arica",
+      "location": "Arica",
+      "museum_type": "Museo histórico",
+      "ownership": "Desconocido",
+      "region": "Región de Arica y Parinacota"
+    },
+    {
+      "name": "Casa de la Cultura de Codpa",
+      "location": "Camarones",
+      "museum_type": "Sala de exposición museográfica (Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Arica y Parinacota"
+    },
+    {
+      "name": "Museo de Parinacota",
+      "location": "Parinacota",
+      "museum_type": "Museo abierto",
+      "ownership": "Desconocido",
+      "region": "Región de Arica y Parinacota"
+    },
+    {
+      "name": "Museo Regional de Iquique",
+      "location": "Iquique",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arte - Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de Tarapacá"
+    },
+    {
+      "name": "Centro de Extensión Cultural Palacio Astoreca",
+      "location": "Iquique",
+      "museum_type": "Sala de exposición museográfica (Arte)",
+      "ownership": "Privado",
+      "region": "Región de Tarapacá"
+    },
+    {
+      "name": "Museo Corbeta Esmeralda",
+      "location": "Iquique",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Desconocido",
+      "region": "Región de Tarapacá"
+    },
+    {
+      "name": "Museo Naval de Iquique",
+      "location": "Iquique",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región de Tarapacá"
+    },
+    {
+      "name": "Museo del Mar Jorge Tomicic",
+      "location": "Iquique",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de Tarapacá"
+    },
+    {
+      "name": "Museo de Sitio Oficinas Salitreras Humberstone y Santa Laura",
+      "location": "Pozo Almonte",
+      "museum_type": "Museo de sitio (Historia)",
+      "ownership": "Privado",
+      "region": "Región de Tarapacá"
+    },
+    {
+      "name": "Museo de la Vivencia Religiosa del Norte Grande",
+      "location": "Pozo Almonte",
+      "museum_type": "Museo comunitario (Arte - Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Tarapacá"
+    },
+    {
+      "name": "Museo Regional de Antofagasta",
+      "location": "Antofagasta",
+      "museum_type": "Museo (Arte - Historia - Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Antofagasta"
+    },
+    {
+      "name": "Museo Geológico Humberto Fuenzalida",
+      "location": "Antofagasta",
+      "museum_type": "Sala de exposición museográfica (Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de Antofagasta"
+    },
+    {
+      "name": "Museo Ruinas de Huanchaca",
+      "location": "Antofagasta",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía - Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de Antofagasta"
+    },
+    {
+      "name": "Museo Artequin Antofagasta",
+      "location": "Antofagasta",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región de Antofagasta"
+    },
+    {
+      "name": "Museo Geológico Profesor Humberto Fuenzalida Villegas",
+      "location": "Antofagasta",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de Antofagasta"
+    },
+    {
+      "name": "Museo Municipal de Mejillones",
+      "location": "Mejillones",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte - Ciencias naturales e historia natural - Historia)",
+      "ownership": "Público",
+      "region": "Región de Antofagasta"
+    },
+    {
+      "name": "Museo Augusto Capdeville",
+      "location": "Taltal",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia - Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de Antofagasta"
+    },
+    {
+      "name": "Museo Indígena Atacameño de Arqueología y Etnografía",
+      "location": "Calama",
+      "museum_type": "Sala de exposición museográfica (Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Antofagasta"
+    },
+    {
+      "name": "Museo de Historia Natural y Cultural del Desierto de Atacama",
+      "location": "Calama",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Ciencias naturales e historia natural - Historia)",
+      "ownership": "Público",
+      "region": "Región de Antofagasta"
+    },
+    {
+      "name": "Museo Arqueológico R.P. Gustavo Le Paige",
+      "location": "San Pedro de Atacama",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Antofagasta"
+    },
+    {
+      "name": "Museo del Meteorito",
+      "location": "San Pedro de Atacama",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de Antofagasta"
+    },
+    {
+      "name": "Museo Paleontológico de Caldera",
+      "location": "Caldera",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de Atacama"
+    },
+    {
+      "name": "Casa Tornini Museo - Centro Cultural",
+      "location": "Caldera",
+      "museum_type": "Casa museo (Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Atacama"
+    },
+    {
+      "name": "Museo Mineralógico de la Universidad de Atacama de Copiapó",
+      "location": "Copiapó",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de Atacama"
+    },
+    {
+      "name": "Museo Regional de Atacama",
+      "location": "Copiapó",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Atacama"
+    },
+    {
+      "name": "Museo de Sitio Mina Tránsito",
+      "location": "Tierra Amarilla",
+      "museum_type": "Museo de sitio (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de Atacama"
+    },
+    {
+      "name": "Museo Minero de Tierra Amarilla",
+      "location": "Tierra Amarilla",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Historia)",
+      "ownership": "Privado",
+      "region": "Región de Atacama"
+    },
+    {
+      "name": "Museo de Pinte",
+      "location": "Alto del Carmen",
+      "museum_type": "Museo de sitio (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Atacama"
+    },
+    {
+      "name": "Sala Museográfica Yahuín",
+      "location": "Andacollo",
+      "museum_type": "Sala de exposición museográfica (Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo Cardenal Jorge Medina Estévez",
+      "location": "Coquimbo",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo-Acuario y Sala de Colecciones FCM",
+      "location": "Coquimbo",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Domo Cultura Ánimas",
+      "location": "Coquimbo",
+      "museum_type": "Museo (Arqueología,  historia)",
+      "ownership": "Público",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo de Arte y Ciencia de Los Choros",
+      "location": "La Higuera",
+      "museum_type": "Museo (Arte - Arqueología,  antropología,  etnografía - Historia - Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo Arqueológico de La Serena",
+      "location": "La Serena",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo Histórico Gabriel González Videla",
+      "location": "La Serena",
+      "museum_type": "Museo (Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo de Arte Sacro del Arzobispado de La Serena",
+      "location": "La Serena",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Privado",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo Mineralógico Ignacio Domeyko",
+      "location": "La Serena",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo Histórico \"Rector Juan Francisco Muñoz Barrera\" Liceo Gregorio Cordovez",
+      "location": "La Serena",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Público",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo Gabriela Mistral",
+      "location": "Vicuña",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo Entomológico y de Historia Natural de Vicuña",
+      "location": "Vicuña",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo del Pisco Capel",
+      "location": "Vicuña",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo del Limarí",
+      "location": "Ovalle",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo parroquial de Barraza",
+      "location": "Ovalle",
+      "museum_type": "Museo (Antropología,  etnografía)",
+      "ownership": "Desconocido",
+      "region": "Región de Coquimbo"
+    },
+    {
+      "name": "Museo Antropológico Padre Sebastián Englert",
+      "location": "Isla de Pascua",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo y Centro Cultural Presidente Pedro Aguirre Cerda",
+      "location": "Calle Larga",
+      "museum_type": "Casa museo (Historia - Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Arqueológico de Los Andes",
+      "location": "Los Andes",
+      "museum_type": "Museo (Arte - Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo de Bomberos de Los Andes",
+      "location": "Los Andes",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo de La Ligua",
+      "location": "La Ligua",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Complejo Cultural Museo Interactivo Municipal de La Cruz",
+      "location": "La Cruz",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía - Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo de Aeromodelismo Juan Francisco",
+      "location": "Olmué",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Histórico-Arqueológico de Quillota",
+      "location": "Quillota",
+      "museum_type": "Museo (Arte - Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Hacienda Patrimonial San Isidro",
+      "location": "Quillota",
+      "museum_type": "Museo de sitio (Historia)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo de Artes Decorativas Villa Lucía",
+      "location": "Cartagena",
+      "museum_type": "Casa museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Vicente Huidobro",
+      "location": "Cartagena",
+      "museum_type": "Casa museo (Historia - Arte)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Casa Museo Isla Negra",
+      "location": "El Quisco",
+      "museum_type": "Casa museo (Arqueología,  antropología,  etnografía - Arte - Ciencias naturales e historia natural - Historia)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Municipal de Ciencias Naturales y Arqueología de San Antonio",
+      "location": "San Antonio",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Centro Cultural profesor Bernardo Parra Leiva",
+      "location": "Putaendo",
+      "museum_type": "Sala de exposición museográfica (Historia - Arqueología,  antropología,  etnografía - Arte - Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Histórico de San Felipe",
+      "location": "San Felipe",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo de Arte Sacro y Costumbrista Buen Pastor",
+      "location": "San Felipe",
+      "museum_type": "Museo (Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Arqueológico y Antropológico de Casablanca",
+      "location": "Casablanca",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Ballenera de Quintay",
+      "location": "Casablanca",
+      "museum_type": "Museo de sitio (Ciencias naturales e historia natural - Historia)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Histórico y Arqueológico de Concón",
+      "location": "Concón",
+      "museum_type": "Museo (Arte - Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo de Historia Natural de Puchuncaví",
+      "location": "Puchuncaví",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo El Mirador de Lukas",
+      "location": "Valparaíso",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Casa Museo La Sebastiana",
+      "location": "Valparaíso",
+      "museum_type": "Casa museo (Arte - Ciencias naturales e historia natural - Historia)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Marítimo Nacional",
+      "location": "Valparaíso",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Teatromuseo del Títere y el Payaso",
+      "location": "Valparaíso",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Organológico de Valparaíso",
+      "location": "Valparaíso",
+      "museum_type": "Museo (Historia - Arte)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo de Historia Natural de Valparaíso",
+      "location": "Valparaíso",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Institucional Universidad Técnica Federico Santa María",
+      "location": "Valparaíso",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo de Bellas Artes de Valparaíso",
+      "location": "Valparaíso",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo a Cielo Abierto de Valparaíso",
+      "location": "Valparaíso",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Desconocido",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Almacén de Pólvora de la Quebrada Elías",
+      "location": "Valparaíso",
+      "museum_type": "Parque patrimonial (Historia - Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Histórico de Placilla",
+      "location": "Valparaíso",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Sala Rojas (Valparaíso)",
+      "location": "Valparaíso",
+      "museum_type": "Sala de exposición museográfica (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Artequín Viña del Mar",
+      "location": "Viña del Mar",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo de Teclados",
+      "location": "Viña del Mar",
+      "museum_type": "Museo (Arte - Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo de Artes Decorativas Palacio Rioja",
+      "location": "Viña del Mar",
+      "museum_type": "Museo (Historia - Arte)",
+      "ownership": "Público",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo Fonck",
+      "location": "Viña del Mar",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo al Aire Libre de Viña del Mar",
+      "location": "Viña del Mar",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Desconocido",
+      "region": "Región de Valparaíso"
+    },
+    {
+      "name": "Museo de Pirque",
+      "location": "Pirque",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Geológico de San José de Maipo",
+      "location": "San José de Maipo",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Dedal de Oro",
+      "location": "San José de Maipo",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Alhué",
+      "location": "Alhué",
+      "museum_type": "Museo comunitario (Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Centro Nacional de Arte Contemporáneo Cerrillos",
+      "location": "Cerrillos",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Nacional Aeronáutico y del Espacio",
+      "location": "Cerrillos",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Patrimonial Contemporáneo",
+      "location": "El Monte",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Padre Hurtado Memorial de la Solidaridad",
+      "location": "Estación Central",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Artequin",
+      "location": "Estación Central",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Planetario Chile",
+      "location": "Estación Central",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de la Vivienda Tradicional Local",
+      "location": "Huechuraba",
+      "museum_type": "Parque patrimonial (Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Anatomía",
+      "location": "Independencia",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Nacional de Medicina Dr. Enrique Laval",
+      "location": "Independencia",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Itinerante del Circo chileno",
+      "location": "La Florida",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Interactivo Mirador",
+      "location": "La Granja",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Casa Museo Delia del Carril",
+      "location": "La Reina",
+      "museum_type": "Casa museo (Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Artes Universidad de los Andes",
+      "location": "Las Condes",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Interactivo Audiovisual de Las Condes",
+      "location": "Las Condes",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Colegio Alemán de Santiago",
+      "location": "Las Condes",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Interactivo Judío de Chile",
+      "location": "Lo Barnechea",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo del Carmen de Maipú",
+      "location": "Maipú",
+      "museum_type": "Museo (Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo del Agua (Chile)",
+      "location": "Maipú",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Luthería y Organología",
+      "location": "Maipú",
+      "museum_type": "Casa museo (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo del Instituto Pedagógico Valentín Letelier",
+      "location": "Ñuñoa",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Parque por la Paz Villa Grimaldi",
+      "location": "Peñalolén",
+      "museum_type": "Museo de sitio (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Nacional Benjamín Vicuña Mackenna",
+      "location": "Providencia",
+      "museum_type": "Museo (Historia - Arte)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Histórico Carabineros de Chile",
+      "location": "Providencia",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Casa Museo Eduardo Frei Montalva",
+      "location": "Providencia",
+      "museum_type": "Casa museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Parque de las Esculturas",
+      "location": "Providencia",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Casa Museo La Chascona",
+      "location": "Providencia",
+      "museum_type": "Casa museo (Historia - Arte)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Autos Antiguos de Chile",
+      "location": "Quilicura",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Artes Decorativas",
+      "location": "Recoleta",
+      "museum_type": "Museo (Arte - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Histórico Dominico",
+      "location": "Recoleta",
+      "museum_type": "Museo (Arte - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo a Cielo Abierto en San Miguel",
+      "location": "San Miguel",
+      "museum_type": "Museo comunitario (Arte)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Centro Cultural Palacio de La Moneda",
+      "location": "Santiago",
+      "museum_type": "Centro cultural,  Museo (Arte - Historia - Arqueología,  antropología,  etnografía,  excibiciones itinerantes)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Histórico Nacional",
+      "location": "Santiago",
+      "museum_type": "Museo (Arte - Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo La Merced",
+      "location": "Santiago",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Arqueológico de Santiago",
+      "location": "Santiago",
+      "museum_type": "Museo (Arte - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Nacional de Historia Natural",
+      "location": "Santiago",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Ferroviario de Santiago",
+      "location": "Santiago",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Nacional de Bellas Artes",
+      "location": "Santiago",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Arte Contemporáneo de Santiago",
+      "location": "Santiago",
+      "museum_type": "Museo (Arte,  historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Histórico y Militar de Chile",
+      "location": "Santiago",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Farmacia Prof. César Leyton G.",
+      "location": "Santiago",
+      "museum_type": "Museo (Arte - Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Artes Visuales",
+      "location": "Santiago",
+      "museum_type": "Museo (Arte - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de la Educación Gabriela Mistral",
+      "location": "Santiago",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Postal y Telegráfico",
+      "location": "Santiago",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Historia - Arte - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Arte Colonial de San Francisco",
+      "location": "Santiago",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Chileno de Arte Precolombino",
+      "location": "Santiago",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Santiago Casa Colorada",
+      "location": "Santiago",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo del Ahorro BancoEstado",
+      "location": "Santiago",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de la Solidaridad Salvador Allende",
+      "location": "Santiago",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Ciencia y Tecnología",
+      "location": "Santiago",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Colo-Colo",
+      "location": "Santiago",
+      "museum_type": "Museo (Deportes)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Numismático del Banco Central de Chile",
+      "location": "Santiago",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de la Memoria y los Derechos Humanos",
+      "location": "Santiago",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Arte Popular Americano Tomás Lago",
+      "location": "Santiago",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Violeta Parra",
+      "location": "Santiago",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Taller (Chile)",
+      "location": "Santiago",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "MAC Quinta Normal",
+      "location": "Santiago",
+      "museum_type": "Museo (Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Palacio Cousiño",
+      "location": "Santiago",
+      "museum_type": "Casa museo (Historia - Arte)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de la Guerra del Pacífico Domingo De Toro Herrera",
+      "location": "Santiago",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Sala Museo Gabriela Mistral",
+      "location": "Santiago",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Londres 38",
+      "location": "Santiago",
+      "museum_type": "Museo de sitio (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Bomberos de Santiago",
+      "location": "Santiago",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo del Profesor Lucila Godoy Alcayaga",
+      "location": "Santiago",
+      "museum_type": "Museo comunitario (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de Peluquería",
+      "location": "Santiago",
+      "museum_type": "Museo (Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Másonico",
+      "location": "Santiago",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Galería Gabriela Mistral",
+      "location": "Santiago",
+      "museum_type": "Sala de exposición museográfica (Arte)",
+      "ownership": "Público",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo del Sonido",
+      "location": "Santiago",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Comunitario del Barrio Matta Sur",
+      "location": "Santiago",
+      "museum_type": "Museo comunitario (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Centro Nacional del Patrimonio Fotográfico",
+      "location": "Santiago",
+      "museum_type": "Sala de exposición museográfica (Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Ralli Santiago",
+      "location": "Vitacura",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de la Moda",
+      "location": "Vitacura",
+      "museum_type": "Casa museo (Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Parroquial de Isla de Maipo",
+      "location": "Isla de Maipo",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Corporación Cultural de Talagante",
+      "location": "Talagante",
+      "museum_type": "Museo (Arte - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo Andino",
+      "location": "Buin",
+      "museum_type": "Museo (Arte - Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Casa Museo Félix Maruenda",
+      "location": "Buin",
+      "museum_type": "Casa museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Memorial Paine",
+      "location": "Paine",
+      "museum_type": "Museo de sitio (Historia)",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo del hongo",
+      "location": "Providencia",
+      "museum_type": "Museo de arte y ciencia",
+      "ownership": "Privado",
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "name": "Museo de la Gran Minería del Cobre",
+      "location": "Machalí",
+      "museum_type": "Museo (Historia,  minería)",
+      "ownership": "Privado",
+      "region": "Región del Libertador General Bernardo O'Higgins"
+    },
+    {
+      "name": "Museo Comunitario Casa Uno de Coya",
+      "location": "Machalí",
+      "museum_type": "Museo comunitario (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Privado",
+      "region": "Región del Libertador General Bernardo O'Higgins"
+    },
+    {
+      "name": "Museo Regional de Rancagua",
+      "location": "Rancagua",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región del Libertador General Bernardo O'Higgins"
+    },
+    {
+      "name": "Espacio Cultural Iglesia La Merced",
+      "location": "Rancagua",
+      "museum_type": "Sala de exposición museográfica (Arte - Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región del Libertador General Bernardo O'Higgins"
+    },
+    {
+      "name": "Museo Escolar Laguna Taguatagua",
+      "location": "San Vicente",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región del Libertador General Bernardo O'Higgins"
+    },
+    {
+      "name": "Museo Parroquial de Paredones",
+      "location": "Paredones",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región del Libertador General Bernardo O'Higgins"
+    },
+    {
+      "name": "Museo del Niño Rural",
+      "location": "Pichilemu",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región del Libertador General Bernardo O'Higgins"
+    },
+    {
+      "name": "Museo San José del Carmen de El Huique",
+      "location": "Palmilla",
+      "museum_type": "Casa museo (Historia)",
+      "ownership": "Público",
+      "region": "Región del Libertador General Bernardo O'Higgins"
+    },
+    {
+      "name": "Museo Lircunlauta",
+      "location": "San Fernando",
+      "museum_type": "Casa museo (Historia - Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Público",
+      "region": "Región del Libertador General Bernardo O'Higgins"
+    },
+    {
+      "name": "Museo de Colchagua",
+      "location": "Santa Cruz",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Privado",
+      "region": "Región del Libertador General Bernardo O'Higgins"
+    },
+    {
+      "name": "Museo de Arte y Artesanía de Linares",
+      "location": "Linares",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Público",
+      "region": "Región del Maule"
+    },
+    {
+      "name": "Museo de vida rural y campesina El Canario",
+      "location": "Longaví",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región del Maule"
+    },
+    {
+      "name": "Museo Histórico de Yerbas Buenas Casa del Brigadier Pareja",
+      "location": "Yerbas Buenas",
+      "museum_type": "Casa museo (Historia)",
+      "ownership": "Público",
+      "region": "Región del Maule"
+    },
+    {
+      "name": "Museo Histórico Religioso y Paleontológico de Curepto",
+      "location": "Curepto",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región del Maule"
+    },
+    {
+      "name": "Museo Arellano",
+      "location": "Empedrado",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Privado",
+      "region": "Región del Maule"
+    },
+    {
+      "name": "Centro Cultural Casas San Francisco",
+      "location": "Pelarco",
+      "museum_type": "Sala de exposición museográfica (Historia - Arte - Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región del Maule"
+    },
+    {
+      "name": "Museo O'Higginiano y de Bellas Artes de Talca",
+      "location": "Talca",
+      "museum_type": "Casa museo (Arte - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región del Maule"
+    },
+    {
+      "name": "Villa Cultural Huilquilemu Hernán Correa de la Cerda",
+      "location": "Talca",
+      "museum_type": "Museo (Arte - Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Privado",
+      "region": "Región del Maule"
+    },
+    {
+      "name": "Centro de Innovación Medioambiental",
+      "location": "Talca",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región del Maule"
+    },
+    {
+      "name": "Museo de Bomberos de Talca",
+      "location": "Talca",
+      "museum_type": "Museo (Historia - Arte)",
+      "ownership": "Privado",
+      "region": "Región del Maule"
+    },
+    {
+      "name": "Centro Cultural Casa Gonzalo Rojas",
+      "location": "Chillán",
+      "museum_type": "Centro cultural y Casa Museo (Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Granja Museo Doña Rita",
+      "location": "Chillán",
+      "museum_type": "Granja Museo",
+      "ownership": "Privado",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Museo Interactivo Claudio Arrau León",
+      "location": "Chillán",
+      "museum_type": "Casa Museo (Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Museo Internacional de la Gráfica",
+      "location": "Chillán",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Público",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Museo Marta Colvin",
+      "location": "Chillán",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Público",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Museo Municipal de Ciencias Naturales y Arqueológico Profesor Pedro Ramírez Fuentes",
+      "location": "Chillán",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Museo San Francisco de Chillán",
+      "location": "Chillán",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Privado",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Museo UNACH",
+      "location": "Chillán",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Privado",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Casa de la Cultura Museo Bernardo O'Higgins",
+      "location": "Chillán Viejo",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Minimuseo de Cobquecura",
+      "location": "Cobquecura",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Privado",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Museo Rostros y Voces de Cobquecura",
+      "location": "Cobquecura",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Museo Moñuga",
+      "location": "Ranguelmo,  Coelemu",
+      "museum_type": "Museo (Antropología)",
+      "ownership": "Público",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Santuario Cuna de Prat",
+      "location": "Ninhue",
+      "museum_type": "Casa museo (Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Museo Vivo Artenin",
+      "location": "Ninhue",
+      "museum_type": "Museo (Antropología)",
+      "ownership": "Público",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Itata Museo Antropológico",
+      "location": "Quirihue",
+      "museum_type": "Museo (Antropología)",
+      "ownership": "Público",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Casa Museo Violeta Parra",
+      "location": "San Carlos",
+      "museum_type": "Casa museo (Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Museo Casa Colonial Parador de San Nicolás",
+      "location": "San Nicolás",
+      "museum_type": "Granja Museo",
+      "ownership": "Privado",
+      "region": "Región de Ñuble"
+    },
+    {
+      "name": "Museo y Archivo Histórico de Arauco",
+      "location": "Arauco",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia - Arte)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Mapuche de Cañete",
+      "location": "Cañete",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo del Sindicato de Trabajadores Transitorio Ex Obrero de Enacar S.A Curanilahue",
+      "location": "Curanilahue",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Arqueológico Etnográfico e Histórico",
+      "location": "Lebu",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Minero de Lebu",
+      "location": "Lebu",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Público",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Tamaya",
+      "location": "Lebu",
+      "museum_type": "Sala de exposición museográfica (Historia - Arqueología,  antropología,  etnografía - Arte - Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Artequin Los Ángeles",
+      "location": "Los Ángeles",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Histórico Cultural Antuhuenu",
+      "location": "Nacimiento",
+      "museum_type": "Museo comunitario (Historia - Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Rural Butalevo",
+      "location": "Santa Bárbara",
+      "museum_type": "Casa museo (Arte - Historia - Arqueología,  antropología,  etnografía - Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Casa Cano",
+      "location": "Yumbel",
+      "museum_type": "Casa museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Municipal de Rere",
+      "location": "Yumbel",
+      "museum_type": "Museo (Historia - Ciencias naturales e historia natural - Arte - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Stom",
+      "location": "Chiguayante",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Historia - Arte - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Casa del Arte José Clemente Orozco",
+      "location": "Concepción",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Galería de la Historia de Concepción",
+      "location": "Concepción",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo de Historia Natural de Concepción",
+      "location": "Concepción",
+      "museum_type": "Museo (Arte - Historia - Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Geológico Profesor Lajos Biró Bagoczky",
+      "location": "Concepción",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo de Arte Sagrado de la UCSC",
+      "location": "Concepción",
+      "museum_type": "Museo (Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Regional de la Medicina Dr. Carlos Martínez Gaensly",
+      "location": "Concepción",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Histórico Minero Puchoco Schwager",
+      "location": "Coronel",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Multicultural e Histórico Raíces",
+      "location": "Coronel",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía - Arte - Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Multicultural e Histórico Cuenca del Carbón",
+      "location": "Coronel",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Pedro del Río Zañartu",
+      "location": "Hualpén",
+      "museum_type": "Casa museo (Arte - Historia - Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Histórico de Lota",
+      "location": "Lota",
+      "museum_type": "Museo (Arte - Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo Mina Chiflón del Diablo",
+      "location": "Lota",
+      "museum_type": "Museo de sitio (Historia - Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Parque Lota",
+      "location": "Lota",
+      "museum_type": "Parque patrimonial (Arte - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Centro Cultural Comunitario Monumento Histórico Pabellón 83",
+      "location": "Lota",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo de la Historia de Penco",
+      "location": "Penco",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Centro de Cultura Tradicional Curarrehue",
+      "location": "San Pedro de la Paz",
+      "museum_type": "Museo comunitario (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Reliquia Histórica Huáscar",
+      "location": "Talcahuano",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Público",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Poderoso (remolcador)",
+      "location": "Talcahuano",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región del Biobío"
+    },
+    {
+      "name": "Museo José Raimundo Ñancupil Baeza",
+      "location": "Nueva Imperial",
+      "museum_type": "Museo comunitario (Histórico)",
+      "ownership": "Privado",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Arqueológico de Cunco",
+      "location": "Cunco",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Municipal de Loncoche",
+      "location": "Loncoche",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Público",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Histórico de Melipeuco",
+      "location": "Melipeuco",
+      "museum_type": "Museo comunitario (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Parque Cuevas Volcánicas",
+      "location": "Pucón",
+      "museum_type": "Sala de exposición museográfica (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Casa Museo Padre Pancho",
+      "location": "Pucón",
+      "museum_type": "Casa museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Regional de la Araucanía",
+      "location": "Temuco",
+      "museum_type": "Museo (Arte - Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Nacional Ferroviario Pablo Neruda",
+      "location": "Temuco",
+      "museum_type": "Museo de sitio (Historia - Arte)",
+      "ownership": "Público",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo de la seguridad social",
+      "location": "Temuco",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Público",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Pabellón Araucanía",
+      "location": "Temuco",
+      "museum_type": "Sala de exposición museográfica",
+      "ownership": "Privado",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo de Arte Contemporáneo de Traiguén",
+      "location": "Traiguén",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Público",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Luis Villagra",
+      "location": "Traiguén",
+      "museum_type": "Museo (etnografía,  historia)",
+      "ownership": "Privado",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Leandro Penchulef",
+      "location": "Villarrica",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Histórico y Arqueológico Municipal de Villarrica",
+      "location": "Villarrica",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía - Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Histórico Julio Abasolo Aldea",
+      "location": "Angol",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia - Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Dillman S. Bullock",
+      "location": "Angol",
+      "museum_type": "Casa museo (Arte - Historia - Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Histórico de Purén",
+      "location": "Purén",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Mapuche de Purén",
+      "location": "Purén",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Histórico Comunal de Renaico",
+      "location": "Renaico",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de la Araucanía"
+    },
+    {
+      "name": "Museo Castillo San Pedro de Alcántara Isla Mancera",
+      "location": "Corral",
+      "museum_type": "Museo de sitio (Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo Escolar Hugo Gunkel",
+      "location": "Corral",
+      "museum_type": "Sala de exposición museográfica (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Molino Los Chilcos",
+      "location": "La Unión",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Centro Cultural La Unión",
+      "location": "La Unión",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo Tringlo",
+      "location": "Lago Ranco",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo Comunitario Despierta Hermano de Malalhue",
+      "location": "Lanco",
+      "museum_type": "Museo comunitario (Ciencias naturales e historia natural - Historia - Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo de los Volcanes (Chile)",
+      "location": "Panguipulli",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía - Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Centro Cultural Museo y Memoria de Neltume",
+      "location": "Panguipulli",
+      "museum_type": "Museo comunitario (Ciencias naturales e historia natural - Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo Histórico y Arqueológico Arturo Möller Sandrock",
+      "location": "Río Bueno",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo de Sitio Castillo de Niebla",
+      "location": "Valdivia",
+      "museum_type": "Museo de sitio (Historia - Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Público",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo Histórico y Antropológico Maurice van de Maele",
+      "location": "Valdivia",
+      "museum_type": "Casa museo (Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo de la Exploración Rudolph Amandus Philippi",
+      "location": "Valdivia",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Historia)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo de Arte Contemporáneo de Valdivia",
+      "location": "Valdivia",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo de la Catedral de Valdivia",
+      "location": "Valdivia",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Sala Museográfica Mira Valdivia",
+      "location": "Valdivia",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Centro de interpretación Patrimonial De Todas las Aguas del Mundo",
+      "location": "Valdivia",
+      "museum_type": "Sala de exposición museográfica (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo de las Telecomunicaciones (Chile)",
+      "location": "Valdivia",
+      "museum_type": "Museo (Telecomunicaciones)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Cárcel de Isla Teja",
+      "location": "Valdivia",
+      "museum_type": "Sitio de Memoria",
+      "ownership": "Público",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Submarino O'brien",
+      "location": "Valdivia",
+      "museum_type": "Historia",
+      "ownership": "Público",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Centro Humedales Río Cruces",
+      "location": "Valdivia",
+      "museum_type": "Museo (Ciencias Naturales)",
+      "ownership": "",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Casas y Parque Prochelle",
+      "location": "Valdivia",
+      "museum_type": "Sala de exposiciones",
+      "ownership": "Público",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Casa de la Memoria de los Derechos Humanos de Valdivia",
+      "location": "Valdivia",
+      "museum_type": "Sitio de Memoria",
+      "ownership": "Público",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Casa de la leche",
+      "location": "Valdivia",
+      "museum_type": "Museo sobre la industria lechera",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Casa del Fundo El Llolly",
+      "location": "Paillaco",
+      "museum_type": "Casa Museo",
+      "ownership": "",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo Escolar Juan Bosch",
+      "location": "Niebla (Chile)",
+      "museum_type": "Museo (Ciencias naturales y objetos patrimoniales)",
+      "ownership": "Privado",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Casa de la Cultura de Máfil",
+      "location": "Máfil",
+      "museum_type": "Casa Museo",
+      "ownership": "Público",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Centro cultural Flora Zaffaroni",
+      "location": "Futrono",
+      "museum_type": "Casa Museo",
+      "ownership": "",
+      "region": "Región de los Ríos"
+    },
+    {
+      "name": "Museo Regional de Ancud",
+      "location": "Ancud",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte - Ciencias naturales e historia natural - Historia)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Fundación Amigos de las iglesias de Chiloé",
+      "location": "Ancud",
+      "museum_type": "Sala de exposición museográfica (Arqueología,  antropología,  etnografía - Historia - Arte)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo de Historia Natural de Chiloé",
+      "location": "Ancud",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Casa Museo Luisa Chijani",
+      "location": "Ancud",
+      "museum_type": "Casa museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo de Arte Moderno Chiloé",
+      "location": "Castro",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Viviente de las Tradiciones Chonchinas",
+      "location": "Chonchi",
+      "museum_type": "Casa museo (Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo de Dalcahue",
+      "location": "Dalcahue",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arte - Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Colonial Alemán de Frutillar",
+      "location": "Frutillar",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Comunal de Futaleufú",
+      "location": "Futaleufú",
+      "museum_type": "Sala de exposición museográfica (Ciencias naturales e historia natural - Historia)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Patrimonial Rubén Gómez Ojeda",
+      "location": "Maullín",
+      "museum_type": "Sala de exposición museográfica (Historia - Arte - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Interactivo de Osorno",
+      "location": "Osorno",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Surazo",
+      "location": "Osorno",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Sala Patrimonial Fuerte Reina Luisa",
+      "location": "Osorno",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo y Archivo Histórico Municipal de Osorno",
+      "location": "Osorno",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Pinacoteca Municipal De Osorno",
+      "location": "Osorno",
+      "museum_type": "Sala de exposición museográfica (Arte)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Sala Museográfica del Pleistoceno",
+      "location": "Osorno",
+      "museum_type": "Sala de exposición museográfica (Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo de la Imaginación Infantil",
+      "location": "Osorno",
+      "museum_type": "Museo (Arte)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Histórico de Puerto Montt",
+      "location": "Puerto Montt",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo de Piedras de Monte Verde",
+      "location": "Puerto Montt",
+      "museum_type": "Museo (Arqueología,  historia)",
+      "ownership": "Desconocido",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo de Monte Verde",
+      "location": "Puerto Montt",
+      "museum_type": "Museo (Arqueología,  historia)",
+      "ownership": "Proyecto",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Antonio Felmer",
+      "location": "Puerto Varas",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Pablo Fierro",
+      "location": "Puerto Varas",
+      "museum_type": "Museo (Historia,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo de Antigüedades de casa Sidra",
+      "location": "Purranque",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Auto Museum Moncopulli",
+      "location": "Puyehue",
+      "museum_type": "Museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Histórico de Puyehue",
+      "location": "Puyehue",
+      "museum_type": "Sala de exposición museográfica (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Refugio de Navegantes",
+      "location": "Queilén",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Parque Tantauco",
+      "location": "Quellón",
+      "museum_type": "Museo de sitio (Historia - Arqueología,  antropología,  etnografía - Arte - Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Histórico Don Paulino",
+      "location": "Quemchi",
+      "museum_type": "Casa museo (Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Casa Museo Francisco Coloane",
+      "location": "Quemchi",
+      "museum_type": "Casa museo (Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Arqueológico y Etnográfico de Achao",
+      "location": "Quinchao",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de los Lagos"
+    },
+    {
+      "name": "Museo Rural Pioneros del Baker",
+      "location": "Cochrane",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte - Ciencias naturales e historia natural - Historia)",
+      "ownership": "Privado",
+      "region": "Región de Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "name": "Museo Municipal de Cochrane",
+      "location": "Cochrane",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "name": "Museo Regional de Aysén",
+      "location": "Coihaique",
+      "museum_type": "Museo (Ciencias naturales e historia natural - Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "name": "Museo los Colonos de Nuestra Tierra",
+      "location": "Coihaique",
+      "museum_type": "Sala de exposición museográfica (Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "name": "Museo El Mate",
+      "location": "Coihaique",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Público",
+      "region": "Región de Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "name": "Museo de Los Pioneros",
+      "location": "Coihaique",
+      "museum_type": "Sala de exposición museográfica (Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "name": "Museo de la Colonización",
+      "location": "Coihaique",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Público",
+      "region": "Región de Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "name": "Museo Valle de la Luna",
+      "location": "Coihaique",
+      "museum_type": "Sala de exposición museográfica (Historia - Arqueología,  antropología,  etnografía - Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "name": "Museo Restaurante Bajo Marquesina de Coyhaique",
+      "location": "Coihaique",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Privado",
+      "region": "Región de Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "name": "Museo Municipal de Melinka",
+      "location": "Guaitecas",
+      "museum_type": "Sala de exposición museográfica (Arqueología,  antropología,  etnografía - Historia - Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "name": "Museo de la Patagonia Padre Antonio Ronchi",
+      "location": "O'Higgins",
+      "museum_type": "Museo comunitario (Historia)",
+      "ownership": "Público",
+      "region": "Región de Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "name": "Museo de Sitio de Puerto Cristal",
+      "location": "Río Ibáñez",
+      "museum_type": "Parque patrimonial (Historia)",
+      "ownership": "Privado",
+      "region": "Región de Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "name": "Museo Antropológico Martín Gusinde",
+      "location": "Cabo de Hornos",
+      "museum_type": "Museo (Historia - Ciencias naturales e historia natural - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo Municipal Fernando Cordero Rusque",
+      "location": "Porvenir",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Público",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo de Cerro Sombrero",
+      "location": "Primavera",
+      "museum_type": "Sala de exposición museográfica (Arqueología,  antropología,  etnografía - Historia - Arte)",
+      "ownership": "Público",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo Histórico Municipalidad Natales",
+      "location": "Puerto Natales",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte)",
+      "ownership": "Público",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo Del Recuerdo Punta Arenas",
+      "location": "Punta Arenas",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia - Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo del Estrecho",
+      "location": "Punta Arenas",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Ciencias naturales e historia natural - Historia - Arte)",
+      "ownership": "Privado",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo Naval de Punta Arenas",
+      "location": "Punta Arenas",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Ciencias naturales e historia natural - Historia - Arte)",
+      "ownership": "Público",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo Regional de Magallanes",
+      "location": "Punta Arenas",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo Salesiano Maggiorino Borgatello",
+      "location": "Punta Arenas",
+      "museum_type": "Museo (Historia - Arqueología,  antropología,  etnografía - Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Parque Étnico Keu Ken",
+      "location": "Punta Arenas",
+      "museum_type": "Parque patrimonial (Historia - Arqueología,  antropología,  etnografía)",
+      "ownership": "Privado",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo de Historia Natural de Río Seco",
+      "location": "Punta Arenas",
+      "museum_type": "Museo (Ciencias naturales e historia natural)",
+      "ownership": "Privado",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo Nao Victoria",
+      "location": "Punta Arenas",
+      "museum_type": "Museo de sitio (Historia)",
+      "ownership": "Privado",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Centro de informaciones isla Magdalena",
+      "location": "Punta Arenas",
+      "museum_type": "Museo de sitio (Ciencias naturales e historia natural)",
+      "ownership": "Público",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo Municipal de Río Verde",
+      "location": "Río Verde",
+      "museum_type": "Sala de exposición museográfica (Arqueología,  antropología,  etnografía - Arte - Historia)",
+      "ownership": "Público",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Casa-Museo Alberto Baeriswyl",
+      "location": "Timaukel",
+      "museum_type": "Casa museo (Historia)",
+      "ownership": "Privado",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo de Villa Cerro Castillo",
+      "location": "Torres del Paine",
+      "museum_type": "Museo (Arqueología,  antropología,  etnografía - Historia)",
+      "ownership": "Público",
+      "region": "Región de Magallanes y Antártica Chilena"
+    },
+    {
+      "name": "Museo Base Presidente Gabriel González Videla",
+      "location": "Antártica chilena",
+      "museum_type": "Sala de exposición museográfica (Historia)",
+      "ownership": "Público",
+      "region": "Región de Magallanes y Antártica Chilena"
+    }
+  ],
+  "meta": {
+    "title": "Museos de Chile por región - Free Download",
+    "description": "Listado de museos de Chile por región, con su ubicación, tipo de colección y tipo de propiedad. Contains 336 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Museos de Chile por región | ListBase",
+    "seo_description": "Download Museos de Chile por región — 336 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 336 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3AMuseos_de_Chile"
+    ]
+  }
+}
