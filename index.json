@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2027-01-01T02:24:50.842Z",
-  "total_datasets": 689,
-  "total_records": 444844,
+  "generated": "2027-01-01T02:25:00.303Z",
+  "total_datasets": 690,
+  "total_records": 444860,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "entertainment",
@@ -1436,6 +1436,38 @@
         "xlsx": {
           "name": "es-universidades-de-paraguay_ES.xlsx",
           "size": 9031
+        }
+      }
+    },
+    {
+      "id": "es-universidades-de-uruguay",
+      "name": "Universidades e institutos universitarios de Uruguay",
+      "category": "education",
+      "record_count": 16,
+      "columns": [
+        "institution",
+        "institution_type",
+        "acronym",
+        "founded",
+        "main_campus",
+        "other_campuses",
+        "faculties",
+        "undergraduate",
+        "postgraduate",
+        "technical",
+        "students_2018"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3AUniversidades_de_Uruguay",
+      "updated": "2027-01",
+      "size": 10055,
+      "files": {
+        "csv": {
+          "name": "es-universidades-de-uruguay_ES.csv",
+          "size": 3748
+        },
+        "xlsx": {
+          "name": "es-universidades-de-uruguay_ES.xlsx",
+          "size": 8686
         }
       }
     },

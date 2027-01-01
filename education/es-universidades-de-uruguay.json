@@ -1,0 +1,289 @@
+{
+  "id": "es-universidades-de-uruguay",
+  "name": "Universidades e institutos universitarios de Uruguay",
+  "title": "Universidades e institutos universitarios de Uruguay",
+  "description": "Listado de universidades e institutos universitarios de Uruguay con fecha de fundación, sedes y número de alumnos en 2018.",
+  "category": "education",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3AUniversidades_de_Uruguay",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3AUniversidades_de_Uruguay",
+  "updated": "2027-01",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "institution",
+      "label": "Institution",
+      "type": "string"
+    },
+    {
+      "key": "institution_type",
+      "label": "Institution Type",
+      "type": "string"
+    },
+    {
+      "key": "acronym",
+      "label": "Acronym",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "main_campus",
+      "label": "Main Campus",
+      "type": "string"
+    },
+    {
+      "key": "other_campuses",
+      "label": "Other Campuses",
+      "type": "string"
+    },
+    {
+      "key": "faculties",
+      "label": "Faculties",
+      "type": "string"
+    },
+    {
+      "key": "undergraduate",
+      "label": "Undergraduate",
+      "type": "number"
+    },
+    {
+      "key": "postgraduate",
+      "label": "Postgraduate",
+      "type": "number"
+    },
+    {
+      "key": "technical",
+      "label": "Technical",
+      "type": "number"
+    },
+    {
+      "key": "students_2018",
+      "label": "Students 2018",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "institution": "Universidad de la República",
+      "institution_type": "Universidades públicas",
+      "acronym": "UdelaR",
+      "founded": "1849",
+      "main_campus": "Montevideo",
+      "other_campuses": "Artigas; Fray Bentos; Maldonado; Melo; Minas; Paysandú; Rivera; Rocha; Salto; Tacuarembó; Treinta y Tres",
+      "faculties": "Fac. de Derecho; Fac. de Medicina; Fac. de Veterinaria; Fac. de Química; Fac. de Agronomía; Fac. de Arq., Diseño y Urb.; Fac. de Odontología; Fac. de CC.EE. y Adm.; Fac. de Ingeniería; Fac. de Humanid. y CC. Ed.; Fac. de Ciencias Sociales; Fac. de Psicología; Fac. de Ciencias; Fac. de Enfermería; Fac. de Información y Com.; Fac. de Artes",
+      "undergraduate": "103",
+      "postgraduate": "138",
+      "technical": "188",
+      "students_2018": "184 230"
+    },
+    {
+      "institution": "Universidad Tecnológica",
+      "institution_type": "Universidades públicas",
+      "acronym": "UTEC",
+      "founded": "2012",
+      "main_campus": "Montevideo",
+      "other_campuses": "Durazno; Fray Bentos; La Paz; Mercedes; Nueva Helvecia; Paysandú; Rivera",
+      "faculties": "No tiene",
+      "undergraduate": "14",
+      "postgraduate": "",
+      "technical": "10",
+      "students_2018": "1107"
+    },
+    {
+      "institution": "Universidad ORT Uruguay",
+      "institution_type": "Universidades privadas",
+      "acronym": "ORT",
+      "founded": "1996",
+      "main_campus": "Montevideo",
+      "other_campuses": "No tiene",
+      "faculties": "Fac. de Ingeniería; Fac. de Arquitectura; Fac. de Adm. y CC. Sociales; Inst. de Educación; Fac. de Comunicación; Fac. de Diseño; Inst. de Dermatología",
+      "undergraduate": "25",
+      "postgraduate": "17",
+      "technical": "51",
+      "students_2018": "7080"
+    },
+    {
+      "institution": "Universidad Centro Lat. de Economía Humana",
+      "institution_type": "Universidades privadas",
+      "acronym": "CLAEH",
+      "founded": "2017",
+      "main_campus": "Montevideo",
+      "other_campuses": "Punta del Este; Tacuarembó",
+      "faculties": "Fac. de Derecho; Fac. de Medicina; Fac. de la Cultura",
+      "undergraduate": "",
+      "postgraduate": "",
+      "technical": "",
+      "students_2018": "465"
+    },
+    {
+      "institution": "Universidad Católica del Uruguay",
+      "institution_type": "Universidades privadas",
+      "acronym": "UCU",
+      "founded": "1984",
+      "main_campus": "Montevideo",
+      "other_campuses": "Punta del Este; Salto",
+      "faculties": "Fac. de Ciencias de la Salud; Fac. de Ciencias Empresariales; Fac. de Hum. y Artes Liberales; Fac. de Ingeniería y Tecn.; Esc. de Postgrados; UCU Business School",
+      "undergraduate": "53",
+      "postgraduate": "36",
+      "technical": "20",
+      "students_2018": "6026"
+    },
+    {
+      "institution": "Universidad de Montevideo",
+      "institution_type": "Universidades privadas",
+      "acronym": "UM",
+      "founded": "1997",
+      "main_campus": "Montevideo",
+      "other_campuses": "No tiene",
+      "faculties": "Fac. de CC. Empr. y Economía; Fac. de Derecho; Fac. de Comunicación; Fac. de Humanidades y Ed.; Fac. de Ingeniería; Esc. de Negocios (IEEM); Centro de Ciencias Biomédicas; Centro de Psicología",
+      "undergraduate": "27",
+      "postgraduate": "20",
+      "technical": "35",
+      "students_2018": "2727"
+    },
+    {
+      "institution": "Universidad de la Empresa",
+      "institution_type": "Universidades privadas",
+      "acronym": "UDE",
+      "founded": "1998",
+      "main_campus": "Montevideo",
+      "other_campuses": "Colonia; Punta del Este",
+      "faculties": "Facultad de Ingeniería; Facultad de Ciencias Agrarias; Facultad de Ciencias Emp.; Facultad de Ciencias Jurídicas; Facultad de Diseño y Com.; Facultad de Educación; Escuela de Desarrollo Emp.; Departamento de Posgrados",
+      "undergraduate": "",
+      "postgraduate": "",
+      "technical": "",
+      "students_2018": "2965"
+    },
+    {
+      "institution": "Instituto Universitario Mons. Mariano Soler",
+      "institution_type": "Institutos universitarios privados",
+      "acronym": "IUMMS",
+      "founded": "2004",
+      "main_campus": "Montevideo",
+      "other_campuses": "No tiene",
+      "faculties": "Fac. de Teología; Inst. de Ciencias Religiosas",
+      "undergraduate": "2",
+      "postgraduate": "1",
+      "technical": "1",
+      "students_2018": "52"
+    },
+    {
+      "institution": "Instituto Universitario Elbio Fernández",
+      "institution_type": "Institutos universitarios privados",
+      "acronym": "",
+      "founded": "2022",
+      "main_campus": "Montevideo",
+      "other_campuses": "No tiene",
+      "faculties": "No tiene",
+      "undergraduate": "",
+      "postgraduate": "",
+      "technical": "",
+      "students_2018": "65"
+    },
+    {
+      "institution": "Instituto Metodista Universitario Crandon",
+      "institution_type": "Institutos universitarios privados",
+      "acronym": "IMUC",
+      "founded": "2003",
+      "main_campus": "Montevideo",
+      "other_campuses": "No tiene",
+      "faculties": "No tiene",
+      "undergraduate": "",
+      "postgraduate": "",
+      "technical": "",
+      "students_2018": "30"
+    },
+    {
+      "institution": "Instituto Universitario Francisco de Asís",
+      "institution_type": "Institutos universitarios privados",
+      "acronym": "",
+      "founded": "2001",
+      "main_campus": "Maldonado",
+      "other_campuses": "No tiene",
+      "faculties": "No tiene",
+      "undergraduate": "",
+      "postgraduate": "",
+      "technical": "",
+      "students_2018": "440"
+    },
+    {
+      "institution": "Instituto Universitario Centro de Docencia, Investigación e Información del Aprendizaje",
+      "institution_type": "Institutos universitarios privados",
+      "acronym": "",
+      "founded": "2001",
+      "main_campus": "Montevideo",
+      "other_campuses": "No tiene",
+      "faculties": "No tiene",
+      "undergraduate": "",
+      "postgraduate": "",
+      "technical": "",
+      "students_2018": "125"
+    },
+    {
+      "institution": "Instituto Univ. Asoc. Cristiana de Jóvenes",
+      "institution_type": "Institutos universitarios privados",
+      "acronym": "IUACJ",
+      "founded": "2000",
+      "main_campus": "Montevideo",
+      "other_campuses": "Maldonado",
+      "faculties": "No tiene",
+      "undergraduate": "",
+      "postgraduate": "",
+      "technical": "",
+      "students_2018": "464"
+    },
+    {
+      "institution": "Instituto Univ. Fundación Politécnico",
+      "institution_type": "Institutos universitarios privados",
+      "acronym": "",
+      "founded": "2013",
+      "main_campus": "Maldonado",
+      "other_campuses": "No tiene",
+      "faculties": "No tiene",
+      "undergraduate": "",
+      "postgraduate": "",
+      "technical": "",
+      "students_2018": "20"
+    },
+    {
+      "institution": "Instituto Univ. de Postgrado en Psicoanálisis (Asoc. Psic. del Uruguay)",
+      "institution_type": "Institutos universitarios privados",
+      "acronym": "",
+      "founded": "2003",
+      "main_campus": "",
+      "other_campuses": "No tiene",
+      "faculties": "No tiene",
+      "undergraduate": "",
+      "postgraduate": "",
+      "technical": "",
+      "students_2018": ""
+    },
+    {
+      "institution": "Instituto Univ. Centro de Est. y Diagnóstico de las Disgnacias del Uruguay",
+      "institution_type": "Institutos universitarios privados",
+      "acronym": "",
+      "founded": "2005",
+      "main_campus": "",
+      "other_campuses": "No tiene",
+      "faculties": "No tiene",
+      "undergraduate": "",
+      "postgraduate": "",
+      "technical": "",
+      "students_2018": ""
+    }
+  ],
+  "meta": {
+    "title": "Universidades e institutos universitarios de Uruguay - Free Download",
+    "description": "Listado de universidades e institutos universitarios de Uruguay con fecha de fundación, sedes y número de alumnos en 2018. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Universidades e institutos universitarios de Uruguay | ListBase",
+    "seo_description": "Download Universidades e institutos universitarios de Uruguay — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3AUniversidades_de_Uruguay"
+    ]
+  }
+}
