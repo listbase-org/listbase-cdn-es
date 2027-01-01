@@ -1,0 +1,84 @@
+{
+  "id": "es-constituciones-peru-duracion",
+  "name": "Constituciones de la República del Perú según su duración",
+  "title": "Constituciones de la República del Perú según su duración",
+  "description": "Relación de constituciones peruanas ordenada según la duración de su vigencia indicada por la fuente.",
+  "category": "law",
+  "source": "https://es.wikipedia.org/wiki/Historia_constitucional_de_Per%C3%BA",
+  "source_url": "https://es.wikipedia.org/wiki/Historia_constitucional_de_Per%C3%BA",
+  "updated": "2027-01",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "constitution",
+      "label": "Constitution",
+      "type": "string"
+    },
+    {
+      "key": "duration",
+      "label": "Duration",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "constitution": "Constitución Política del Perú de 1860",
+      "duration": "6 años, 9 meses y 16 días (1860-1867) 52 años y 12 días (1868-1920)"
+    },
+    {
+      "constitution": "Constitución Política del Perú de 1933",
+      "duration": "47 años, 3 meses y 19 días"
+    },
+    {
+      "constitution": "Constitución Política del Perú de 1993",
+      "duration": "33 años"
+    },
+    {
+      "constitution": "Constitución Política del Perú de 1839",
+      "duration": "15 años, 8 meses y 17 días"
+    },
+    {
+      "constitution": "Constitución para la República del Perú de 1979",
+      "duration": "13 años, 5 meses y 4 días"
+    },
+    {
+      "constitution": "Constitución para la República del Perú de 1920",
+      "duration": "13 años, 2 meses y 22 días"
+    },
+    {
+      "constitution": "Constitución Política de la República Peruana de 1828",
+      "duration": "6 años, 9 meses y 16 días"
+    },
+    {
+      "constitution": "Constitución de la República Peruana de 1856",
+      "duration": "4 años y 25 días"
+    },
+    {
+      "constitution": "Constitución Política de la República Peruana de 1834",
+      "duration": "2 años, 1 mes y 26 días"
+    },
+    {
+      "constitution": "Constitución Política de la República Peruana de 1823",
+      "duration": "9 meses y 7 días"
+    },
+    {
+      "constitution": "Constitución Política del Perú de 1867",
+      "duration": "4 meses y 8 días"
+    },
+    {
+      "constitution": "Constitución Política del Perú de 1826",
+      "duration": "1 mes y 18 días"
+    }
+  ],
+  "meta": {
+    "title": "Constituciones de la República del Perú según su duración - Free Download",
+    "description": "Relación de constituciones peruanas ordenada según la duración de su vigencia indicada por la fuente. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Constituciones de la República del Perú según su duración | ListBase",
+    "seo_description": "Download Constituciones de la República del Perú según su duración — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Historia_constitucional_de_Per%C3%BA"
+    ]
+  }
+}

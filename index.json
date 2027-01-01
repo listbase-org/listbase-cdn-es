@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2027-01-01T02:25:00.303Z",
-  "total_datasets": 690,
-  "total_records": 444860,
+  "generated": "2027-01-01T02:25:09.404Z",
+  "total_datasets": 691,
+  "total_records": 444872,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -5040,6 +5040,29 @@
         "xlsx": {
           "name": "es-vocabulario-dialecto-murciano_ES.xlsx",
           "size": 29891
+        }
+      }
+    },
+    {
+      "id": "es-constituciones-peru-duracion",
+      "name": "Constituciones de la República del Perú según su duración",
+      "category": "law",
+      "record_count": 12,
+      "columns": [
+        "constitution",
+        "duration"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Historia_constitucional_de_Per%C3%BA",
+      "updated": "2027-01",
+      "size": 3136,
+      "files": {
+        "csv": {
+          "name": "es-constituciones-peru-duracion_ES.csv",
+          "size": 970
+        },
+        "xlsx": {
+          "name": "es-constituciones-peru-duracion_ES.xlsx",
+          "size": 7058
         }
       }
     },
