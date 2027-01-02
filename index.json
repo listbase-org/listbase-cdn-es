@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2027-01-02T02:20:49.965Z",
-  "total_datasets": 693,
-  "total_records": 444926,
+  "generated": "2027-01-02T02:20:58.414Z",
+  "total_datasets": 694,
+  "total_records": 444958,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -4447,6 +4447,34 @@
         "xlsx": {
           "name": "es-batallas-independencia-de-mexico_ES.xlsx",
           "size": 8352
+        }
+      }
+    },
+    {
+      "id": "es-emires-sultanes-nazaries-granada",
+      "name": "Emires y sultanes nazaríes de Granada",
+      "category": "history",
+      "record_count": 32,
+      "columns": [
+        "name",
+        "dynastic_relation",
+        "born",
+        "reign_start",
+        "reign_end",
+        "died",
+        "title"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Anexo%3AEmires_y_sultanes_nazar%C3%ADes_de_Granada",
+      "updated": "2027-01",
+      "size": 9571,
+      "files": {
+        "csv": {
+          "name": "es-emires-sultanes-nazaries-granada_ES.csv",
+          "size": 3127
+        },
+        "xlsx": {
+          "name": "es-emires-sultanes-nazaries-granada_ES.xlsx",
+          "size": 8389
         }
       }
     },

@@ -1,0 +1,349 @@
+{
+  "id": "es-emires-sultanes-nazaries-granada",
+  "name": "Emires y sultanes nazaríes de Granada",
+  "title": "Emires y sultanes nazaríes de Granada",
+  "description": "Lista de los emires y sultanes nazaríes de Granada, con fechas de reinado, nacimiento y muerte y su relación dinástica.",
+  "category": "history",
+  "source": "https://es.wikipedia.org/wiki/Anexo%3AEmires_y_sultanes_nazar%C3%ADes_de_Granada",
+  "source_url": "https://es.wikipedia.org/wiki/Anexo%3AEmires_y_sultanes_nazar%C3%ADes_de_Granada",
+  "updated": "2027-01",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "dynastic_relation",
+      "label": "Dynastic Relation",
+      "type": "string"
+    },
+    {
+      "key": "born",
+      "label": "Born",
+      "type": "number"
+    },
+    {
+      "key": "reign_start",
+      "label": "Reign Start",
+      "type": "number"
+    },
+    {
+      "key": "reign_end",
+      "label": "Reign End",
+      "type": "string"
+    },
+    {
+      "key": "died",
+      "label": "Died",
+      "type": "string"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Alhamar; (Muhámmad I)",
+      "dynastic_relation": "Fundador",
+      "born": "1194",
+      "reign_start": "1238",
+      "reign_end": "20 de enero de 1273",
+      "died": "20 de enero de 1273",
+      "title": "Emir"
+    },
+    {
+      "name": "Muhámmad II",
+      "dynastic_relation": "Hijo del anterior",
+      "born": "1235",
+      "reign_start": "20 de enero de 1273",
+      "reign_end": "7 de abril de 1302",
+      "died": "7 de abril de 1302",
+      "title": "Emir"
+    },
+    {
+      "name": "Muhámmad III",
+      "dynastic_relation": "Hijo del anterior",
+      "born": "15 de agosto de 1257",
+      "reign_start": "7 de abril de 1302",
+      "reign_end": "14 de marzo de 1309",
+      "died": "21 de enero de 1314",
+      "title": "Emir"
+    },
+    {
+      "name": "Nasr",
+      "dynastic_relation": "Hermano del anterior",
+      "born": "2 de noviembre de 1287",
+      "reign_start": "14 de marzo de 1309",
+      "reign_end": "8 de febrero de 1314",
+      "died": "16 de noviembre de 1322",
+      "title": "Emir"
+    },
+    {
+      "name": "Ismaíl I",
+      "dynastic_relation": "Primo del anterior",
+      "born": "1279",
+      "reign_start": "8 de febrero de 1314",
+      "reign_end": "1325",
+      "died": "1325",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad IV",
+      "dynastic_relation": "Hijo del anterior",
+      "born": "1315",
+      "reign_start": "1325",
+      "reign_end": "25 de agosto de 1333",
+      "died": "25 de agosto de 1333",
+      "title": "Sultán"
+    },
+    {
+      "name": "Yúsuf I",
+      "dynastic_relation": "Hermano del anterior",
+      "born": "1318",
+      "reign_start": "25 de agosto de 1333",
+      "reign_end": "19 de octubre de 1354",
+      "died": "19 de octubre de 1354",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad V",
+      "dynastic_relation": "Hijo del anterior",
+      "born": "1338",
+      "reign_start": "19 de octubre de 1354",
+      "reign_end": "21 de agosto de 1359",
+      "died": "16 de enero de 1391",
+      "title": "Sultán"
+    },
+    {
+      "name": "Ismaíl II",
+      "dynastic_relation": "Hermano del anterior",
+      "born": "1339",
+      "reign_start": "21 de agosto de 1359",
+      "reign_end": "28 de junio de 1360",
+      "died": "28 de junio de 1360",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad VI",
+      "dynastic_relation": "Sobrino-nieto de Ismaíl I",
+      "born": "1332",
+      "reign_start": "28 de junio de 1360",
+      "reign_end": "25 de abril de 1362",
+      "died": "25 de abril de 1362",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad V; 2.ª vez",
+      "dynastic_relation": "Hijo de Yúsuf I",
+      "born": "1338",
+      "reign_start": "25 de abril de 1362",
+      "reign_end": "16 de enero de 1391",
+      "died": "16 de enero de 1391",
+      "title": "Sultán"
+    },
+    {
+      "name": "Yúsuf II",
+      "dynastic_relation": "Hijo del anterior",
+      "born": "¿?",
+      "reign_start": "16 de enero de 1391",
+      "reign_end": "1392",
+      "died": "1392",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad VII",
+      "dynastic_relation": "Hijo del anterior",
+      "born": "1370",
+      "reign_start": "1392",
+      "reign_end": "13 de mayo de 1408",
+      "died": "13 de mayo de 1408",
+      "title": "Sultán"
+    },
+    {
+      "name": "Yúsuf III",
+      "dynastic_relation": "Hermano del anterior",
+      "born": "1376",
+      "reign_start": "1408",
+      "reign_end": "1417",
+      "died": "1417",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad VIII",
+      "dynastic_relation": "Hijo del anterior",
+      "born": "1396",
+      "reign_start": "1417",
+      "reign_end": "1419",
+      "died": "1431",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad IX",
+      "dynastic_relation": "Nieto de Muhámmad V",
+      "born": "1409",
+      "reign_start": "1419",
+      "reign_end": "1427",
+      "died": "1454",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad VIII; 2.ª vez",
+      "dynastic_relation": "Hijo de Yúsuf III",
+      "born": "1409",
+      "reign_start": "1427",
+      "reign_end": "1429",
+      "died": "1431",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad IX; 2.ª vez",
+      "dynastic_relation": "Nieto de Muhámmad V",
+      "born": "1409",
+      "reign_start": "1429",
+      "reign_end": "1431",
+      "died": "1454",
+      "title": "Sultán"
+    },
+    {
+      "name": "Yúsuf IV",
+      "dynastic_relation": "Nieto de Muhámmad VI",
+      "born": "¿?",
+      "reign_start": "1431",
+      "reign_end": "1432",
+      "died": "1432",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad IX; 3.ª vez",
+      "dynastic_relation": "Nieto de Muhámmad V",
+      "born": "1409",
+      "reign_start": "1432",
+      "reign_end": "1445",
+      "died": "1454",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad X",
+      "dynastic_relation": "Hijo de Muhámmad VIII",
+      "born": "1414",
+      "reign_start": "1445",
+      "reign_end": "1445",
+      "died": "1447",
+      "title": "Sultán"
+    },
+    {
+      "name": "Yúsuf V",
+      "dynastic_relation": "Sobrino de Muhámmad IX",
+      "born": "¿?",
+      "reign_start": "1445",
+      "reign_end": "1446",
+      "died": "1462",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad X; 2.ª vez",
+      "dynastic_relation": "Hijo de Muhámmad VIII",
+      "born": "1414",
+      "reign_start": "1446",
+      "reign_end": "1447",
+      "died": "1447",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad IX; 4.ª vez",
+      "dynastic_relation": "nieto de Muhámmad V",
+      "born": "1409",
+      "reign_start": "1447",
+      "reign_end": "1454",
+      "died": "1454",
+      "title": "Sultán"
+    },
+    {
+      "name": "Abu Nasr Saad",
+      "dynastic_relation": "nieto de Yúsuf II",
+      "born": "¿?",
+      "reign_start": "1454",
+      "reign_end": "1462",
+      "died": "1464",
+      "title": "Sultán"
+    },
+    {
+      "name": "Yúsuf V; 2.ª vez",
+      "dynastic_relation": "sobrino de Muhámmad IX",
+      "born": "¿?",
+      "reign_start": "1462",
+      "reign_end": "1462",
+      "died": "1462",
+      "title": "Sultán"
+    },
+    {
+      "name": "Abu Nasr Saad; 2.ª vez",
+      "dynastic_relation": "nieto de Yúsuf II",
+      "born": "¿?",
+      "reign_start": "1462",
+      "reign_end": "1464",
+      "died": "1464",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muley Hacén; (Abu ul-Hasan ‘Ali)",
+      "dynastic_relation": "hijo del anterior",
+      "born": "¿?",
+      "reign_start": "1464",
+      "reign_end": "1482",
+      "died": "1485",
+      "title": "Sultán"
+    },
+    {
+      "name": "Boabdil; (Muhámmad XI)",
+      "dynastic_relation": "hijo del anterior",
+      "born": "1459",
+      "reign_start": "1482",
+      "reign_end": "1483",
+      "died": "1533",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muley Hacén; (Abu ul-Hasan ‘Ali); 2.ª vez",
+      "dynastic_relation": "padre del anterior",
+      "born": "¿?",
+      "reign_start": "1483",
+      "reign_end": "1485",
+      "died": "1485",
+      "title": "Sultán"
+    },
+    {
+      "name": "Muhámmad XII",
+      "dynastic_relation": "hermano del anterior",
+      "born": "¿?",
+      "reign_start": "1485",
+      "reign_end": "1486",
+      "died": "¿?",
+      "title": "Sultán"
+    },
+    {
+      "name": "Boabdil; (Muhámmad XI); 2.ª vez",
+      "dynastic_relation": "sobrino del anterior",
+      "born": "1459",
+      "reign_start": "1486",
+      "reign_end": "1492",
+      "died": "1533",
+      "title": "Sultán"
+    }
+  ],
+  "meta": {
+    "title": "Emires y sultanes nazaríes de Granada - Free Download",
+    "description": "Lista de los emires y sultanes nazaríes de Granada, con fechas de reinado, nacimiento y muerte y su relación dinástica. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Emires y sultanes nazaríes de Granada | ListBase",
+    "seo_description": "Download Emires y sultanes nazaríes de Granada — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Anexo%3AEmires_y_sultanes_nazar%C3%ADes_de_Granada"
+    ]
+  }
+}
