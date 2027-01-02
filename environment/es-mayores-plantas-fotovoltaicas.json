@@ -1,0 +1,221 @@
+{
+  "id": "es-mayores-plantas-fotovoltaicas",
+  "name": "Mayores plantas fotovoltaicas de España",
+  "title": "Mayores plantas fotovoltaicas de España",
+  "description": "Principales plantas solares fotovoltaicas de España, con su potencia pico y fecha de finalización.",
+  "category": "environment",
+  "source": "https://es.wikipedia.org/wiki/Energ%C3%ADa_solar_en_Espa%C3%B1a",
+  "source_url": "https://es.wikipedia.org/wiki/Energ%C3%ADa_solar_en_Espa%C3%B1a",
+  "updated": "2027-01",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "capacity_mw",
+      "label": "Capacity Mw",
+      "type": "number"
+    },
+    {
+      "key": "completion_date",
+      "label": "Completion Date",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Central solar Núñez de Balboa (Badajoz)",
+      "capacity_mw": "500",
+      "completion_date": "6 de abril de 2020"
+    },
+    {
+      "name": "Central solar fotovoltaica de Mula (Murcia)",
+      "capacity_mw": "494",
+      "completion_date": "Julio de 2019"
+    },
+    {
+      "name": "Talayuela Solar (Cáceres)",
+      "capacity_mw": "300",
+      "completion_date": "2020"
+    },
+    {
+      "name": "Talasol Solar (Cáceres)",
+      "capacity_mw": "300",
+      "completion_date": "2020"
+    },
+    {
+      "name": "Planta fotovoltaica Don Rodrigo (Sevilla)",
+      "capacity_mw": "182",
+      "completion_date": "Septiembre de 2019"
+    },
+    {
+      "name": "Parque fotovoltaico Picón I, Picón II y Picón III (Ciudad Real)",
+      "capacity_mw": "150",
+      "completion_date": "Septiembre de 2019"
+    },
+    {
+      "name": "Santiz I, Guleve-Palacios del Arzobispo y Lerapa-Vadelosa I (Salamanca)",
+      "capacity_mw": "110",
+      "completion_date": "Diciembre de 2019"
+    },
+    {
+      "name": "Parque fotovoltaico de Puertollano (Ciudad Real)",
+      "capacity_mw": "70",
+      "completion_date": "Noviembre de 2009"
+    },
+    {
+      "name": "Parque fotovoltaico de Olmedilla de Alarcón (Cuenca)",
+      "capacity_mw": "60",
+      "completion_date": "Septiembre de 2008"
+    },
+    {
+      "name": "Planta solar fotovoltaica La Magascona y La Magasquilla (Cáceres)",
+      "capacity_mw": "34,5",
+      "completion_date": "2008"
+    },
+    {
+      "name": "Planta solar de Arnedo (La Rioja)",
+      "capacity_mw": "30",
+      "completion_date": "Octubre de 2008"
+    },
+    {
+      "name": "Planta solar de Osa de la Vega (Cuenca)",
+      "capacity_mw": "30",
+      "completion_date": "2008"
+    },
+    {
+      "name": "Parque solar SPEX Mérida/Don Álvaro (Badajoz)",
+      "capacity_mw": "30",
+      "completion_date": "Septiembre de 2008"
+    },
+    {
+      "name": "Parque fotovoltaico de Casas de Los Pinos (Cuenca)",
+      "capacity_mw": "28",
+      "completion_date": "2008"
+    },
+    {
+      "name": "Planta solar de Fuente Álamo (Murcia)",
+      "capacity_mw": "26",
+      "completion_date": "Agosto de 2008"
+    },
+    {
+      "name": "Planta fotovoltaica de Lucainena de las Torres (Almería)",
+      "capacity_mw": "23,2",
+      "completion_date": "Agosto de 2008"
+    },
+    {
+      "name": "Parque fotovoltaico Abertura Solar (Cáceres)",
+      "capacity_mw": "23,1",
+      "completion_date": "2008"
+    },
+    {
+      "name": "Parque solar Hoya de Los Vincentes (Murcia)",
+      "capacity_mw": "23",
+      "completion_date": "Enero de 2008"
+    },
+    {
+      "name": "Huerta solar de Almaraz (Cáceres)",
+      "capacity_mw": "22,1",
+      "completion_date": "Septiembre de 2008"
+    },
+    {
+      "name": "Parque solar de El Coronil (Sevilla)",
+      "capacity_mw": "21,47",
+      "completion_date": "2008"
+    },
+    {
+      "name": "Parque solar Calaverón (Albacete)",
+      "capacity_mw": "21,2",
+      "completion_date": "2008"
+    },
+    {
+      "name": "Planta solar fotovoltaico de Calasparra (Murcia)",
+      "capacity_mw": "20",
+      "completion_date": "2008"
+    },
+    {
+      "name": "Parque fotovoltaico de Beneixama (Alicante)",
+      "capacity_mw": "20",
+      "completion_date": "Septiembre de 2007"
+    },
+    {
+      "name": "Parque solar de El Bonillo (Albacete)",
+      "capacity_mw": "20",
+      "completion_date": "Octubre de 2008"
+    },
+    {
+      "name": "Parque solar de Olivenza (Badajoz)",
+      "capacity_mw": "18",
+      "completion_date": "Noviembre de 2008"
+    },
+    {
+      "name": "Huerta solar de Las Gabias (Granada)",
+      "capacity_mw": "18",
+      "completion_date": "2008"
+    },
+    {
+      "name": "Planta solar de Calzada de Oropesa (Toledo)",
+      "capacity_mw": "15",
+      "completion_date": "2009"
+    },
+    {
+      "name": "Planta de energía solar de Mahora (Albacete)",
+      "capacity_mw": "15",
+      "completion_date": "Septiembre de 2008"
+    },
+    {
+      "name": "Planta solar de Lorca (Murcia)",
+      "capacity_mw": "14",
+      "completion_date": "2008"
+    },
+    {
+      "name": "Planta solar de Salamanca (Salamanca)",
+      "capacity_mw": "13,8",
+      "completion_date": "2008"
+    },
+    {
+      "name": "Parque solar Guadarranque (Cádiz)",
+      "capacity_mw": "13,6",
+      "completion_date": "Septiembre de 2007"
+    },
+    {
+      "name": "Huerta solar de El Realengo (Alicante)",
+      "capacity_mw": "13,24",
+      "completion_date": "2008"
+    },
+    {
+      "name": "Parque fotovoltaico SOLTEN I (Islas Canarias)",
+      "capacity_mw": "13",
+      "completion_date": "2008"
+    },
+    {
+      "name": "Parque solar de Lobosillo (Murcia)",
+      "capacity_mw": "12,7",
+      "completion_date": "Septiembre de 2007"
+    },
+    {
+      "name": "Parque solar Ramón Escriche (Tarragona)",
+      "capacity_mw": "12,0",
+      "completion_date": "Octubre de 2008"
+    },
+    {
+      "name": "Huerta solar de Alfarrasí (Valencia)",
+      "capacity_mw": "10,75",
+      "completion_date": "Enero de 2013"
+    }
+  ],
+  "meta": {
+    "title": "Mayores plantas fotovoltaicas de España - Free Download",
+    "description": "Principales plantas solares fotovoltaicas de España, con su potencia pico y fecha de finalización. Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mayores plantas fotovoltaicas de España | ListBase",
+    "seo_description": "Download Mayores plantas fotovoltaicas de España — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Energ%C3%ADa_solar_en_Espa%C3%B1a"
+    ]
+  }
+}

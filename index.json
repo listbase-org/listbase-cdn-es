@@ -1,8 +1,8 @@
 {
   "lang": "es",
-  "generated": "2027-01-02T02:20:40.563Z",
-  "total_datasets": 692,
-  "total_records": 444890,
+  "generated": "2027-01-02T02:20:49.965Z",
+  "total_datasets": 693,
+  "total_records": 444926,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "finance",
@@ -2024,6 +2024,30 @@
         "xlsx": {
           "name": "es-embalses-de-andalucia_ES.xlsx",
           "size": 11697
+        }
+      }
+    },
+    {
+      "id": "es-mayores-plantas-fotovoltaicas",
+      "name": "Mayores plantas fotovoltaicas de España",
+      "category": "environment",
+      "record_count": 36,
+      "columns": [
+        "name",
+        "capacity_mw",
+        "completion_date"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Energ%C3%ADa_solar_en_Espa%C3%B1a",
+      "updated": "2027-01",
+      "size": 6574,
+      "files": {
+        "csv": {
+          "name": "es-mayores-plantas-fotovoltaicas_ES.csv",
+          "size": 2390
+        },
+        "xlsx": {
+          "name": "es-mayores-plantas-fotovoltaicas_ES.xlsx",
+          "size": 8139
         }
       }
     },
