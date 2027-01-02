@@ -1,12 +1,12 @@
 {
   "lang": "es",
-  "generated": "2027-01-01T02:25:09.404Z",
-  "total_datasets": 691,
-  "total_records": 444872,
+  "generated": "2027-01-02T02:20:40.563Z",
+  "total_datasets": 692,
+  "total_records": 444890,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -226,6 +226,32 @@
         "xlsx": {
           "name": "es-argentina-produccion-agricola-por-provincia-2024-2025_ES.xlsx",
           "size": 13478
+        }
+      }
+    },
+    {
+      "id": "es-argentina-restricciones-fumigacion-aerea",
+      "name": "Restricciones provinciales a la aplicación aérea de plaguicidas en Argentina",
+      "category": "agriculture",
+      "record_count": 18,
+      "columns": [
+        "province",
+        "law",
+        "year",
+        "decree",
+        "aerial_restriction_radius_m"
+      ],
+      "source": "https://es.wikipedia.org/wiki/Agricultura_en_Argentina",
+      "updated": "2027-01",
+      "size": 5102,
+      "files": {
+        "csv": {
+          "name": "es-argentina-restricciones-fumigacion-aerea_ES.csv",
+          "size": 1138
+        },
+        "xlsx": {
+          "name": "es-argentina-restricciones-fumigacion-aerea_ES.xlsx",
+          "size": 7652
         }
       }
     },

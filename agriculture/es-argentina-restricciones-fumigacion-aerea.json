@@ -1,0 +1,177 @@
+{
+  "id": "es-argentina-restricciones-fumigacion-aerea",
+  "name": "Restricciones provinciales a la aplicación aérea de plaguicidas en Argentina",
+  "title": "Restricciones provinciales a la aplicación aérea de plaguicidas en Argentina",
+  "description": "Normativa de las provincias argentinas que restringen la aplicación aérea de plaguicidas y radios de restricción indicados por la fuente.",
+  "category": "agriculture",
+  "source": "https://es.wikipedia.org/wiki/Agricultura_en_Argentina",
+  "source_url": "https://es.wikipedia.org/wiki/Agricultura_en_Argentina",
+  "updated": "2027-01",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "law",
+      "label": "Law",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "decree",
+      "label": "Decree",
+      "type": "string"
+    },
+    {
+      "key": "aerial_restriction_radius_m",
+      "label": "Aerial Restriction Radius M",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "province": "Buenos Aires",
+      "law": "Ley 10.699",
+      "year": "1988",
+      "decree": "Decreto 499/91",
+      "aerial_restriction_radius_m": "2000"
+    },
+    {
+      "province": "Catamarca",
+      "law": "Ley 4.395",
+      "year": "1986",
+      "decree": "Decreto 3175/87",
+      "aerial_restriction_radius_m": "1000"
+    },
+    {
+      "province": "Chaco",
+      "law": "Ley 2026-R",
+      "year": "2012",
+      "decree": "Decreto 1567/13",
+      "aerial_restriction_radius_m": "1500"
+    },
+    {
+      "province": "Córdoba",
+      "law": "Ley 9.164",
+      "year": "2004",
+      "decree": "Decreto 132/05",
+      "aerial_restriction_radius_m": "Sin especificar"
+    },
+    {
+      "province": "Corrientes",
+      "law": "Ley 5.300",
+      "year": "1998",
+      "decree": "Decreto 593/94",
+      "aerial_restriction_radius_m": "1000"
+    },
+    {
+      "province": "Entre Ríos",
+      "law": "Ley 6.599",
+      "year": "1980",
+      "decree": "Decreto 279/03",
+      "aerial_restriction_radius_m": "3000"
+    },
+    {
+      "province": "Formosa",
+      "law": "Ley 1.163",
+      "year": "1995",
+      "decree": "Decreto 1228/04",
+      "aerial_restriction_radius_m": "3000"
+    },
+    {
+      "province": "Jujuy",
+      "law": "Ley 4.975",
+      "year": "1996",
+      "decree": "Decreto 3214/13",
+      "aerial_restriction_radius_m": "2000"
+    },
+    {
+      "province": "La Pampa",
+      "law": "Ley 1.173",
+      "year": "1989",
+      "decree": "Decreto 618/90",
+      "aerial_restriction_radius_m": "1000"
+    },
+    {
+      "province": "La Rioja",
+      "law": "Ley 9.170",
+      "year": "2011",
+      "decree": "Sin decreto de reglamentación",
+      "aerial_restriction_radius_m": "Sin especificar"
+    },
+    {
+      "province": "Mendoza",
+      "law": "Ley 5.665",
+      "year": "1991",
+      "decree": "Decreto 1469/93",
+      "aerial_restriction_radius_m": "1000"
+    },
+    {
+      "province": "Misiones",
+      "law": "Ley 2.980",
+      "year": "1992",
+      "decree": "Decreto 2867/93",
+      "aerial_restriction_radius_m": "Prohibida en su totalidad"
+    },
+    {
+      "province": "Rio Negro",
+      "law": "Ley 2.175",
+      "year": "1987",
+      "decree": "Decreto 729/94",
+      "aerial_restriction_radius_m": "2000"
+    },
+    {
+      "province": "Salta",
+      "law": "Ley 7.812",
+      "year": "2013",
+      "decree": "Decreto 3924/15",
+      "aerial_restriction_radius_m": "Sin especificar"
+    },
+    {
+      "province": "San Luis",
+      "law": "Ley 5.559",
+      "year": "2004",
+      "decree": "Decreto 1675/09",
+      "aerial_restriction_radius_m": "1500"
+    },
+    {
+      "province": "Santa Fe",
+      "law": "Ley 11.273",
+      "year": "1995",
+      "decree": "Decreto 552/97",
+      "aerial_restriction_radius_m": "3000"
+    },
+    {
+      "province": "Santiago del Estero",
+      "law": "Ley 6.312",
+      "year": "1996",
+      "decree": "Decreto Serie A 0038/01",
+      "aerial_restriction_radius_m": "3000"
+    },
+    {
+      "province": "Tucumán",
+      "law": "Ley 6.291",
+      "year": "1991",
+      "decree": "Decreto 299/96",
+      "aerial_restriction_radius_m": "2000"
+    }
+  ],
+  "meta": {
+    "title": "Restricciones provinciales a la aplicación aérea de plaguicidas en Argentina - Free Download",
+    "description": "Normativa de las provincias argentinas que restringen la aplicación aérea de plaguicidas y radios de restricción indicados por la fuente. Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Restricciones provinciales a la aplicación aérea de plaguicidas en Argentina | ListBase",
+    "seo_description": "Download Restricciones provinciales a la aplicación aérea de plaguicidas en Argentina — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://es.wikipedia.org/wiki/Agricultura_en_Argentina"
+    ]
+  }
+}
